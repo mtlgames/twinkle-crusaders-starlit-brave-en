@@ -94,7 +94,7 @@ def make():
             elf[pos:pos + row["size"]] = data.ljust(row["size"], b"\0")
     moved = pjtext.relocate(*pjadv.scripts(build.ISO), edits)
     print(len(moved[0]), "textdata bytes")
-    files = {pjadv.CPK: engine.with_font(extract.script_archive(original, *moved)),
+    files = {pjadv.CPK: engine.with_font(extract.script_archive(original, *moved), even=False),
              extract.EBOOT: engine.sign(engine.english_dialogs(engine.disc_archives(elf))), extract.SFO: sfo}
     ISO.parent.mkdir(exist_ok=True)
     iso9660.patch(build.ISO, ISO, files)

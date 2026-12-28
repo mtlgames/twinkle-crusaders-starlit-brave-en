@@ -78,6 +78,7 @@ def text(draft, gfx=True):
         elf = engine.card_stars(elf)
     textdata, scenario = pjtext.relocate(*scripts, edits)
     elf, scenario = engine.backlog(elf, scenario)
+    elf = engine.proportional(elf, original)
     moved = textdata, scenario
     return {pjadv.CPK: engine.with_font(extract.script_archive(original, *moved)),
             extract.EBOOT: engine.sign(engine.english_dialogs(engine.disc_archives(elf))), extract.SFO: bytes(sfo)}

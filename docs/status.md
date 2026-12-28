@@ -22,7 +22,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     speaker strings, both manifests current, zero scenes to re-tour. The patch reproduced the tested ISO byte for byte.
     `build/twinkle_en.iso` SHA-1 `56ebe91892af5506e98ed409de47fce179c48642`, CRC32 `E61A0481`.
     `release/Twinkle_Crusaders_Starlit_Brave_EN_v1.0.zip` contains just the audited xdelta and README.
-- **Next:** no remaining phase. Keep the zip and ISO local. Never publish from the harness.
+- **After 1.0 (user report, D17):** letters are spaced by their own width, no more gaps after i and l (`docs/re/font.md`,
+  Proportional pitch). `build/twinkle_en.iso` SHA-1 `73f742f9b4a4fc95a7014b370e2d1564c91b32ba` has it; the 1.0 zip and
+  its hashes above do not. `tools/insert_check.py` passed, every tour was redone, and all 2,973 story shots were compared
+  with the font (2,939 to the pixel, 32 with inline effects and 2 short shouts by eye).
+- **Next:** a release with the new spacing (`tools/release.py`), when the user wants it. Keep the zip and ISO local. Never publish from the harness.
   - After any change to the build: `sh tools/retour.sh`, `tools/qa_review.py`, `tools/qa_check.py`
     (`docs/re/debug.md`, Tours; about 20 minutes in all). Verdicts of sheets whose pixels did not change stay.
   - A new disc file or archive entry must be added to `tools/insert_check.py`; a new write into the executable, script,

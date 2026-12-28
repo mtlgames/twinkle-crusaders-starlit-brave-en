@@ -70,24 +70,40 @@ def test_font_extension():
 
 
 def test_no_letter_covers_the_one_before():
-    arc = cpk.Archive(next(extract.disc_files(pjadv.CPK)))
-    abc, tex = (crilayla.decompress(arc.read(i)) for i in (68, 69))
-    count_at = 26 + 2 * struct.unpack_from("<H", abc, 20)[0]
+    _, _, metrics, sheets = engine.font(next(extract.disc_files(pjadv.CPK)))
+    count_at = 26 + 2 * struct.unpack_from("<H", metrics, 20)[0]
+    signs = [chr(c) for c in range(33, 127)]
 
-    def columns(sheet, char):
-        """(ink columns, drawn columns) of a letter, from its cell's left edge."""
+    def columns(abc, char):
+        """(ink columns, drawn columns) of a letter, from the pen."""
         i, = struct.unpack_from("<H", abc, 22 + 2 * ord(char))
-        x0, y0, x1, y1, offset, *_ = struct.unpack_from("<9H", abc, count_at + 4 + 18 * i)
-        dots = [(x, sheet[64 + y * 256 + x // 2] >> x % 2 * 4 & 15) for y in range(y0, y1) for x in range(x0, x1)]
+        x0, y0, x1, y1, offset, *_, page = struct.unpack_from("<9H", abc, count_at + 4 + 18 * i)
+        dots = [(x, sheets[page][64 + y * 256 + x // 2] >> x % 2 * 4 & 15) for y in range(y0, y1) for x in range(x0, x1)]
         return {x - x0 + offset for x, v in dots if v == 15}, {x - x0 + offset for x, v in dots if v != 14}
 
-    def covered(sheet):
-        shapes = {c: columns(sheet, c) for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,!?"}
+    def covered(abc, steps):
+        shapes = {c: columns(abc, c) for c in signs}
         return {a + b for a, (ink, _) in shapes.items() for b, (_, drawn) in shapes.items()
-                if ink & {x + 7 for x in drawn}}
+                if ink & {x + steps[ord(a)] for x in drawn}}
 
-    assert {"Ry", "By"} <= covered(tex)
-    assert covered(engine.letter_edges(abc, tex)) == set()
+    steps = engine.advances(metrics, sheets)
+    even = engine.bearings(metrics, sheets)
+    assert {"Ry", "By"} <= covered(metrics, [7] * 128)  # the original's cells: "Ryusei" read "Fyusei"
+    assert covered(even, steps) == set()
+    # the same gap between every two letters, i and l included
+    ink = {c: columns(even, c)[0] for c in signs}
+    assert {min(ink[b]) + steps[ord(a)] - max(ink[a]) - 1 for a in signs for b in signs} == {engine.GAP}
+
+
+def test_proportional_lines_fit_the_measured_boxes():
+    """docs/boxes.tsv was measured with 7 px a letter: no line may be wider than its letters were then."""
+    _, _, metrics, sheets = engine.font(next(extract.disc_files(pjadv.CPK)))
+    steps = engine.advances(metrics, sheets)
+    for row in marker.entries():
+        if row["status"] == "data" or layout.group(row) not in ("dialogue", "tutorial", "prompt", "speaker", "greeting"):
+            continue
+        for line, limit in zip(layout.visible(layout.final(row)).split("\n"), layout.LINES[layout.group(row)]):
+            assert sum(steps[ord(c)] for c in line) <= 7 * limit, row["id"]
 
 
 def test_calendar_modes():

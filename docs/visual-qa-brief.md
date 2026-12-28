@@ -28,8 +28,12 @@ Say which tile (row and column), which text, and what is wrong. A defect that re
 shows on. "Minor" or "systematic" is never a reason for `ok`.
 
 Standing non-bugs, `ok`:
-- the story font has a fixed pitch of 7 pixels, so thin letters stand apart ("Ri n", "stil l"): the game's own font;
 - lines are broken by hand and may end well before the right edge;
+- single quotes are the story font's one curled apostrophe, the same before and after a word (’Tutorial’, ’Synn Sakura’):
+  small, high and without a dot. It is not a question mark;
+- in `screens_*`: a line still being typed out letter by letter (its last letters faint, no panda yet), and a location plate
+  caught while it wipes in from the left ("yusei Academy"): the `story_*` sheets show each line complete;
+- the wording of `story_*` lines against the Japanese (who interrupts whom, timing in a rule): the story review settled it;
 - a plain sky, white or black background behind a story window: the tour jumps into the scene and skips its art;
 - an animated screen caught mid-fade, mid-flash or mid-motion, or a battle that runs differently from the original's;
 - the sheet of the original showing another moment, or a blank tile there;
