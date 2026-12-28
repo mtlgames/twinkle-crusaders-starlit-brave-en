@@ -18,8 +18,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     status pages, selection stars on the card settings, element names missing on the tutorial's pictures, leftover jokes that broke ruling D10, and small layout faults.
   - Phase 9 has three playtesters' results for all 19 chapters in `docs/bugs.md`, plus the No branch of all 12 story
     battle prompts. Four full frames are in `docs/screenshots/`. See D16 for the movie audit.
-- **Release 1.0 (D17, D18):** the user asked for the public release on 2026-12-28. `build/twinkle_en.iso` SHA-1
-  `626259569133a94ac618f711f2803818d5ea867f`, CRC32 `8A46D9DD`; the zip holds the audited xdelta and README.
+- **Release 1.0 (D17, D18):** published 2026-12-29, tag `v1.0`, repo public:
+  https://github.com/mtlgames/twinkle-crusaders-starlit-brave-en/releases/tag/v1.0. English ISO SHA-1
+  `626259569133a94ac618f711f2803818d5ea867f`, CRC32 `8A46D9DD`; the public zip, applied to the dump, gives that ISO.
+  - `clean.py` then deleted `build/`, tools downloads and most of `work/`. Before the next build: `fetch_emu.py xdelta3`; the
+    build redoes the art and movie; `warp.py regen` and the tours need the original's shots again (`docs/re/debug.md`).
   - Earlier local 1.0 zips were never published. Since then: letters spaced by their own width, no gaps after i and l
     (`docs/re/font.md`, Proportional pitch) or behind inline icons (`tests/test_marker.py`); jokes against D10 rebuilt; save
     prompts that read as questions; place and time names whole at both ends (`sprites.WIPE_WIDTH`).

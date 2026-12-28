@@ -3,8 +3,8 @@
 ## 1.0, 2026-12-29
 
 ISO SHA-1 `626259569133a94ac618f711f2803818d5ea867f`. Three Claude playtesters used the same PPSSPPHeadless qa-4 build as the
-tours. Each session starts on a scene state from this ISO, chapter 19 from a cold boot. The local evidence is in the folders
-below (`work/play/`) with the inputs in `log.tsv`, numbered shots and states, and the tester's `report.md`.
+tours. Each session starts on a scene state from this ISO, chapter 19 from a cold boot. The clean-up after the release
+deleted the shots and states (`work/play/`, folders below); each session's inputs and report stay in `work/review/playtests-1.0/`.
 
 The numbers follow the story manifest. Sessions 01-17 sampled at least six complete pages each.
 
