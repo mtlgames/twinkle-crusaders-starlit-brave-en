@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Gate:     `python -X utf8 tools/insert_check.py`  (check + a fresh build compared with the disc; the pre-commit hook runs this, a few minutes)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/twinkle_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (cold boot -> title menu)
 - Warp:     `python -X utf8 tools/debug/warp.py regen [--only NAME]` (any scene from a cold boot); `warp.py view 147,200-260` shows string ids in the game's box (`docs/re/debug.md`)
+- Tours:    `sh tools/retour.sh` (all shots and sheets of the current build, 15 minutes), `python -X utf8 tools/qa_review.py` (codex verdicts), `python -X utf8 tools/qa_check.py` (the phase 8 check); parts: `docs/re/debug.md` §Tours
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

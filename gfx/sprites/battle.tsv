@@ -1,4 +1,6 @@
 sprite	x	y	u	v	w	h	note
+BTL_K_RETRY_PL	-	-	-	109	-	-	stands alone: the full sentence "Fight the same opponent again?" instead of a second line
+BTL_K_RETRY_REQ	-	150	-	97	-	23	one row less at the top: the g of the line above reaches into it
 BTL_AS01_OBJ1	29	-5	-	-	-	-	columns swapped so English reads left to right
 BTL_AS01_FIL1	29	-5	-	-	-	-	columns swapped so English reads left to right
 BTL_AS01_OBJ2	29	91	-	-	-	-	columns swapped so English reads left to right

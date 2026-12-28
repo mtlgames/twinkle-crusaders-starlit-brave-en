@@ -25,6 +25,15 @@ ACTION = "Please select an action."
 TARGET = "Please choose a target to attack."
 
 
+# tags of the affinity ring on the 304x184 shots: word, left, top (7 px high), colour
+TINY_TAGS = [("DARK", 267, 33, "c000a8"), ("FIRE", 251, 40, "e81010"), ("AQUA", 241, 50, "0878e8"),
+             ("THUNDER", 258, 50, "e06000"), ("LIGHT", 247, 60, "089808")]
+TINY = {"A": ".#. #.# ### #.# #.#", "D": "##. #.# #.# #.# ##.", "E": "### #.. ##. #.. ###", "F": "### #.. ##. #.. #..",
+        "G": ".## #.. #.# #.# .##", "H": "#.# #.# ### #.# #.#", "I": "# # # # #", "K": "#.# #.# ##. #.# #.#",
+        "L": "#.. #.. #.. #.. ###", "N": "##. #.# #.# #.# #.#", "Q": ".#. #.# #.# ##. .##", "R": "##. #.# ##. #.# #.#",
+        "T": "### .#. .#. .#. .#.", "U": "#.# #.# #.# #.# ###"}
+
+
 # ---- erasing ----
 
 def hfill(im, box):
@@ -179,7 +188,7 @@ class Screen:
                         strokes=[[edge, ROW_EDGE[i]]])
 
     def ring(self, dy=0, dim=False):
-        """The element affinity ring. On the small shots the tags keep their colour but there is no room for words."""
+        """The element affinity ring. On the small shots the words are 3x5 pixel capitals."""
         if self.small:
             for x, y, w, h in [(449, 43, 14, 14), (433, 53, 13, 13), (414, 71, 13, 13), (451, 70, 14, 14),
                                (419, 87, 15, 13)]:
@@ -187,6 +196,14 @@ class Screen:
                 c = np.asarray(self.im)[y0:y0 + bh, x0:x0 + bw, :3].astype(int)
                 white = (c.min(-1) > (45 if dim else 120)).astype(np.uint8) * 255
                 self.im = inpaint(self.im, (x0, y0, bw, bh), cv2.dilate(white, np.ones((2, 2), np.uint8)))
+            a = np.asarray(self.im).copy()
+            for word, x, y, fill in TINY_TAGS:
+                y += round(dy * S)
+                ink = np.array([[c == "#" for c in "0".join(TINY[ch].split()[r] for ch in word)] for r in range(5)])
+                k = DIM if dim else 1
+                a[y:y + 7, x:x + ink.shape[1] + 2, :3] = [round(v * k) for v in bytes.fromhex(fill)]
+                a[y + 1:y + 6, x + 1:x + 1 + ink.shape[1], :3][ink] = round(255 * k)
+            self.im = Image.fromarray(a, "RGBA")
             return
         # the tags of the HUD sheet as group `battle` draws them (tools/gfx_battle.py, hud); sheet -> screen
         tags = [("Fire", (44, 153, 64, 166), "#e81010", "#ff8a80"), ("Aqua", (22, 171, 47, 184), "#0878e8", "#70c8ff"),

@@ -1,4 +1,5 @@
 """Sprite records: packing round trip, index rebuild, and the edits of gfx/sprites.tsv."""
+import struct
 import sys
 from pathlib import Path
 
@@ -48,6 +49,16 @@ def test_animations_follow_their_pictures():
         assert len(raw) == len(source[name]) and sprites.unpack(sprites.pack(raw)) == raw
         words = {i // 4 for i in range(len(raw)) if raw[i] != source[name][i]}
         assert 3 <= len(words) <= 12, name
+
+
+def test_location_plates_are_uncovered_in_full():
+    edits, good = sprites.edited(), sprites.records()[0]
+    plates = [n for n in edits if n.startswith("SYS_PL_NAMEJ")]
+    assert len(plates) == 36
+    for name in plates:
+        for raw in (good[name][1], edits[name]):
+            width, (left, _, right, _) = struct.unpack_from("<i", raw, sprites.CELL + 8)[0], struct.unpack_from("<4i", raw, sprites.WIPE)
+            assert left == right and width <= 168 + left, name
 
 
 def test_edits_change_only_their_record():

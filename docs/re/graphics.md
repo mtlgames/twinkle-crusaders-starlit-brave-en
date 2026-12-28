@@ -61,12 +61,12 @@ English keeps to those cells.
 `gfx/<group>.tsv` holds every redraw (`tools/gfx.py`, rules in `docs/graphics-brief.md`), `gfx/keep.tsv` the rows that need
 none. `python -X utf8 tools/gfx.py check` proves that every row of graphics.tsv is redrawn or kept with a reason.
 
-## Unsure (look again in game, phase 8)
+## Looked at again in phase 8: decoration, left as it is
 
 - Neon rings behind the ball and mascot cut-ins (`d06564dee7c4`, `444db789749f`, `c306228fbe04`, `f6f42b54efff`,
-  `5f660d90670f`, `d5fafdbfea65`): kana-like, unreadable, not listed.
-- Runes in the magic circles of the character cards: read as decoration, not listed.
-- Soba-shop wall menus (`66c3f4f56b80`, `ddef01a9ffa9`): listed, too small to read.
+  `5f660d90670f`, `d5fafdbfea65`): zigzag strokes that only resemble kana; no readable word at full size.
+- Runes in the magic circles of the character cards.
+- Soba-shop wall menus (`66c3f4f56b80`, `ddef01a9ffa9`): smudges of 2-3 px, kept (`gfx/scenes.tsv`).
 - Card captions for element logos: tiny, probably Latin, not listed.
 
 ## How it was surveyed

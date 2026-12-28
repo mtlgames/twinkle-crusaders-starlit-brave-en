@@ -37,35 +37,35 @@ a4f35fad55e4	12,127,181,15	rowfill:11	battle_pill	cm	Please select a Rumble lead
 9a87a31ddea9	0,26,224,12	clear	battle_dialog	cm	Waiting for your opponent's selection.	-
 9a87a31ddea9	0,38,224,12	clear	battle_dialog	cm	Your opponent has left <<VS PLAYER>>.	-
 9a87a31ddea9	0,50,224,12	clear	battle_dialog	cm	Returning to the title screen.	-
-9a87a31ddea9	0,62,224,12	clear	battle_dialog	cm	Without going back to character select,	-
+9a87a31ddea9	0,62,224,12	clear	battle_dialog	cm	Skip character select and	-
 9a87a31ddea9	0,74,224,12	clear	battle_dialog	cm	fight one more battle?	-
 9a87a31ddea9	0,86,224,10	clear	battle_dialog	cm	Returning to character select.	-
-9a87a31ddea9	0,97,224,12	clear	battle_dialog	cm	Your opponent wants a rematch.	-
+9a87a31ddea9	0,97,224,12	clear	battle_dialog	cm	A rematch was requested.	-
 9a87a31ddea9	0,109,224,11	clear	battle_dialog	cm	Fight the same opponent again?	-
-9a87a31ddea9	0,122,224,12	clear	battle_dialog	cm	Are you sure you want to initialize	-
+9a87a31ddea9	0,122,224,12	clear	battle_dialog	cm	Do you really want to reset	-
 9a87a31ddea9	0,134,224,12	clear	battle_dialog	cm	your own KuruKuru Card?	-
-9a87a31ddea9	0,146,224,12	clear	battle_dialog	cm	Are you sure you want to delete this friend?	-
+9a87a31ddea9	0,146,224,12	clear	battle_dialog	cm	Do you want to delete this friend?	-
 9a87a31ddea9	0,158,224,14	clear	battle_dialog	cm	Ana can't fight on her own!	-
 # dialog messages, card / friend / network
 730b1a97538b	0,1,288,12	clear	battle_dialog	cm	Creating a new KuruKuru Card.	-
 730b1a97538b	0,13,288,12	clear	battle_dialog	cm	Please enter a name.	-
 730b1a97538b	0,25,288,12	clear	battle_dialog	cm	Your KuruKuru Card has been created.	-
-730b1a97538b	0,37,288,12	clear	battle_dialog	cm	You can edit it under <<Check Card>> in the	-
-730b1a97538b	0,48,288,12	clear	battle_dialog	cm	<<KuruKuru Card>> menu on the title screen.	-
-730b1a97538b	0,60,288,12	clear	battle_dialog	cm	The name contains a word that can't be used.	-
+730b1a97538b	0,37,288,12	clear	battle_dialog	cm	You can edit it under <<View Cards>>	-
+730b1a97538b	0,48,288,12	clear	battle_dialog	cm	in the title menu's <<KuruKuru Cards>>.	-
+730b1a97538b	0,60,288,12	clear	battle_dialog	cm	The name contains a forbidden word.	-
 730b1a97538b	0,85,288,12	clear	battle_dialog	cm	A name made only of spaces can't be used.	-
 730b1a97538b	0,109,288,12	clear	battle_dialog	cm	Failed to create the KuruKuru Card.	-
-730b1a97538b	0,121,288,12	clear	battle_dialog	cm	Returning to the title screen.	-
+730b1a97538b	0,119,288,12	clear	battle_dialog	cm	Returning to the title screen.	-
 730b1a97538b	0,133,288,12	clear	battle_dialog	cm	Creating a new KuruKuru Card.	-
 730b1a97538b	0,145,288,12	clear	battle_dialog	cm	Please enter a name.	-
-730b1a97538b	0,156,288,12	clear	battle_dialog	cm	You need a KuruKuru Card to play <<VS PLAYER>>.	-
-730b1a97538b	0,169,288,12	clear	battle_dialog	cm	Sending a battle challenge.	-
+730b1a97538b	0,156,288,12	clear	battle_dialog	cm	<<VS PLAYER>> needs a KuruKuru Card.	-
+730b1a97538b	0,168,288,12	clear	battle_dialog	cm	Sending a battle challenge.	-
 730b1a97538b	0,181,288,12	clear	battle_dialog	cm	Could not connect.	-
-730b1a97538b	0,204,288,12	clear	battle_dialog	cm	This card's player has challenged you.	-
+730b1a97538b	0,204,288,12	clear	battle_dialog	cm	This player has challenged you.	-
 730b1a97538b	0,217,288,12	clear	battle_dialog	cm	Accept the battle?	-
 730b1a97538b	0,229,288,12	clear	battle_dialog	cm	Sending a friend request.	-
 730b1a97538b	0,252,288,12	clear	battle_dialog	cm	This card's player has	-
-730b1a97538b	0,265,288,12	clear	battle_dialog	cm	sent you a friend request.	-
+730b1a97538b	0,264,288,12	clear	battle_dialog	cm	sent you a friend request.	-
 730b1a97538b	0,277,288,12	clear	battle_dialog	cm	Added to your friends.	-
 730b1a97538b	0,301,288,12	clear	battle_dialog	cm	Already on your friend list.	-
 730b1a97538b	0,325,288,12	clear	battle_dialog	cm	You can't register any more friends	-

@@ -9,6 +9,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build
+import engine
 import extract
 import insert_check
 import jp_scan
@@ -26,7 +27,9 @@ def built():
     rows.sort(key=lambda row: int(row["id"]))
     textdata, scenario = pjadv.scripts(build.ISO)
     edits = {row["offset"]: verify.payload(row) for row in rows if row["status"] != "data"}
-    return (rows, textdata, scenario, *pjtext.relocate(textdata, scenario, edits))
+    new_textdata, new_scenario = pjtext.relocate(textdata, scenario, edits)
+    elf = extract.executable(build.read(extract.EBOOT)[extract.EBOOT])
+    return rows, textdata, scenario, new_textdata, engine.backlog(elf, new_scenario)[1]
 
 
 def test_translated_script_passes(built):

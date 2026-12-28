@@ -14,6 +14,7 @@ from pathlib import Path
 import build
 import cpk
 import crilayla
+import engine
 import extract
 import gfx
 import pjchunks
@@ -34,7 +35,8 @@ def payload(row):
 
 def script(rows, textdata, scenario, new_textdata, new_scenario):
     """rows: the story entries in id order. Every string is its source (the original bytes for data entries), laid out
-    back to back; every pointer slot holds its string's new start; no other scenario byte differs."""
+    back to back; every pointer slot holds its string's new start; besides these and the backlog's box, no scenario byte
+    differs."""
     old, new = pjadv.strings(textdata), pjadv.strings(new_textdata)
     if len(new) != len(rows) or len(old) != len(rows) or new_textdata[:16] != textdata[:16]:
         return [f"textdata: {len(new)} strings for {len(rows)} entries, or another header"]
@@ -51,6 +53,8 @@ def script(rows, textdata, scenario, new_textdata, new_scenario):
         for slot in row["ptr"]:
             struct.pack_into("<I", expected, slot, at)
             slots[slot] = row["id"]
+    for at, (_, value) in engine.BACKLOG_BOX.items():
+        struct.pack_into("<I", expected, at, value)
     if end != len(new_textdata):
         bad.append("textdata: bytes after the last string")
     if len(new_scenario) != len(expected):

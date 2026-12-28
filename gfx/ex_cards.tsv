@@ -119,7 +119,7 @@ f8a47b0ce9b1	-	py	-	-	-	-
 f8a47b0ce9b1	17,11,124,13	none	ex_cards_p_green	cm	Chelsea's Extra Attack	-
 f8a47b0ce9b1	184,7,189,25	none	ex_cards_t_green	cm	Shining Ruler	-
 f8a47b0ce9b1	-	py	-	-	-	-
-f8a47b0ce9b1	185,33,188,103	none	ex_cards_body	lt	Her sword exists to protect her\nfriends!\nIn short, an EX Attack that covers\nallies.\nAfter restoring a little HP, it locks all\nlater attacks onto herself.\nAfter several hits, she gradually can't\ncover everyone anymore.	-
+f8a47b0ce9b1	185,33,188,103	none	ex_cards_body	lt	Her sword exists to protect her\nfriends!\nIn short, an EX Attack that covers\nallies.\nAfter restoring a little HP, it locks all\nlater attacks onto her.\nBut hit by hit, she grows less able to\ncover everyone.	-
 8ef5126ba95c	-	py	-	-	-	-
 8ef5126ba95c	17,11,124,13	none	ex_cards_p_lblue	cm	Crys's Extra Attack	-
 8ef5126ba95c	184,7,189,25	none	ex_cards_t_lblue	cm	Fortune Crystal	-

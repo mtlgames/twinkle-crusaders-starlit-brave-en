@@ -1,0 +1,30 @@
+# Screen tour routes (tools/screens.py: key syntax). States: tools/debug/warp.py regen on the same ISO
+name	state	keys
+title	title_menu	. circle - . 4(down .) cross - . down . 5(down .)
+option_tabs	menu_option	. 4(rtrigger - .) square - .
+status_pages	menu_status	. circle - . square - . square - . 34(rtrigger - .)
+tutorial_list	menu_tutorial	. 8(down .) right . 8(down .) right . 5(down .) circle - . - .
+msg_buttons	msg	triangle - . triangle - square - . square - select - . select - ltrigger - . ltrigger - rtrigger - . rtrigger - .
+choice	msg	@9da0 circle roll:30:10 down . circle - .
+staff_roll	msg	@47c3c circle roll:90:140
+vs_menu	menu_vs	. down . circle - . - . circle - . cross - .
+vs_select	battle_vs_select	start - . 9(right .) down . 9(left .) down . 9(right .) down . 9(left .) down . 9(right .)
+vs_setup	battle_vs_select	start - . 5(circle -) . left circle - . - . circle 5(circle -) . left circle - . - . circle - . - . circle - . - .
+vs_win	battle_vs	ko:enemy 6(play:45:10 ko:enemy) mash:45:60
+vs_lose	battle_vs	ko:player mash:45:14 mash:45:20
+vs_play	battle_vs	mash:45:70
+vs_controls	battle_vs	start - . down down circle - . 4(rtrigger - .) cross - . down circle - .
+battle_tutorial	battle_tutorial	. start - . mash:90:60
+brave_map	menu_brave_map	. 8(right - .) 4(down - .) circle - . - .
+brave_duel	menu_brave_duel	. 5(right - .) circle - . triangle - . - .
+brave_battle	menu_brave_select	. 3(right circle - .) triangle - . circle - . - . - . - . mash:60:30
+card_new	menu_card	. circle - . - . circle - . start - . circle - . - . square - . cross - . circle - . - .
+card_edit	menu_card	circle - - - circle - start - - - circle - - circle - - . 4(down - . right - .) circle - .
+install	menu_install	. circle - . - . cross - .
+install_done	menu_install	2(circle 5(-) .) circle 5(-) . left - . circle 40(-) . circle - . - .
+load_slot	load_saved	. circle - . circle - .
+pause_options	story_pause	. down down circle - . 4(rtrigger - .) square - . cross - . cross - .
+pause_controls	story_pause	down down down down circle - . 4(rtrigger - .) cross - .
+pause_title	story_pause	down down down down down circle - .
+pause_save	story_pause	circle - . down - . circle - . left circle - . - - . circle - . cross - .
+pause_load	story_pause	down circle - . circle - .

@@ -111,7 +111,7 @@ STACKS = {
         (286, 289, 104, 137): [(11, 17, "Battle Design", "h"), (28, 38, "Rei Kannagi"), (45, 54, "Shigeta"),
                                (60, 70, "Ikoraiza"), (84, 91, "Battle Effects", "h"), (102, 111, "Totomes"),
                                (118, 127, "Shubecchi")],
-        (331, 426, 76, 67): [(11, 17, "Sales", "h"), (29, 38, "Akaneko"), (45, 54, "Sakai")],
+        (331, 426, 76, 67): [(11, 17, "Sales", "h"), (29, 38, "Sakai"), (45, 54, "Akaneko")],
         (84, 432, 86, 49): [(12, 18, "Producer", "h"), (29, 39, "Tomoyuki Miyashita")],
         (259, 432, 71, 49): [(8, 15, "Executive", "h"), (19, 26, "Producer", "h"), (33, 43, "Kiyoshi Takano")],
         (0, 433, 84, 46): [(10, 16, "BGM", "h"), (26, 36, "Amedio")],
@@ -209,6 +209,8 @@ def credits(key):
         im = stack(im, cell, lines)
     for cell, (column, rows) in GUESTS.get(key, {}).items():
         im = guests(im, cell, column, rows)
+    if key == "c898a8b46fda":
+        im = put(im, (0, 0, 353, 87), 10, 17, f"{PSP} Guest Characters", 12)
     return songs(im) if key == "7abb6ba85de7" else im
 
 

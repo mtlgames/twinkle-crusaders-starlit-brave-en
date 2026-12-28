@@ -26,3 +26,14 @@
 - [x] 2861 - Ria seems to repeat the rejected answer - declined: follows the Japanese.
 - [x] 937, 938, 944 - third story review's voice notes - declined: Feena talks to Ana by name as in the Japanese, and "once again" is 改めて.
 - [x] 2454, 2677 - third story review's tutorial notes - declined: 2700 explains the group stun itself, and "cute" versus "brainy" keeps the joke.
+- [x] 371 - "original last boss" again (phase 8's re-review) - declined as before: 元のラスボス, and 331 already says this one was a fake.
+- [x] 1609 - applied - Everything should have ended last night - "And that was" has an unclear antecedent after Synn identifies his friend - "Just last night, at the Holy Night Festival... I thought it was all over..."
+- [x] 1648 - applied - Dokuro-chan indignantly accuses Packy - The rebuilt joke loses the accusation that prompts her retaliation - "Eeeek! Packy-kun, have you been spying on me!?"
+- [x] 1696 - applied - Packy contrasts Nanaka's embarrassment with her usual transformations - The rebuilt dog gag leaves the connection a little unclear - "Funny, she ain't shy about transformin' in front of everybody. Right, Synn-sama?"
+- [x] 1729 - applied - Yui wonders if the same thing happens to her - "Do I maybe also" sounds stiff for her sudden realization - "Hey, hey, Suzuno-chan. Is that what I look like when I--"
+- [x] 1052 - declined: a bursting costume brings back the undressing joke (D10) - Temari suspects Synn hoped her costume would give way - "Blow up" shifts the joke from costume failure to bodily harm, weakening her disappointed "Shock." - "...Were you perhaps hoping my costume would burst at the seams?"
+- [x] 1694 - declined: nobody is watching her on purpose here, and 1696 makes the link - Packy mocks her embarrassment - The rebuilt dog gag could connect more directly to transforming in public - "What, embarrassed 'cause everybody's watchin'? It's just a few slobbery smooches. Big deal."
+- [x] 1725 - declined: three flat adverbs suit Temari's deadpan - Rhyming three-part verdict - The English triple loses some of the punchline's rhythm - "...Yes. High visibility. High fidelity. High anxiety."
+- [x] 1102 - applied - Taiga mocks Shio's confidence - The phrasing sounds more like Feena than Taiga - "Pretty sure of yourself, aren't you?"
+- [x] 2454 - declined as before: 2700 explains the group stun - Only the character hit gets stunned - Qualify this rule to avoid contradicting the group stun at 2700 - "I see. So even if a normal attack empties our STUN gauge, it won't stun us both at once, Ria-senpai."
+- [x] 2680 - declined: "slugfest" is the last word before "repeat after me" - Packy leads a call-and-response - Isolate the exact word the chorus repeats in 2681 and 2683 - "A Rumble's just what it sounds like. Now repeat after me. Slugfest!"

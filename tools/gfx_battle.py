@@ -241,29 +241,29 @@ def dokuro(orig):
     mask = cv2.dilate(mask, np.ones((7, 7), np.uint8))
     a[..., :3] = cv2.inpaint(a[..., :3].copy(), mask, 5, cv2.INPAINT_TELEA)
     im = Image.fromarray(a, "RGBA")
-    return put(im, (24, 30, 212, 94), "DOKURO", "cm", font="Creepster-Regular.ttf", size=88, min=50,
+    return put(im, (14, 21, 212, 94), "DOKURO", "cm", font="Creepster-Regular.ttf", size=88, min=50,
                tracking=5, fill="#ee376a", strokes=[[1.4, "#c81c58"], [1.2, "#ffd0dc"]])
 
 
 def glue(orig):
     a = np.asarray(orig).copy()
-    yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
-    # the red disc: the hull of its red pixels
-    red = (a[..., 0] > 220) & (a[..., 1] < 40) & (a[..., 2] < 80) & (a[..., 3] > 200) & (yy > 92)
-    hull = cv2.convexHull(np.argwhere(red)[:, ::-1].astype(np.int32))
-    disc = np.zeros(red.shape, np.uint8)
-    cv2.fillConvexPoly(disc, hull, 1)
-    disc = disc.astype(bool)
-    white = (a[..., 1] > 45) & (a[..., 2] > 45) & (a[..., 3] > 200)
+    old = a[..., :3].astype(float)
+
+    def disc(grow):  # the red disc, an ellipse fitted to its red pixels
+        out = np.zeros(a.shape[:2], np.uint8)
+        cv2.ellipse(out, ((147, 179.4), (121.9 + 2 * grow, 168.3 + 2 * grow), 17), 1, -1)
+        return out
     # stroke ends that leave the disc and sit on the yellow bottle
-    ends = np.zeros(red.shape, bool)
-    for x0, y0, x1, y1 in ((76, 160, 104, 215), (92, 105, 130, 145), (170, 92, 192, 115), (106, 244, 165, 272)):
+    ends = np.zeros(a.shape[:2], bool)
+    for x0, y0, x1, y1 in ((76, 160, 104, 215), (92, 105, 130, 145), (170, 92, 192, 115), (106, 244, 142, 272)):
         ends[y0:y1, x0:x1] = True
-    off = (white & (a[..., 2] > 100) & ends & ~disc).astype(np.uint8) * 255
-    off = cv2.dilate(off, np.ones((5, 5), np.uint8))
-    off[disc] = 0
-    a[..., :3] = cv2.inpaint(a[..., :3].copy(), off, 5, cv2.INPAINT_TELEA)
-    a[white & disc, :3] = (254, 0, 28)
+    strokes = cv2.dilate((ends & (old[..., 2] > 100)).astype(np.uint8), np.ones((5, 5), np.uint8))
+    bottle = cv2.inpaint(a[..., :3].copy(), (strokes | disc(3)) * 255, 5, cv2.INPAINT_TELEA).astype(float)
+    red = cv2.GaussianBlur(disc(0).astype(float), (0, 0), 1.5)[..., None]
+    new = bottle * (1 - red) + np.array([254, 0, 28.0]) * red
+    yellow = (np.clip((old[..., 1] - old[..., 2]) / 190, 0, 1) * disc(-5))[..., None]  # the word Woodworking stays
+    new = new * (1 - yellow) + np.array([255, 222, 0.0]) * yellow
+    a[..., :3] = new.round().astype(np.uint8)
     im = Image.fromarray(a, "RGBA")
     im = turned(im, (131, 147), "GLUE", 34, size=44, width=118, height=44)
     return turned(im, (171, 221), "CLUB", 34, size=40, width=100, height=40)

@@ -347,9 +347,13 @@ def order(kind, n):
     return [(i & ~0x18) | ((i & 8) << 1) | ((i & 16) >> 1) if kind == 5 else i for i in range(n)]
 
 
-def encode(head, pix, pal, orig, new):
+# the battle's target names are drawn with the palette of the buttons behind them (btl_btarget_base*.zip hold the same one)
+SHARED_PALETTE = {"135282e9fe97"}
+
+
+def encode(head, pix, pal, orig, new, fixed_palette=False):
     """New (pixels, palette) bytes of the same sizes. Untouched pixels keep their index and palette entry; entries that
-    no untouched pixel uses are given to the new colours."""
+    no untouched pixel uses are given to the new colours, unless fixed_palette: then the palette stays as it is."""
     kind, w, h = head["imgtype"], head["w"], head["h"]
     if kind not in (4, 5) or head["cluttype"] != 3:
         raise ValueError("unsupported TIM2 format")
@@ -361,7 +365,7 @@ def encode(head, pix, pal, orig, new):
     a, b = np.asarray(orig).reshape(-1, 4), np.asarray(new.convert("RGBA")).reshape(-1, 4).copy()
     b[b[:, 3] < 3] = 0
     same = (a == b).all(1) | ((a[:, 3] == 0) & (b[:, 3] == 0))
-    kept = np.zeros(n, bool)
+    kept = np.full(n, fixed_palette)
     kept[np.unique(idx[same])] = True
     todo = np.nonzero(~same)[0]
     if len(todo):
@@ -438,7 +442,8 @@ def replace(data, images, writes=None):
     for head, pix, pal in tm2.pictures(data):
         key = hashlib.md5(pix + pal + str((head["w"], head["h"])).encode()).hexdigest()[:12]
         if key in images:
-            new_pix, new_pal = encode(head, pix, pal, tm2.decode(head, pix, pal), images[key])
+            new_pix, new_pal = encode(head, pix, pal, tm2.decode(head, pix, pal), images[key],
+                                      key in SHARED_PALETTE)
             if (len(new_pix), len(new_pal)) != (len(pix), len(pal)):
                 raise ValueError("encoded size changed")
             at = head["off"] + head["hdr"]

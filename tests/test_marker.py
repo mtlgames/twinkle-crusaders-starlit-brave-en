@@ -69,6 +69,27 @@ def test_font_extension():
             assert chr(code) in engine.GLYPHS and 1511 <= glyph < 1520
 
 
+def test_no_letter_covers_the_one_before():
+    arc = cpk.Archive(next(extract.disc_files(pjadv.CPK)))
+    abc, tex = (crilayla.decompress(arc.read(i)) for i in (68, 69))
+    count_at = 26 + 2 * struct.unpack_from("<H", abc, 20)[0]
+
+    def columns(sheet, char):
+        """(ink columns, drawn columns) of a letter, from its cell's left edge."""
+        i, = struct.unpack_from("<H", abc, 22 + 2 * ord(char))
+        x0, y0, x1, y1, offset, *_ = struct.unpack_from("<9H", abc, count_at + 4 + 18 * i)
+        dots = [(x, sheet[64 + y * 256 + x // 2] >> x % 2 * 4 & 15) for y in range(y0, y1) for x in range(x0, x1)]
+        return {x - x0 + offset for x, v in dots if v == 15}, {x - x0 + offset for x, v in dots if v != 14}
+
+    def covered(sheet):
+        shapes = {c: columns(sheet, c) for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,!?"}
+        return {a + b for a, (ink, _) in shapes.items() for b, (_, drawn) in shapes.items()
+                if ink & {x + 7 for x in drawn}}
+
+    assert {"Ry", "By"} <= covered(tex)
+    assert covered(engine.letter_edges(abc, tex)) == set()
+
+
 def test_calendar_modes():
     _, scenario = pjadv.scripts(marker.build.ISO)
     modes = [(op, args[-1]) for _, op, args in pjadv.records(scenario)

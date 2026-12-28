@@ -38,6 +38,7 @@ SYS_TB06_STAR06	411	-	-	-	-	-	star left of Back
 SYS_O_TITLE05	-	-	272	66	100	19	Versus Settings, moved to free space and widened
 SYS_ME_ID07A	193	-	162	-	94	-	Return to Title, wider, same centre
 SYS_ME_ID07B	192	-	327	-	96	-	Return to Title highlighted, wider, same centre
-SYS_K_INIT	137	-	0	-	216	-	reset-settings message, wider, same centre
+SYS_K_INIT	133	-	0	-	216	-	reset-settings message, wider, same centre
+SYS_K_CONFIRM	70	-	-	-	-	-	its second line: x counts from SYS_K_INIT, which moved
 SYS_K_TITLE	140	-	12	-	200	-	return-to-title message, wider, same centre
 BTL_K_GOTITLE	140	-	12	-	200	-	return-to-title message (battle), wider, same centre

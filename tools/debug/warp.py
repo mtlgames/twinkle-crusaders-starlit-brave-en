@@ -13,6 +13,8 @@ regen cold-boots the bases it needs (title, msg, unlocked, cont), then loads a b
 import argparse
 import base64
 import csv
+import hashlib
+import os
 import shutil
 import struct
 import sys
@@ -33,6 +35,8 @@ import psp
 ISO = ROOT / "build" / "twinkle_en.iso"
 SCENES = HERE / "scenes.tsv"
 INI = f"--appendconfig={HERE / 'ppsspp-plain.ini'}"
+# PSP_GRAPHICS=vulkan: 4 times faster than the software renderer, the same picture within 3 levels (directx11: black)
+GRAPHICS = [f"--graphics={os.environ['PSP_GRAPHICS']}"] if os.environ.get("PSP_GRAPHICS") else []
 PC = 0x089CE408          # u32: script offset of the next record
 CHUNK_PTR = 0x089CE504   # u32: address of the loaded 16 KB script chunk
 SCREEN = 0x089BA190      # u32: differs per screen (title 16, message box 13, ...)
@@ -41,6 +45,26 @@ SAVEDIR = "PSP/SAVEDATA/ULJS00315"
 WAIT = 150
 # START menu > save > first slot > confirm, then close the notice (from the msg base, which has system data)
 SAVE_KEYS = "start - circle - circle - left circle - - - - circle - cross - -"
+
+
+def sha1(path):
+    with Path(path).open("rb") as f:
+        return hashlib.file_digest(f, "sha1").hexdigest()
+
+
+def claim(out, iso):
+    """Start a tour in a folder: False when its shots come from another build (they no longer count). Only finish() makes
+    the folder complete for this build; <out>/build.sha1 holds "<sha1> partial" or "<sha1> complete"."""
+    mark, now = Path(out) / "build.sha1", sha1(iso)
+    if mark.exists() and mark.read_text(encoding="ascii").split()[0] == now:
+        return True
+    Path(out).mkdir(parents=True, exist_ok=True)
+    mark.write_text(f"{now} partial", encoding="ascii")
+    return False
+
+
+def finish(out, iso):
+    (Path(out) / "build.sha1").write_text(f"{sha1(iso)} complete", encoding="ascii")
 
 
 class Game:
@@ -55,7 +79,7 @@ class Game:
             shutil.copytree(memstick_from, ms)
         self.out = out
         self.run = psp.Run(psp.find_emu(None), str(iso), str(out), state=str(state) if state else None,
-                           memstick=str(ms), extra=[INI])
+                           memstick=str(ms), extra=[INI, *GRAPHICS])
         self.run.ws.s.settimeout(600)
         self.f = 0
 
@@ -64,6 +88,12 @@ class Game:
 
     def __exit__(self, *exc):
         self.run.close()
+
+    def reload(self, state):
+        """Back to a state without a new emulator (and a new wait for a free slot)."""
+        self.run.ws.call("game.state.load", path=str(Path(state).resolve()), wait=True)
+        self.run.base = self.run.ws.call("cpu.status")["us"]
+        self.run.keys, self.f = None, 0
 
     def u32(self, addr):
         return struct.unpack("<I", self.run.ws.mem(addr, 4))[0]
@@ -189,6 +219,7 @@ def regen(a):
     assert len({r["name"] for r in rows}) == len(rows), "duplicate scene names"
     targets = dict(pjadv.labels(*pjadv.scripts(a.iso)))
     t0 = time.time()
+    claim(out, a.iso)
     made = bases(a.iso, out, {r["base"] for r in rows})
 
     def job(row):
@@ -208,6 +239,8 @@ def regen(a):
     print(f"{len(results) - len(failed)}/{len(results)} scenes reached in {time.time() - t0:.0f}s")
     if failed:
         sys.exit("failed: " + ",".join(failed))
+    if not a.only:
+        finish(out, a.iso)
 
 
 def view(a):

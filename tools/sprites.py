@@ -20,6 +20,7 @@ import writelog
 EDITS = ROOT / "gfx/sprites"
 SIZE = 3692
 POS, CELL, FILE = 3580, 3660, 100  # f32 x, y; i32 u, v, w, h; char[64]
+WIPE = 3676  # i32 x, y, x, y: the line a location plate's text is uncovered up to (SYS_PL_NAMEJ*)
 BOX = 3572  # i32 w, h of a record without a picture of its own: title menu buttons (SYS_TB01_BTN02), effects
 
 
@@ -226,6 +227,10 @@ def edited():
                         struct.pack_into("<f", raw, POS + 4 * i, float(v))
                     else:
                         struct.pack_into("<i", raw, CELL + 4 * (i - 2), int(v))
+            if name.startswith("SYS_PL_NAMEJ"):  # the wipe ends 168 + this many px in: keep its distance to the text's end
+                grown = struct.unpack_from("<i", raw, CELL + 8)[0] - struct.unpack_from("<i", records()[0][name][1], CELL + 8)[0]
+                for at in (WIPE, WIPE + 8):
+                    struct.pack_into("<i", raw, at, struct.unpack_from("<i", raw, at)[0] + grown)
             out[name] = bytes(raw)
     for name, raw in list(out.items()):  # the title menu draws a button's pictures into the button's own box
         button = re.sub(r"BASE(?=\d+$)", "BTN", name)

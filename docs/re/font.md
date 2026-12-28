@@ -32,3 +32,21 @@ Inline `\s01` through `\s04` are effects. Reserve one space in the width calcula
 ID 66 demonstrates `\s02`. ASCII `\{test|ruby}` cut the displayed text at the control in the viewer.
 For the four Japanese ruby lines, integrate both meanings into the English sentence and check the
 result in the viewer. Do not introduce ASCII ruby in the translation.
+
+## Letter edges
+
+Letters are drawn left to right with a two-pixel edge. A glyph record's fifth halfword is its offset in the 7 px cell:
+f j t v x y z, S T V W X Y Z and some signs have 0, the others 1. The edge of a glyph with offset 0 covered the last ink
+column of a wide letter before it ("Ry" read "Fy", "By" read "Ey"). `engine.letter_edges` clears the first edge column of
+those glyphs in `font12_0.tm2`; no metric changes. `tests/test_marker.py` checks every pair of letters.
+
+## Backlog
+
+L in a message box opens the backlog. It reads the message window's grid (rows of 52 cells, zero cells behind a line break)
+from a ring of 0x578-byte records at 0x089D40A0 and up. The text routine is 0x088FC738 (used only here): it skipped zero
+cells and wrapped at the box's right edge, 45 letters, so words ran together ("HolyNight") and broke anywhere.
+`engine.backlog` changes two things:
+- code (ELF 0xF9184 and 0xF9378-0xF93B3, RAM = offset + 0x8803FAC): a zero cell ends the line, once. The new code stands in
+  the room of a font-mode test that repeats itself;
+- the box: record `0b0380` at joined scenario offset 0xA35CC holds left 70, right 394, pitches, line height, colours. Right
+  is now 446, room for a row of 52. The scroll bar starts at x 462.

@@ -341,7 +341,7 @@ def install_about(p):
                         (65, "<<Install Data>>. Loading from both it"), (83, "and the UMD\u00ae shortens"),
                         (101, "the load times.")])
     lines(p, 178, 260, [(119, "To save the install data,"), (137, "at least 321MB is required.")])
-    lines(p, 177, 354, [(173, "* Storage media smaller than 512MB"), (191, "lacks the free space to save it."),
+    lines(p, 177, 354, [(173, "* Storage media smaller than 512MB"), (191, "lack the free space to save it."),
                         (209, "* To save system data and at least one save file,"),
                         (227, "another 608KB of free space is required.")])
     lines(p, 130, 258, [(245, "Do you want to save the install data?")])

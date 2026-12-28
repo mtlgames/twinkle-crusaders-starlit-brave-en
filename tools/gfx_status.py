@@ -72,7 +72,7 @@ DESC = {
         "Average in Power, Speed and Charge Speed alike. He can adapt to any situation. His EX Attack lets him borrow the strength of the friends he has made. He carries the Demon Lord's blood, and there is no telling what he can do once that power awakens.",
         "Top class in Power, Speed and Charge Speed alike. He can adapt to any situation. His EX Attack lets him borrow the strength of the friends he has made. Now that the Demon Lord's power has awakened, no one can stop him.",
         "High Power, with average Speed and Charge Speed. As Synn's childhood friend, she makes a perfect match with him. A capable damage dealer, but she has no means of defense. Her attack style follows her get-them-before-they-get-you nature to the letter.",
-        "Awakening as a demon has raised all of her stats. As Synn's childhood friend, she makes a perfect match with him. A capable damage dealer, but she has no means of defense. Her get-them-before-they-get-you nature shows to the letter in her attack style.",
+        "Awakening as a demon has raised all of her stats. As Synn's childhood friend, she makes a perfect match with him. A capable damage dealer, but she has no means of defense. Her attack style follows her get-them-before-they-get-you nature to the letter.",
         "Her Speed is fickle, sometimes fast and sometimes slow, so keeping in step with her is quite hard. A specialist healer, she is indispensable in a war of attrition. Against enemies with high Power in particular, her abilities are tremendous.",
         "Weak Power, but in exchange she has the fastest Speed, attacks often and excels at stopping the opponent's actions. However, Charging takes her a long time, so timing a powered-up attack is very hard. Master her powered-up EX Attack and you gain a big advantage.",
         "Her Speed is slow, but her Charge Speed is on the high side. Her basic stats are standard, but she has a special skill that drains the EX gauge and blows foes away. What's more, her Charged EX Attack can even absorb the opponent's EX gauge.",
@@ -129,18 +129,20 @@ def wrap(text, style, room):
 def draw_desc(key, orig):
     im = Image.new("RGBA", orig.size)
     for i, text in enumerate(DESC[key]):
-        size = 12.5
+        size, y = 12.5, i * 64
         while True:
             style = st(SEMI, size, size, strokes=[[1.1, "#b400e0"]], xmin=0.9, shadow=[1, 1, "#3e004b"], spacing=1)
             lines = wrap(text, style, 456)
-            if len(lines) <= 4:
-                break
+            top = 6 if len(lines) < 4 else 4        # rows 0-3 also belong to the cell above, which is 68 high
+            try:
+                if len(lines) <= 4:
+                    put(im, (14, y + top, 466, min(64, orig.size[1] - y) - top), "\n".join(lines), style, "lt")
+                    break
+            except ValueError:      # four lines, but too tall
+                pass
             size -= 0.5
             if size < 10.5:
                 raise ValueError(f"paragraph too long: {text[:40]}")
-        y = i * 64
-        top = 6 if len(lines) < 4 else 1
-        put(im, (14, y + top, 466, min(63, orig.size[1] - y) - top), "\n".join(lines), style, "lt")
     return im
 
 
@@ -236,7 +238,7 @@ def draw_names(key, orig):
     for y, row in NAMES:
         for x, w, text in row:
             main, _, rest = text.partition("|")
-            h = min(32, im.height - y)
+            h = min((y // 32 + 1) * 32, im.height) - y      # the next name's cell starts there
             if not rest:
                 put(im, (x - 2, y, w + 4, h), main, NAME, "cm")
                 continue
@@ -287,7 +289,8 @@ def buttons(im, items):
 def icons(im):
     """Element icons of the character select sheet in place of the one-kanji element badges."""
     src = Image.open(ROOT / "work/gfx_all/01faa365897e.png").convert("RGBA")
-    art = [src.crop((93 + 16 * n, 148, 107 + 16 * n, 162)).resize((18, 18), Image.LANCZOS) for n in range(5)]
+    art = [src.crop((93 + 16 * n, 148, 107 + 16 * n, 162)).resize((18, 18), Image.LANCZOS)
+           for n in (0, 2, 1, 3, 4)]  # the sheet has fire, aqua, thunder; the badges are fire, thunder, aqua
     for y, grey in ((104, False), (125, True)):
         clear(im, (0, y, 119, 21 if not grey else 19))
         for n, icon in enumerate(art):
@@ -416,7 +419,7 @@ def draw_levels(key, orig):
         for row in range(9):
             box = (u, row * 21, 26, 21)
             clear(im, box)
-            put(im, (u, row * 21 + 6, 26, 15), "Total", style, "cm")
+            put(im, (u + 1, row * 21 + 6, 25, 15), "Total", style, "cm")   # column u is also the last of the cell before
     return im
 
 

@@ -1,0 +1,12 @@
+# Strings outside the message window and the system dialogs: where phase 8 saw each one (tools/qa_check.py reads this)
+id	shown
+elf_17dd74	title in the PARAM.SFO of a system save the game wrote (work/qa/scenes/bases/msg/memstick)
+elf_17ddf4	save title in the same PARAM.SFO
+elf_17de74	detail line in the same PARAM.SFO
+elf_1917a8	greeting field of a new card: screens_en/card_new
+elf_191ce0	heading of the name keyboard: screens_en/card_new
+elf_191cf8	heading of the greeting keyboard: screens_en/card_edit
+elf_19200c	title in the PARAM.SFO of a full data install run in the emulator (SAVEDATA/ULJS00315DAT)
+elf_192038	save title in the same PARAM.SFO
+elf_19204c	detail line in the same PARAM.SFO
+sfo_title	TITLE in the PARAM.SFO of the built disc

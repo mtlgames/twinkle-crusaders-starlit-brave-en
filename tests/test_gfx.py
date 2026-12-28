@@ -39,6 +39,15 @@ def test_encode_keeps_untouched_pixels():
         assert (back[:8] == np.asarray(orig)[:8]).all()
 
 
+def test_a_shared_palette_stays():
+    head, pix, pal = picture(5, 256)
+    orig = tm2.decode(head, pix, pal)
+    new = orig.copy()
+    new.paste((250, 10, 20, 255), (4, 8, 20, 12))
+    out = gfx.encode(head, pix, pal, orig, new, fixed_palette=True)
+    assert out[1] == pal and out[0] != pix
+
+
 def test_text_too_long_is_an_error():
     style = {"font": "Nunito-wght.ttf@800", "size": 14, "min": 12, "xmin": 0.7}
     im = Image.new("RGBA", (60, 20))

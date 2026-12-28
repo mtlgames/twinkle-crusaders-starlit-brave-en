@@ -108,6 +108,7 @@ def executable(a, b):
     ranges += [(at, 24) for at, _, _ in cells.patches()]
     # engine.py: the three archive mounts and the five dialog fixups
     ranges += [(at, 4) for at in (0x88824, 0x88910, 0x88978, 0x109384, 0x109428, 0x109524, 0x109a8c, 0x109af4)]
+    ranges += [(at, 4 * len(new)) for at, (_, new) in (engine.BACKLOG_CODE | engine.CARD_STARS).items()]
     paths = WORK / "eboot_old.elf", WORK / "eboot_new.elf"
     for path, data in zip(paths, (a, b)):
         path.write_bytes(data)
@@ -163,7 +164,7 @@ def archive_entries(name, old, new, ids):
     if name == "GAMEINIT":
         want |= {names[i] for i, e in enumerate(a.entries)
                  if (e.dir == "scenario" and e.name in ("textdata.bin", "scenario.bin"))
-                 or (e.dir == "font/sulakyapi12" and e.name in ("abc.w_abc", "font12_1.tm2"))
+                 or (e.dir == "font/sulakyapi12" and e.name in ("abc.w_abc", "font12_0.tm2", "font12_1.tm2"))
                  or i in xmb.SAVE or (sprites.edited() and e.name in ("GraphicARC.bin", "AnmARC.bin"))}
     got = {names[i] for i in range(len(names)) if a.read(i) != b.read(i)}
     return ([f"{name}: changed but not the translation's: {sorted(got - want)[:5]}"] if got - want else []) + \

@@ -1,0 +1,8 @@
+# Text meant to be centred in its box, measured with inkbox.py by tools/qa_check.py. Shots under work/qa
+shot	box	ink	diff	tol	note
+screens_en/choice/001.png	74,85,329,20	254,109,235	90	2	Yes, selected choice (button x 48-428, middle 238)
+screens_en/choice/001.png	74,132,329,18	0,113,253	90	2	No, other choice (button x 58-418)
+screens_en/choice/011.png	74,85,329,20	0,113,253	90	2	Yes, other choice
+screens_en/choice/011.png	74,132,329,20	254,109,235	90	2	No, selected choice
+screens_en/card_new/001.png	136,156,210,10	8,118,252	60	2	Creating a new KuruKuru Card. (bubble x 102-379)
+screens_en/card_new/001.png	136,168,210,10	8,118,252	60	2	Please enter a name.

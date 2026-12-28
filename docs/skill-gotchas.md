@@ -23,3 +23,16 @@
 - emulator-qa.md §Debug tool: a fixed-press route to "the first message" stops earlier in the English build, because longer lines take longer to type out. End the route with a long wait and one more press.
 - emulator-qa.md §Debug tool: a RAM word used as a screen's proof may count objects and drift. A few exact pixels of art that is the same in both languages are a safer proof.
 - platform-psp.md: two RGB copies of a whole 114 s movie (1.3 GB each) kill a Python build without a message on a 16 GB machine; keep one.
+- scripts/vqa.py: an id with a `+` never gets a verdict (the LINE pattern allows only word characters, `.`, `/`, `\`, `-`): the answer is dropped, asked again alone and dropped again. Name sheets without it.
+- scripts/vqa.py: it makes all EN|JP pairs one after the other before the first review (over a second each), and writes verdicts only at the end. For hundreds of sheets run one vqa.py per chunk in parallel (`tools/qa_review.py`).
+- emulator-qa.md / platform-psp.md: PPSSPPHeadless `--graphics=vulkan` ran 4 times faster than the software renderer here, same picture within 3 levels; `directx11` gave black shots.
+- emulator-qa.md: the first frame after loading a PPSSPP state can still be the last screen's (and a wrong size), and a press then is lost. Step 10 frames first.
+- graphics.md: a message sprite can be placed relative to the one above it (moving the parent moves the child), and one text line can be used by two sprites. List every sprite of a texture before rewording or moving a line.
+- platform-psp.md / graphics.md: textures of one screen can share one palette in the original, and the game may load it once: a redraw with its own palette then shows garbled colours in the game but looks right in every texture check. Group the original textures by palette bytes; a redraw that shares one must keep it (here `gfx.SHARED_PALETTE`).
+- pipeline.md §Marker: also open the backlog (message log) with multi-line lines. It can use another width and drop the line breaks, so words join or split there although the message window is right.
+- platform-psp.md: fixed-pitch fonts with a drawn edge: check every letter pair for a glyph whose edge covers ink of the letter before it. Reviewers passed 500 sheets of "Fyusei" for "Ryusei".
+- graphics.md: icons redrawn in a new order: compare with the records that name them (`_T`, `_W`), not with another sheet's order.
+- platform-psp.md: a widened sprite can still be cut by its wipe animation: the record holds the wipe's end as well.
+- emulator-qa.md §Visual QA: `qa_gate.py todo` never lists a sheet whose verdict is `issue` and whose pixels are unchanged. After a false alarm is explained in the brief, write a chunk with those ids by hand and run vqa.py on it (`tools/qa_review.py --again`).
+- emulator-qa.md §Visual QA: reviewers also catch rulings the script reviews missed (here jokes against D10): a text fix late in phase 8 costs a new build and all tours, so grep the script for each ruling's words before the first tour.
+- emulator-qa.md §Visual QA: "unreadable at sheet scale" is easy to wave off as a false alarm. Compare a crop at 8x with the original first: here kanji that read well in the original had become smears in the English.

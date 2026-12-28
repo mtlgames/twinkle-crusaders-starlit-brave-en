@@ -467,8 +467,9 @@ def rank_up(key, orig):
         for y in range(39, 68):
             a[y, x0:x1] = o[66 + (y - 66) % 6, 180 + (np.arange(x0, x1) - 180) % 7]
     im = Image.fromarray(a, "RGBA")
-    im = put(im, (48, 41, 76, 25), "Promoted to", "scenes_rank", "rm", erase=None)
-    return put(im, (168, 41, 70, 25), "Rank!", "scenes_rank", "lm", erase=None)
+    # the game puts the number between the two, left of the middle: "Rank 5 Achieved!" fills the oval as the original does
+    im = put(im, (48, 41, 76, 25), "Rank", "scenes_rank", "rm", erase=None)
+    return put(im, (168, 41, 132, 25), "Achieved!", "scenes_rank", "lm", erase=None)
 
 
 # ---- title screens ----

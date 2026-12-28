@@ -18,7 +18,7 @@ edits this file. "Disc" in a note: the English already stands on a picture of th
 - American spelling. "okay", "donut". One stutter per line at most.
 - Battle words match the English on the battle screen: Attack, Charge, Unison Attack, Rumble Attack, Barrier, Out of Bounds, STUN, RUSH, ACT, Assist; elements Fire, Aqua, Thunder, Light, Dark.
 - Voices: docs/style-reference.md.
-- Jokes that sexualise a character who is, or looks like, a minor (Dokuro-chan 2099-2128 and the like) are rebuilt as harmless jokes. This is a ruling, not an omission.
+- Jokes that sexualise a character who is, or looks like, a minor (Dokuro-chan 2099-2128, 1647-1648, Nanaka 1692-1694 and the like) are rebuilt as harmless jokes. This is a ruling, not an omission.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
