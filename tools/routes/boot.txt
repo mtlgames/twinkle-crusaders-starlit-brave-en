@@ -1,0 +1,21 @@
+# cold boot, empty memstick -> title menu. OK = circle, cancel = cross.
+# system data missing, create it? (starts on No) -> Yes
+300 -
+6 left
+60 -
+6 circle
+# "created" notice, then the autosave notice: both close with cross
+300 -
+6 cross
+300 -
+6 cross
+# logos and opening movie: START skips to the title, then opens its menu
+600 -
+6 start
+300 -
+6 start
+300 -
+6 start
+300 -
+6 start
+600 -
