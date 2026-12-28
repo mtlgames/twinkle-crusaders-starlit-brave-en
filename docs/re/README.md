@@ -16,5 +16,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | PJADV script and string files, opcodes, EBOOT strings, text box | verified; some opcodes unmapped |
 | [font.md](font.md) | bitmap font sheets and metrics | sheets verified; `.w_abc` not decoded |
 | [graphics.md](graphics.md) | textures that carry Japanese text | survey of every unique texture |
+| [debug.md](debug.md) | scene warp, RAM addresses, save layout, string viewer | verified by `tools/debug/warp.py regen` |
 
 No earlier English patch or public tool for this game or the PJADV container was found (web search, 2026-12-28).

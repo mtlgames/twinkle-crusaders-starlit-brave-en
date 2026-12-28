@@ -19,7 +19,7 @@ Engine: PJADV (file magics `PJADV_SF0001`, `PJADV_TF0001`, `PJADV_FL0001`). Enco
 
 | Opcode | Arguments | Refers to |
 |---|---|---|
-| `030080` (6 args, 2975 records) | arg1, arg2 | message text, speaker name |
+| `030080` (6 args, 2975 records) | arg1, arg2 | speaker name, message text (verified with the string viewer) |
 | `030003` | arg1 | digits / counters |
 | `0d0001` | arg0 | `###` labels |
 | `2001f0`, `0001f0` | arg0 | stage ids and similar |
