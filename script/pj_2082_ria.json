@@ -19,10 +19,10 @@
    255580
   ],
   "jp": "「学園のお隣に、こんなお屋敷があったんだね～」",
-  "en": "",
+  "en": "\"Wow, I never knew there was a mansion like this right next to the academy!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2084",
@@ -31,10 +31,10 @@
    255648
   ],
   "jp": "「では、ここにもクルセイダースの方が？」",
-  "en": "",
+  "en": "\"Then is one of the Crusaders here as well?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2085",
@@ -43,10 +43,10 @@
    255684
   ],
   "jp": "「うん。僕の先輩が住んでるんだ」",
-  "en": "",
+  "en": "\"Yeah. My senpai lives here.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2086",
@@ -55,10 +55,10 @@
    255760
   ],
   "jp": "「いいなあ。ここがお家なら、ギリギリまで寝てられそう」",
-  "en": "",
+  "en": "\"Lucky! If this was my house, I bet I could sleep in till the very last minute.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2087",
@@ -67,10 +67,10 @@
    255864
   ],
   "jp": "「そうなのよ。だから、油断して遅刻しちゃう時も――」",
-  "en": "",
+  "en": "\"Exactly! And that's why she sometimes gets careless and ends up late for--\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2088",
@@ -268,10 +268,10 @@
    397548
   ],
   "jp": "リア",
-  "en": "",
+  "en": "Ria",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2089",
@@ -280,10 +280,10 @@
    256008
   ],
   "jp": "「ありませんっ」",
-  "en": "",
+  "en": "\"I do NOT!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2090",
@@ -292,10 +292,10 @@
    256088
   ],
   "jp": "「ヘレナさんに、リア先輩！」",
-  "en": "",
+  "en": "\"Helena-san! And Ria-senpai!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2091",
@@ -304,10 +304,10 @@
    256176
   ],
   "jp": "「ごめんね、シン君。本当はもっと早く合流するつもりだったんだけど……」",
-  "en": "",
+  "en": "\"I'm sorry, Synn-kun. I really meant to join you sooner than this, but...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2092",
@@ -316,10 +316,10 @@
    256244
   ],
   "jp": "「こっちも小規模のトラブルが連発してね。その処理に手間取っていたというわけ」",
-  "en": "",
+  "en": "\"We've had one little problem after another over here, too. Cleaning up after them took a while.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2093",
@@ -328,10 +328,10 @@
    256280
   ],
   "jp": "「そ、そうだったんだ……。大丈夫でしたか？」",
-  "en": "",
+  "en": "\"O-Oh, I see... Were you all right?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2094",
@@ -340,10 +340,10 @@
    256400
   ],
   "jp": "「うん、もっちろん！」",
-  "en": "",
+  "en": "\"Yep, of course!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2095",
@@ -352,10 +352,10 @@
    256560
   ],
   "jp": "「だって、私達最強姉妹だもんねー\\s04」",
-  "en": "",
+  "en": "\"After all, we ARE the strongest sisters around!\\s04\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2096",
@@ -364,10 +364,10 @@
    256972
   ],
   "jp": "「きゃあっ、お姉ちゃん！　いきなり胸をくすぐるの禁止！」",
-  "en": "",
+  "en": "\"Eek! Sis! No sudden chest-tickling allowed!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2097",
@@ -376,10 +376,10 @@
    257108
   ],
   "jp": "「なに変な声出してるのよぅ。ただのスキンシップなのに」",
-  "en": "",
+  "en": "\"What's with the funny noises? It's just a little sisterly bonding!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2098",
@@ -388,10 +388,10 @@
    257264
   ],
   "jp": "「スキンシップとは言え、少々目つきがふしだらな気も……」",
-  "en": "",
+  "en": "\"Bonding it may be, but the look in your eyes strikes me as somewhat indecent...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2099",
@@ -400,10 +400,10 @@
    257332
   ],
   "jp": "「おっぱい、おっきー。ザクロちゃんと同じくらい？」",
-  "en": "",
+  "en": "\"Wow, they're so big! Even Zakuro-chan would be impressed!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2100",
@@ -412,10 +412,10 @@
    257480
   ],
   "jp": "「あら～。あなたも、なかなかに立派なものを持ってるじゃない。両手がうずくわぁ」",
-  "en": "",
+  "en": "\"Well, well! You look like fun to tickle, too! My fingers are itching already!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2101",
@@ -424,10 +424,10 @@
    257632
   ],
   "jp": "「こ、こら！　私ならともかく、初対面の人にやっちゃダメーッ！」",
-  "en": "",
+  "en": "\"H-Hey! It's one thing with me, but you can't do that to people you've only just met!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102",
@@ -436,10 +436,10 @@
    257708
   ],
   "jp": "「自分ならいいんだ\\s02」",
-  "en": "",
+  "en": "\"So it's fine if it's her...\\s02\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2103",
@@ -448,10 +448,10 @@
    257776
   ],
   "jp": "「おっぱいには幸せがいっぱい詰まってるのよ。ちゃんとほぐしてあげなきゃもったいないじゃない」",
-  "en": "",
+  "en": "\"Boobs are packed full of happiness, you know. It'd be a crime not to give them a proper kneading.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2104",
@@ -460,10 +460,10 @@
    257880
   ],
   "jp": "「お、おお、おねーさん。も、もしかして、それは――!!」",
-  "en": "",
+  "en": "\"M-Miss! Could that possibly be--!!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2105",
@@ -472,10 +472,10 @@
    257932
   ],
   "jp": "「クリスさん？」",
-  "en": "",
+  "en": "\"Crys-san?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2106",
@@ -484,10 +484,10 @@
    258092
   ],
   "jp": "「かの有名な、おっぱい占いっ!?」",
-  "en": "",
+  "en": "\"The one and only, world-famous boob fortune-telling!?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2107",
@@ -496,10 +496,10 @@
    258268
   ],
   "jp": "「え、え～っと……」",
-  "en": "",
+  "en": "\"U-Umm, well...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2108",
@@ -508,10 +508,10 @@
    258412
   ],
   "jp": "「そう！　その通りよ！　よくわかったわね！」",
-  "en": "",
+  "en": "\"Yes! That's exactly what it is! How very sharp of you!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2109",
@@ -520,10 +520,10 @@
    258564
   ],
   "jp": "「えええ!?」",
-  "en": "",
+  "en": "\"Whaaat!?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2110",
@@ -532,10 +532,10 @@
    258740
   ],
   "jp": "「まさか、おっぱい占いが出来る人に出会えるなんて……感激です！」",
-  "en": "",
+  "en": "\"I never dreamed I'd meet someone who can do boob fortune-telling... I'm so moved!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2111",
@@ -544,10 +544,10 @@
    258832
   ],
   "jp": "「あ、あのね。クリスちゃん。うちのお姉ちゃんは、そんなことが出来る人じゃ――」",
-  "en": "",
+  "en": "\"U-Um, Crys-chan? My sister isn't really the kind of person who can do things like--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2112",
@@ -556,10 +556,10 @@
    258960
   ],
   "jp": "「よおし！　お主にもこの素晴らしい占いを伝授してしんぜよう！」",
-  "en": "",
+  "en": "\"Very well! Then unto thee shall I impart the secrets of this most wondrous art!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2113",
@@ -568,10 +568,10 @@
    259104
   ],
   "jp": "「ああ、またお姉ちゃんの悪いクセが……」",
-  "en": "",
+  "en": "\"Oh no, there she goes again...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2114",
@@ -580,10 +580,10 @@
    259224
   ],
   "jp": "「なんだか凄そう！　クリスちゃん！　ボクを占ってみてー！」",
-  "en": "",
+  "en": "\"That sounds amazing! Crys-chan! Read my palm, read mine!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2115",
@@ -592,10 +592,10 @@
    259368
   ],
   "jp": "「えっ、私ですか？」",
-  "en": "",
+  "en": "\"Huh? Me?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2116",
@@ -604,10 +604,10 @@
    259512
   ],
   "jp": "「しっかり見ていてあげる♪」",
-  "en": "",
+  "en": "\"Lesson one! We'll practice on palms first. I'll be watching you closely~\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2117",
@@ -616,10 +616,10 @@
    259664
   ],
   "jp": "「は……はいっ、わかりました、先生！」",
-  "en": "",
+  "en": "\"Y-Yes! Understood, Sensei!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118",
@@ -628,10 +628,10 @@
    259748
   ],
   "jp": "「せ、先生って……」",
-  "en": "",
+  "en": "\"S-Sensei...?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2119",
@@ -640,10 +640,10 @@
    259908
   ],
   "jp": "「じゃあ、はい！　どうぞ！」",
-  "en": "",
+  "en": "\"Okay! Here's my hand! Go ahead!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2120",
@@ -652,10 +652,10 @@
    260088
   ],
   "jp": "「む、ムムム……中学生だというのに、なんというナイスバディ……」",
-  "en": "",
+  "en": "\"H-Hmmm... Only in middle school, and yet what an incredible aura...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2121",
@@ -664,10 +664,10 @@
    260216
   ],
   "jp": "「あ、あの……それ以上は色々とまずいのでは……」",
-  "en": "",
+  "en": "\"U-Um... Are you quite sure it's wise to tickle the hand that swings that enormous club...?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122",
@@ -676,10 +676,10 @@
    260352
   ],
   "jp": "「これは占いだから、平気です！」",
-  "en": "",
+  "en": "\"This is fortune-telling, so it's fine!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123",
@@ -688,10 +688,10 @@
    260536
   ],
   "jp": "「きゃうっ！」",
-  "en": "",
+  "en": "\"Eek!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124",
@@ -700,10 +700,10 @@
    260672
   ],
   "jp": "「むにむに……もみもみ……お、おおーー、こ、これは……」",
-  "en": "",
+  "en": "\"Tickle, tickle... Poke, poke... Ooooh! Th-This is...!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125",
@@ -712,10 +712,10 @@
    260840
   ],
   "jp": "「ちょ、ちょっと！　それ、くすぐったい……きゃっ、はっ、やあっ！」",
-  "en": "",
+  "en": "\"H-Hey! That tickles... Eek! Ha ha! Stooop!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126",
@@ -724,10 +724,10 @@
    261256
   ],
   "jp": "「そうじゃないわ。こうするのよ……」",
-  "en": "",
+  "en": "\"No, no, not like that. You do it like THIS...\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127",
@@ -736,10 +736,10 @@
    261424
   ],
   "jp": "「えっ、あっ！　先生……ひゃっ、何するんですかっ」",
-  "en": "",
+  "en": "\"Huh? Ah! Sensei... Eek! What are you doing!?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128",
@@ -748,10 +748,10 @@
    261524
   ],
   "jp": "「あら……？　クリスちゃんも純粋そうな顔して、結構……敏感？」",
-  "en": "",
+  "en": "\"Oh my...? What's this, Crys-chan? The tickler's ticklish, too?\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2129",
@@ -760,10 +760,10 @@
    261668
   ],
   "jp": "「だ、ダメですよっ！　私は占いをする側で、される方じゃ……やああっ」",
-  "en": "",
+  "en": "\"Y-You can't! I'm the one who tells the fortunes, not the one who gets... Eeeek!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2130",
@@ -772,10 +772,10 @@
    261820
   ],
   "jp": "「ななな、何をしているんですか！　咲良さん！　早く皆さんを止めないと――」",
-  "en": "",
+  "en": "\"Wh-What are you all doing!? Sakura-san! Hurry, you must stop them, or--\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2131",
@@ -784,10 +784,10 @@
    261928
   ],
   "jp": "「ぷしゅ～」",
-  "en": "",
+  "en": "\"Psssshhhh...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2132",
@@ -796,10 +796,10 @@
    262064
   ],
   "jp": "「ちょっ!?　しっかりして下さい！」",
-  "en": "",
+  "en": "\"Wha--!? Please, pull yourself together!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2133",
@@ -808,10 +808,10 @@
    262156
   ],
   "jp": "「おや？　ここにも一人……占って欲しそうな女の子が」",
-  "en": "",
+  "en": "\"Hello, what's this? Here's another girl who looks like she wants her fortune told...\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2134",
@@ -820,10 +820,10 @@
    262528
   ],
   "jp": "「はい、チェルシーちゃん。逃げちゃダメだよ～」",
-  "en": "",
+  "en": "\"Gotcha, Chelsea-chan! No running away!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2135",
@@ -832,10 +832,10 @@
    262648
   ],
   "jp": "「なっ!?　ドクロさん!?　離して下さいっ」",
-  "en": "",
+  "en": "\"Wha--!? Dokuro-san!? Please let go of me!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136",
@@ -844,10 +844,10 @@
    263000
   ],
   "jp": "「はぁっ、はぁっ……もう、こうなったらしっかりマスターするまでやり遂げます！」",
-  "en": "",
+  "en": "\"*Pant, pant*... That does it! Now I'm seeing this through until I've mastered it!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137",
@@ -856,10 +856,10 @@
    263184
   ],
   "jp": "「クリスさんまで!!」",
-  "en": "",
+  "en": "\"Not you too, Crys-san!!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2138",
@@ -868,10 +868,10 @@
    263344
   ],
   "jp": "「よーし！　みんなで一斉に占っちゃうぞーーっ」",
-  "en": "",
+  "en": "\"All riiight! Let's all tell her fortune at once!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2139",
@@ -880,10 +880,10 @@
    263496
   ],
   "jp": "「い、いや……やぁああああああ！」",
-  "en": "",
+  "en": "\"N-No... Noooooooooo!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2140",
@@ -892,10 +892,10 @@
    263664
   ],
   "jp": "「もーー！　みんな、そこまで！　ふざけてる場合じゃないんだからー！」",
-  "en": "",
+  "en": "\"Enough! That's as far as it goes, everyone! This is no time to be fooling around!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2141",
@@ -904,10 +904,10 @@
    263808
   ],
   "jp": "「なによう、ノリが悪いわねえ」",
-  "en": "",
+  "en": "\"Oh, come on. You're no fun at all.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2142",
@@ -916,10 +916,10 @@
    263972
   ],
   "jp": "「あー、残念。あと少しでおっぱい占いを会得できると思ったのに……」",
-  "en": "",
+  "en": "\"Aww, too bad. I was this close to mastering boob fortune-telling...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2143",
@@ -928,10 +928,10 @@
    264116
   ],
   "jp": "「はぁ、はぁ……こ、これ以上は……もう……ダメ……」",
-  "en": "",
+  "en": "\"*Gasp, gasp*... N-No more... I am... finished...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144",
@@ -940,10 +940,10 @@
    264244
   ],
   "jp": "「じゃあ、最後にもう一回！」",
-  "en": "",
+  "en": "\"Okay, one last time!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2145",
@@ -952,10 +952,10 @@
    264388
   ],
   "jp": "「いやあああっ」",
-  "en": "",
+  "en": "\"Nooooo!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146",
@@ -964,10 +964,10 @@
    264588
   ],
   "jp": "「まったく……ちょっとでも油断すると、すぐ不真面目なことするんだからあ」",
-  "en": "",
+  "en": "\"Honestly... I take my eyes off you for one second, and you're straight back to goofing off.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2147",
@@ -976,10 +976,10 @@
    264692
   ],
   "jp": "「そうなったのは、兎にも角にもリアのけしからん胸のせいなのよ」",
-  "en": "",
+  "en": "\"Whichever way you look at it, Ria, this all came about because of that outrageous chest of yours.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148",
@@ -988,10 +988,10 @@
    264776
   ],
   "jp": "「確かにけしからんですね」",
-  "en": "",
+  "en": "\"It certainly is outrageous.\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149",
@@ -1000,10 +1000,10 @@
    264844
   ],
   "jp": "「これだけ立派なんだもん。触りたくなっちゃうのは、しょうがないよ」",
-  "en": "",
+  "en": "\"It's just so magnificent! You can't blame people for wanting to touch.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150",
@@ -1012,10 +1012,10 @@
    264912
   ],
   "jp": "「なるほど……これはリアさんの責任ということですか」",
-  "en": "",
+  "en": "\"I see... So the responsibility for this lies with Ria-san.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151",
@@ -1024,10 +1024,10 @@
    265040
   ],
   "jp": "「えっ、ええーーっ!?」",
-  "en": "",
+  "en": "\"Huh? Whaaaat!?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2152",
@@ -1036,10 +1036,10 @@
    265160
   ],
   "jp": "「よーし、引っ捕らえろ！」",
-  "en": "",
+  "en": "\"All right, seize her!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153",
@@ -1048,10 +1048,10 @@
    265368
   ],
   "jp": "「いえっさー！」",
-  "en": "",
+  "en": "\"Sir, yes, sir!\"",
   "box": "dialogue",
   "speaker": "みんな",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2154",
@@ -1060,10 +1060,10 @@
    265436
   ],
   "jp": "「や、やだ、みんな。ちょ、ちょっと待とうね。私は別に何も――」",
-  "en": "",
+  "en": "\"N-No, everyone, let's just wait a second, okay? I didn't do anything--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2155",
@@ -1072,10 +1072,10 @@
    265564
   ],
   "jp": "「って、い～～～や～～～～！」",
-  "en": "",
+  "en": "\"I said, nooooooo waaaaaay!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2156",
@@ -1084,10 +1084,10 @@
    265796
   ],
   "jp": "「ドキドキ。大人って、すごいです……」",
-  "en": "",
+  "en": "\"*Heart racing* Grown-ups are amazing...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157",
@@ -1096,10 +1096,10 @@
    265992
   ],
   "jp": "チュートリアル『九浄リア』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Ria Kujyo'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2158",
@@ -1108,10 +1108,10 @@
    266820
   ],
   "jp": "「よっしゃーー！　ついにやって来たぜ、ド本命のコーナー！　ここからは、俺様とリアちゃんの二人っきりで――」",
-  "en": "",
+  "en": "\"Woohoo! Here it is at last, the corner I live for! From here on it's just yours truly and Ria-chan, all alo--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2159",
@@ -1120,10 +1120,10 @@
    266940
   ],
   "jp": "「うるせえ！」",
-  "en": "",
+  "en": "\"Can it!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2160",
@@ -1132,10 +1132,10 @@
    267040
   ],
   "jp": "「ミコン!!」",
-  "en": "",
+  "en": "\"Meekonn!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161",
@@ -1144,10 +1144,10 @@
    267100
   ],
   "jp": "「よく訓練された貴様らに、九浄家の説明なんていらないのよ！」",
-  "en": "",
+  "en": "\"You lot are far too well trained to need the Kujyo family explained to you!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2162",
@@ -1156,10 +1156,10 @@
    267160
   ],
   "jp": "「まあまあ、初めて会う方もいらっしゃるかもしれないし」",
-  "en": "",
+  "en": "\"Now, now. Some of them might be meeting us for the first time.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2163",
@@ -1168,10 +1168,10 @@
    267220
   ],
   "jp": "「というわけで、改めましてこんばんわ。九浄リアです。私はクルセイダースの一人で、『光』の属性を持っているんだ」",
-  "en": "",
+  "en": "\"So, let me start again. Good evening! I'm Ria Kujyo. I'm one of the Crusaders, and my element is Light.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2164",
@@ -1180,10 +1180,10 @@
    267280
   ],
   "jp": "「詠唱速度は速いけど、動きが鈍い女の子で有名よ」",
-  "en": "",
+  "en": "\"She's famous for being quick to Charge, but slow on her feet.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165",
@@ -1192,10 +1192,10 @@
    267340
   ],
   "jp": "「ふーんだっ。どうせ太ってるから、とか言いたいんでしょ」",
-  "en": "",
+  "en": "\"Hmph! I bet you're going to say it's because I'm fat.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166",
@@ -1204,10 +1204,10 @@
    267400
   ],
   "jp": "「あら？　肉付きがいいってことでしょう？　姉の私よりムチムチなんて、許せない！」",
-  "en": "",
+  "en": "\"Oh? I'd say it's because you're nicely padded! Plumper than me, your own big sister? Unforgivable!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2167",
@@ -1216,10 +1216,10 @@
    267468
   ],
   "jp": "「そんな私のＥＸアタックは『カーディナルブライティア』。相手のＥＸゲージを減少させる特殊な技なんだよ」",
-  "en": "",
+  "en": "\"Anyway, my EX Attack is 'Cardinal Brightia'. It's a special technique that lowers the opponent's EX gauge.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2168",
@@ -1228,10 +1228,10 @@
    267496
   ],
   "jp": "「相手のＥＸゲージがマイナスになっても減少することが出来るから、かなり凶悪よ」",
-  "en": "",
+  "en": "\"It can even lower their EX gauge when it's already below zero, so it's pretty vicious.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2169",
@@ -1240,10 +1240,10 @@
    267556
   ],
   "jp": "「それにね。詠唱をするともっと強い『エグゼクトディヴィニティ』って技にパワーアップするの」",
-  "en": "",
+  "en": "\"And that's not all. If I Charge, it powers up into an even stronger technique called 'Execute Divinity'.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2170",
@@ -1252,10 +1252,10 @@
    267584
   ],
   "jp": "「この技は、いわば『カーディナルブライティア』の強化版ってとこね」",
-  "en": "",
+  "en": "\"You could call it the enhanced version of 'Cardinal Brightia'.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2171",
@@ -1264,10 +1264,10 @@
    267612
   ],
   "jp": "「減少させたＥＸゲージの一部を吸収して自分のＥＸゲージを上昇させる効果を持っているんだ」",
-  "en": "",
+  "en": "\"It adds part of what I drain from their EX gauge to my own.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172",
@@ -1276,10 +1276,10 @@
    267640
   ],
   "jp": "「でも、相手のＥＸゲージが０以下の時は、それ以上の分を吸収することは出来ないから注意が必要よ」",
-  "en": "",
+  "en": "\"But if their EX gauge is at zero or below, there's nothing more to absorb, so watch out for that.\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2173",
@@ -1288,10 +1288,10 @@
    267708
   ],
   "jp": "「私は詠唱速度が速いから、ガンガン使って行こうね」",
-  "en": "",
+  "en": "\"I'm quick to Charge, so let's use it lots and lots, okay?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174",
@@ -1300,10 +1300,10 @@
    267768
   ],
   "jp": "「リアの秘密はそれだけに限らず！　スーパー理事長こと、この九浄ヘレナも攻撃に参加しちゃうわよぉん」",
-  "en": "",
+  "en": "\"And Ria's secrets don't end there! The Super Chairwoman, yours truly, Helena Kujyo, joins the attack toooo!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175",
@@ -1312,10 +1312,10 @@
    267836
   ],
   "jp": "「お姉ちゃんは日本刀を振り回して、私のアシストをしてくれるんだ」",
-  "en": "",
+  "en": "\"Sis swings a Japanese sword around as my Assist.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2176",
@@ -1324,10 +1324,10 @@
    267864
   ],
   "jp": "「オマケと思って甘く見ないでよ。ＳＴＵＮゲージを２個も減らしちゃうんだから」",
-  "en": "",
+  "en": "\"And don't you write me off as a freebie. I knock a whole two off the STUN gauge!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177",
@@ -1336,10 +1336,10 @@
    267932
   ],
   "jp": "「私とお姉ちゃんについての説明は、こんなもんかな」",
-  "en": "",
+  "en": "\"And I think that's about it for me and Sis.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2178",
@@ -1348,10 +1348,10 @@
    268052
   ],
   "jp": "「リアと――」",
-  "en": "",
+  "en": "\"This was Ria and--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2179",
@@ -1360,10 +1360,10 @@
    268112
   ],
   "jp": "「ヘレナの――」",
-  "en": "",
+  "en": "\"--Helena's--\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2180",
@@ -1372,9 +1372,9 @@
    268256
   ],
   "jp": "「くそっ……俺様の晴れ舞台が……」",
-  "en": "",
+  "en": "\"Dammit... My big moment...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  }
 ]

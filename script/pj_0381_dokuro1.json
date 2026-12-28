@@ -113,10 +113,10 @@
    289976
   ],
   "jp": "ドクロちゃん",
-  "en": "",
+  "en": "Dokuro-chan",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "383",
@@ -125,10 +125,10 @@
    63700
   ],
   "jp": "「サクラくーーん！　サクラくーーん！」",
-  "en": "",
+  "en": "\"Sakura-kuuun! Sakura-kuuun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "384",
@@ -137,10 +137,10 @@
    63764
   ],
   "jp": "「ん……？　誰か呼んだ？」",
-  "en": "",
+  "en": "\"Hm...? Did someone call me?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "385",
@@ -149,10 +149,10 @@
    63824
   ],
   "jp": "「サクラくーーん！　どこにいるのー！」",
-  "en": "",
+  "en": "\"Sakura-kuuun! Where are youuu?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "386",
@@ -161,10 +161,10 @@
    63892
   ],
   "jp": "「ほら、あそこ。変な輪っかつけた女」",
-  "en": "",
+  "en": "\"Look, over there. That girl with the weird halo.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "387",
@@ -173,10 +173,10 @@
    64236
   ],
   "jp": "「あれは天使の輪……ってことは、ロロットやアゼルの他にも天使が!?」",
-  "en": "",
+  "en": "\"That's an angel's halo... So there are other angels besides Lolotte and Azel!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "388",
@@ -185,10 +185,10 @@
    64304
   ],
   "jp": "「天使ねえ……」",
-  "en": "",
+  "en": "\"An angel, huh...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "389",
@@ -197,10 +197,10 @@
    64340
   ],
   "jp": "「というか下水道の中とか、街灯の電球の中を探しても僕はいないと思うんだけど」",
-  "en": "",
+  "en": "\"I don't think she'll find me in the sewers or inside a street light bulb, though.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "390",
@@ -209,10 +209,10 @@
    64408
   ],
   "jp": "「ここの世界の住人は、あーゆーのばっかなの？　あんたも含めて」",
-  "en": "",
+  "en": "\"Is everyone who lives in this world like that? You included.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "391",
@@ -221,10 +221,10 @@
    64444
   ],
   "jp": "「僕は魔族で彼女は天使。似ているようで、ちょっと違うのっ」",
-  "en": "",
+  "en": "\"I'm a demon and she's an angel. We may seem alike, but we're a little different!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "392",
@@ -233,10 +233,10 @@
    64528
   ],
   "jp": "「けどよお。天使もアゼ公も、輪っかなんて付けてたっけか？」",
-  "en": "",
+  "en": "\"But hey. Did our angel or Azzie ever wear a halo?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "393",
@@ -245,10 +245,10 @@
    64564
   ],
   "jp": "「そういえば、見たことないね」",
-  "en": "",
+  "en": "\"Come to think of it, I've never seen one on them.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "394",
@@ -257,10 +257,10 @@
    64700
   ],
   "jp": "「サクラくーーん！　早く出てこないと、サクラくんの敏感ソーセージ食べちゃうよ～」",
-  "en": "",
+  "en": "\"Sakura-kuuun! If you don't come out soon, I'm gonna eat your sensitive sausage~\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "395",
@@ -269,10 +269,10 @@
    64808
   ],
   "jp": "「なんなのよ、敏感ソーセージって……」",
-  "en": "",
+  "en": "\"What the heck is a sensitive sausage...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "396",
@@ -281,10 +281,10 @@
    64952
   ],
   "jp": "「ま、まさか！　いっ、いやあああああっ\\s03」",
-  "en": "",
+  "en": "\"Y-You don't mean...! Noooooooo!\\s03\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "397",
@@ -293,10 +293,10 @@
    65056
   ],
   "jp": "「いや誤解だよ！　僕、あの子知らないし！」",
-  "en": "",
+  "en": "\"No, you've got it all wrong! I don't even know that girl!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "398",
@@ -305,10 +305,10 @@
    65132
   ],
   "jp": "「ご近所で住みにくくなる前に、さっさと口を封じちまおうぜ」",
-  "en": "",
+  "en": "\"Let's shut her up quick, before you can't show your face in this neighborhood.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "399",
@@ -317,10 +317,10 @@
    65168
   ],
   "jp": "「わ、わかった。おーーい！」",
-  "en": "",
+  "en": "\"R-Right. Heeey!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "400",
@@ -329,10 +329,10 @@
    65260
   ],
   "jp": "「え？　ボク？」",
-  "en": "",
+  "en": "\"Huh? Me?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "401",
@@ -341,10 +341,10 @@
    65296
   ],
   "jp": "「僕ならここにいるよ」",
-  "en": "",
+  "en": "\"If you're looking for me, I'm right here.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "402",
@@ -353,10 +353,10 @@
    65424
   ],
   "jp": "「サクラくーーーん！」",
-  "en": "",
+  "en": "\"Sakura-kuuuun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "403",
@@ -365,10 +365,10 @@
    65500
   ],
   "jp": "「人の話を聞こうよ！」",
-  "en": "",
+  "en": "\"Listen when people talk to you!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "404",
@@ -377,10 +377,10 @@
    65628
   ],
   "jp": "「サクラくんなの？」",
-  "en": "",
+  "en": "\"Are you Sakura-kun?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "405",
@@ -389,10 +389,10 @@
    65664
   ],
   "jp": "「うん。今、僕の名前呼んでたの……君、だよね」",
-  "en": "",
+  "en": "\"Yeah. That was you calling my name just now... right?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "406",
@@ -401,10 +401,10 @@
    65732
   ],
   "jp": "「ホントにホントにサクラくん？」",
-  "en": "",
+  "en": "\"Really, truly Sakura-kun?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "407",
@@ -413,10 +413,10 @@
    65768
   ],
   "jp": "「ホントにホントにホントーーーに咲良です」",
-  "en": "",
+  "en": "\"Really, truly, honest-to-goodness Sakura.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "408",
@@ -425,10 +425,10 @@
    65836
   ],
   "jp": "「ん～～。言われてみれば、似ているような似ているような」",
-  "en": "",
+  "en": "\"Hmmm. Now that you mention it, you kinda look like him, or you kinda look like him.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "409",
@@ -437,10 +437,10 @@
    65996
   ],
   "jp": "「はっ！　隣のその子は……!!」",
-  "en": "",
+  "en": "\"Gasp! That girl next to you...!!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "410",
@@ -449,10 +449,10 @@
    66124
   ],
   "jp": "「ひどいよ、サクラくん。ボクというものがありながら、小学生を口説いてどうする気？」",
-  "en": "",
+  "en": "\"That's mean, Sakura-kun! You've got me! Why are you recruiting a grade schooler as your new bodyguard?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "411",
@@ -461,10 +461,10 @@
    66232
   ],
   "jp": "「しょ、小学生……？」",
-  "en": "",
+  "en": "\"G-Grade schooler...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "412",
@@ -473,10 +473,10 @@
    66376
   ],
   "jp": "「けど、これで正真正銘、サクラくんってことがわかったね！　もうほんとうにロリコンなんだから！」",
-  "en": "",
+  "en": "\"But now I know for sure you're Sakura-kun! You're always hiding behind little girls!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "413",
@@ -485,10 +485,10 @@
    66428
   ],
   "jp": "「い、いや、そんなんで判定されても……」",
-  "en": "",
+  "en": "\"N-No, you can't identify me by THAT...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "414",
@@ -497,10 +497,10 @@
    66652
   ],
   "jp": "「誰が……小学生……ですって……？」",
-  "en": "",
+  "en": "\"WHO... are you calling... a grade schooler...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "415",
@@ -509,10 +509,10 @@
    66760
   ],
   "jp": "「どうして怒ってるの？　もしかしてお腹空いてる？」",
-  "en": "",
+  "en": "\"Why are you mad? Are you hungry, maybe?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "416",
@@ -521,10 +521,10 @@
    66864
   ],
   "jp": "「そうだ！　サクラくんの敏感ソーセージ。一緒に半分こしよ♪」",
-  "en": "",
+  "en": "\"I know! Sakura-kun's sensitive sausage! Let's split it half and half~\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "417",
@@ -533,10 +533,10 @@
    67068
   ],
   "jp": "「ちょ、ちょっと!!」",
-  "en": "",
+  "en": "\"H-Hold it!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "418",
@@ -545,10 +545,10 @@
    67120
   ],
   "jp": "「そ、そんな、いきなり困るよっ」",
-  "en": "",
+  "en": "\"Y-You can't just spring that on me!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "419",
@@ -557,10 +557,10 @@
    67188
   ],
   "jp": "「って、サクラくん？　どうして、変なトコ手で大事そうに隠しているの？」",
-  "en": "",
+  "en": "\"Huh? Sakura-kun? Why are you covering up a funny spot with your hands like it's precious?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "420",
@@ -569,10 +569,10 @@
    67292
   ],
   "jp": "「――!?　ま、まさか、敏感ソーセージって……」",
-  "en": "",
+  "en": "\"--!? D-Don't tell me you thought 'sensitive sausage' meant...\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "421",
@@ -581,10 +581,10 @@
    67344
   ],
   "jp": "「あれ？　ここのことじゃないの？」",
-  "en": "",
+  "en": "\"Huh? You weren't talking about this?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "422",
@@ -593,10 +593,10 @@
    67448
   ],
   "jp": "「さっ」",
-  "en": "",
+  "en": "\"Sa--\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "423",
@@ -605,10 +605,10 @@
    67524
   ],
   "jp": "「いぎっ」",
-  "en": "",
+  "en": "\"Urk!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "424",
@@ -617,10 +617,10 @@
    67628
   ],
   "jp": "「サクラくんの、おませさーーーーんーーーーーーーーーーーー！」",
-  "en": "",
+  "en": "\"Sakura-kun, you naughty, naughty boyyyyyyyyyyyyyyyyyyyyyy!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "425",
@@ -629,10 +629,10 @@
    67680
   ],
   "jp": "「えっ、なんで棍棒。それで一体――」",
-  "en": "",
+  "en": "\"Wait, why a club? What are you going to do with--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "426",
@@ -641,10 +641,10 @@
    68116
   ],
   "jp": "「きゃあ、サクラ君の下半身が木っ端みじんに！」",
-  "en": "",
+  "en": "\"Eek! Sakura-kun's lower half got smashed to smithereens!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "427",
@@ -656,10 +656,10 @@
    219164
   ],
   "jp": "「ぴぴるぴるぴるぴぴるぴ～♪」",
-  "en": "",
+  "en": "\"Pipiru piru piru pipiru pi~!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "428",
@@ -668,10 +668,10 @@
    68500
   ],
   "jp": "「な、なによ。ただの魚肉ソーセージのことじゃないっ。全く（ドキドキ）」",
-  "en": "",
+  "en": "\"Wh-What, it was just a fish sausage. Honestly! *Heart racing*\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "429",
@@ -680,10 +680,10 @@
    68560
   ],
   "jp": "「今、僕がひどい目に遭ったんだけど!?　それに対するリアクションは!?」",
-  "en": "",
+  "en": "\"Something horrible just happened to me, you know!? Don't I get any reaction to that!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "430",
@@ -692,10 +692,10 @@
    68720
   ],
   "jp": "「そんなことより、あの女！　私を小学生って言った！」",
-  "en": "",
+  "en": "\"Never mind that! That woman called me a grade schooler!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "431",
@@ -704,10 +704,10 @@
    68756
   ],
   "jp": "「ま、まあまあ。見た目は子供でも中身は――」",
-  "en": "",
+  "en": "\"N-Now, now. You may look like a kid, but on the inside you're--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432",
@@ -716,10 +716,10 @@
    68824
   ],
   "jp": "「あんた２年生。私、３年生。あんたより年上なの！」",
-  "en": "",
+  "en": "\"You're a second-year. I'm a third-year. I'm OLDER than you!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "433",
@@ -728,10 +728,10 @@
    68884
   ],
   "jp": "「ええええええ！　リア先輩と同い年ーー!?」",
-  "en": "",
+  "en": "\"Whaaaaaat!? The same age as Ria-senpai!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "434",
@@ -740,10 +740,10 @@
    68988
   ],
   "jp": "「ボク、中学生ー」",
-  "en": "",
+  "en": "\"I'm in middle schoool!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "435",
@@ -752,10 +752,10 @@
    69244
   ],
   "jp": "「なめくさりおって……」",
-  "en": "",
+  "en": "\"Making a fool of me, are you...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "436",
@@ -764,10 +764,10 @@
    69312
   ],
   "jp": "「あ、あの……逢坂さん？　出会い頭にケンカ売るのはやめようね。というか相手天使だし、僕さっきどんな目に遭ったか見てたよね？」",
-  "en": "",
+  "en": "\"U-Um... Aisaka-san? Let's not pick fights with people we just met. She's an angel, and you saw what she did to me, right?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "437",
@@ -776,10 +776,10 @@
    69464
   ],
   "jp": "「くぉおおおらああああ！」",
-  "en": "",
+  "en": "\"Why, youuuuuuuu!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "438",
@@ -789,10 +789,10 @@
    218260
   ],
   "jp": "「きゃっ」",
-  "en": "",
+  "en": "\"Eek!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん / 大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "439",
@@ -801,10 +801,10 @@
    69784
   ],
   "jp": "「そ、そんな……おいたしちゃ……ら、らめなんだからぁ……」",
-  "en": "",
+  "en": "\"N-No... You mustn't... Being naughty is a no-no...\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "440",
@@ -813,10 +813,10 @@
    69884
   ],
   "jp": "「なに今更か弱い女の子演出してるの!!　もう遅いから！」",
-  "en": "",
+  "en": "\"It's a bit late to play the delicate little girl!! That ship has sailed!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "441",
@@ -825,10 +825,10 @@
    69952
   ],
   "jp": "「いくわよ、駄犬弐号機。大人の怖さってもんを、しっかり教えてあげなくっちゃね……」",
-  "en": "",
+  "en": "\"Let's go, Mutt Unit-02. It's time we taught her good and proper just how scary grown-ups can be...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "442",
@@ -837,10 +837,10 @@
    70012
   ],
   "jp": "「ええ!?　僕またミンチになるの!?」",
-  "en": "",
+  "en": "\"Huh!? I'm getting turned into mincemeat again!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "443",
@@ -849,9 +849,9 @@
    70132
   ],
   "jp": "「二人揃って、合い挽きソーセージ！　だよ、ドクロちゃん♪」",
-  "en": "",
+  "en": "\"You two will be joined together forever... as a mixed-meat sausage! So says Dokuro-chan~\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  }
 ]

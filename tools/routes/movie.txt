@@ -1,0 +1,10 @@
+# cold boot, empty memstick -> the opening movie plays to its end (no START). OK = circle, cancel = cross.
+300 -
+6 left
+60 -
+6 circle
+300 -
+6 cross
+300 -
+6 cross
+9000 -

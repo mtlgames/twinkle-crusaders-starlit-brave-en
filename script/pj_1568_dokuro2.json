@@ -19,10 +19,10 @@
    195028
   ],
   "jp": "「わああ！　プールだ！　水着持ってくれば良かった～～」",
-  "en": "",
+  "en": "\"Wooow! It's a pool! I should've brought my swimsuit!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1570",
@@ -31,10 +31,10 @@
    195756
   ],
   "jp": "「くっ……小学生に負けてる」",
-  "en": "",
+  "en": "\"Ngh... I'm losing to a grade schooler...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1571",
@@ -43,10 +43,10 @@
    195856
   ],
   "jp": "「どうしたの？　二人とも、胸の辺りをさすったりなんかして」",
-  "en": "",
+  "en": "\"What is the matter? Why are you two practicing your swimming strokes on dry land?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1572",
@@ -55,10 +55,10 @@
    195984
   ],
   "jp": "「いっ、いえいえ！」",
-  "en": "",
+  "en": "\"N-No reason at all!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1573",
@@ -67,10 +67,10 @@
    196128
   ],
   "jp": "「なんでもないわよ！」",
-  "en": "",
+  "en": "\"It's nothing!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1574",
@@ -79,10 +79,10 @@
    196212
   ],
   "jp": "「こんなところにまで魔法陣を設置するなんて……犯人はいったい何者なのでしょう？」",
-  "en": "",
+  "en": "\"To think a magic circle was set up even in a place like this... Who could the culprit possibly be?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1575",
@@ -91,10 +91,10 @@
    196256
   ],
   "jp": "「プールといったら、きっと……」",
-  "en": "",
+  "en": "\"If it's the pool, then it has to be...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1576",
@@ -103,10 +103,10 @@
    196320
   ],
   "jp": "「さっくら、くーーーーん！」",
-  "en": "",
+  "en": "\"Saaakuraaa-kuuuuun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1577",
@@ -115,10 +115,10 @@
    196420
   ],
   "jp": "「えっ――わああ！」",
-  "en": "",
+  "en": "\"Huh--? Whoaaa!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1578",
@@ -127,10 +127,10 @@
    196648
   ],
   "jp": "「残念☆　はずしちゃった♪」",
-  "en": "",
+  "en": "\"Too bad! I missed~\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1579",
@@ -139,10 +139,10 @@
    196724
   ],
   "jp": "「ドクロちゃん!?」",
-  "en": "",
+  "en": "\"Dokuro-chan!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1580",
@@ -151,10 +151,10 @@
    196820
   ],
   "jp": "「あれ？　サクラくんじゃない、サクラくんだ」",
-  "en": "",
+  "en": "\"Huh? It's a Sakura-kun who isn't Sakura-kun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1581",
@@ -163,10 +163,10 @@
    196880
   ],
   "jp": "「意味わかんないよ」",
-  "en": "",
+  "en": "\"That makes no sense at all.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1582",
@@ -175,10 +175,10 @@
    196948
   ],
   "jp": "「いやーー、サクラくんって言うから、てっきりボクの知ってるサクラくんだとずっと思ってて……」",
-  "en": "",
+  "en": "\"Well, you know, I heard the name Sakura-kun, so this whole time I was sure you were the Sakura-kun I know...\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1583",
@@ -187,10 +187,10 @@
    196984
   ],
   "jp": "「君のお友達……？」",
-  "en": "",
+  "en": "\"Is he a friend of yours...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1584",
@@ -199,10 +199,10 @@
    197104
   ],
   "jp": "「うん！　とっても仲良し！」",
-  "en": "",
+  "en": "\"Yep! We're super-duper close!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1585",
@@ -211,10 +211,10 @@
    197204
   ],
   "jp": "「そのボーイフレンドを、なぜ撲殺しようとするんだい」",
-  "en": "",
+  "en": "\"Then why are you trying to bludgeon this boyfriend of yours to death?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1586",
@@ -223,10 +223,10 @@
    197272
   ],
   "jp": "「え？　違うよ？　ボクは裏切り者の天使をやっつけに来たんだよ」",
-  "en": "",
+  "en": "\"Huh? I'm not! I came here to beat up a traitor angel!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1587",
@@ -235,10 +235,10 @@
    197364
   ],
   "jp": "「かけ声が『咲良くん』だったような気が……」",
-  "en": "",
+  "en": "\"I'm pretty sure your battle cry was 'Sakura-kun', though...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1588",
@@ -247,10 +247,10 @@
    197508
   ],
   "jp": "「てへっ☆」",
-  "en": "",
+  "en": "\"Tee-hee!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1589",
@@ -259,10 +259,10 @@
    197616
   ],
   "jp": "「ごまかすなーっ！」",
-  "en": "",
+  "en": "\"Don't you 'tee-hee' your way out of this!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1590",
@@ -271,10 +271,10 @@
    197692
   ],
   "jp": "「おい、魔王様。それより、裏切り者の天使って――」",
-  "en": "",
+  "en": "\"Hey, Demon Lord. Never mind that. This traitor angel, could it be--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1591",
@@ -283,10 +283,10 @@
    197796
   ],
   "jp": "「あっ！　このぬいぐるみ！　さっきはよくも！」",
-  "en": "",
+  "en": "\"Ah! It's that stuffed animal! This is for tossing my halo away!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1592",
@@ -295,10 +295,10 @@
    197904
   ],
   "jp": "「ファビィ!!」",
-  "en": "",
+  "en": "\"Fabbeee!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1593",
@@ -307,10 +307,10 @@
    198008
   ],
   "jp": "「ふーー。リベンジ完了♪」",
-  "en": "",
+  "en": "\"Phew! Revenge complete~\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1594",
@@ -319,10 +319,10 @@
    198092
   ],
   "jp": "「裏切り者の、天使……？」",
-  "en": "",
+  "en": "\"A traitor... angel...?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1595",
@@ -331,10 +331,10 @@
    198160
   ],
   "jp": "「そうそう。世界をちょめちょめしちゃおうとしてるんだって」",
-  "en": "",
+  "en": "\"Yep, yep. One who wants to do all kinds of you-know-what to the world, they say.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1596",
@@ -343,10 +343,10 @@
    198228
   ],
   "jp": "「だから、ルルティエからの暗殺指令が出てて、なんだっけ、名前は……ん～～っと、うう～～んっと」",
-  "en": "",
+  "en": "\"So Rurutie put out an assassination order, and, umm, what was the name again? Hmmmm, let's see, uhhhhh...\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1597",
@@ -355,10 +355,10 @@
    198356
   ],
   "jp": "「サクラくん！」",
-  "en": "",
+  "en": "\"Sakura-kun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1598",
@@ -367,10 +367,10 @@
    198432
   ],
   "jp": "「思いついたの適当に言わないでね！　というか天使じゃないし！」",
-  "en": "",
+  "en": "\"Don't just blurt out the first name that pops into your head! And I'm not even an angel!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1599",
@@ -379,10 +379,10 @@
    198500
   ],
   "jp": "「魔王だし、いいんじゃないの。ついでにやっつけといて」",
-  "en": "",
+  "en": "\"He's a Demon Lord. Close enough, right? Finish him off while you're at it.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1600",
@@ -391,10 +391,10 @@
    198568
   ],
   "jp": "「天使の血も半分混ざってるぜ」",
-  "en": "",
+  "en": "\"He's half angel, too, y'know.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1601",
@@ -403,10 +403,10 @@
    198628
   ],
   "jp": "「みんな、ひどいや……」",
-  "en": "",
+  "en": "\"You're all so mean...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1602",
@@ -415,10 +415,10 @@
    198696
   ],
   "jp": "「けど、その子も凄いよね。世界をめちゃくちゃにできるなんて」",
-  "en": "",
+  "en": "\"But that angel's amazing, huh? Being able to make a mess of the whole world!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1603",
@@ -427,10 +427,10 @@
    198764
   ],
   "jp": "「ボクも同じ天使なのに、サクラくんをめちゃくちゃにして、ハンバーグにすることくらいしかできないもん」",
-  "en": "",
+  "en": "\"I'm an angel too, but all I can do is mess Sakura-kun up and turn him into hamburger steak.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1604",
@@ -439,10 +439,10 @@
    198924
   ],
   "jp": "「ハンバーグぅ!?」",
-  "en": "",
+  "en": "\"Hamburger steak!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1605",
@@ -451,10 +451,10 @@
    198976
   ],
   "jp": "「そこ、反応しない！　てか、美味しくないから！」",
-  "en": "",
+  "en": "\"No perking up over there! And I wouldn't taste good, anyway!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1606",
@@ -463,10 +463,10 @@
    199060
   ],
   "jp": "「咲良さん。もしかして、黒幕の見当がついているのでしょうか？」",
-  "en": "",
+  "en": "\"Sakura-san. Do you perhaps have an idea who is behind all this?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1607",
@@ -475,10 +475,10 @@
    199132
   ],
   "jp": "「認めてくれた、はずなんだ……この世界を。それなのに、どうしてまた……同じことを……」",
-  "en": "",
+  "en": "\"I thought she'd accepted it... this world of ours. So why... would she do the same thing... all over again...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608",
@@ -487,10 +487,10 @@
    199204
   ],
   "jp": "「黒幕はきっと……僕の……友達なんだ……」",
-  "en": "",
+  "en": "\"The one behind this has to be... my... my friend...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609",
@@ -499,10 +499,10 @@
    199424
   ],
   "jp": "「それも、昨夜。聖夜祭で、全てが終わったはずなのに……」",
-  "en": "",
+  "en": "\"And just last night, too. At the Holy Night Festival, I thought everything was over...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1610",
@@ -511,10 +511,10 @@
    199492
   ],
   "jp": "「ねえ、本当に……その子が、しているのかな？」",
-  "en": "",
+  "en": "\"Hey, is it really... your friend who's doing this?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1611",
@@ -523,10 +523,10 @@
    199596
   ],
   "jp": "「昨日の今日で、すぐ変わってしまうなんて……絶対におかしいですわ！」",
-  "en": "",
+  "en": "\"To have such a change of heart in a single day... It is simply too strange!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1612",
@@ -535,10 +535,10 @@
    199632
   ],
   "jp": "「アナちゃん……」",
-  "en": "",
+  "en": "\"Ana-chan...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1613",
@@ -547,10 +547,10 @@
    199700
   ],
   "jp": "「きっと何か理由があるはずよ」",
-  "en": "",
+  "en": "\"I am certain there must be some reason.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1614",
@@ -559,10 +559,10 @@
    199736
   ],
   "jp": "「そう、だね……」",
-  "en": "",
+  "en": "\"You're... right...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1615",
@@ -571,10 +571,10 @@
    199804
   ],
   "jp": "「とにかく、相手はフィーニスの塔とやらで待ってるわけでしょ。上等じゃない」",
-  "en": "",
+  "en": "\"Anyway, she's waiting for us in that Tower of Finis place, isn't she? Fine by me.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1616",
@@ -583,10 +583,10 @@
    199872
   ],
   "jp": "「咲良さん……もう一度、説得しに行きましょう」",
-  "en": "",
+  "en": "\"Sakura-san... Let us try to reason with her once more.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617",
@@ -595,10 +595,10 @@
    199908
   ],
   "jp": "「みんな……」",
-  "en": "",
+  "en": "\"Everyone...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618",
@@ -607,10 +607,10 @@
    200012
   ],
   "jp": "「見てみてサクラくーーん！　クロール、クロール！　すごいでしょーー！」",
-  "en": "",
+  "en": "\"Look, look, Sakura-kuuun! Front crawl, front crawl! Aren't I great!?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1619",
@@ -619,10 +619,10 @@
    200072
   ],
   "jp": "「何泳いでんの！　というか自慢するほどのことじゃないから！」",
-  "en": "",
+  "en": "\"Why are you swimming!? And that's nothing to brag about!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620",
@@ -631,10 +631,10 @@
    200212
   ],
   "jp": "「ちえーー。つまんないのーー」",
-  "en": "",
+  "en": "\"Awww. You're no fuuun.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1621",
@@ -643,10 +643,10 @@
    200264
   ],
   "jp": "「はぁ……それで、ドクロちゃんの目的も僕達と同じということでいいのかな？」",
-  "en": "",
+  "en": "\"*Sigh*... So, Dokuro-chan, is it safe to say you're after the same thing we are?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1622",
@@ -655,10 +655,10 @@
    200352
   ],
   "jp": "「うん！　だって、みんなといる方が楽しそうだし！」",
-  "en": "",
+  "en": "\"Yep! I mean, being with all of you looks way more fun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1623",
@@ -667,10 +667,10 @@
    200420
   ],
   "jp": "「ねえ。天使ってみんなこうなの？」",
-  "en": "",
+  "en": "\"Hey. Are all angels like this?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1624",
@@ -679,10 +679,10 @@
    200480
   ],
   "jp": "「だったらいいんだけどね」",
-  "en": "",
+  "en": "\"If only they were.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1625",
@@ -691,10 +691,10 @@
    200584
   ],
   "jp": "「それじゃあ、改めてよろしく！」",
-  "en": "",
+  "en": "\"Well then, nice to meet you all over again!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1626",
@@ -703,10 +703,10 @@
    200900
   ],
   "jp": "「ついでに魔法陣も解除しちゃうよ、ドクロちゃん！」",
-  "en": "",
+  "en": "\"And while I'm at it, I'll break the magic circle, too! Go, Dokuro-chan!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1627",
@@ -715,10 +715,10 @@
    201024
   ],
   "jp": "「ついでかい！」",
-  "en": "",
+  "en": "\"'While you're at it'!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1628",
@@ -727,10 +727,10 @@
    201064
   ],
   "jp": "チュートリアル『御使井ドクロちゃん』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Dokuro Mitsukai (Dokuro-chan)'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1629",
@@ -739,10 +739,10 @@
    201864
   ],
   "jp": "「それでは、みなさんでご一緒に――」",
-  "en": "",
+  "en": "\"And now, everybody, all together--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1630",
@@ -751,10 +751,10 @@
    201960
   ],
   "jp": "「ぴぴるぴるぴるぴぴるぴ～♪　な～んでも出来ちゃ～うバット、エスカリボ～ルグ～♪」",
-  "en": "",
+  "en": "\"Pipiru piru piru pipiru pi~! The bat that can do aaanything, Excaliboooolg~!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1631",
@@ -763,10 +763,10 @@
    202068
   ],
   "jp": "「って、それバットなのかよ！」",
-  "en": "",
+  "en": "\"Wait, that thing's a bat!?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1632",
@@ -775,10 +775,10 @@
    202128
   ],
   "jp": "「そんなことも知らないの？」",
-  "en": "",
+  "en": "\"You didn't even know that?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1633",
@@ -787,10 +787,10 @@
    202224
   ],
   "jp": "「未来からやってきた美少女と普通の中学生の男の子が織りなす愛と涙の血みどろな物語『撲殺天使ドクロちゃん』を読めばすぐわかるのに！」",
-  "en": "",
+  "en": "\"Just read 'Bludgeoning Angel Dokuro-chan', a bloody tale of love and tears starring a cute girl from the future and a middle school boy!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1634",
@@ -799,10 +799,10 @@
    202316
   ],
   "jp": "「撲殺ねえ……物騒な天使だな、おい」",
-  "en": "",
+  "en": "\"Bludgeoning, huh... That's one dangerous angel, sheesh.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1635",
@@ -811,10 +811,10 @@
    202508
   ],
   "jp": "「そんなボクは、見てのとおりこの『エスカリボルグ』を振り回してバトルに参加するんだっ」",
-  "en": "",
+  "en": "\"And as you can see, I join the battle by swinging my 'Excalibolg' all over the place!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1636",
@@ -823,10 +823,10 @@
    202576
   ],
   "jp": "「まあ全身凶器といっても過言じゃねえ。たぶん、基本ステータスの高さは群を抜いている。特に攻撃力だ」",
-  "en": "",
+  "en": "\"Well, it ain't too much to say her whole body's a deadly weapon. Her base stats are probably way above the pack. Attack most of all.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1637",
@@ -835,10 +835,10 @@
    202660
   ],
   "jp": "「えへへ、そんなに褒められると照れちゃうよ」",
-  "en": "",
+  "en": "\"Ehehe, you'll make me blush if you praise me that much!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1638",
@@ -847,10 +847,10 @@
    202720
   ],
   "jp": "「まあ、いかにこいつを足止めして、攻撃を喰らわないようにするかが重要なポイントになってくるな……」",
-  "en": "",
+  "en": "\"So the important part is how to pin her down and keep from gettin' hit...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1639",
@@ -859,10 +859,10 @@
    202780
   ],
   "jp": "「ちょっと、ちょっと！　なんで敵にアドバイスしてるのーっ！」",
-  "en": "",
+  "en": "\"Hey, hey! Why are you giving advice to the enemy!?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1640",
@@ -871,10 +871,10 @@
    202864
   ],
   "jp": "「ロハァ!!」",
-  "en": "",
+  "en": "\"Rohaaah!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1641",
@@ -883,10 +883,10 @@
    202924
   ],
   "jp": "「ああっ、ごめんなさいっ！」",
-  "en": "",
+  "en": "\"Oh no, I'm so sorry!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1642",
@@ -895,10 +895,10 @@
    203136
   ],
   "jp": "「はぁ、死ぬかと思ったぜ」",
-  "en": "",
+  "en": "\"Hahh, I thought I was a goner.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1643",
@@ -907,10 +907,10 @@
    203220
   ],
   "jp": "「いや、死んでたから生き返らせたんだけど」",
-  "en": "",
+  "en": "\"Um, you were. I had to bring you back to life.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644",
@@ -919,10 +919,10 @@
    203280
   ],
   "jp": "「そんな『ドクロちゃん』が使うＥＸアタックとは、どんな恐ろしい技なんだ……ごくり」",
-  "en": "",
+  "en": "\"So what kinda terrifying EX Attack does 'Dokuro-chan' have up her sleeve...? *Gulp*...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1645",
@@ -931,10 +931,10 @@
    203340
   ],
   "jp": "「木工ボンド！」",
-  "en": "",
+  "en": "\"Wood Glue!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1646",
@@ -943,10 +943,10 @@
    203460
   ],
   "jp": "「木工ボンドだよ！」",
-  "en": "",
+  "en": "\"It's Wood Glue!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1647",
@@ -955,10 +955,10 @@
    203520
   ],
   "jp": "「あの～～。それってあれですか？　思春期の中学生とかが、それを見てつい盛り上がっちゃう白い液状の――」",
-  "en": "",
+  "en": "\"Uhhh... Is that, y'know, that stuff? The gooey white liquid that gets kids at that awkward age all giggly when they see it--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1648",
@@ -967,10 +967,10 @@
    203616
   ],
   "jp": "「いーーやーー！　パッキー君のエッチ！」",
-  "en": "",
+  "en": "\"Nooo waaay! Packy-kun, you perv!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1649",
@@ -979,10 +979,10 @@
    203724
   ],
   "jp": "「う、うわあ～～う、動けな……ひいい！」",
-  "en": "",
+  "en": "\"W-Whoaaa! I can't... move... Eeeek!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1650",
@@ -991,10 +991,10 @@
    203768
   ],
   "jp": "「木工ボンドを使ったＥＸアタック、その名も『木工ボンド』！　木工ボンド部の部長が本領発揮！」",
-  "en": "",
+  "en": "\"It's an EX Attack that uses wood glue, and its name is... 'Wood Glue'! The head of the Wood Glue Club shows her true power!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1651",
@@ -1003,10 +1003,10 @@
    203796
   ],
   "jp": "「この技は、一時的に相手の動きを鈍くすることが出来るんだよ！」",
-  "en": "",
+  "en": "\"This move slows the other guy down for a little while!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1652",
@@ -1015,10 +1015,10 @@
    203824
   ],
   "jp": "「しかも、これ……範囲が広いぞ……うわぁ……助けてくれーー」",
-  "en": "",
+  "en": "\"And this stuff... covers a wide area... Uwaaah... Somebody heeelp!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1653",
@@ -1027,10 +1027,10 @@
    203892
   ],
   "jp": "「攻撃対象の上下に位置するシンボルまで巻き込むから、なるべく真ん中の人を狙うといいかもね」",
-  "en": "",
+  "en": "\"It also catches the symbols right above and below your target, so it might be good to aim for somebody in the middle.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1654",
@@ -1039,10 +1039,10 @@
    203952
   ],
   "jp": "「はぁ、はぁ……やっと脱出できたぜ……」",
-  "en": "",
+  "en": "\"Hahh, hahh... I finally got loose...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1655",
@@ -1051,10 +1051,10 @@
    204012
   ],
   "jp": "「動きを鈍らせて、ユニゾンアタックで一撃必殺！　これが基本の戦い方になるのかな」",
-  "en": "",
+  "en": "\"Slow them down, then finish them in one blow with a Unison Attack! I guess that's the basic way to fight.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1656",
@@ -1063,10 +1063,10 @@
    204096
   ],
   "jp": "「なんともまあ、えげつない……」",
-  "en": "",
+  "en": "\"Man, oh man, that's just brutal...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1657",
@@ -1075,10 +1075,10 @@
    204156
   ],
   "jp": "「もー！　褒めないでったらー！」",
-  "en": "",
+  "en": "\"Oh, youuu! I told you to stop praising me!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1658",
@@ -1087,10 +1087,10 @@
    204276
   ],
   "jp": "「ドクロちゃんと――」",
-  "en": "",
+  "en": "\"This was Dokuro-chan and--\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1659",
@@ -1102,9 +1102,9 @@
    268172
   ],
   "jp": "「チュートリアルコーナーでしたー！」",
-  "en": "",
+  "en": "\"--Tutorial Corner!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん / ナナカ / りん / リア",
-  "status": "todo"
+  "status": "done"
  }
 ]

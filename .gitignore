@@ -31,3 +31,4 @@ evidence/private/
 !docs/release/
 !tools/asm/
 !tools/emu-config/
+gfx/out/

@@ -1,0 +1,144 @@
+{
+ "_doc": "Data of tools/movie.py. Card coordinates: 960x544 (the reference frame enlarged twice); p = left and right end of the Japanese line's middle, h = the plate's height (grown by `grow`). wipe = first and last frame of a line's entrance. blur = per frame [length, degrees] and alpha = per frame opacity, where the movie itself smears or fades the title.",
+
+ "grow": 6,
+
+ "styles": {
+  "source": {"font": "MPLUSRounded1c-Black.ttf", "size": 12.5, "min": 10.5, "xmin": 0.72, "fill": "#ffffff", "strokes": [[1.7, "@ink"]]},
+  "name": {"font": "MPLUSRounded1c-Black.ttf", "size": 32, "min": 20, "xmin": 0.68, "fill": "#ffffff", "strokes": [[2.6, "@ink"]], "shadow": [1.6, 1.6, "@dark"]},
+  "duo": {"font": "MPLUSRounded1c-Black.ttf", "size": 21, "min": 13, "xmin": 0.68, "fill": "#ffffff", "strokes": [[2.2, "@ink"]], "shadow": [1.2, 1.2, "@dark"], "leading": 0.98},
+  "cv": {"font": "MPLUSRounded1c-Black.ttf", "size": 16.5, "min": 12, "xmin": 0.7, "fill": "#ffffff", "strokes": [[2, "@ink"]], "shadow": [1, 1, "@dark"]},
+  "legal": {"font": "SairaSemiCondensed-Bold.ttf", "size": 9.3, "min": 8.5, "xmin": 0.8, "fill": "#14101c"}
+ },
+
+ "looks": {
+  "violet": {"ink": "#4636d6", "dark": "#241a7a", "plate": ["#ffffff", "#f4eeff", "#dcd0ff"], "edge": "#7a5cf0", "stripe": "#b9a6ff"},
+  "red": {"ink": "#e22c48", "dark": "#8c1028", "plate": ["#ffffff", "#fff0f0", "#ffd2da"], "edge": "#f0506c", "stripe": "#ffaab8"},
+  "magenta": {"ink": "#d21cb4", "dark": "#7c0c70", "plate": ["#ffffff", "#ffeefc", "#ffcef4"], "edge": "#ee48d4", "stripe": "#ffa4ee"}
+ },
+
+ "cards": [
+  {"name": "taiga", "look": "violet", "frames": [503, 573], "ref": 548,
+   "lines": [
+    {"kind": "source", "text": "Dengeki Bunko “Toradora!”", "p": [[450, 273], [708, 228]], "h": 38, "wipe": [503, 508]},
+    {"kind": "name", "text": "Taiga Aisaka", "p": [[390, 379], [800, 300]], "h": 108, "wipe": [505, 510]},
+    {"kind": "cv", "text": "CV: Rie Kugimiya", "p": [[556, 440], [862, 378]], "h": 56, "wipe": [512, 517]}
+   ],
+   "blur": {"572": [25, -30], "573": [41, -30]},
+   "alpha": {"573": 0.5}},
+  {"name": "shana", "look": "violet", "frames": [593, 684], "ref": 640,
+   "lines": [
+    {"kind": "source", "text": "Dengeki Bunko “Shakugan no Shana”", "p": [[162, 195], [474, 248]], "h": 38, "wipe": [593, 598]},
+    {"kind": "name", "text": "Shana", "p": [[162, 262], [432, 310]], "h": 104, "wipe": [595, 600]},
+    {"kind": "cv", "text": "CV: Rie Kugimiya", "p": [[197, 362], [502, 411]], "h": 56, "wipe": [602, 607]}
+   ],
+   "blur": {"684": [15, -20]}},
+  {"name": "ana", "look": "violet", "frames": [711, 780], "ref": 740,
+   "lines": [
+    {"kind": "source", "text": "Dengeki Comics “Strawberry Marshmallow”", "p": [[415, 311], [752, 263]], "h": 38, "wipe": [711, 716], "maxw": 250},
+    {"kind": "name", "text": "Ana Coppola", "p": [[250, 407], [806, 326]], "h": 108, "wipe": [713, 718]},
+    {"kind": "cv", "text": "CV: Mamiko Noto", "p": [[508, 478], [830, 420]], "h": 54, "wipe": [720, 725]}
+   ],
+   "blur": {"780": [21, -25]}},
+  {"name": "dokuro", "look": "violet", "frames": [804, 896], "ref": 850,
+   "lines": [
+    {"kind": "source", "text": "Dengeki Bunko “Bludgeoning Angel Dokuro-chan”", "p": [[134, 271], [554, 296]], "h": 38, "wipe": [804, 809], "maxw": 300},
+    {"kind": "name", "text": "Dokuro-chan", "p": [[132, 352], [664, 395]], "h": 108, "wipe": [806, 811]},
+    {"kind": "cv", "text": "CV: Saeko Chiba", "p": [[416, 454], [724, 469]], "h": 56, "wipe": [813, 818]}
+   ],
+   "blur": {"893": [9, 0], "894": [13, 0], "895": [17, 0], "896": [21, 0]},
+   "alpha": {"894": 0.85, "895": 0.55, "896": 0.2}},
+  {"name": "flyable", "look": "red", "frames": [912, 993], "ref": 955,
+   "lines": [
+    {"kind": "source", "text": "PC game “Flyable Heart”", "p": [[326, 304], [642, 306]], "h": 36, "wipe": [912, 917]},
+    {"kind": "duo", "text": "Yui Inaba", "p": [[166, 366], [462, 369]], "h": 84, "wipe": [913, 918], "maxw": 180},
+    {"kind": "duo", "text": "Suzuno Yukishiro", "p": [[524, 374], [806, 376]], "h": 70, "wipe": [913, 918], "maxw": 172},
+    {"kind": "cv", "text": "CV: Yui Ogura", "p": [[198, 438], [428, 439]], "h": 42, "wipe": [920, 925], "maxw": 150},
+    {"kind": "cv", "text": "CV: Yukina Fujimori", "p": [[542, 439], [776, 440]], "h": 42, "wipe": [920, 925], "maxw": 172}
+   ],
+   "blur": {"993": [9, 0]},
+   "alpha": {"993": 0.8}},
+  {"name": "temari", "look": "red", "frames": [1007, 1098], "ref": 1060,
+   "lines": [
+    {"kind": "source", "text": "PC game “Tetote Trion!”", "p": [[126, 133], [458, 231]], "h": 40, "wipe": [1007, 1012]},
+    {"kind": "name", "text": "Temari Tokura", "p": [[118, 204], [474, 304]], "h": 104, "wipe": [1009, 1014]},
+    {"kind": "cv", "text": "CV: Tsukino Hazawa", "p": [[226, 325], [498, 394]], "h": 56, "wipe": [1016, 1021]}
+   ],
+   "blur": {"1098": [17, 30]},
+   "alpha": {"1098": 0.55}},
+  {"name": "chelsea", "look": "red", "frames": [1111, 1202], "ref": 1150,
+   "lines": [
+    {"kind": "source", "text": "PC game “Shukufuku no Campanella”", "p": [[330, 374], [648, 231]], "h": 40, "wipe": [1111, 1116]},
+    {"kind": "name", "text": "Chelsea Arcot", "p": [[282, 470], [832, 218]], "h": 100, "wipe": [1113, 1118]},
+    {"kind": "cv", "text": "CV: Asami Imai", "p": [[536, 451], [794, 339]], "h": 56, "wipe": [1120, 1125]}
+   ],
+   "blur": {"1201": [11, -25], "1202": [25, -25]},
+   "alpha": {"1201": 0.8, "1202": 0.3}},
+  {"name": "fate", "look": "red", "frames": [1219, 1301], "ref": 1260,
+   "lines": [
+    {"kind": "source", "text": "PC game “Fate/stay night”", "p": [[370, 307], [712, 307]], "h": 38, "wipe": [1219, 1224]},
+    {"kind": "duo", "text": "Engraved Spirit\nSaber", "p": [[110, 372], [464, 371]], "h": 90, "dy": -4, "wipe": [1221, 1226], "maxw": 185},
+    {"kind": "duo", "text": "New Magical Girl\nRin", "p": [[528, 374], [834, 375]], "h": 90, "dy": -4, "wipe": [1221, 1226], "maxw": 185},
+    {"kind": "cv", "text": "CV: Ayako Kawasumi", "p": [[198, 440], [428, 440]], "h": 42, "wipe": [1227, 1232], "maxw": 170},
+    {"kind": "cv", "text": "CV: Kana Ueda", "p": [[544, 441], [776, 441]], "h": 42, "wipe": [1227, 1232], "maxw": 150}
+   ],
+   "blur": {"1298": [15, 0], "1299": [25, 0], "1300": [35, 0], "1301": [45, 0]},
+   "alpha": {"1300": 0.7, "1301": 0.35}},
+  {"name": "crystal", "look": "violet", "frames": [1321, 1394], "ref": 1360,
+   "lines": [
+    {"kind": "source", "text": "Dengeki G's Magazine reader project", "p": [[408, 204], [742, 130]], "h": 38, "wipe": [1321, 1326]},
+    {"kind": "source", "text": "“Ohime-sama Navigation”", "p": [[466, 236], [818, 161]], "h": 38, "wipe": [1321, 1326]},
+    {"kind": "name", "text": "Crystal Hoshikawa", "p": [[242, 372], [786, 263]], "h": 112, "wipe": [1323, 1328]},
+    {"kind": "cv", "text": "CV: Haruka Tomatsu", "p": [[466, 429], [722, 370]], "h": 56, "wipe": [1330, 1335]}
+   ],
+   "blur": {"1392": [19, -25], "1393": [29, -25], "1394": [39, -25]},
+   "alpha": {"1393": 0.75, "1394": 0.4}},
+  {"name": "feena", "look": "red", "frames": [1410, 1502], "ref": 1450,
+   "lines": [
+    {"kind": "source", "text": "PC game “Yoake Mae yori Ruriiro na”", "p": [[88, 260], [486, 293]], "h": 40, "wipe": [1410, 1415]},
+    {"kind": "name", "text": "Feena Fam Earthlight", "p": [[126, 325], [724, 387]], "h": 100, "wipe": [1412, 1417]},
+    {"kind": "cv", "text": "CV: Hitomi Nabatame", "p": [[350, 424], [652, 451]], "h": 54, "wipe": [1419, 1424]}
+   ],
+   "blur": {"1501": [7, 0], "1502": [21, -15]},
+   "alpha": {"1502": 0.45}},
+  {"name": "macaroon", "look": "magenta", "frames": [1525, 1598], "ref": 1560,
+   "lines": [
+    {"kind": "source", "text": "“Twinkle Crusaders GoGo!”", "p": [[272, 362], [742, 245]], "h": 40, "wipe": [1525, 1530]},
+    {"kind": "name", "text": "Macaroon", "p": [[424, 397], [790, 310]], "h": 108, "wipe": [1527, 1532]},
+    {"kind": "cv", "text": "CV: Kana Asumi", "p": [[566, 462], [872, 375]], "h": 56, "wipe": [1534, 1539]}
+   ],
+   "blur": {"1595": [9, -35], "1596": [19, -35], "1597": [31, -35], "1598": [41, -35]},
+   "alpha": {"1597": 0.75, "1598": 0.3}}
+ ],
+
+ "logos": [
+  {"frames": [222, 477], "ref": 300, "ground": "gradient"},
+  {"frames": [3207, 3387], "ref": 3228, "ground": "inpaint"}
+ ],
+
+ "flight": {
+  "frames": [184, 221], "clean": 180, "columns": [270, 480], "flash": 216, "gap": 1.45, "land": 11,
+  "star_lands": 213, "star_from": [425, 95], "star_via": [60, 30],
+  "line": [1.22, 22, 57],
+  "words": [
+   ["Twinkle", 33, 123, ["#ffff18", "#e0fc18", "#78f018"]],
+   ["Crusaders", 184, 161, ["#10d010", "#10d010", "#00bcae", "#00a8f8", "#00a0ff"]]
+  ]
+ },
+
+ "copyright": {
+  "frames": [2758, 3017],
+  "old": [44, 211, 396, 40],
+  "plate": [5, 207, 470, 63],
+  "veil": 0.8,
+  "step": 9.5,
+  "lines": [
+   "© Yuyuko Takemiya/ASCII MEDIA WORKS/Toradora! Production Committee  © Yashichiro Takahashi/Noizi Ito/",
+   "ASCII MEDIA WORKS/Shakugan no Shana II Production Committee/MBS  © Barasui/ASCII MEDIA WORKS/",
+   "Strawberry Marshmallow OVA2 Partners  © Masaki Okayu/ASCII MEDIA WORKS/Wood Glue Club",
+   "© Naru Nanao/SATZ/ASCII MEDIA WORKS  © 2008-2009 UNiSONSHIFT/SOFTPAL Inc.  © Will. All Rights Reserved.",
+   "© 2008 Windmill All Rights Reserved.  © TYPE-MOON All Rights Reserved.  © AUGUST All Rights Reserved.",
+   "© 2010 Pencil All Rights Reserved./ASCII MEDIA WORKS Inc."
+  ]
+ }
+}

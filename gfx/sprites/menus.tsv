@@ -1,0 +1,43 @@
+sprite	x	y	u	v	w	h	note
+SYS_TB04_BASE01	393	-	353	61	62	15	View Cards, moved and widened, same right edge
+SYS_TB04_OFF01	393	-	353	61	62	15	View Cards
+SYS_TB04_ON01	393	-	353	61	62	15	View Cards highlighted
+SYS_TB02_BASE01	392	-	292	46	62	15	New Game, moved and widened, same right edge
+SYS_TB02_OFF01	392	-	292	46	62	15	New Game
+SYS_TB02_ON01	392	-	292	46	62	15	New Game highlighted
+SYS_TB01_BASE02	377	-	214	46	76	15	Versus Mode, moved and widened, same right edge
+SYS_TB01_OFF02	377	-	214	46	76	15	Versus Mode
+SYS_TB01_ON02	377	-	214	46	76	15	Versus Mode highlighted
+SYS_TB05_BASE01	383	-	241	61	74	15	Create Cards, moved and widened, same right edge
+SYS_TB05_OFF01	383	-	241	61	74	15	Create Cards
+SYS_TB05_ON01	383	-	241	61	74	15	Create Cards highlighted
+SYS_TB02_BASE05	420	-	317	61	34	15	Back, moved and widened, same right edge
+SYS_TB02_OFF05	420	-	317	61	34	15	Back
+SYS_TB02_ON05	420	-	317	61	34	15	Back highlighted
+SYS_TB03_BASE04	420	-	317	61	34	15	Back
+SYS_TB03_OFF04	420	-	317	61	34	15	Back
+SYS_TB03_ON04	420	-	317	61	34	15	Back highlighted
+SYS_TB04_BASE05	420	-	317	61	34	15	Back
+SYS_TB04_OFF05	420	-	317	61	34	15	Back
+SYS_TB04_ON05	420	-	317	61	34	15	Back highlighted
+SYS_TB05_BASE03	420	-	317	61	34	15	Back
+SYS_TB05_OFF03	420	-	317	61	34	15	Back
+SYS_TB05_ON03	420	-	317	61	34	15	Back highlighted
+SYS_TB06_BASE06	420	-	317	61	34	15	Back
+SYS_TB06_OFF06	420	-	317	61	34	15	Back
+SYS_TB06_ON06	420	-	317	61	34	15	Back highlighted
+SYS_TB01_STAR02	367	-	-	-	-	-	star left of Versus Mode
+SYS_TB02_STAR01	382	-	-	-	-	-	star left of New Game
+SYS_TB02_STAR05	411	-	-	-	-	-	star left of Back
+SYS_TB03_STAR04	411	-	-	-	-	-	star left of Back
+SYS_TB04_STAR01	384	-	-	-	-	-	star left of View Cards
+SYS_TB04_STAR05	411	-	-	-	-	-	star left of Back
+SYS_TB05_STAR01	374	-	-	-	-	-	star left of Create Cards
+SYS_TB05_STAR03	411	-	-	-	-	-	star left of Back
+SYS_TB06_STAR06	411	-	-	-	-	-	star left of Back
+SYS_O_TITLE05	-	-	272	66	100	19	Versus Settings, moved to free space and widened
+SYS_ME_ID07A	193	-	162	-	94	-	Return to Title, wider, same centre
+SYS_ME_ID07B	192	-	327	-	96	-	Return to Title highlighted, wider, same centre
+SYS_K_INIT	137	-	0	-	216	-	reset-settings message, wider, same centre
+SYS_K_TITLE	140	-	12	-	200	-	return-to-title message, wider, same centre
+BTL_K_GOTITLE	140	-	12	-	200	-	return-to-title message (battle), wider, same centre

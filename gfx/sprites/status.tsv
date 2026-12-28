@@ -1,0 +1,151 @@
+# written by tools/gfx_status.py
+sprite	x	y	u	v	w	h	note
+SYS_BS_BTN01	-	-	-	-	90	-	wider for Done selecting
+SYS_CD_PARAM_EX11	-	-	-	-	136	-	wider for Crimson Greatsword
+SYS_CD_PARAM_EX20	-	-	-	-	192	-	wider for Demon Mail Order
+SYS_PL_TIMEB007	68	49	90	0	55	17	Evening
+SYS_PL_TIMEF007	68	49	90	22	55	17	Evening
+SYS_PL_TSHADOW007	69	50	91	44	55	17	Evening
+SYS_PL_TIMEB001	54	49	146	0	83	17	Early Morning
+SYS_PL_TIMEF001	54	49	146	22	83	17	Early Morning
+SYS_PL_TSHADOW001	55	50	147	44	83	17	Early Morning
+SYS_PL_TIMEB009	67	49	294	0	57	17	Late Night
+SYS_PL_TIMEF009	67	49	294	22	57	17	Late Night
+SYS_PL_TSHADOW009	68	50	295	44	57	17	Late Night
+SYS_PL_TIMEB008	74	49	86	65	43	17	Night
+SYS_PL_TIMEF008	74	49	86	87	43	17	Night
+SYS_PL_TSHADOW008	75	50	87	109	43	17	Night
+SYS_PL_TIMEB002	67	49	132	65	57	17	Morning
+SYS_PL_TIMEF002	67	49	132	87	57	17	Morning
+SYS_PL_TSHADOW002	68	50	133	109	57	17	Morning
+SYS_PL_TIMEB004	75	49	192	65	41	17	Noon
+SYS_PL_TIMEF004	75	49	192	87	41	17	Noon
+SYS_PL_TSHADOW004	76	50	193	109	41	17	Noon
+SYS_PL_NAMEJB008	11	22	0	0	169	19	Ryusei Academy Library Entrance
+SYS_PL_NAMEJF008	11	22	0	19	169	19	Ryusei Academy Library Entrance
+SYS_PL_PSHADOW008	13	24	0	38	169	19	Ryusei Academy Library Entrance
+SYS_PL_NAMEEB008	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF008	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB015	11	22	170	0	169	19	Ryusei Academy School Gate
+SYS_PL_NAMEJF015	11	22	170	19	169	19	Ryusei Academy School Gate
+SYS_PL_PSHADOW015	13	24	170	38	169	19	Ryusei Academy School Gate
+SYS_PL_NAMEEB015	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF015	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB016	11	22	340	0	169	19	St. Ophelia Church Entrance
+SYS_PL_NAMEJF016	11	22	340	19	169	19	St. Ophelia Church Entrance
+SYS_PL_PSHADOW016	13	24	340	38	169	19	St. Ophelia Church Entrance
+SYS_PL_NAMEEB016	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF016	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB018	11	22	0	57	169	19	Kujyo Family Mansion
+SYS_PL_NAMEJF018	11	22	0	76	169	19	Kujyo Family Mansion
+SYS_PL_PSHADOW018	13	24	0	95	169	19	Kujyo Family Mansion
+SYS_PL_NAMEEB018	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF018	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB019	11	22	170	57	169	19	Ryusei Academy Student Dorm
+SYS_PL_NAMEJF019	11	22	170	76	169	19	Ryusei Academy Student Dorm
+SYS_PL_PSHADOW019	13	24	170	95	169	19	Ryusei Academy Student Dorm
+SYS_PL_NAMEEB019	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF019	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB020	11	22	340	57	169	19	Ryusei Academy Indoor Pool
+SYS_PL_NAMEJF020	11	22	340	76	169	19	Ryusei Academy Indoor Pool
+SYS_PL_PSHADOW020	13	24	340	95	169	19	Ryusei Academy Indoor Pool
+SYS_PL_NAMEEB020	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF020	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB205	11	22	0	114	169	19	School Route
+SYS_PL_NAMEJF205	11	22	0	133	169	19	School Route
+SYS_PL_PSHADOW205	13	24	0	152	169	19	School Route
+SYS_PL_NAMEEB205	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF205	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB023	11	22	0	0	169	19	Hilltop Plaza
+SYS_PL_NAMEJF023	11	22	0	19	169	19	Hilltop Plaza
+SYS_PL_PSHADOW023	13	24	0	38	169	19	Hilltop Plaza
+SYS_PL_NAMEEB023	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF023	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB024	11	22	170	0	169	19	Outside the Tower of Finis
+SYS_PL_NAMEJF024	11	22	170	19	169	19	Outside the Tower of Finis
+SYS_PL_PSHADOW024	13	24	170	38	169	19	Outside the Tower of Finis
+SYS_PL_NAMEEB024	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF024	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB100	11	22	340	0	169	19	Shiokumi Shopping Street Entrance
+SYS_PL_NAMEJF100	11	22	340	19	169	19	Shiokumi Shopping Street Entrance
+SYS_PL_PSHADOW100	13	24	340	38	169	19	Shiokumi Shopping Street Entrance
+SYS_PL_NAMEEB100	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF100	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB101	11	22	0	57	169	19	Inside Shiokumi Shopping Street
+SYS_PL_NAMEJF101	11	22	0	76	169	19	Inside Shiokumi Shopping Street
+SYS_PL_PSHADOW101	13	24	0	95	169	19	Inside Shiokumi Shopping Street
+SYS_PL_NAMEEB101	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF101	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB102	11	22	170	57	169	19	Yugirian
+SYS_PL_NAMEJF102	11	22	170	76	169	19	Yugirian
+SYS_PL_PSHADOW102	13	24	170	95	169	19	Yugirian
+SYS_PL_NAMEEB102	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF102	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB104	11	22	340	57	169	19	Tsukinoo Park
+SYS_PL_NAMEJF104	11	22	340	76	169	19	Tsukinoo Park
+SYS_PL_PSHADOW104	13	24	340	95	169	19	Tsukinoo Park
+SYS_PL_NAMEEB104	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF104	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB200	11	22	0	114	169	19	Grand Palace Sakura
+SYS_PL_NAMEJF200	11	22	0	133	169	19	Grand Palace Sakura
+SYS_PL_PSHADOW200	13	24	0	152	169	19	Grand Palace Sakura
+SYS_PL_NAMEEB200	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF200	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB204	11	22	170	114	169	19	Ryusei Town Residential Area
+SYS_PL_NAMEJF204	11	22	170	133	169	19	Ryusei Town Residential Area
+SYS_PL_PSHADOW204	13	24	170	152	169	19	Ryusei Town Residential Area
+SYS_PL_NAMEEB204	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF204	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB206	11	22	340	114	169	19	Asukai Shrine Grounds
+SYS_PL_NAMEJF206	11	22	340	133	169	19	Asukai Shrine Grounds
+SYS_PL_PSHADOW206	13	24	340	152	169	19	Asukai Shrine Grounds
+SYS_PL_NAMEEB206	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF206	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB207	11	22	0	171	169	19	Mihoshizaka Park
+SYS_PL_NAMEJF207	11	22	0	190	169	19	Mihoshizaka Park
+SYS_PL_PSHADOW207	13	24	0	209	169	19	Mihoshizaka Park
+SYS_PL_NAMEEB207	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF207	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEJB203	11	22	170	171	169	19	Synn's Room
+SYS_PL_NAMEJF203	11	22	170	190	169	19	Synn's Room
+SYS_PL_PSHADOW203	13	24	170	209	169	19	Synn's Room
+SYS_PL_NAMEEB203	-	-	511	479	1	1	subtitle dropped
+SYS_PL_NAMEEF203	-	-	511	479	1	1	subtitle dropped
+MAP_PLNAME101	218	-	75	290	68	-	Old Building
+MAP_PLNAME101A	200	-	183	132	106	-	Student Council Room
+MAP_PLNAME101B	210	-	162	189	86	-	Old Building Hall
+MAP_PLNAME101C	203	-	75	151	102	-	Chairwoman's Office
+MAP_PLNAME102	136	-	149	246	73	-	New Building
+MAP_PLNAME102A	126	-	278	151	97	-	Lolotte's Classroom
+MAP_PLNAME102B	129	-	254	170	89	-	Synn's Classroom
+MAP_PLNAME102C	135	-	75	208	82	-	Ria's Classroom
+MAP_PLNAME102D	131	-	162	189	86	-	Old Building Hall
+MAP_PLNAME102E	137	-	222	246	72	-	Entrance Hall
+MAP_PLNAME102F	153	-	343	170	39	-	Prier
+MAP_PLNAME102G	134	-	75	227	78	-	Outside School
+MAP_PLNAME102H	130	-	75	189	87	-	Shio's Classroom
+MAP_PLNAME102I	129	-	165	170	89	-	Misa's Classroom
+MAP_PLNAME103	336	-	333	189	48	-	Library
+MAP_PLNAME103A	320	-	157	208	81	-	Library Interior
+MAP_PLNAME103B	322	-	305	227	75	-	Student Dorm
+MAP_PLNAME106	177	-	140	309	59	-	Courtyard
+MAP_PLNAME107	40	-	143	290	66	-	School Gate
+MAP_PLNAME108	89	-	225	338	46	-	Church
+MAP_PLNAME108A	72	-	238	208	79	-	Church Interior
+MAP_PLNAME109	245	-	75	132	108	-	Kujyo Family Mansion
+MAP_PLNAME111	180	-	75	309	65	-	Indoor Pool
+MAP_PLNAME112	31	-	318	113	66	-	Culture Hall
+MAP_PLNAME113	317	-	317	208	66	-	Playground
+MAP_PLNAME114	265	-	294	246	71	-	Hilltop Plaza
+MAP_PLNAME114A	262	-	153	227	76	-	Tower of Finis
+MAP_PLNAME201	236	-	198	113	120	-	Shopping Street Entrance
+MAP_PLNAME202	120	-	75	113	123	-	Shiokumi Shopping Street
+MAP_PLNAME203	224	-	128	328	53	-	Yugirian
+MAP_PLNAME204	181	-	75	328	53	-	Chocolat
+MAP_PLNAME205	253	-	229	227	76	-	Tsukinoo Park
+MAP_PLNAME206	15	-	177	151	101	-	Grand Palace Sakura
+MAP_PLNAME206A	28	-	146	271	71	-	Synn's Room
+MAP_PLNAME207	0	-	248	189	85	-	Residential Area
+MAP_PLNAME208	113	-	75	271	71	-	School Route
+MAP_PLNAME209	302	-	75	246	74	-	Asukai Shrine
+MAP_PLNAME210	41	-	289	132	91	-	Mihoshizaka Park

@@ -18,10 +18,10 @@
    150848
   ],
   "jp": "「うう～～。お腹空いたよ～～」",
-  "en": "",
+  "en": "\"Uuugh... I'm so huuungry...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1182",
@@ -30,10 +30,10 @@
    150900
   ],
   "jp": "「あれだけドーナツ食べておいて、どの口がいいますか」",
-  "en": "",
+  "en": "\"You're saying that with the same mouth that polished off all those donuts?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1183",
@@ -42,10 +42,10 @@
    150968
   ],
   "jp": "「ねえねえ、ラビかるてまりん。ここにその、魔法陣があるの？」",
-  "en": "",
+  "en": "\"Hey, hey, Rabical Temarin. Is that, um, magic circle around here?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1184",
@@ -54,10 +54,10 @@
    151036
   ],
   "jp": "「そうですね。計算上では、この辺りなのですが」",
-  "en": "",
+  "en": "\"Yes. According to my calculations, it should be in this vicinity.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1185",
@@ -180,10 +180,10 @@
    292392
   ],
   "jp": "クリス",
-  "en": "",
+  "en": "Crys",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1186",
@@ -192,10 +192,10 @@
    151172
   ],
   "jp": "「いらっしゃいませ～～」",
-  "en": "",
+  "en": "\"Welcome, welcome!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1187",
@@ -204,10 +204,10 @@
    151552
   ],
   "jp": "「あ……可愛いお店」",
-  "en": "",
+  "en": "\"Oh... What a darling little shop.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1188",
@@ -216,10 +216,10 @@
    151588
   ],
   "jp": "「珍しいなあ。こんな時期に、出店があるなんて」",
-  "en": "",
+  "en": "\"That's unusual. A stall out here at this time of year.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1189",
@@ -228,10 +228,10 @@
    151676
   ],
   "jp": "「うん。ちょっと寒そう」",
-  "en": "",
+  "en": "\"Yeah. It looks kinda chilly.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1190",
@@ -240,10 +240,10 @@
    151744
   ],
   "jp": "「なんのお店なのかしら？」",
-  "en": "",
+  "en": "\"I wonder what sort of shop it is?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1191",
@@ -252,10 +252,10 @@
    151828
   ],
   "jp": "「悪いけど、今は遊んでる場合じゃないのよ。さっさと魔法陣を探さないと」",
-  "en": "",
+  "en": "\"Sorry, but we don't have time to play around. We've gotta hurry up and find that magic circle.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1192",
@@ -264,10 +264,10 @@
    151932
   ],
   "jp": "「何かお探しですか～～？　それなら是非見ていって下さい！」",
-  "en": "",
+  "en": "\"Are you looking for something? Then please, please come and take a look!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1193",
@@ -276,10 +276,10 @@
    151968
   ],
   "jp": "「い、いや、お金ないですから」",
-  "en": "",
+  "en": "\"N-No, we don't have any money.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1194",
@@ -288,10 +288,10 @@
    152112
   ],
   "jp": "「なんと、本日は無料サービスデーなんですよ～！」",
-  "en": "",
+  "en": "\"Well, guess what! Today just happens to be our everything's-free day!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1195",
@@ -301,10 +301,10 @@
    390876
   ],
   "jp": "「おお!!」",
-  "en": "",
+  "en": "\"Ooh!!\"",
   "box": "dialogue",
   "speaker": "シン / ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1196",
@@ -313,10 +313,10 @@
    152324
   ],
   "jp": "「って、毎日がサービスデーなんだけど……えへへ」",
-  "en": "",
+  "en": "\"I mean, every day is our everything's-free day, but... Ehehe.\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1197",
@@ -325,10 +325,10 @@
    152376
   ],
   "jp": "「えっと……何屋さんです？」",
-  "en": "",
+  "en": "\"Um... What kind of shop is this?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1198",
@@ -337,10 +337,10 @@
    152444
   ],
   "jp": "「よくぞ聞いてくれました!!　よっこらしょ――」",
-  "en": "",
+  "en": "\"I'm so glad you asked!! Heave-ho--\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1199",
@@ -349,10 +349,10 @@
    152692
   ],
   "jp": "「じゃじゃーーん！」",
-  "en": "",
+  "en": "\"Ta-daa!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1200",
@@ -361,10 +361,10 @@
    152728
   ],
   "jp": "「わーー！」",
-  "en": "",
+  "en": "\"Wooow!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1201",
@@ -373,10 +373,10 @@
    152764
   ],
   "jp": "「きれいな水晶玉――」",
-  "en": "",
+  "en": "\"What a beautiful crystal ball--\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202",
@@ -385,10 +385,10 @@
    152824
   ],
   "jp": "「って、きゃーー！　どこ行くのーー！　勝手に転がっていかないでーー！」",
-  "en": "",
+  "en": "\"Wait, eeek! Where are you going!? Don't just roll away on your owwwn!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1203",
@@ -397,10 +397,10 @@
    153284
   ],
   "jp": "「あ……」",
-  "en": "",
+  "en": "\"Ah...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1204",
@@ -409,10 +409,10 @@
    153488
   ],
   "jp": "「はう～～。また割っちゃいました～……」",
-  "en": "",
+  "en": "\"Awww... I broke another one...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1205",
@@ -421,10 +421,10 @@
    153648
   ],
   "jp": "「けど、大丈夫！　ちゃ～～んと、スペアの水晶玉があるんだから」",
-  "en": "",
+  "en": "\"But it's okay! I've got a spare crystal ball aaall ready to go!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1206",
@@ -433,10 +433,10 @@
    153740
   ],
   "jp": "「今、またって言ったけど、あんた相当なドジね」",
-  "en": "",
+  "en": "\"You just said 'another one'. You're a serious klutz, aren't you?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1207",
@@ -448,10 +448,10 @@
    288900
   ],
   "jp": "「ぎくっ」",
-  "en": "",
+  "en": "\"Urk!\"",
   "box": "dialogue",
   "speaker": "クリス / りん / チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1208",
@@ -460,10 +460,10 @@
    153952
   ],
   "jp": "「見たところ、占いをされているようですが」",
-  "en": "",
+  "en": "\"From what I can see, you appear to be a fortune-teller.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1209",
@@ -472,10 +472,10 @@
    154088
   ],
   "jp": "「すごい！　よくわかりましたね！　私は、占い師の星河クリスタル。クリスって呼んで下さい！」",
-  "en": "",
+  "en": "\"Wow! How did you know!? I'm Crystal Hoshikawa, fortune-teller. Please call me Crys!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1210",
@@ -484,10 +484,10 @@
    154336
   ],
   "jp": "「ねえ！　せっかくタダだし、みんなで占ってもらおうよ！」",
-  "en": "",
+  "en": "\"Hey! It's free, so let's all get our fortunes told!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1211",
@@ -496,10 +496,10 @@
    154456
   ],
   "jp": "「そうしましょう！」",
-  "en": "",
+  "en": "\"Yes, let us do that!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1212",
@@ -508,10 +508,10 @@
    154592
   ],
   "jp": "「うんっ！　任せて！」",
-  "en": "",
+  "en": "\"Yeah! Leave it to me!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1213",
@@ -520,10 +520,10 @@
    154660
   ],
   "jp": "「まったく、これだから子供は……」",
-  "en": "",
+  "en": "\"Good grief. This is the trouble with kids...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1214",
@@ -532,10 +532,10 @@
    154728
   ],
   "jp": "「あの人……怪しいですね」",
-  "en": "",
+  "en": "\"That person is... suspicious.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1215",
@@ -544,10 +544,10 @@
    154832
   ],
   "jp": "「さっきから、魔法陣の辺りをウロチョロしています」",
-  "en": "",
+  "en": "\"She has been loitering around the magic circle for some time now.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1216",
@@ -556,10 +556,10 @@
    154900
   ],
   "jp": "「もしかしたら、魔法陣を護っている敵かもしれない、と」",
-  "en": "",
+  "en": "\"You mean she may be an enemy guarding the magic circle.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1217",
@@ -568,10 +568,10 @@
    154968
   ],
   "jp": "「その可能性はあると思います」",
-  "en": "",
+  "en": "\"I believe that is a possibility.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1218",
@@ -580,10 +580,10 @@
    155036
   ],
   "jp": "「だったら、さっさと排除するだけね」",
-  "en": "",
+  "en": "\"Then we just get rid of her, and fast.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1219",
@@ -592,10 +592,10 @@
    155140
   ],
   "jp": "「それじゃあ、誰から占いましょう？」",
-  "en": "",
+  "en": "\"Okay then, whose fortune should I tell first?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1220",
@@ -604,10 +604,10 @@
    155248
   ],
   "jp": "「とりあえず、あんた邪魔」",
-  "en": "",
+  "en": "\"First off, you're in the way.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1221",
@@ -616,10 +616,10 @@
    155376
   ],
   "jp": "「ひええっ！　そんなぁ!?」",
-  "en": "",
+  "en": "\"Eeek! That's so mean!?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1222",
@@ -628,10 +628,10 @@
    155460
   ],
   "jp": "「いきなりだめだよ、大河ちゃん！」",
-  "en": "",
+  "en": "\"You can't just start in on her like that, Taiga-chan!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1223",
@@ -640,10 +640,10 @@
    155568
   ],
   "jp": "「うう～～っ、すごく目つきが怖いよぅ……。や、やっぱり、場所代とか取られちゃうのかな……？」",
-  "en": "",
+  "en": "\"Ooh, that look in her eyes is so scary... S-So I do have to pay protection money for this spot...?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1224",
@@ -652,10 +652,10 @@
    155764
   ],
   "jp": "「ほほ～～う」",
-  "en": "",
+  "en": "\"Oh, reeeally?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1225",
@@ -664,10 +664,10 @@
    155900
   ],
   "jp": "「大河ちゃん、落ち着いて！」",
-  "en": "",
+  "en": "\"Taiga-chan, calm down!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1226",
@@ -676,10 +676,10 @@
    155984
   ],
   "jp": "「そうですわっ。ケンカはよくありません！」",
-  "en": "",
+  "en": "\"That is right. Fighting is not nice!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1227",
@@ -688,10 +688,10 @@
    156052
   ],
   "jp": "「しょうがないでしょ。他にもあるならともかく、唯一の出店がここだけなんて」",
-  "en": "",
+  "en": "\"What do you expect? It'd be one thing if there were others, but hers is the only stall out here.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1228",
@@ -700,10 +700,10 @@
    156120
   ],
   "jp": "「確かに、非合理的です。季節柄、ここでの集客率は低いでしょう」",
-  "en": "",
+  "en": "\"It is certainly irrational. Given the season, the customer turnout here must be low.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1229",
@@ -712,10 +712,10 @@
    156188
   ],
   "jp": "「だとすると、他に理由があってここにいるんじゃないかしら」",
-  "en": "",
+  "en": "\"In that case, might she have some other reason for being here?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1230",
@@ -724,10 +724,10 @@
    156368
   ],
   "jp": "「ってことは、やっぱり――」",
-  "en": "",
+  "en": "\"Which means she really is--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1231",
@@ -736,10 +736,10 @@
    156436
   ],
   "jp": "「さあ、白状なさい！　どうしてここにいるの!?」",
-  "en": "",
+  "en": "\"All right, out with it! What are you doing here!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1232",
@@ -748,10 +748,10 @@
    156504
   ],
   "jp": "「え、え～～っと、そ、それは……その……」",
-  "en": "",
+  "en": "\"U-Ummm, well, that's... you see...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1233",
@@ -760,10 +760,10 @@
    156572
   ],
   "jp": "「実は、ここで占いのお店を出せば商売繁盛だって、今日の占いで出たから……」",
-  "en": "",
+  "en": "\"The truth is, today's fortune said that if I opened my stall here, business would boom, so...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1234",
@@ -772,10 +772,10 @@
    156640
   ],
   "jp": "「けど、また外れちゃいました……。おまけに怖いお姉さんに睨まれちゃうし……」",
-  "en": "",
+  "en": "\"But it was wrong again... And on top of that, a scary big girl is glaring at me...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1235",
@@ -784,10 +784,10 @@
    156768
   ],
   "jp": "「お姉さん？」",
-  "en": "",
+  "en": "\"Big girl?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1236",
@@ -796,10 +796,10 @@
    156896
   ],
   "jp": "「なんなのよ、その疑問形は！」",
-  "en": "",
+  "en": "\"What's with the question mark!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1237",
@@ -808,10 +808,10 @@
    156980
   ],
   "jp": "「でも、でも！　お客さんはほら！　い～～っぱいいるよ！」",
-  "en": "",
+  "en": "\"But, but! Look! You've got tooons of customers!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1238",
@@ -820,10 +820,10 @@
    157048
   ],
   "jp": "「商売繁盛間違いありません！」",
-  "en": "",
+  "en": "\"Business is certain to boom!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1239",
@@ -832,10 +832,10 @@
    157152
   ],
   "jp": "「そっか！　そうだよね！　やっぱり当たってたんだー、良かった☆」",
-  "en": "",
+  "en": "\"Oh, yeah! You're right! So my fortune did come true after all! Yay!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1240",
@@ -844,10 +844,10 @@
    157236
   ],
   "jp": "「じゃあ、さっそく占ってもらおうよ！」",
-  "en": "",
+  "en": "\"Then let's get our fortunes told right away!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1241",
@@ -856,10 +856,10 @@
    157304
   ],
   "jp": "「お願いいたしますわ♪」",
-  "en": "",
+  "en": "\"If you would be so kind~\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1242",
@@ -868,10 +868,10 @@
    157372
   ],
   "jp": "「はーい！　じゃあ、並んで並んでー」",
-  "en": "",
+  "en": "\"Okaaay! Line up, line up!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1243",
@@ -880,10 +880,10 @@
    157468
   ],
   "jp": "「魔法陣のことは知らないみたい……どうやら、私達の思い過ごしだったみたいね」",
-  "en": "",
+  "en": "\"She does not seem to know about the magic circle... It appears we were reading too much into things.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1244",
@@ -892,10 +892,10 @@
    157536
   ],
   "jp": "「そのようです」",
-  "en": "",
+  "en": "\"So it would seem.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1245",
@@ -904,10 +904,10 @@
    157604
   ],
   "jp": "「ちっ」",
-  "en": "",
+  "en": "\"Tch.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1246",
@@ -916,10 +916,10 @@
    157688
   ],
   "jp": "「せっかくだし、私達も占ってもらいましょう♪」",
-  "en": "",
+  "en": "\"Since we are here, why don't we have our fortunes told, too~\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1247",
@@ -928,10 +928,10 @@
    157764
   ],
   "jp": "「楽しそうにしちゃって。フィーナも意外と乙女チックよね～」",
-  "en": "",
+  "en": "\"Look who's having fun. You're more of a girly girl than I thought, Feena.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1248",
@@ -940,10 +940,10 @@
    157952
   ],
   "jp": "「ちなみに恋愛運なども、占ってもらえるのでしょうか？」",
-  "en": "",
+  "en": "\"Incidentally, do you also tell fortunes concerning love?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1249",
@@ -953,10 +953,10 @@
    221776
   ],
   "jp": "「もちろん！」",
-  "en": "",
+  "en": "\"Of course!\"",
   "box": "dialogue",
   "speaker": "クリス / シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1250",
@@ -965,10 +965,10 @@
    158212
   ],
   "jp": "「きょ、興味ないわね」",
-  "en": "",
+  "en": "\"I-I couldn't care less.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1251",
@@ -977,10 +977,10 @@
    158280
   ],
   "jp": "「そ、そうよね。子供じゃあるまいし」",
-  "en": "",
+  "en": "\"Q-Quite so. We are not children, after all.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1252",
@@ -989,10 +989,10 @@
    158316
   ],
   "jp": "「二人とも、めちゃくちゃ気になってますけど」",
-  "en": "",
+  "en": "\"You're both obviously dying to know, though.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1253",
@@ -1001,10 +1001,10 @@
    158392
   ],
   "jp": "「ではでは――よいっしょっと」",
-  "en": "",
+  "en": "\"All righty, then-- Heave-ho!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1254",
@@ -1013,10 +1013,10 @@
    159324
   ],
   "jp": "「うわ、改めて見るとでかいっ！」",
-  "en": "",
+  "en": "\"Whoa, now that I get a good look at it, that thing's huge!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1255",
@@ -1025,10 +1025,10 @@
    159420
   ],
   "jp": "「私、水晶玉占いが一番得意なんです！　さあ水晶玉さん、お願いします♪」",
-  "en": "",
+  "en": "\"Crystal ball readings are what I do best! Now, Crystal Ball-san, if you please~\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1256",
@@ -1039,10 +1039,10 @@
    162268
   ],
   "jp": "「ムムム……」",
-  "en": "",
+  "en": "\"Hmmmmm...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1257",
@@ -1051,10 +1051,10 @@
    159672
   ],
   "jp": "「見えました！　あなたはさっきおやつ食べたはずなのに、もうお腹が空いてます！」",
-  "en": "",
+  "en": "\"I see it! You just had a snack a little while ago, but you're already hungry again!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1258",
@@ -1063,10 +1063,10 @@
    159800
   ],
   "jp": "「なっ、なんでわかるのーー!?」",
-  "en": "",
+  "en": "\"Wha-- How did you knowww!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1259",
@@ -1075,10 +1075,10 @@
    159884
   ],
   "jp": "「そっちの女の子は、外国人なのに実は外国語が喋れません！」",
-  "en": "",
+  "en": "\"And that girl there is a foreigner, but she can't actually speak any foreign languages!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1260",
@@ -1087,10 +1087,10 @@
    160012
   ],
   "jp": "「なんとーー！」",
-  "en": "",
+  "en": "\"My goodness gracious!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1261",
@@ -1099,10 +1099,10 @@
    160104
   ],
   "jp": "「さっすが、占い屋さん……」",
-  "en": "",
+  "en": "\"Wow, that's a fortune-teller for you...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1262",
@@ -1111,10 +1111,10 @@
    160172
   ],
   "jp": "「す、凄いですわ……」",
-  "en": "",
+  "en": "\"H-How extraordinary...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1263",
@@ -1123,10 +1123,10 @@
    160280
   ],
   "jp": "「私達の会話を盗み聞きしただけじゃないの？」",
-  "en": "",
+  "en": "\"Didn't she just listen in on us talking?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1264",
@@ -1135,10 +1135,10 @@
    160348
   ],
   "jp": "「というか、アナさんも油断しすぎです」",
-  "en": "",
+  "en": "\"For that matter, Ana-san, you let your guard down too easily.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1265",
@@ -1147,10 +1147,10 @@
    160460
   ],
   "jp": "「えへへ～、これはほんの序の口。次は、みんなの未来について占っちゃうよ～！」",
-  "en": "",
+  "en": "\"Ehehe, that was just the warm-up. Next, I'm gonna tell everybody's future!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1266",
@@ -1160,10 +1160,10 @@
    207676
   ],
   "jp": "「わあ！」",
-  "en": "",
+  "en": "\"Wow!\"",
   "box": "dialogue",
   "speaker": "結衣 / ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1267",
@@ -1172,10 +1172,10 @@
    160612
   ],
   "jp": "「まあ！」",
-  "en": "",
+  "en": "\"Oh my!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1268",
@@ -1184,10 +1184,10 @@
    160864
   ],
   "jp": "「む……むむ？」",
-  "en": "",
+  "en": "\"Hm... Hmmm?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1269",
@@ -1196,10 +1196,10 @@
    160932
   ],
   "jp": "「どうしたんですか？」",
-  "en": "",
+  "en": "\"Is something the matter?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1270",
@@ -1208,10 +1208,10 @@
    161048
   ],
   "jp": "「えっ!!　あっ、あ……えっ、え～～っと、その……」",
-  "en": "",
+  "en": "\"Huh!? Ah, a-ah... Um, ummm, well...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1271",
@@ -1220,10 +1220,10 @@
    161124
   ],
   "jp": "「私達の未来……水晶玉には、どう映ったの？」",
-  "en": "",
+  "en": "\"Our future... What did the crystal ball show you?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1272",
@@ -1232,10 +1232,10 @@
    161192
   ],
   "jp": "「う、うぐ……」",
-  "en": "",
+  "en": "\"U-Ugh...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1273",
@@ -1244,10 +1244,10 @@
    161316
   ],
   "jp": "「ごっ、ごめんなさい！」",
-  "en": "",
+  "en": "\"I-I'm so sorry!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1274",
@@ -1256,10 +1256,10 @@
    161368
   ],
   "jp": "「もしかして、失敗？」",
-  "en": "",
+  "en": "\"Did it go wrong, by any chance?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1275",
@@ -1268,10 +1268,10 @@
    161436
   ],
   "jp": "「違うの！　そうじゃなくて……」",
-  "en": "",
+  "en": "\"No! It's not that...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1276",
@@ -1280,10 +1280,10 @@
    161504
   ],
   "jp": "「水晶玉に、みんなの悲しい顔が映ってるんです……。まるで、砂糖抜きのコーヒーを飲んだみたいな渋い顔です……」",
-  "en": "",
+  "en": "\"I see everybody's sad faces in the crystal ball... All puckered up, like you just drank coffee without any sugar...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1277",
@@ -1292,10 +1292,10 @@
    161580
   ],
   "jp": "「で、でも、私の占いは外れるときも、たま～～にあるし……たまにだよ！」",
-  "en": "",
+  "en": "\"B-But my fortunes do turn out wrong once in a veeery great while... Only once in a while!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1278",
@@ -1304,10 +1304,10 @@
    161656
   ],
   "jp": "「それは、あまりフォローになってないわね……\\s02」",
-  "en": "",
+  "en": "\"I am afraid that is not very reassuring...\\s02\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1279",
@@ -1316,10 +1316,10 @@
    161724
   ],
   "jp": "「ど、どうしよう……みんなを幸せにする為の占いなのに……いったいどうすれば……」",
-  "en": "",
+  "en": "\"Wh-What do I do... My fortunes are supposed to make everybody happy... What in the world should I do...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1280",
@@ -1328,10 +1328,10 @@
    161820
   ],
   "jp": "「どうもこうも、占いなんて信じなければいいだけよ」",
-  "en": "",
+  "en": "\"There's nothing TO do. Just don't believe in fortune-telling. Done.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1281",
@@ -1340,10 +1340,10 @@
    161924
   ],
   "jp": "「ちょっと待って！　もう一回だけ、チャンスを下さい！」",
-  "en": "",
+  "en": "\"Wait a second! Please, give me just one more chance!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1282",
@@ -1352,10 +1352,10 @@
    162016
   ],
   "jp": "「大吉が出るまでおみくじを引くタイプですね」",
-  "en": "",
+  "en": "\"She is the type who keeps drawing fortune slips until she gets 'great luck'.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1283",
@@ -1364,10 +1364,10 @@
    162108
   ],
   "jp": "「そ、そんなことないよ～～。ええ～～っと……」",
-  "en": "",
+  "en": "\"Th-That's not true at all! Let's see, ummm...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1284",
@@ -1376,10 +1376,10 @@
    162360
   ],
   "jp": "「お……何々……この運命を幸せなものに変える為には……と……」",
-  "en": "",
+  "en": "\"Oh... What's this... 'To change this fate into a happy one'... I have to...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1285",
@@ -1388,10 +1388,10 @@
    162488
   ],
   "jp": "「みんなと戦う――!?」",
-  "en": "",
+  "en": "\"Fight everybody--!?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1286",
@@ -1400,10 +1400,10 @@
    162648
   ],
   "jp": "「よしっ。そうと決まれば――」",
-  "en": "",
+  "en": "\"Okay. If that's how it is--\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1287",
@@ -1412,10 +1412,10 @@
    162856
   ],
   "jp": "「きゃああ!!」",
-  "en": "",
+  "en": "\"Eeeek!!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1288",
@@ -1424,10 +1424,10 @@
    162892
   ],
   "jp": "「す、水晶玉が……増えた!?」",
-  "en": "",
+  "en": "\"Th-The crystal balls... multiplied!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1289",
@@ -1436,10 +1436,10 @@
    162996
   ],
   "jp": "「お願いです！　私と戦って下さい！」",
-  "en": "",
+  "en": "\"Please! Please fight me!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1290",
@@ -1448,10 +1448,10 @@
    163156
   ],
   "jp": "「そうすればきっと、みんなの運勢をもっと素敵なものに出来るはずだから！」",
-  "en": "",
+  "en": "\"If you do, I'm sure I can make everybody's fortune much, much nicer!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1291",
@@ -1460,10 +1460,10 @@
    163192
   ],
   "jp": "「もしかして、バトルですか？」",
-  "en": "",
+  "en": "\"Are we, by any chance, about to have a battle?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1292",
@@ -1472,10 +1472,10 @@
    163268
   ],
   "jp": "「どうやら、そのようですね」",
-  "en": "",
+  "en": "\"So it would appear.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1293",
@@ -1484,10 +1484,10 @@
    163336
   ],
   "jp": "「なるほど。その水晶玉を全部壊せば、占いの結果もおじゃんというわけね」",
-  "en": "",
+  "en": "\"Got it. So if we smash every last one of those crystal balls, that fortune's down the drain, too.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1294",
@@ -1496,10 +1496,10 @@
    163496
   ],
   "jp": "「そ、そういうことじゃないよ～っ！」",
-  "en": "",
+  "en": "\"Th-That's not what I meant at all!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1295",
@@ -1508,10 +1508,10 @@
    163596
   ],
   "jp": "「と、とにかく、今日は大吉がいい！」",
-  "en": "",
+  "en": "\"A-Anyway, I want 'great luck' today!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1296",
@@ -1520,10 +1520,10 @@
    163664
   ],
   "jp": "「不幸なのは、もう懲り懲りですわっ」",
-  "en": "",
+  "en": "\"I have had quite enough misfortune, thank you very much!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1297",
@@ -1532,9 +1532,9 @@
    163784
   ],
   "jp": "「よーし！　いっくよーーー！」",
-  "en": "",
+  "en": "\"Okaaay! Here I gooo!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  }
 ]

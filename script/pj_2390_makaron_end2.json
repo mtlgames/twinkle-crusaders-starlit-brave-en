@@ -23,10 +23,10 @@
    294660
   ],
   "jp": "イレア",
-  "en": "",
+  "en": "Irea",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2392",
@@ -35,10 +35,10 @@
    294364
   ],
   "jp": "「ただそれは、一過性の災害が過ぎたというだけのこと」",
-  "en": "",
+  "en": "\"Yet that means only that a passing calamity has passed.\"",
   "box": "dialogue",
   "speaker": "イレア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2393",
@@ -47,10 +47,10 @@
    294424
   ],
   "jp": "「リ・クリエを生み出したという、神と呼ばれる存在とは？」",
-  "en": "",
+  "en": "\"What is the being known as God, said to have created the Re-Create?\"",
   "box": "dialogue",
   "speaker": "イレア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2394",
@@ -59,10 +59,10 @@
    294484
   ],
   "jp": "「アゼルを世界再生の代行者として選んだ者は？」",
-  "en": "",
+  "en": "\"Who was it that chose Azel as the agent of the world's rebirth?\"",
   "box": "dialogue",
   "speaker": "イレア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2395",
@@ -71,10 +71,10 @@
    294544
   ],
   "jp": "「マカロンを破壊の大魔王として操っていた黒幕とは？」",
-  "en": "",
+  "en": "\"Who cast Macaroon as the Great Demon Lord of destruction and pulled her strings?\"",
   "box": "dialogue",
   "speaker": "イレア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2396",
@@ -83,10 +83,10 @@
    294604
   ],
   "jp": "「リ・クリエが過ぎたとしても、クルセイダースの戦いは、まだまだ続くのである」",
-  "en": "",
+  "en": "\"Though the Re-Create is over, the battles of the Crusaders have a long, long way to go.\"",
   "box": "dialogue",
   "speaker": "イレア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2397",
@@ -95,10 +95,10 @@
    294664
   ],
   "jp": "「全ての謎はまだ、解き明かされていないのだから」",
-  "en": "",
+  "en": "\"For not every mystery has yet been solved.\"",
   "box": "dialogue",
   "speaker": "イレア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2398",
@@ -107,10 +107,10 @@
    295180
   ],
   "jp": "『ＢＲＡＶＥ　ＭＯＤＥ』が遊べるようになりました！\\nタイトルメニューから選んでみてね☆",
-  "en": "",
+  "en": "'BRAVE MODE' is now available!\\nTry it out from the title menu!",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2399",
@@ -120,10 +120,10 @@
    295636
   ],
   "jp": "再チャレンジしますか？\\n☆ヒント☆　勝てない時は、難易度やパーティの組み合わせを変えてみましょう！",
-  "en": "",
+  "en": "Try again?\\nHint: If you can't win, try changing the difficulty or the members of your party!",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2400",
@@ -133,9 +133,9 @@
    295776
   ],
   "jp": "おつかれさまでした。",
-  "en": "",
+  "en": "Thank you for playing.",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  }
 ]

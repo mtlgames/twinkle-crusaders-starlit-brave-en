@@ -1,0 +1,5 @@
+{
+ "plates_exn": {"base": "exname", "font": "SairaCondensed-ExtraBold.ttf", "size": 13.5, "min": 10.5, "xmin": 0.6, "skew": 0.2},
+ "plates_kind": {"base": "plate_kind", "font": "SairaCondensed-ExtraBold.ttf", "size": 12.5, "min": 10, "xmin": 0.68},
+ "plates_note": {"base": "plates_kind", "fill": "#d2e600", "size": 12}
+}

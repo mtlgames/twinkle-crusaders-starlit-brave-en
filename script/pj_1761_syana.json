@@ -18,10 +18,10 @@
    217404
   ],
   "jp": "「誰も……いませんね……」",
-  "en": "",
+  "en": "\"There is... no one here...\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1763",
@@ -30,10 +30,10 @@
    217576
   ],
   "jp": "「うう……何か出そう……」",
-  "en": "",
+  "en": "\"Uuu... It feels like something's gonna pop out...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1764",
@@ -42,10 +42,10 @@
    217652
   ],
   "jp": "「やめてよ、そういうこと言うの」",
-  "en": "",
+  "en": "\"Please don't say things like that.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1765",
@@ -54,10 +54,10 @@
    217756
   ],
   "jp": "「がくがくがく……ぶるぶるぶる……」",
-  "en": "",
+  "en": "\"*Shiver, shiver*... *Tremble, tremble*...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1766",
@@ -66,10 +66,10 @@
    217848
   ],
   "jp": "「大丈夫よ、アナちゃん」",
-  "en": "",
+  "en": "\"It is all right, Ana-chan.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1767",
@@ -78,10 +78,10 @@
    218100
   ],
   "jp": "「ひっ!!　人魂!!」",
-  "en": "",
+  "en": "\"Eek!! A will-o'-the-wisp!!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1768",
@@ -90,10 +90,10 @@
    218448
   ],
   "jp": "「いーーーーーやーーーーー！」",
-  "en": "",
+  "en": "\"Nooooooo waaaaaaay!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1769",
@@ -102,10 +102,10 @@
    219272
   ],
   "jp": "「ドクロちゃんの方がよっぽど怖いよ！」",
-  "en": "",
+  "en": "\"You're a lot scarier than it is, Dokuro-chan!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1770",
@@ -114,10 +114,10 @@
    219416
   ],
   "jp": "「あはっ☆　ごっめーーん」",
-  "en": "",
+  "en": "\"Ahaha! Sorryyy!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1771",
@@ -126,10 +126,10 @@
    219520
   ],
   "jp": "「かかか、肝心の人魂が、き、消えてないですわっ」",
-  "en": "",
+  "en": "\"B-But the will-o'-the-wisp itself has not gone away!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1772",
@@ -138,10 +138,10 @@
    219640
   ],
   "jp": "「プラズマです。間違いありません」",
-  "en": "",
+  "en": "\"It is plasma. There can be no doubt.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1773",
@@ -150,10 +150,10 @@
    219792
   ],
   "jp": "「てまりん、目が泳いでるよっ」",
-  "en": "",
+  "en": "\"Temarin, your eyes are darting all over the place!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1774",
@@ -162,10 +162,10 @@
    219920
   ],
   "jp": "「ちょっとクリス！　あんた霊媒師でしょ、なんとかしなさい！」",
-  "en": "",
+  "en": "\"Hey, Crys! You're a medium, aren't you? Do something!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1775",
@@ -174,10 +174,10 @@
    220104
   ],
   "jp": "「占い師だよぅー」",
-  "en": "",
+  "en": "\"I'm a fortune-tellerrr!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1776",
@@ -186,10 +186,10 @@
    220240
   ],
   "jp": "「かくなる上は……」",
-  "en": "",
+  "en": "\"Then we are left with only one choice...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1777",
@@ -261,10 +261,10 @@
    291156
   ],
   "jp": "シャナ",
-  "en": "",
+  "en": "Shana",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1778",
@@ -273,10 +273,10 @@
    220320
   ],
   "jp": "「無駄よ」",
-  "en": "",
+  "en": "\"It's no use.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1779",
@@ -285,10 +285,10 @@
    220564
   ],
   "jp": "「それは消える運命にあるトーチ。なぜかここに紛れ込んでしまった」",
-  "en": "",
+  "en": "\"That is a Torch, fated to go out. For some reason, it strayed into this place.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1780",
@@ -297,10 +297,10 @@
    220632
   ],
   "jp": "「あなた達に害はない。放っておいても平気よ」",
-  "en": "",
+  "en": "\"It won't harm you. You can leave it alone.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1781",
@@ -309,10 +309,10 @@
    220668
   ],
   "jp": "「そ、そっか……」",
-  "en": "",
+  "en": "\"O-Oh, okay...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1782",
@@ -321,10 +321,10 @@
    220736
   ],
   "jp": "「けど、どうしてこんなことに……」",
-  "en": "",
+  "en": "\"But how did things end up like this...?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1783",
@@ -333,10 +333,10 @@
    220840
   ],
   "jp": "「私達が聞きたいくらいよ」",
-  "en": "",
+  "en": "\"That's what WE want to know.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1784",
@@ -345,10 +345,10 @@
    220924
   ],
   "jp": "「とにかく魔法陣を破壊しましょう。そうすれば塔に近づけます」",
-  "en": "",
+  "en": "\"In any case, let us destroy the magic circle. That will bring us closer to the tower.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1785",
@@ -357,10 +357,10 @@
    220992
   ],
   "jp": "「お前達も、あの塔を目指しているの？」",
-  "en": "",
+  "en": "\"Are you lot heading for that tower, too?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1786",
@@ -369,10 +369,10 @@
    221060
   ],
   "jp": "「お、お前達って……なんなの、この偉そうな女は」",
-  "en": "",
+  "en": "\"Y-'You lot'...? Who does this stuck-up girl think she is?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1787",
@@ -381,10 +381,10 @@
    221128
   ],
   "jp": "「その台詞、そっくりそのまま返してあげる。お前達はただ、質問に答えてくれればいい」",
-  "en": "",
+  "en": "\"Right back at you. All you lot need to do is answer my question.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1788",
@@ -393,10 +393,10 @@
    221164
   ],
   "jp": "「うん……あそこにきっと、いるはずなんだ……元凶を呼んだ、天使が……」",
-  "en": "",
+  "en": "\"Yeah... She has to be up there... The angel who called forth the root of all this...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1789",
@@ -405,10 +405,10 @@
    221232
   ],
   "jp": "「天使……？」",
-  "en": "",
+  "en": "\"An angel...?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1790",
@@ -417,10 +417,10 @@
    221300
   ],
   "jp": "「あなたも、異世界から飛ばされて来たのですか？」",
-  "en": "",
+  "en": "\"Were you also thrown here from another world?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1791",
@@ -429,10 +429,10 @@
    221368
   ],
   "jp": "「いいえ。その元凶を討つべく、自らの意志でやって来た」",
-  "en": "",
+  "en": "\"No. I came here of my own free will to destroy the source of all this.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1792",
@@ -441,10 +441,10 @@
    221496
   ],
   "jp": "「じゃあ、わたし達の仲間なんだ！」",
-  "en": "",
+  "en": "\"Then you're one of us!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1793",
@@ -453,10 +453,10 @@
    221580
   ],
   "jp": "「本気で言っているの？」",
-  "en": "",
+  "en": "\"Are you serious?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1794",
@@ -465,10 +465,10 @@
    221648
   ],
   "jp": "「どういうことかしら？」",
-  "en": "",
+  "en": "\"What do you mean by that?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1795",
@@ -477,10 +477,10 @@
    221716
   ],
   "jp": "「この世の道理すら歪めてしまう存在を相手に、抗える力があるのかと聞いているの」",
-  "en": "",
+  "en": "\"Your enemy can warp the very laws of this world. I'm asking if you have the power to defy it.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1796",
@@ -489,10 +489,10 @@
    221844
   ],
   "jp": "「そのくせ、人魂如きを恐れている」",
-  "en": "",
+  "en": "\"And yet you're afraid of a mere will-o'-the-wisp.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1797",
@@ -501,10 +501,10 @@
    221880
   ],
   "jp": "「いやあ、こう見えてもね。やるんだよ、これが。僕の立場が霞んじゃうくらい」",
-  "en": "",
+  "en": "\"Oh, you'd never guess it, but they're good. Really good. So good that I'm fading into the background.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1798",
@@ -513,10 +513,10 @@
    222024
   ],
   "jp": "「魔王様、もっと目立とうぜ！」",
-  "en": "",
+  "en": "\"Demon Lord, we gotta make you stand out more!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1799",
@@ -525,10 +525,10 @@
    222116
   ],
   "jp": "「……ふんっ、くだらない」",
-  "en": "",
+  "en": "\"...Hmph. Ridiculous.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1800",
@@ -537,10 +537,10 @@
    222192
   ],
   "jp": "「でしたら、試してみてはいかがでしょう？」",
-  "en": "",
+  "en": "\"In that case, why not put us to the test?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1801",
@@ -549,10 +549,10 @@
    222328
   ],
   "jp": "「気が合うわね。私もそれを提案しようと思っていたの」",
-  "en": "",
+  "en": "\"We think alike. I was just about to suggest the same thing.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1802",
@@ -561,10 +561,10 @@
    222388
   ],
   "jp": "「フィーナまで！」",
-  "en": "",
+  "en": "\"Not you too, Feena!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1803",
@@ -573,10 +573,10 @@
    222512
   ],
   "jp": "「まったく、ケンカっぱやいわね。けど、そういうところ、嫌いじゃないわ」",
-  "en": "",
+  "en": "\"Jeez, you're all so quick to pick a fight. But I don't hate that about you.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1804",
@@ -585,10 +585,10 @@
    222636
   ],
   "jp": "「ここまではまさに計算通り」",
-  "en": "",
+  "en": "\"Everything so far is just as calculated.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1805",
@@ -597,10 +597,10 @@
    222748
   ],
   "jp": "「み、みんな……ら、乱暴はダメーーー！」",
-  "en": "",
+  "en": "\"E-Everyone... No fightiiing!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1806",
@@ -609,10 +609,10 @@
    223044
   ],
   "jp": "「クリス！　走っちゃ危ないよ！」",
-  "en": "",
+  "en": "\"Crys! Don't run, it's dangerous!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1807",
@@ -621,10 +621,10 @@
    223200
   ],
   "jp": "「――って、あっ、水晶玉が――きゃああ！」",
-  "en": "",
+  "en": "\"--Wait, ah, my crystal ball-- Eeeeek!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1808",
@@ -633,10 +633,10 @@
    224084
   ],
   "jp": "「あいたたた……またドジしちゃった……」",
-  "en": "",
+  "en": "\"Owowow... I went and did something klutzy again...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1809",
@@ -645,10 +645,10 @@
    224280
   ],
   "jp": "「が……顔面セーフ……ですわ」",
-  "en": "",
+  "en": "\"A hit to the face... means you're safe... I believe...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1810",
@@ -657,10 +657,10 @@
    224348
   ],
   "jp": "「すっごいアウトだと思う……」",
-  "en": "",
+  "en": "\"She looks pretty out of it to me...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1811",
@@ -669,10 +669,10 @@
    224440
   ],
   "jp": "「お約束過ぎて、言葉にならない」",
-  "en": "",
+  "en": "\"That was so predictable, I have no words.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1812",
@@ -681,10 +681,10 @@
    224624
   ],
   "jp": "「ご、ごめんなさい。大丈夫ですか？」",
-  "en": "",
+  "en": "\"I-I'm so sorry! Are you all right?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1813",
@@ -693,10 +693,10 @@
    224692
   ],
   "jp": "「そこの女」",
-  "en": "",
+  "en": "\"You there. Girl.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1814",
@@ -705,10 +705,10 @@
    224820
   ],
   "jp": "「ひいっ！」",
-  "en": "",
+  "en": "\"Eeek!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1815",
@@ -717,10 +717,10 @@
    224968
   ],
   "jp": "「不意打ちをしてくるということは、手加減しなくていいということね」",
-  "en": "",
+  "en": "\"You launched a sneak attack. That means I don't have to hold back.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1816",
@@ -729,10 +729,10 @@
    225120
   ],
   "jp": "「そ、そんなつもりじゃないのに～～」",
-  "en": "",
+  "en": "\"B-But I didn't mean it like thaaat!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1817",
@@ -741,10 +741,10 @@
    225248
   ],
   "jp": "「あんたも可愛い顔して、なかなかの卑怯者ね」",
-  "en": "",
+  "en": "\"With that cute face, too. You're a pretty dirty fighter yourself.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1818",
@@ -753,10 +753,10 @@
    225332
   ],
   "jp": "「これはもう戦うしかありません」",
-  "en": "",
+  "en": "\"There is nothing for it now but to fight.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1819",
@@ -765,10 +765,10 @@
    225400
   ],
   "jp": "「エネルギー反応上昇。来ます！」",
-  "en": "",
+  "en": "\"Energy readings rising. Here she comes.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1820",
@@ -777,9 +777,9 @@
    225880
   ],
   "jp": "「私は天壌の劫火アラストールのフレイムヘイズ。炎髪灼眼の討ち手、名前は――シャナ！」",
-  "en": "",
+  "en": "\"I am the Flame Haze of Alastor, the Flame of Heaven. The Flame-Haired, Burning-Eyed Hunter. My name is... Shana!\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  }
 ]

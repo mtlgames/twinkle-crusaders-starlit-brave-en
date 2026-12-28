@@ -1,0 +1,392 @@
+ids	rect	erase	style	align	text	opts
+# skill-list areas are cleared FIRST, so that the name's descenders and glow survive; x from 52 keeps the icons' glow
+fb4ee127d250,242165cbb0b2	52,62,204,50	clear	-	-	-	-
+857a2e201daf	52,62,220,50	clear	-	-	-	-
+bb1a493c2341,d555c8f82d95,1b871c043031	52,62,188,50	clear	-	-	-	-
+63b3592706a8,12199c5795b3,56ae8e66d46e,c8ff97583228,16808ff2fff2,55af80770ab5,39108bbccc01,d03754712707,742c16e5f101	52,62,124,50	clear	-	-	-	-
+89251fdacb1f,945524a72a1b,1c0ba946e642,aaf88fd8fa46,4b49cea04076,d75be4363d32,adf1caac29dd,fb392fb5911b,7773fe397809	52,62,124,50	clear	-	-	-	-
+b49b3809c77d,1d430b3585a2,fe53a09e95cb,dbbecb1f5318	52,62,204,82	clear	-	-	-	-
+d0f1d7c2abf5,fe935afa58c3	52,62,188,82	clear	-	-	-	-
+2a8a2686cd3d,4193485dd22b,89121257d9ad,294fe239d4c8	52,62,268,82	clear	-	-	-	-
+2022b8e0f066	52,62,236,82	clear	-	-	-	-
+6b8017d785d8	52,62,252,82	clear	-	-	-	-
+439b942d7887,9caf46f5db83	52,62,220,82	clear	-	-	-	-
+42ce8c214dd4	52,62,124,82	clear	-	-	-	-
+96c69f4fcf35	52,62,172,82	clear	-	-	-	-
+b5dd65d59c34,535e55798950	52,62,172,162	clear	-	-	-	-
+acc4af6b4fe2	52,62,236,162	clear	-	-	-	-
+9a03dc6d7a70	52,62,268,122	clear	-	-	-	-
+# tops of the old kana in the glow under the title: tools/gfx_plates.py
+fb4ee127d250,b49b3809c77d,d0f1d7c2abf5,1d430b3585a2,857a2e201daf,2a8a2686cd3d,2022b8e0f066,bb1a493c2341,4193485dd22b,89121257d9ad,c899ce4190b3,fe53a09e95cb,95fe182d4ef7,b5dd65d59c34,6b8017d785d8,1741c5911892,439b942d7887,9caf46f5db83,d7968138d508	-	py	-	-	-	-
+63b3592706a8,12199c5795b3,56ae8e66d46e,c8ff97583228,16808ff2fff2,55af80770ab5,39108bbccc01,d03754712707,742c16e5f101,d555c8f82d95,242165cbb0b2,dbbecb1f5318,6ef3e4d3daa0,acc4af6b4fe2,1b871c043031,42ce8c214dd4,fe935afa58c3,ec7a3bf87732	-	py	-	-	-	-
+535e55798950,9a03dc6d7a70,96c69f4fcf35,294fe239d4c8,89251fdacb1f,945524a72a1b,1c0ba946e642,aaf88fd8fa46,4b49cea04076,d75be4363d32,adf1caac29dd,fb392fb5911b,7773fe397809	-	py	-	-	-	-
+# tops of the old kana beside the title: clear rows 0-20 from 7 px right of the title's last letter
+fb4ee127d250	111,0,145,21	clear	-	-	-	-
+b49b3809c77d	198,0,58,21	clear	-	-	-	-
+d0f1d7c2abf5,fe935afa58c3	115,0,125,21	clear	-	-	-	-
+1d430b3585a2	165,0,91,21	clear	-	-	-	-
+857a2e201daf	205,0,67,21	clear	-	-	-	-
+2a8a2686cd3d	115,0,205,21	clear	-	-	-	-
+2022b8e0f066	117,0,171,21	clear	-	-	-	-
+bb1a493c2341	120,0,120,21	clear	-	-	-	-
+4193485dd22b,89121257d9ad,c899ce4190b3	122,0,198,21	clear	-	-	-	-
+fe53a09e95cb	129,0,127,21	clear	-	-	-	-
+95fe182d4ef7	129,0,47,21	clear	-	-	-	-
+b5dd65d59c34	200,0,24,21	clear	-	-	-	-
+6b8017d785d8,1741c5911892	141,0,163,21	clear	-	-	-	-
+439b942d7887	119,0,153,21	clear	-	-	-	-
+9caf46f5db83	108,0,164,21	clear	-	-	-	-
+d7968138d508	108,0,116,21	clear	-	-	-	-
+63b3592706a8,12199c5795b3,56ae8e66d46e	165,0,11,21	clear	-	-	-	-
+c8ff97583228,16808ff2fff2,55af80770ab5	159,0,17,21	clear	-	-	-	-
+39108bbccc01,d03754712707,742c16e5f101	156,0,20,21	clear	-	-	-	-
+d555c8f82d95	76,0,164,21	clear	-	-	-	-
+242165cbb0b2	208,0,48,21	clear	-	-	-	-
+dbbecb1f5318	92,0,164,21	clear	-	-	-	-
+6ef3e4d3daa0	92,0,84,21	clear	-	-	-	-
+acc4af6b4fe2	152,0,136,21	clear	-	-	-	-
+1b871c043031	90,0,150,21	clear	-	-	-	-
+42ce8c214dd4	89,0,87,21	clear	-	-	-	-
+ec7a3bf87732	115,0,61,21	clear	-	-	-	-
+535e55798950	213,0,11,21	clear	-	-	-	-
+9a03dc6d7a70	117,0,203,21	clear	-	-	-	-
+96c69f4fcf35	143,0,81,21	clear	-	-	-	-
+294fe239d4c8	141,0,179,21	clear	-	-	-	-
+89251fdacb1f,945524a72a1b,1c0ba946e642	138,0,38,21	clear	-	-	-	-
+aaf88fd8fa46,4b49cea04076,d75be4363d32	132,0,44,21	clear	-	-	-	-
+adf1caac29dd,fb392fb5911b,7773fe397809	129,0,47,21	clear	-	-	-	-
+# name plate + skill list: name rect y21-61; skill n: kind row y64+38n, skill row y78+38n, text x 55
+# Ana
+fb4ee127d250	0,21,256,41	clear	plate_name	lm	Ana Coppola	pad=14
+fb4ee127d250	50,64,206,14	none	plate_kind	lm	Support Effect	pad=5
+fb4ee127d250	50,78,206,18	none	plate_skill	lm	Cutieful Cheering	pad=5
+# Ardin
+b49b3809c77d	0,21,256,41	clear	plate_name	lm	Ardin	pad=14
+b49b3809c77d	50,64,120,14	none	plate_kind	lm	Enhanced Area Attack	pad=5 glow=[2,"#fe2bc8",2.2]
+b49b3809c77d	170,64,86,14	none	plates_note	lm	*EX Gauge 200%+	pad=3 glow=[2,"#fe2bc8",1.8]
+b49b3809c77d	50,78,206,18	none	plate_skill	lm	Chaotic Howler	pad=5
+b49b3809c77d	50,102,206,14	none	plate_kind	lm	Attack	pad=5
+b49b3809c77d	50,116,206,18	none	plate_skill	lm	Grind Voice	pad=5
+# Azel
+d0f1d7c2abf5	0,21,240,41	clear	plate_name	lm	Azel	pad=14
+d0f1d7c2abf5	50,64,100,14	none	plate_kind	lm	Support Barrier	pad=5 glow=[2,"#01fd00",2.2]
+d0f1d7c2abf5	150,64,90,14	none	plates_note	lm	*EX Gauge 200%+	pad=3 glow=[2,"#01c000",1.8]
+d0f1d7c2abf5	50,78,190,18	none	plate_skill	lm	Miraculous Blessing: Wall of Light	pad=5
+d0f1d7c2abf5	50,102,190,14	none	plate_kind	lm	Support Attack	pad=5
+d0f1d7c2abf5	50,116,190,18	none	plate_skill	lm	Hour of Final Judgment: Sanction of Light	pad=5
+# Bylas (Re-Create form)
+1d430b3585a2	0,21,256,41	clear	plate_name	lm	Bylas	pad=14
+1d430b3585a2	50,64,95,14	none	plate_kind	lm	Finishing Attack	pad=5 glow=[2,"#d300fe",2.2]
+1d430b3585a2	145,64,111,14	none	plates_note	lm	*Only at EX Gauge 300%	pad=3 glow=[2,"#d300fe",1.8]
+1d430b3585a2	50,78,206,18	none	plate_skill	lm	Ether Banishment	pad=5
+1d430b3585a2	50,102,206,14	none	plate_kind	lm	Attack	pad=5
+1d430b3585a2	50,116,206,18	none	plate_skill	lm	Deadly Assault	pad=5
+# Bylas
+857a2e201daf	0,21,272,41	clear	plate_name	lm	Bylas	pad=14
+857a2e201daf	50,64,222,14	none	plate_kind	lm	Stun Attack	pad=5
+857a2e201daf	50,78,222,18	none	plate_skill	lm	Finality Vortex	pad=5
+# Chelsea
+2a8a2686cd3d	0,21,320,41	clear	plate_name	lm	Chelsea Arcot	pad=14
+2a8a2686cd3d	50,64,270,14	none	plate_kind	lm	Guard Healing	pad=5
+2a8a2686cd3d	50,78,270,18	none	plate_skill	lm	Shining Ruler	pad=5
+2a8a2686cd3d	50,102,270,14	none	plate_kind	lm	Attack	pad=5
+2a8a2686cd3d	50,116,270,18	none	plate_skill	lm	Divine Slash	pad=5
+# Crystal
+2022b8e0f066	0,21,288,41	clear	plate_name	lm	Crystal Hoshikawa	pad=14
+2022b8e0f066	50,64,238,14	none	plate_kind	lm	Delayed Attack	pad=5
+2022b8e0f066	50,78,238,18	none	plate_skill	lm	Unlucky Lips	pad=5
+2022b8e0f066	50,102,238,14	none	plate_kind	lm	Combo Attack?	pad=5
+2022b8e0f066	50,116,238,18	none	plate_skill	lm	Fortune Crystal	pad=5
+# Dokuro
+bb1a493c2341	0,21,240,41	clear	plate_name	lm	Dokuro-chan	pad=14
+bb1a493c2341	50,64,190,14	none	plate_kind	lm	Wait Speed Down	pad=5
+bb1a493c2341	50,78,190,18	none	plate_skill	lm	Wood Glue	pad=5
+# Feena
+4193485dd22b	0,21,320,41	clear	plate_name	lm	Feena Fam Earthlight	pad=12
+4193485dd22b	50,64,270,14	none	plate_kind	lm	EX Support	pad=5
+4193485dd22b	50,78,270,18	none	plate_skill	lm	Lost Technology: IF	pad=5
+4193485dd22b	50,102,270,14	none	plate_kind	lm	Multi-Hit Attack	pad=5
+4193485dd22b	50,116,270,18	none	plate_skill	lm	Earthlight Limit Break	pad=5
+# Lolotte
+89121257d9ad,c899ce4190b3	0,21,320,41	clear	plate_name	lm	Lolotte Rosenkreuz	pad=14
+89121257d9ad	50,64,270,14	none	plate_kind	lm	Healing	pad=5
+89121257d9ad	50,78,270,18	none	plate_skill	lm	Seraphic Whisper	pad=5
+89121257d9ad	50,102,270,14	none	plate_kind	lm	Support Barrier	pad=5
+89121257d9ad	50,116,270,18	none	plate_skill	lm	Absolute Tears	pad=5
+# Macaroon
+fe53a09e95cb	0,21,256,41	clear	plate_name	lm	Macaroon	pad=14
+95fe182d4ef7	0,21,176,41	clear	plate_name	lm	Macaroon	pad=14
+fe53a09e95cb	50,64,206,14	none	plate_kind	lm	Attack Power Support	pad=5
+fe53a09e95cb	50,78,206,18	none	plate_skill	lm	Legionic Weaver	pad=5
+fe53a09e95cb	50,102,206,14	none	plate_kind	lm	Attack	pad=5
+fe53a09e95cb	50,116,206,18	none	plate_skill	lm	Burn Comet Splash	pad=5
+# Melilot
+b5dd65d59c34	0,21,224,41	clear	plate_name	lm	Melilot	pad=14
+b5dd65d59c34	50,64,174,14	none	plate_kind	lm	Wait Speed Support	pad=5
+b5dd65d59c34	50,78,174,18	none	plate_skill	lm	Shadow Reactor	pad=5
+b5dd65d59c34	50,102,174,14	none	plate_kind	lm	Healing	pad=5
+b5dd65d59c34	50,116,174,18	none	plate_skill	lm	Aqua Salvation	pad=5
+b5dd65d59c34	50,140,174,14	none	plate_kind	lm	Attack	pad=5
+b5dd65d59c34	50,154,174,18	none	plate_skill	lm	Boost Frenzy	pad=5
+b5dd65d59c34	50,178,174,14	none	plate_kind	lm	Multi-Hit Attack	pad=5
+b5dd65d59c34	50,192,174,18	none	plate_skill	lm	Bolt Stinger	pad=5
+# Misa
+6b8017d785d8,1741c5911892	0,21,304,41	clear	plate_name	lm	Misa B. Cristelis	pad=14
+6b8017d785d8	50,64,254,14	none	plate_kind	lm	Multi-Hit Attack	pad=5
+6b8017d785d8	50,78,254,18	none	plate_skill	lm	Noblesse Razor	pad=5
+6b8017d785d8	50,102,162,14	none	plate_kind	lm	Enhanced Multi-Hit Attack	pad=5 glow=[2,"#ffcc02",2.2]
+6b8017d785d8	214,102,90,14	none	plates_note	lm	*Charging Only	pad=3 glow=[2,"#e0a800",1.8]
+6b8017d785d8	50,116,254,18	none	plate_skill	lm	Dimensional Wave	pad=5
+# Nanaka (two plates)
+439b942d7887,9caf46f5db83,d7968138d508	0,21,224,41	clear	plate_name	lm	Nanaka Yugiri	pad=14
+439b942d7887,9caf46f5db83	50,64,222,14	none	plate_kind	lm	Attack	pad=5
+439b942d7887,9caf46f5db83	50,78,222,18	none	plate_skill	lm	Raging Nova	pad=5
+439b942d7887,9caf46f5db83	50,102,110,14	none	plate_kind	lm	Enhanced Attack	pad=5 glow=[2,"#fe2ac7",2.2]
+439b942d7887,9caf46f5db83	162,102,110,14	none	plates_note	lm	*Charging Only	pad=3 glow=[2,"#fe2ac7",1.8]
+439b942d7887,9caf46f5db83	50,116,222,18	none	plate_skill	lm	Volcanic Melt Swarm	pad=5
+# mobs: cat
+63b3592706a8,12199c5795b3,56ae8e66d46e,c8ff97583228,16808ff2fff2,55af80770ab5,39108bbccc01,d03754712707,742c16e5f101	0,21,176,41	clear	plate_name	lm	Cat Demon	pad=14
+63b3592706a8,12199c5795b3,56ae8e66d46e,c8ff97583228,16808ff2fff2,55af80770ab5,39108bbccc01,d03754712707,742c16e5f101	50,71,126,18	none	plate_skill	lm	None	pad=5
+# mobs: grunt
+89251fdacb1f,945524a72a1b,1c0ba946e642,aaf88fd8fa46,4b49cea04076,d75be4363d32,adf1caac29dd,fb392fb5911b,7773fe397809	0,21,176,41	clear	plate_name	lm	Grunt Demon	pad=12
+89251fdacb1f,945524a72a1b,1c0ba946e642,aaf88fd8fa46,4b49cea04076,d75be4363d32,adf1caac29dd,fb392fb5911b,7773fe397809	50,71,126,18	none	plate_skill	lm	None	pad=5
+# mob: Packy
+d555c8f82d95	0,21,240,41	clear	plate_name	lm	Packy Demon	pad=14
+d555c8f82d95	50,71,190,18	none	plate_skill	lm	None	pad=5
+# Pasta
+242165cbb0b2	0,21,256,41	clear	plate_name	lm	Pasta	pad=14
+242165cbb0b2	50,64,206,14	none	plate_kind	lm	Multi-Hit Attack	pad=5
+242165cbb0b2	50,78,206,18	none	plate_skill	lm	Accel Sonic Slash	pad=5
+# Ria
+dbbecb1f5318	0,21,256,41	clear	plate_name	lm	Ria Kujyo	pad=14
+6ef3e4d3daa0	0,21,176,41	clear	plate_name	lm	Ria Kujyo	pad=14
+dbbecb1f5318	50,64,206,14	none	plate_kind	lm	Support Attack	pad=5
+dbbecb1f5318	50,78,206,18	none	plate_skill	lm	Cardinal Brightia	pad=5
+dbbecb1f5318	50,102,128,14	none	plates_kind	lm	Enhanced Support Attack	pad=5 glow=[2,"#01fd00",2.2]
+dbbecb1f5318	180,102,76,14	none	plates_note	lm	*Charging Only	pad=2 glow=[2,"#01c000",1.8]
+dbbecb1f5318	50,116,206,18	none	plate_skill	lm	Execute Divinity	pad=5
+# Rin
+acc4af6b4fe2	0,21,288,41	clear	plate_name	lm	New Magical Girl Rin	pad=12
+acc4af6b4fe2	50,64,238,14	none	plate_kind	lm	Sealing Attack	pad=5
+acc4af6b4fe2	50,78,238,18	none	plate_skill	lm	Photonic Cage	pad=5
+acc4af6b4fe2	50,102,238,14	none	plate_kind	lm	Support Attack	pad=5
+acc4af6b4fe2	50,116,238,18	none	plate_skill	lm	Little Excalibur	pad=5
+acc4af6b4fe2	50,140,238,14	none	plate_kind	lm	Multi-Hit Attack	pad=5
+acc4af6b4fe2	50,154,238,18	none	plate_skill	lm	Cutting Seven Colors	pad=5
+acc4af6b4fe2	50,178,238,14	none	plate_kind	lm	Area Attack	pad=5
+acc4af6b4fe2	50,192,238,18	none	plate_skill	lm	Scarlet Dracul Anchor	pad=5
+# Sally
+1b871c043031	0,21,240,41	clear	plate_name	lm	Sally-chan	pad=14
+1b871c043031	50,64,58,14	none	plate_kind	lm	Random	pad=5
+1b871c043031	108,64,132,14	none	plates_note	lm	*Random: Attack, Heal, Self-Destruct	pad=3 glow=[2,"#e6004f",1.8]
+1b871c043031	50,78,190,18	none	plate_skill	lm	Heart-Pounding Demon Mail Order	pad=5
+# Shana
+42ce8c214dd4	0,21,176,41	clear	plate_name	lm	Shana	pad=14
+42ce8c214dd4	50,64,126,14	none	plate_kind	lm	All-Enemy Attack	pad=5
+42ce8c214dd4	50,78,126,18	none	plate_skill	lm	Crimson Greatsword	pad=5
+42ce8c214dd4	50,102,126,14	none	plate_kind	lm	Attack	pad=5
+42ce8c214dd4	50,116,126,18	none	plate_skill	lm	Sword of Flame	pad=5
+# Synn
+fe935afa58c3	0,21,240,41	clear	plate_name	lm	Synn Sakura	pad=14
+ec7a3bf87732	0,21,176,41	clear	plate_name	lm	Synn Sakura	pad=12
+fe935afa58c3	50,64,87,14	none	plate_kind	lm	Ally Summon	pad=5
+fe935afa58c3	137,64,103,14	none	plates_note	lm	*EX Gauge 200%+	pad=3 glow=[2,"#d000fe",1.8]
+fe935afa58c3	50,78,190,18	none	plate_skill	lm	Fatality Force	pad=5
+fe935afa58c3	50,102,190,14	none	plate_kind	lm	Attack	pad=5
+fe935afa58c3	50,116,190,18	none	plate_skill	lm	Demon's Rave	pad=5
+# Soltia
+535e55798950	0,21,224,41	clear	plate_name	lm	Soltia	pad=14
+535e55798950	50,64,174,14	none	plate_kind	lm	Support Attack	pad=5
+535e55798950	50,78,174,18	none	plate_skill	lm	Heaven's Note	pad=5
+535e55798950	50,102,174,14	none	plate_kind	lm	Healing	pad=5
+535e55798950	50,116,174,18	none	plate_skill	lm	Aqua Salvation	pad=5
+535e55798950	50,140,174,14	none	plate_kind	lm	Attack	pad=5
+535e55798950	50,154,174,18	none	plate_skill	lm	Boost Frenzy	pad=5
+535e55798950	50,178,174,14	none	plate_kind	lm	Multi-Hit Attack	pad=5
+535e55798950	50,192,174,18	none	plate_skill	lm	Bolt Stinger	pad=5
+# Temari
+9a03dc6d7a70	0,21,320,41	clear	-	-	-	-
+9a03dc6d7a70	0,21,174,41	none	plate_name	lm	Temari Tokura	pad=10
+9a03dc6d7a70	172,32,148,30	none	plate_name	lm	(Rabical Temarin)	pad=3 size=24 min=16
+9a03dc6d7a70	50,64,270,14	none	plate_kind	lm	Optical Camouflage	pad=5
+9a03dc6d7a70	50,78,270,18	none	plate_skill	lm	Electrical Camouflage	pad=5
+9a03dc6d7a70	50,102,270,14	none	plate_kind	lm	Healing Over Time	pad=5
+9a03dc6d7a70	50,116,270,18	none	plate_skill	lm	Chee-Kama Squall	pad=5
+9a03dc6d7a70	50,140,270,14	none	plate_kind	lm	Attack	pad=5
+9a03dc6d7a70	50,154,270,18	none	plate_skill	lm	Lovely Rabbit Dancing	pad=5
+# Taiga
+96c69f4fcf35	0,21,224,41	clear	plate_name	lm	Taiga Aisaka	pad=14
+96c69f4fcf35	50,64,174,14	none	plate_kind	lm	Area Attack	pad=5
+96c69f4fcf35	50,78,174,18	none	plate_skill	lm	Taiga Bazooka	pad=5
+96c69f4fcf35	50,102,112,14	none	plates_kind	lm	Enhanced Area Attack	pad=4
+96c69f4fcf35	160,102,64,14	none	plates_note	lm	*Charging Only	pad=1 glow=[2,"#e0a800",1.8]
+96c69f4fcf35	50,116,174,18	none	plate_skill	lm	Mighty Taiga Bazooka	pad=5
+# Yui
+294fe239d4c8	0,21,320,41	clear	-	-	-	-
+294fe239d4c8	0,21,178,41	none	plate_name	lm	Yui Inaba	pad=14
+294fe239d4c8	178,32,142,30	none	plate_name	lm	(Flya Donut)	pad=3 size=24 min=16
+294fe239d4c8	50,64,270,14	none	plate_kind	lm	Healing Boost	pad=5
+294fe239d4c8	50,78,270,18	none	plate_skill	lm	Secret Snack Stash	pad=5
+294fe239d4c8	50,102,270,14	none	plate_kind	lm	Attack	pad=5
+294fe239d4c8	50,116,270,18	none	plate_skill	lm	Prism Flya Fire	pad=5
+
+# skill buttons: four rows, text x 60/45/31/17, y 2+16n
+# ch33 Pasta
+e4c4fd229820	59,1,85,17	clear	plates_exn	lm	Accel Sonic Slash	pad=1
+e4c4fd229820	45,17,99,17	clear	plates_exn	lm	Accel Sonic Slash	pad=1
+e4c4fd229820	31,33,113,17	clear	plates_exn	lm	Accel Sonic Slash	pad=1
+e4c4fd229820	17,49,127,17	clear	plates_exn	lm	Accel Sonic Slash	pad=1
+# ch35 Bylas
+0e85537f7c6c	59,1,69,17	clear	plates_exn	lm	Finality Vortex	pad=1
+0e85537f7c6c	45,17,83,17	clear	plates_exn	lm	Finality Vortex	pad=1
+0e85537f7c6c	31,33,97,17	clear	plates_exn	lm	Finality Vortex	pad=1
+0e85537f7c6c	17,49,111,17	clear	plates_exn	lm	Finality Vortex	pad=1
+# ch36A / ch36B Bylas
+5e8b0c6ce0f0	59,1,93,17	clear	exname	lm	Ether Banishment	pad=1 fill="#808080"
+5e8b0c6ce0f0	45,17,107,17	clear	exname	lm	Ether Banishment	pad=1 fill="#808080"
+5e8b0c6ce0f0	31,33,121,17	clear	exname	lm	Deadly Assault	pad=1
+5e8b0c6ce0f0	17,49,135,17	clear	exname	lm	Deadly Assault	pad=1
+45586dbfec66	59,1,101,17	clear	exname	lm	Ether Banishment	pad=1
+45586dbfec66	45,17,115,17	clear	exname	lm	Ether Banishment	pad=1
+45586dbfec66	31,33,129,17	clear	exname	lm	Deadly Assault	pad=1
+45586dbfec66	17,49,143,17	clear	exname	lm	Deadly Assault	pad=1
+# ch01A / ch01B Nanaka
+7f0ff972b36a	59,1,69,17	clear	exname	lm	Raging Nova	pad=1
+7f0ff972b36a	45,17,83,17	clear	exname	lm	Raging Nova	pad=1
+7f0ff972b36a	31,33,97,17	clear	exname	lm	Raging Nova	pad=1
+7f0ff972b36a	17,49,111,17	clear	exname	lm	Raging Nova	pad=1
+0ceeed323800	59,1,85,17	clear	plates_exn	lm	Volcanic Melt Swarm	pad=1
+0ceeed323800	45,17,99,17	clear	plates_exn	lm	Volcanic Melt Swarm	pad=1
+0ceeed323800	31,33,113,17	clear	plates_exn	lm	Volcanic Melt Swarm	pad=1
+0ceeed323800	17,49,127,17	clear	plates_exn	lm	Volcanic Melt Swarm	pad=1
+# ch02 Lolotte
+fc693e20ae9d	59,1,85,17	clear	plates_exn	lm	Seraphic Whisper	pad=1 fill="#00a63c"
+fc693e20ae9d	45,17,99,17	clear	plates_exn	lm	Seraphic Whisper	pad=1 fill="#00a63c"
+fc693e20ae9d	31,33,113,17	clear	plates_exn	lm	Absolute Tears	pad=1 fill="#fe6a07"
+fc693e20ae9d	17,49,127,17	clear	plates_exn	lm	Absolute Tears	pad=1 fill="#fe6a07"
+# ch03A / ch03B Misa
+c6ec6ca2d3ff	59,1,85,17	clear	exname	lm	Noblesse Razor	pad=1
+c6ec6ca2d3ff	45,17,99,17	clear	exname	lm	Noblesse Razor	pad=1
+c6ec6ca2d3ff	31,33,113,17	clear	exname	lm	Noblesse Razor	pad=1
+c6ec6ca2d3ff	17,49,127,17	clear	exname	lm	Noblesse Razor	pad=1
+f48ade19ca25	59,1,53,17	clear	plates_exn	lm	Dimensional Wave	pad=1 size=13 xmin=0.5
+f48ade19ca25	45,17,67,17	clear	plates_exn	lm	Dimensional Wave	pad=1 size=13 xmin=0.5
+f48ade19ca25	31,33,81,17	clear	plates_exn	lm	Dimensional Wave	pad=1 size=13 xmin=0.5
+f48ade19ca25	17,49,95,17	clear	plates_exn	lm	Dimensional Wave	pad=1 size=13 xmin=0.5
+# ch04A / ch04B Ria
+46c2b8383989	59,1,69,17	clear	plates_exn	lm	Cardinal Brightia	pad=1 fill="#fe6a07"
+46c2b8383989	45,17,83,17	clear	plates_exn	lm	Cardinal Brightia	pad=1 fill="#fe6a07"
+46c2b8383989	31,33,97,17	clear	plates_exn	lm	Cardinal Brightia	pad=1 fill="#fe6a07"
+46c2b8383989	17,49,111,17	clear	plates_exn	lm	Cardinal Brightia	pad=1 fill="#fe6a07"
+d414ef7447f4	59,1,69,17	clear	plates_exn	lm	Execute Divinity	pad=1 fill="#fe6a07"
+d414ef7447f4	45,17,83,17	clear	plates_exn	lm	Execute Divinity	pad=1 fill="#fe6a07"
+d414ef7447f4	31,33,97,17	clear	plates_exn	lm	Execute Divinity	pad=1 fill="#fe6a07"
+d414ef7447f4	17,49,111,17	clear	plates_exn	lm	Execute Divinity	pad=1 fill="#fe6a07"
+# ch05A / ch05B Azel
+de4ea89b1ef3	59,1,101,17	clear	plates_exn	lm	Miraculous Blessing: Wall of Light	pad=1 fill="#808080"
+de4ea89b1ef3	45,17,115,17	clear	plates_exn	lm	Miraculous Blessing: Wall of Light	pad=1 fill="#808080"
+de4ea89b1ef3	31,33,129,17	clear	plates_exn	lm	Hour of Final Judgment: Sanction of Light	pad=1
+de4ea89b1ef3	17,49,143,17	clear	plates_exn	lm	Hour of Final Judgment: Sanction of Light	pad=1
+61d648fb648c	59,1,101,17	clear	plates_exn	lm	Miraculous Blessing: Wall of Light	pad=1 fill="#fe6a07"
+61d648fb648c	45,17,115,17	clear	plates_exn	lm	Miraculous Blessing: Wall of Light	pad=1 fill="#fe6a07"
+61d648fb648c	31,33,129,17	clear	plates_exn	lm	Hour of Final Judgment: Sanction of Light	pad=1
+61d648fb648c	17,49,143,17	clear	plates_exn	lm	Hour of Final Judgment: Sanction of Light	pad=1
+# ch06 Sally
+ddab5827283a	59,1,69,17	clear	plates_exn	lm	Demon Mail Order	pad=1 fill="#fe6a07"
+ddab5827283a	45,17,83,17	clear	plates_exn	lm	Demon Mail Order	pad=1 fill="#fe6a07"
+ddab5827283a	31,33,97,17	clear	plates_exn	lm	Demon Mail Order	pad=1 fill="#fe6a07"
+ddab5827283a	17,49,111,17	clear	plates_exn	lm	Demon Mail Order	pad=1 fill="#fe6a07"
+# ch09 Melilot
+670d5956133e	59,1,69,17	clear	plates_exn	lm	Shadow Reactor	pad=1 fill="#fe6a07"
+670d5956133e	45,17,83,17	clear	plates_exn	lm	Aqua Salvation	pad=1 fill="#00a63c"
+670d5956133e	31,33,97,17	clear	plates_exn	lm	Boost Frenzy	pad=1
+670d5956133e	17,49,111,17	clear	plates_exn	lm	Bolt Stinger	pad=1
+# ch13 Macaroon
+9a0f76e22b28	59,1,85,17	clear	plates_exn	lm	Legionic Weaver	pad=1 fill="#fe6a07"
+9a0f76e22b28	45,17,99,17	clear	plates_exn	lm	Legionic Weaver	pad=1 fill="#fe6a07"
+9a0f76e22b28	31,33,113,17	clear	plates_exn	lm	Burn Comet Splash	pad=1
+9a0f76e22b28	17,49,127,17	clear	plates_exn	lm	Burn Comet Splash	pad=1
+# ch14A / ch14B Taiga
+76d9a74aa644	59,1,53,17	clear	plates_exn	lm	Taiga Bazooka	pad=1
+76d9a74aa644	45,17,67,17	clear	plates_exn	lm	Taiga Bazooka	pad=1
+76d9a74aa644	31,33,81,17	clear	plates_exn	lm	Taiga Bazooka	pad=1
+76d9a74aa644	17,49,95,17	clear	plates_exn	lm	Taiga Bazooka	pad=1
+7046d1f5a329	59,1,85,17	clear	plates_exn	lm	Mighty Taiga Bazooka	pad=1
+7046d1f5a329	45,17,99,17	clear	plates_exn	lm	Mighty Taiga Bazooka	pad=1
+7046d1f5a329	31,33,113,17	clear	plates_exn	lm	Mighty Taiga Bazooka	pad=1
+7046d1f5a329	17,49,127,17	clear	plates_exn	lm	Mighty Taiga Bazooka	pad=1
+# ch15 Feena
+ca2a952b5e0b	59,1,85,17	clear	plates_exn	lm	Lost Technology: IF	pad=1 fill="#fe6a07"
+ca2a952b5e0b	45,17,99,17	clear	plates_exn	lm	Lost Technology: IF	pad=1 fill="#fe6a07"
+ca2a952b5e0b	31,33,113,17	clear	plates_exn	lm	Earthlight Limit Break	pad=1
+ca2a952b5e0b	17,49,127,17	clear	plates_exn	lm	Earthlight Limit Break	pad=1
+# ch16 Dokuro
+9d950a543736	59,1,53,17	clear	plates_exn	lm	Wood Glue	pad=1 fill="#fe6a07"
+9d950a543736	45,17,67,17	clear	plates_exn	lm	Wood Glue	pad=1 fill="#fe6a07"
+9d950a543736	31,33,81,17	clear	plates_exn	lm	Wood Glue	pad=1 fill="#fe6a07"
+9d950a543736	17,49,95,17	clear	plates_exn	lm	Wood Glue	pad=1 fill="#fe6a07"
+# ch17 Yui
+020454de9df1	59,1,85,17	clear	plates_exn	lm	Secret Snack Stash	pad=1 fill="#00a63c"
+020454de9df1	45,17,99,17	clear	plates_exn	lm	Secret Snack Stash	pad=1 fill="#00a63c"
+020454de9df1	31,33,113,17	clear	plates_exn	lm	Prism Flya Fire	pad=1
+020454de9df1	17,49,127,17	clear	plates_exn	lm	Prism Flya Fire	pad=1
+# ch18 Ana
+793774c379f1	59,1,53,17	clear	plates_exn	lm	Cutieful Cheering	pad=1 size=13 xmin=0.5 fill="#fe6a07"
+793774c379f1	45,17,67,17	clear	plates_exn	lm	Cutieful Cheering	pad=1 size=13 xmin=0.5 fill="#fe6a07"
+793774c379f1	31,33,81,17	clear	plates_exn	lm	Cutieful Cheering	pad=1 size=13 xmin=0.5 fill="#fe6a07"
+793774c379f1	17,49,95,17	clear	plates_exn	lm	Cutieful Cheering	pad=1 size=13 xmin=0.5 fill="#fe6a07"
+# ch19 Temari
+cf61b53a1f2f	59,1,69,17	clear	plates_exn	lm	Electrical Camouflage	pad=1 size=13 xmin=0.5 fill="#fe6a07"
+cf61b53a1f2f	45,17,83,17	clear	plates_exn	lm	Chee-Kama Squall	pad=1 fill="#00a63c"
+cf61b53a1f2f	31,33,97,17	clear	plates_exn	lm	None	pad=1 fill="#808080"
+cf61b53a1f2f	17,49,111,17	clear	plates_exn	lm	Lovely Rabbit Dancing	pad=1
+# ch20 Crystal
+45c057c8d37a	59,1,85,17	clear	exname	lm	Unlucky Lips	pad=1
+45c057c8d37a	45,17,99,17	clear	exname	lm	Unlucky Lips	pad=1
+45c057c8d37a	31,33,113,17	clear	exname	lm	Fortune Crystal	pad=1
+45c057c8d37a	17,49,127,17	clear	exname	lm	Fortune Crystal	pad=1
+# ch21 Chelsea
+7b02318fed1a	59,1,85,17	clear	exname	lm	Shining Ruler	pad=1 fill="#00a63c"
+7b02318fed1a	45,17,99,17	clear	exname	lm	Shining Ruler	pad=1 fill="#00a63c"
+7b02318fed1a	31,33,113,17	clear	exname	lm	Divine Slash	pad=1
+7b02318fed1a	17,49,127,17	clear	exname	lm	Divine Slash	pad=1
+# ch23 Shana
+c511c938830e	59,1,69,17	clear	plates_exn	lm	Crimson Greatsword	pad=1 fill="#fe6a07"
+c511c938830e	45,17,83,17	clear	plates_exn	lm	Crimson Greatsword	pad=1 fill="#fe6a07"
+c511c938830e	31,33,97,17	clear	plates_exn	lm	Sword of Flame	pad=1
+c511c938830e	17,49,111,17	clear	plates_exn	lm	Sword of Flame	pad=1
+# ch24 Rin
+2c67a5a33459	59,1,85,17	clear	exname	lm	Photonic Cage	pad=1 fill="#fe6a07"
+2c67a5a33459	45,17,99,17	clear	exname	lm	Little Excalibur	pad=1 fill="#fe6a07"
+2c67a5a33459	31,33,113,17	clear	exname	lm	Cutting Seven Colors	pad=1
+2c67a5a33459	17,49,127,17	clear	exname	lm	Scarlet Dracul Anchor	pad=1
+# ch28A / ch28B Synn
+b05a1d5a90d7	59,1,85,17	clear	exname	lm	Fatality Force	pad=1 fill="#808080"
+b05a1d5a90d7	45,17,99,17	clear	exname	lm	Fatality Force	pad=1 fill="#808080"
+54d8ac4773de	59,1,85,17	clear	exname	lm	Fatality Force	pad=1 fill="#fe6a07"
+54d8ac4773de	45,17,99,17	clear	exname	lm	Fatality Force	pad=1 fill="#fe6a07"
+b05a1d5a90d7,54d8ac4773de	31,33,113,17	clear	exname	lm	Demon's Rave	pad=1
+b05a1d5a90d7,54d8ac4773de	17,49,127,17	clear	exname	lm	Demon's Rave	pad=1
+# ch29 / ch29A Synn (Demon Lord)
+3dcf786f7c9f	59,1,85,17	clear	plates_exn	lm	Arcane Meteor Stream	pad=1 fill="#fe6a07"
+3dcf786f7c9f	45,17,99,17	clear	plates_exn	lm	Arcane Meteor Stream	pad=1 fill="#fe6a07"
+d91417e5ba92	59,1,85,17	clear	plates_exn	lm	Arcane Meteor Stream	pad=1 fill="#808080"
+d91417e5ba92	45,17,99,17	clear	plates_exn	lm	Arcane Meteor Stream	pad=1 fill="#808080"
+3dcf786f7c9f,d91417e5ba92	31,33,113,17	clear	plates_exn	lm	Demon's Rave	pad=1
+3dcf786f7c9f,d91417e5ba92	17,49,127,17	clear	plates_exn	lm	Demon's Rave	pad=1
+# ch31 Odelock
+b22dcfe9e84b	59,1,101,17	clear	exname	lm	Ether Scavenger	pad=1
+b22dcfe9e84b	45,17,115,17	clear	exname	lm	Ether Scavenger	pad=1
+b22dcfe9e84b	31,33,129,17	clear	exname	lm	Ether Scavenger	pad=1
+b22dcfe9e84b	17,49,143,17	clear	exname	lm	Ether Scavenger	pad=1
+# ch32 / ch32A / ch32B Ardin
+770f8b20499f	59,1,85,17	clear	exname	lm	Chaotic Howler	pad=1
+770f8b20499f	45,17,99,17	clear	exname	lm	Chaotic Howler	pad=1
+770f8b20499f	31,33,113,17	clear	exname	lm	Chaotic Howler	pad=1
+770f8b20499f	17,49,127,17	clear	exname	lm	Chaotic Howler	pad=1
+bcff207eec08	59,1,85,17	clear	exname	lm	Chaotic Howler	pad=1 fill="#808080"
+bcff207eec08	45,17,99,17	clear	exname	lm	Chaotic Howler	pad=1 fill="#808080"
+d85da6051616	59,1,85,17	clear	exname	lm	Chaotic Howler	pad=1
+d85da6051616	45,17,99,17	clear	exname	lm	Chaotic Howler	pad=1
+bcff207eec08,d85da6051616	31,33,113,17	clear	exname	lm	Grind Voice	pad=1
+bcff207eec08,d85da6051616	17,49,127,17	clear	exname	lm	Grind Voice	pad=1

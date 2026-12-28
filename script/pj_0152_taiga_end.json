@@ -19,10 +19,10 @@
    43812
   ],
   "jp": "「はぁっ、はぁっ、なかなかやるじゃない……」",
-  "en": "",
+  "en": "\"Haah... haah... You're not half bad...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "154",
@@ -31,10 +31,10 @@
    43864
   ],
   "jp": "「そ、そっちこそ……」",
-  "en": "",
+  "en": "\"N-Neither are you...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "155",
@@ -43,10 +43,10 @@
    43972
   ],
   "jp": "「魔王様と互角にやり合うなんて、恐ろしい女だぜ」",
-  "en": "",
+  "en": "\"Holding her own against the Demon Lord. That's one scary woman.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "156",
@@ -55,10 +55,10 @@
    44008
   ],
   "jp": "「ああ、襖もこんなにしちゃって……早く直さないと……」",
-  "en": "",
+  "en": "\"Aw, look at the state of these paper doors... I'd better fix them right away...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "157",
@@ -67,10 +67,10 @@
    44108
   ],
   "jp": "「あ、あんたが悪いのよ！　大人しくやられとけば、ここまでひどくはならなかったんだから」",
-  "en": "",
+  "en": "\"I-It's your fault! If you'd just let me beat you up, it wouldn't have gotten this bad.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "158",
@@ -79,10 +79,10 @@
    44144
   ],
   "jp": "「けどまあ、この程度で済んで良かったよ」",
-  "en": "",
+  "en": "\"Still, I'm just glad this is all the damage there was.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "159",
@@ -91,10 +91,10 @@
    44212
   ],
   "jp": "「……怒らないの？」",
-  "en": "",
+  "en": "\"...You're not mad?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "160",
@@ -103,10 +103,10 @@
    44248
   ],
   "jp": "「君が動揺するのも無理ないし、襖くらいならこうやって紙を貼り直せば大丈夫」",
-  "en": "",
+  "en": "\"Anyone would be upset in your place. And if it's only paper doors, you just paste on new paper like this, and they're fine.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "161",
@@ -115,10 +115,10 @@
    44316
   ],
   "jp": "「そ、そんなの……買い換えればいいじゃない」",
-  "en": "",
+  "en": "\"W-Why don't you... just buy new ones?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "162",
@@ -127,10 +127,10 @@
    44376
   ],
   "jp": "「なんてもったいない！　まだまだ現役だよ！」",
-  "en": "",
+  "en": "\"That'd be such a waste! They've got plenty of life left in them!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "163",
@@ -139,10 +139,10 @@
    44512
   ],
   "jp": "「もったいない……か。懐かしい響き……あいつがいつも言ってた……」",
-  "en": "",
+  "en": "\"Such a waste... huh. That takes me back... He used to say that all the time...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "164",
@@ -151,10 +151,10 @@
    44580
   ],
   "jp": "「畳も縫い直せば、ほらこの通り！」",
-  "en": "",
+  "en": "\"And if I stitch up the tatami mats... there, just like that!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "165",
@@ -163,10 +163,10 @@
    44648
   ],
   "jp": "「なんとなく……悪い奴じゃ、ないみたいね……」",
-  "en": "",
+  "en": "\"I dunno, but... this guy doesn't seem so bad...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "166",
@@ -178,10 +178,10 @@
    239564
   ],
   "jp": "「どうしたの？」",
-  "en": "",
+  "en": "\"What's wrong?\"",
   "box": "dialogue",
   "speaker": "シン / 結衣 / 大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "167",
@@ -190,10 +190,10 @@
    44752
   ],
   "jp": "「な、なんでもないわよ！　え、えーっと……あんた、名前は――」",
-  "en": "",
+  "en": "\"N-Nothing! Um, uhh... You. Your name was--\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "168",
@@ -202,10 +202,10 @@
    44788
   ],
   "jp": "「生徒会長の咲良シンです。キリリッ」",
-  "en": "",
+  "en": "\"Synn Sakura, student council president. *Dashing gaze*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "169",
@@ -214,10 +214,10 @@
    44892
   ],
   "jp": "「なんかムカつくと思ったら、それ！　生徒会長と言えば、憎たらしいあの女を思い出すのよっ！」",
-  "en": "",
+  "en": "\"I KNEW something about you ticked me off! Student council president! It makes me think of that hateful woman!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "170",
@@ -226,10 +226,10 @@
    45000
   ],
   "jp": "「――って、あんたが次の生徒会長？　北村くんに迷惑かけてないでしょうね」",
-  "en": "",
+  "en": "\"Wait, so you're the next president? You'd better not be making trouble for Kitamura-kun.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "171",
@@ -238,10 +238,10 @@
    45060
   ],
   "jp": "「北、村……？」",
-  "en": "",
+  "en": "\"Kita... mura...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "172",
@@ -250,10 +250,10 @@
    45128
   ],
   "jp": "「軽々しく呼び捨てにするんじゃないわよ。北村先輩、もしくは北村前会長」",
-  "en": "",
+  "en": "\"Don't you go dropping the honorific. That's Kitamura-senpai to you. Or Former President Kitamura.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "173",
@@ -262,10 +262,10 @@
    45164
   ],
   "jp": "「え、ええ？　そんな先輩、知らないよ。というか前会長はリア先輩だし……」",
-  "en": "",
+  "en": "\"H-Huh? I don't know any senpai by that name. Besides, our former president is Ria-senpai...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "174",
@@ -274,10 +274,10 @@
    45232
   ],
   "jp": "「はぁ？　あんた『大橋高校』の生徒会長でしょ？」",
-  "en": "",
+  "en": "\"Huh? You're the council president of 'Ohashi High', aren't you?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "175",
@@ -286,10 +286,10 @@
    45268
   ],
   "jp": "「僕、流星学園の生徒会長……だけど」",
-  "en": "",
+  "en": "\"I'm the council president of... Ryusei Academy, though.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "176",
@@ -298,10 +298,10 @@
    45376
   ],
   "jp": "「え……どこよ、それ」",
-  "en": "",
+  "en": "\"Wait... Where's that?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "177",
@@ -310,10 +310,10 @@
    45412
   ],
   "jp": "「大橋高校も、どこにあるんだい」",
-  "en": "",
+  "en": "\"Where's Ohashi High, for that matter?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "178",
@@ -322,10 +322,10 @@
    45488
   ],
   "jp": "「というか、ここ……どこなの？」",
-  "en": "",
+  "en": "\"Hold on... Where is THIS?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "179",
@@ -334,10 +334,10 @@
    45524
   ],
   "jp": "「僕の家です！」",
-  "en": "",
+  "en": "\"This is my house!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "180",
@@ -346,10 +346,10 @@
    45652
   ],
   "jp": "「そうじゃない！　早く学校に行かなくちゃ……卒業式が終わっちゃう」",
-  "en": "",
+  "en": "\"That's not what I mean! I have to get to school... The graduation ceremony's going to be over!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "181",
@@ -358,10 +358,10 @@
    45704
   ],
   "jp": "「１２月に卒業式？」",
-  "en": "",
+  "en": "\"A graduation ceremony in December?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "182",
@@ -370,10 +370,10 @@
    45772
   ],
   "jp": "「春だからって、寝ぼけてんじゃないわよ！」",
-  "en": "",
+  "en": "\"I know spring makes people drowsy, but wake up already!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "183",
@@ -382,10 +382,10 @@
    45808
   ],
   "jp": "「本当だって！　ほら、カレンダー。それに寒いでしょ！」",
-  "en": "",
+  "en": "\"It's true! Look, here's the calendar. And feel how cold it is!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "184",
@@ -394,10 +394,10 @@
    46000
   ],
   "jp": "「わあああ！　わかったから、開けるなあ！」",
-  "en": "",
+  "en": "\"Waaagh! Okay, I get it! Don't open that!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "185",
@@ -406,10 +406,10 @@
    46120
   ],
   "jp": "「そ、それに、僕と君が知らぬ間にクリスマスを過ごしてたみたいだし、ドキドキ」",
-  "en": "",
+  "en": "\"A-And it looks like you and I spent Christmas together without even knowing it. *Heart racing*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "186",
@@ -418,10 +418,10 @@
    46248
   ],
   "jp": "「キモい！　変態！　というか過ごしてない！」",
-  "en": "",
+  "en": "\"Gross! You perv! We did not! You've got some nerve!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "187",
@@ -430,10 +430,10 @@
    46324
   ],
   "jp": "「なかなかＨＩＰＨＯＰな女の子だな……」",
-  "en": "",
+  "en": "\"This girl's got a pretty good hip-hop flow...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "188",
@@ -442,10 +442,10 @@
    46392
   ],
   "jp": "「嘘……どうなってるのよ……」",
-  "en": "",
+  "en": "\"No way... What's going on...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "189",
@@ -454,10 +454,10 @@
    46460
   ],
   "jp": "「魔王様。なんか嫌な予感がするぜ」",
-  "en": "",
+  "en": "\"Demon Lord. I've got a bad feeling about this.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "190",
@@ -466,10 +466,10 @@
    46496
   ],
   "jp": "「そういや、パッキー。魔王の力……まだ健在だったね」",
-  "en": "",
+  "en": "\"Come to think of it, Packy... my Demon Lord powers are still going strong.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "191",
@@ -478,10 +478,10 @@
    46564
   ],
   "jp": "「リ・クリエが過ぎたのに――!?　ま、まさか……」",
-  "en": "",
+  "en": "\"Even though the Re-Create's over--!? D-Don't tell me...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "192",
@@ -490,10 +490,10 @@
    46600
   ],
   "jp": "「空は!?」",
-  "en": "",
+  "en": "\"What about the sky!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "193",
@@ -502,10 +502,10 @@
    46696
   ],
   "jp": "「寒い、閉めろーー！」",
-  "en": "",
+  "en": "\"It's freezing! Shut iiiit!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "194",
@@ -514,10 +514,10 @@
    46880
   ],
   "jp": "「やっぱり！」",
-  "en": "",
+  "en": "\"I knew it!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "195",
@@ -526,10 +526,10 @@
    46916
   ],
   "jp": "「な……何これ……流れ、星……？」",
-  "en": "",
+  "en": "\"Wh... What is this...? Shooting... stars...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "196",
@@ -538,10 +538,10 @@
    46952
   ],
   "jp": "「うん……この流星町では以下略」",
-  "en": "",
+  "en": "\"Yeah... You see, here in Ryusei Town, etc., etc.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "197",
@@ -550,10 +550,10 @@
    47132
   ],
   "jp": "「なるほど、リ・クリエってそういうこと。昼なのにこれだけハッキリわかるなんて……でも、きれいね」",
-  "en": "",
+  "en": "\"Right, so that's what the Re-Create is. To see them this clearly in broad daylight... They sure are pretty, though.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "198",
@@ -562,10 +562,10 @@
    47200
   ],
   "jp": "「綺麗な薔薇にはトゲがあるんだぜ」",
-  "en": "",
+  "en": "\"Every pretty rose has its thorns.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "199",
@@ -574,10 +574,10 @@
    47268
   ],
   "jp": "「しかもぬいぐるみが喋ってる……なんて非現実なのかしら。どうやら、ここは私の住む世界とは別の場所みたいね」",
-  "en": "",
+  "en": "\"And now a stuffed toy is talking... How unreal can you get? Looks like this isn't the world I live in.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "200",
@@ -586,10 +586,10 @@
    47304
   ],
   "jp": "「君はその非現実の力と対等に張り合っていたんだけどね」",
-  "en": "",
+  "en": "\"You were going toe to toe with those unreal powers, you know.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "201",
@@ -598,10 +598,10 @@
    47372
   ],
   "jp": "「うるさいわね、この駄犬……ん、んーっと、駄犬２号！」",
-  "en": "",
+  "en": "\"Shut up, you mutt... U-Umm, let's see... Mutt No. 2!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "202",
@@ -610,10 +610,10 @@
    47440
   ],
   "jp": "「だけん、２号？」",
-  "en": "",
+  "en": "\"Mutt... No. 2?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "203",
@@ -622,10 +622,10 @@
    47508
   ],
   "jp": "「私がそのリ・クリエのせいで、この世界に飛んできたワケよね？」",
-  "en": "",
+  "en": "\"So I got blown into this world because of that Re-Create thing, right?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "204",
@@ -634,10 +634,10 @@
    47576
   ],
   "jp": "「それなら、リ・クリエを解決しちゃえば元の世界に戻れるってことでしょう？」",
-  "en": "",
+  "en": "\"Then if we take care of the Re-Create, I can go back to my own world, can't I?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "205",
@@ -646,10 +646,10 @@
    47612
   ],
   "jp": "「確証はないけど、その可能性は高まるね」",
-  "en": "",
+  "en": "\"I can't say for sure, but it would improve the odds.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "206",
@@ -658,10 +658,10 @@
    47700
   ],
   "jp": "「だったら、せいぜい主人の為に働きなさい」",
-  "en": "",
+  "en": "\"Then work your tail off for your master.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "207",
@@ -670,10 +670,10 @@
    47760
   ],
   "jp": "「……もしかして、僕……ペットですか」",
-  "en": "",
+  "en": "\"...By any chance, am I... a pet?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "208",
@@ -682,10 +682,10 @@
    47828
   ],
   "jp": "「駄犬セカンドよ」",
-  "en": "",
+  "en": "\"You're Mutt the Second.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "209",
@@ -694,10 +694,10 @@
    47864
   ],
   "jp": "「２匹目って、もう一人既にいるのか……誰なんだろう」",
-  "en": "",
+  "en": "\"The second? So there's already another one... I wonder who it is.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "210",
@@ -706,10 +706,10 @@
    47964
   ],
   "jp": "「う、うるさい！　私も手伝ってあげるんだから、余計なこと言わなくていいの」",
-  "en": "",
+  "en": "\"Sh-Shut up! I'm helping you out here, so keep your comments to yourself.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "211",
@@ -718,10 +718,10 @@
    48000
   ],
   "jp": "「あげるって……けど、君の力が借りられるなら、まあいっか」",
-  "en": "",
+  "en": "\"'Helping me out,' huh... Well, if you're lending me your strength, I guess that's fine.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "212",
@@ -730,10 +730,10 @@
    48068
   ],
   "jp": "「オッケー。リ・クリエ解決の為、頑張ろう！」",
-  "en": "",
+  "en": "\"Okay! Let's do our best to resolve the Re-Create!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "213",
@@ -742,10 +742,10 @@
    48324
   ],
   "jp": "「さ、とにかく動くわよ。室内なのにここは寒くて敵わないわ」",
-  "en": "",
+  "en": "\"Come on, let's get moving. We're indoors and it's still unbearably cold in here.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "214",
@@ -754,10 +754,10 @@
    48360
   ],
   "jp": "「暖房ないからね。じゃあ、まずは――」",
-  "en": "",
+  "en": "\"Well, there's no heating. So, first of all--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "215",
@@ -766,10 +766,10 @@
    48488
   ],
   "jp": "「ラスボスをやっつけに行くわよ！」",
-  "en": "",
+  "en": "\"We go and beat up the last boss!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "216",
@@ -781,10 +781,10 @@
    222260
   ],
   "jp": "「ええ!?」",
-  "en": "",
+  "en": "\"What!?\"",
   "box": "dialogue",
   "speaker": "シン / フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "217",
@@ -793,10 +793,10 @@
    48604
   ],
   "jp": "チュートリアル『逢坂大河』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Taiga Aisaka'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "218",
@@ -805,10 +805,10 @@
    49380
   ],
   "jp": "「今回はドジでチビで我がまま女の『逢坂大河』について説明するぜ！」",
-  "en": "",
+  "en": "\"This time we're covering 'Taiga Aisaka', that pint-sized klutz and spoiled brat!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "219",
@@ -817,10 +817,10 @@
    49500
   ],
   "jp": "「なんですってー!?」",
-  "en": "",
+  "en": "\"What did you saaay!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "220",
@@ -829,10 +829,10 @@
    49544
   ],
   "jp": "「逢坂さん……普通の女の子なのに、すごく強いよね」",
-  "en": "",
+  "en": "\"Aisaka-san's just an ordinary girl, but she's really strong, isn't she?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "221",
@@ -841,10 +841,10 @@
    49604
   ],
   "jp": "「なかなかバランスの良い強キャラだぜ」",
-  "en": "",
+  "en": "\"She's a powerful character, and pretty well balanced, too.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "222",
@@ -853,10 +853,10 @@
    49632
   ],
   "jp": "「それだけ、これから出てくる敵も強いってことなんだろうけど」",
-  "en": "",
+  "en": "\"Which probably means the enemies we'll be facing are just as strong.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "223",
@@ -865,10 +865,10 @@
    49692
   ],
   "jp": "「ふふん。上等じゃない。そうでないと張り合いってもんがないわ」",
-  "en": "",
+  "en": "\"Hmph. Bring 'em on. It's no fun if they don't put up a fight.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "224",
@@ -877,10 +877,10 @@
    49752
   ],
   "jp": "「攻守共に属性は雷だ。暑苦しい奴ら相手には注意が必要だぜ」",
-  "en": "",
+  "en": "\"She's got Thunder for both attack and guard. Better watch yourself around those sweaty, fiery types.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "225",
@@ -889,10 +889,10 @@
    49820
   ],
   "jp": "「私のＥＸアタックは『大河バズーカ』よ。効果はその身を持って知るがいい!!」",
-  "en": "",
+  "en": "\"My EX Attack is the 'Taiga Bazooka'. You're about to find out firsthand what it does!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "226",
@@ -901,10 +901,10 @@
    49848
   ],
   "jp": "「ちょっと、やめて！」",
-  "en": "",
+  "en": "\"Hey, cut it out!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "227",
@@ -913,10 +913,10 @@
    49876
   ],
   "jp": "「大河のＥＸは、ダメージを与えると同時に、自分の周囲に衝撃波を発生させるぜ」",
-  "en": "",
+  "en": "\"Taiga's EX deals damage and sets off a shock wave all around her at the same time.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "228",
@@ -925,10 +925,10 @@
    49936
   ],
   "jp": "「ＡＣＴの近くに他の敵キャラがいる場合、その数に応じて様々なボーナスが追加されるわ」",
-  "en": "",
+  "en": "\"If there are other enemies near ACT, you get all sorts of bonuses depending on how many there are.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "229",
@@ -937,10 +937,10 @@
    49964
   ],
   "jp": "「ダメージ増加はもちろんのこと、ＲＵＳＨ数が増えたり、ＳＴＵＮゲージを減らす量が増加したり――」",
-  "en": "",
+  "en": "\"More damage, of course, but also a higher RUSH count, a bigger cut to the STUN gauge--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "230",
@@ -949,10 +949,10 @@
    49992
   ],
   "jp": "「ついでに攻撃対象以外にも軽いノックバックを加えられたりね」",
-  "en": "",
+  "en": "\"It can even give enemies other than the target a little knockback.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "231",
@@ -961,10 +961,10 @@
    50020
   ],
   "jp": "「詠唱状態だってキャンセルすることができるぜ」",
-  "en": "",
+  "en": "\"It can even cancel an enemy's Charge.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "232",
@@ -973,10 +973,10 @@
    50048
   ],
   "jp": "「なんと恐ろしい技だ……」",
-  "en": "",
+  "en": "\"What a terrifying move...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "233",
@@ -985,10 +985,10 @@
    50108
   ],
   "jp": "「ＥＸのタイプは詠唱強化型。詠唱状態でＥＸ技を使えば、衝撃波の範囲が広がるぜ」",
-  "en": "",
+  "en": "\"Her EX is the Charge-boosted type. Use it while Charging, and the shock wave covers a wider area.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "234",
@@ -997,10 +997,10 @@
    50136
   ],
   "jp": "「相手のユニゾンをぶっ潰すには、とっても効果的なのよ」",
-  "en": "",
+  "en": "\"It works like a dream for smashing up the enemy's Unison.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "235",
@@ -1009,10 +1009,10 @@
    50164
   ],
   "jp": "「けど、逆に運悪くユニゾン状態にさせてしまうこともあるんじゃ……」",
-  "en": "",
+  "en": "\"But if you're unlucky, couldn't it knock them INTO Unison instead...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "236",
@@ -1021,10 +1021,10 @@
    50192
   ],
   "jp": "「そ、そうならないようにするのが馬鹿犬の役目でしょうが!!」",
-  "en": "",
+  "en": "\"M-Making sure that doesn't happen is YOUR job, you stupid dog!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "237",
@@ -1033,10 +1033,10 @@
    50244
   ],
   "jp": "「なんと無茶苦茶な!!」",
-  "en": "",
+  "en": "\"That's completely unreasonable!!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "238",
@@ -1045,10 +1045,10 @@
    50312
   ],
   "jp": "「とまあ、簡単に説明したわけだが……」",
-  "en": "",
+  "en": "\"Well, that's the quick rundown, anyway...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "239",
@@ -1057,10 +1057,10 @@
    50372
   ],
   "jp": "「私の活躍をもっと見たければ、超弩級のハイテンション学園ラブコメディー『とらドラ！』をチェックすることね！」",
-  "en": "",
+  "en": "\"Want to see more of me in action? Check out 'Toradora!', the ultimate high-energy school romantic comedy!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "240",
@@ -1069,9 +1069,9 @@
    50492
   ],
   "jp": "「大河と――」",
-  "en": "",
+  "en": "\"This was Taiga and--\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
    189024
   ],
   "jp": "「ふふ……リ・クリエは、神がそれを望む限り……永久に……」",
-  "en": "",
+  "en": "\"Hehe... The Re-Create will go on... for as long as God wills it... for all eternity...\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1507",
@@ -30,10 +30,10 @@
    189344
   ],
   "jp": "「……！　また羽になって……」",
-  "en": "",
+  "en": "\"...! She turned into a feather, too...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1508",
@@ -42,10 +42,10 @@
    189420
   ],
   "jp": "「消え、ちゃった……」",
-  "en": "",
+  "en": "\"She's... gone...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1509",
@@ -54,10 +54,10 @@
    189488
   ],
   "jp": "「魔法陣解除完了。周囲の霊力、魔力共に反応ゼロ。目的完遂」",
-  "en": "",
+  "en": "\"Magic circle disabled. Spirit power and magic readings in the area: both zero. Objective complete.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1510",
@@ -66,10 +66,10 @@
    189672
   ],
   "jp": "「魔王様。やっぱりフィーニスの塔にいるのは……」",
-  "en": "",
+  "en": "\"Demon Lord. The one in the Tower of Finis has gotta be...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1511",
@@ -78,10 +78,10 @@
    189708
   ],
   "jp": "「……ああ、間違いない。女子寮には、きっと誰も……」",
-  "en": "",
+  "en": "\"...Yeah, there's no doubt about it. I'm sure her room in the girls' dorm is empty...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1512",
@@ -90,10 +90,10 @@
    189744
   ],
   "jp": "「けど、ソルティアの言っていたこと……気になるな……」",
-  "en": "",
+  "en": "\"But what Soltia said... It bothers me...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1513",
@@ -102,10 +102,10 @@
    189944
   ],
   "jp": "「この流れ星……エールに引き寄せられているというわけではないのですね」",
-  "en": "",
+  "en": "\"These shooting stars... So they are not being drawn here by Ell.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1514",
@@ -114,10 +114,10 @@
    189980
   ],
   "jp": "「あ、うん……もしかしたら、似たようなものなのかもしれないけど……」",
-  "en": "",
+  "en": "\"Ah, right... Although it might be something similar...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1515",
@@ -126,10 +126,10 @@
    190048
   ],
   "jp": "「エールってのは霊力みてえなもんか？　ってことは、お前……」",
-  "en": "",
+  "en": "\"This Ell stuff, is it like spirit power? Then that'd make you...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1516",
@@ -138,10 +138,10 @@
    190116
   ],
   "jp": "「まさか、あなたも天使？」",
-  "en": "",
+  "en": "\"Don't tell me you're an angel, too?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1517",
@@ -150,10 +150,10 @@
    190236
   ],
   "jp": "「そ、そんな！　天使だなんて、畏れ多い……」",
-  "en": "",
+  "en": "\"H-Heavens, no! Me, an angel? I would never presume...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1518",
@@ -162,10 +162,10 @@
    190344
   ],
   "jp": "「――こほん。改めまして……私、神殿騎士のチェルシーと申します。気軽にチェルシーと呼んで下さい」",
-  "en": "",
+  "en": "\"--Ahem. Allow me to introduce myself properly. I am Chelsea, a temple knight. Please, feel free to call me Chelsea.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1519",
@@ -174,10 +174,10 @@
    190412
   ],
   "jp": "「神殿、騎士」",
-  "en": "",
+  "en": "\"A temple... knight.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1520",
@@ -186,10 +186,10 @@
    190480
   ],
   "jp": "「ナイト様ですか」",
-  "en": "",
+  "en": "\"So you really are a knight?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1521",
@@ -198,10 +198,10 @@
    190548
   ],
   "jp": "「あんなにコケといて」",
-  "en": "",
+  "en": "\"After a wipeout like that?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1522",
@@ -210,10 +210,10 @@
    190692
   ],
   "jp": "「そ、それは……」",
-  "en": "",
+  "en": "\"Th-That was...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1523",
@@ -222,10 +222,10 @@
    190784
   ],
   "jp": "「ギャップ萌えですね」",
-  "en": "",
+  "en": "\"This is what is known as gap moe.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1524",
@@ -234,10 +234,10 @@
    190928
   ],
   "jp": "「……\\s03」",
-  "en": "",
+  "en": "\"...\\s03\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1525",
@@ -246,10 +246,10 @@
    191048
   ],
   "jp": "「大丈夫！　転ぶなんて日常茶飯事！　だよね！」",
-  "en": "",
+  "en": "\"Don't worry! Falling over is just part of everyday life! Right?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1526",
@@ -258,10 +258,10 @@
    191132
   ],
   "jp": "「そ、そんなには……」",
-  "en": "",
+  "en": "\"I-It is not THAT often...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1527",
@@ -270,10 +270,10 @@
    191208
   ],
   "jp": "「ドジな割に、立派な剣術を扱えるなんてね」",
-  "en": "",
+  "en": "\"Who'd have thought a klutz could handle a sword that well?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1528",
@@ -282,10 +282,10 @@
    191312
   ],
   "jp": "「今度はお料理に挑戦してみましょう！」",
-  "en": "",
+  "en": "\"Next time, you simply must try your hand at cooking!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1529",
@@ -294,10 +294,10 @@
    191420
   ],
   "jp": "「いや、まぁ……そういう為にある技ではないのですが……」",
-  "en": "",
+  "en": "\"Well, um... That is not really what those techniques are for...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1530",
@@ -306,10 +306,10 @@
    191488
   ],
   "jp": "「一度、お手合わせ願いたいものだわ」",
-  "en": "",
+  "en": "\"I would dearly love to have a match with you sometime.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1531",
@@ -318,10 +318,10 @@
    191556
   ],
   "jp": "「お料理を？」",
-  "en": "",
+  "en": "\"A cooking match?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1532",
@@ -330,10 +330,10 @@
    191660
   ],
   "jp": "「違います！」",
-  "en": "",
+  "en": "\"Not cooking!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1533",
@@ -342,10 +342,10 @@
    191788
   ],
   "jp": "「ええ。競技でよければ、喜んで」",
-  "en": "",
+  "en": "\"Certainly. If it is for sport, I would be glad to.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1534",
@@ -354,10 +354,10 @@
    191856
   ],
   "jp": "「やはり姫様の情熱は抑えられないようですね」",
-  "en": "",
+  "en": "\"It appears that the Princess's passion cannot be contained after all.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1535",
@@ -366,10 +366,10 @@
    191892
   ],
   "jp": "「本当に、負けず嫌いだなあ」",
-  "en": "",
+  "en": "\"She really does hate losing.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1536",
@@ -378,10 +378,10 @@
    191960
   ],
   "jp": "「こほん。――で、あなたもこの世界に巻き込まれたの？」",
-  "en": "",
+  "en": "\"Ahem. --So, were you dragged into this world as well?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1537",
@@ -390,10 +390,10 @@
    192028
   ],
   "jp": "「あ、そ、それは……その……そういうわけではなく、進んでやってきたんですけれど……」",
-  "en": "",
+  "en": "\"Ah, w-well... um... Not exactly. I came here of my own accord, but...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1538",
@@ -402,10 +402,10 @@
    192096
   ],
   "jp": "「その割には、キョロキョロして落ち着かなかったぜ」",
-  "en": "",
+  "en": "\"For someone who came here on purpose, you sure were lookin' every which way.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1539",
@@ -414,10 +414,10 @@
    192164
   ],
   "jp": "「そ、その……笑わないでくれます、か？」",
-  "en": "",
+  "en": "\"U-Um... Promise you won't laugh?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1540",
@@ -426,10 +426,10 @@
    192200
   ],
   "jp": "「目的を笑うだなんて、そんな」",
-  "en": "",
+  "en": "\"We'd never laugh at your reasons.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1541",
@@ -438,10 +438,10 @@
    192268
   ],
   "jp": "「い、いえ……実は、と、言いますと……」",
-  "en": "",
+  "en": "\"N-No, it is just... The truth is, well, you see...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1542",
@@ -450,10 +450,10 @@
    192336
   ],
   "jp": "「流れ星を追って、ここに来たんじゃないの？」",
-  "en": "",
+  "en": "\"Didn't you come here chasing the shooting stars?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1543",
@@ -462,10 +462,10 @@
    192404
   ],
   "jp": "「そ、その……はずだったんですが、いつの間にやら行く先を見失っていて、それで……」",
-  "en": "",
+  "en": "\"Th-That was... the plan, but somewhere along the way I lost track of where I was going, and then...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1544",
@@ -474,10 +474,10 @@
    192440
   ],
   "jp": "「もしかして……」",
-  "en": "",
+  "en": "\"Could it be that you're...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1545",
@@ -486,10 +486,10 @@
    192508
   ],
   "jp": "「迷子に？」",
-  "en": "",
+  "en": "\"Lost?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1546",
@@ -498,10 +498,10 @@
    192636
   ],
   "jp": "「は、はいぃ……\\s03」",
-  "en": "",
+  "en": "\"Y-Yesss...\\s03\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1547",
@@ -510,10 +510,10 @@
    192812
   ],
   "jp": "「この人……完全にドジっ娘だわ……」",
-  "en": "",
+  "en": "\"This girl... is a klutz through and through...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1548",
@@ -522,10 +522,10 @@
    192880
   ],
   "jp": "「わ、笑ってはいけませんわ……っ」",
-  "en": "",
+  "en": "\"W-We must not laugh at her...!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1549",
@@ -534,10 +534,10 @@
    192948
   ],
   "jp": "「わ、わたしも……それくらいキャラ立てた方がっ……!?」",
-  "en": "",
+  "en": "\"M-Maybe I need a quirk like that to make my character stand out, too...!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1550",
@@ -546,10 +546,10 @@
    193024
   ],
   "jp": "「咲良さん。彼女の目指す場所は、私達の目的と近しいものかと思います」",
-  "en": "",
+  "en": "\"Sakura-san. I believe that the place she is trying to reach is close to our own objective.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1551",
@@ -558,10 +558,10 @@
    193092
   ],
   "jp": "「うん。きっと、そうだね。あなたが味方になってくれれば、とっても心強いよ」",
-  "en": "",
+  "en": "\"Yeah. I'm sure it is. It would be a huge help to have you on our side.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1552",
@@ -570,10 +570,10 @@
    193160
   ],
   "jp": "「け、けれど、私は……」",
-  "en": "",
+  "en": "\"B-But I am...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1553",
@@ -582,10 +582,10 @@
    193228
   ],
   "jp": "「道がわからなければ、指し示せばいいだけよ。私達が向かう先は――」",
-  "en": "",
+  "en": "\"If you don't know the way, somebody just has to point you there. And where we're going is--\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1554",
@@ -594,10 +594,10 @@
    193264
   ],
   "jp": "「フィーニスの塔！」",
-  "en": "",
+  "en": "\"The Tower of Finis!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1555",
@@ -606,10 +606,10 @@
    193332
   ],
   "jp": "「一緒に、行きましょう」",
-  "en": "",
+  "en": "\"Come with us.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1556",
@@ -618,10 +618,10 @@
    193436
   ],
   "jp": "「……はい！」",
-  "en": "",
+  "en": "\"...I shall!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1557",
@@ -630,10 +630,10 @@
    193844
   ],
   "jp": "「って、チェルシー！　そっちじゃなーい！」",
-  "en": "",
+  "en": "\"Wait, Chelsea! Not that waaay!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1558",
@@ -642,10 +642,10 @@
    193972
   ],
   "jp": "「えっ、ええっ!?」",
-  "en": "",
+  "en": "\"Huh? Whaaat!?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1559",
@@ -702,10 +702,10 @@
    284512
   ],
   "jp": "アゼル",
-  "en": "",
+  "en": "Azel",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1560",
@@ -714,10 +714,10 @@
    194260
   ],
   "jp": "「これで最後の星が潰えたか……」",
-  "en": "",
+  "en": "\"With this, the last star has burned out...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1561",
@@ -726,10 +726,10 @@
    194328
   ],
   "jp": "「近づいてきたようだな」",
-  "en": "",
+  "en": "\"It would seem that they draw near.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1562",
@@ -738,10 +738,10 @@
    194396
   ],
   "jp": "「だが、これでいい」",
-  "en": "",
+  "en": "\"Yet this is as it should be.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1563",
@@ -750,10 +750,10 @@
    194464
   ],
   "jp": "「願いと想いの力を全て受け止めること」",
-  "en": "",
+  "en": "\"To take in all the power of their wishes and their feelings.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1564",
@@ -762,10 +762,10 @@
    194532
   ],
   "jp": "「それを討ち果たしてこそ、主の念願を叶えることが可能になる」",
-  "en": "",
+  "en": "\"Only by vanquishing that power can the Lord's dearest wish be granted.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1565",
@@ -774,10 +774,10 @@
    194600
   ],
   "jp": "「その為の勇士召喚、異世界からの訪問者」",
-  "en": "",
+  "en": "\"To that end were the heroes summoned, these visitors from other worlds.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1566",
@@ -786,10 +786,10 @@
    194668
   ],
   "jp": "「そう、これが最後の希望……」",
-  "en": "",
+  "en": "\"Yes, this is the final hope...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1567",
@@ -798,9 +798,9 @@
    194736
   ],
   "jp": "「この運命に、抗える力を！」",
-  "en": "",
+  "en": "\"The power to defy this fate!\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  }
 ]

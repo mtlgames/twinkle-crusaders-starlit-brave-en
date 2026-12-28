@@ -18,10 +18,10 @@
    337092
   ],
   "jp": "「おおっ、一体何が？」",
-  "en": "",
+  "en": "\"Whoa, what's going on here?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2403",
@@ -30,10 +30,10 @@
    337196
   ],
   "jp": "「ぬっふっふ……」",
-  "en": "",
+  "en": "\"Nyeh heh heh...\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2404",
@@ -42,10 +42,10 @@
    337280
   ],
   "jp": "「お兄ちゃんのために、あたしからのにくい心遣いっ」",
-  "en": "",
+  "en": "\"It's a super thoughtful little treat, from me to you, Big Bro!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2405",
@@ -54,10 +54,10 @@
    337348
   ],
   "jp": "「今回は、チビスケのエクストラアタックについて説明するぜ！」",
-  "en": "",
+  "en": "\"This time, we're gonna explain the squirt's Extra Attacks!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2406",
@@ -66,10 +66,10 @@
    337452
   ],
   "jp": "「あーーっ!?」",
-  "en": "",
+  "en": "\"Aaaah!?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2407",
@@ -78,10 +78,10 @@
    337572
   ],
   "jp": "「ちょっとパンダちゃん！　あたしの台詞取らないでよっ！」",
-  "en": "",
+  "en": "\"Hey, Panda-chan! Don't steal my lines!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2408",
@@ -90,10 +90,10 @@
    337656
   ],
   "jp": "「固いことは言いっこなしだぜ」",
-  "en": "",
+  "en": "\"Aw, don't be such a stickler.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2409",
@@ -102,10 +102,10 @@
    337724
   ],
   "jp": "「ぶぅ……」",
-  "en": "",
+  "en": "\"Boooo...\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2410",
@@ -114,10 +114,10 @@
    337760
   ],
   "jp": "「まぁまぁ」",
-  "en": "",
+  "en": "\"Now, now.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2411",
@@ -126,10 +126,10 @@
    337796
   ],
   "jp": "「ここは機嫌直して、マカロンのこと教えてよ」",
-  "en": "",
+  "en": "\"Come on, cheer up and tell us about yourself, Macaroon.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2412",
@@ -138,10 +138,10 @@
    337864
   ],
   "jp": "「もう……しょーがないなっ」",
-  "en": "",
+  "en": "\"Jeez... Well, if I HAVE to!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2413",
@@ -150,10 +150,10 @@
    337932
   ],
   "jp": "「特別にっ、あたしのエクストラアタックについて、説明してあげるっ」",
-  "en": "",
+  "en": "\"Just this once, I'll explain all about my Extra Attacks!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2414",
@@ -162,10 +162,10 @@
    337968
   ],
   "jp": "「おお～」",
-  "en": "",
+  "en": "\"Ooooh!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2415",
@@ -174,10 +174,10 @@
    338036
   ],
   "jp": "「お兄ちゃんは、あたしのエクストラアタックが二種類あるの、もう知ってるよね？」",
-  "en": "",
+  "en": "\"You already know I've got two kinds of Extra Attack, right, Big Bro?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2416",
@@ -186,10 +186,10 @@
    338072
   ],
   "jp": "「うん。散々苦しめられてきたからね」",
-  "en": "",
+  "en": "\"Yeah. They've given me no end of trouble.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2417",
@@ -198,10 +198,10 @@
    338148
   ],
   "jp": "「にひひ。一つ目は、ひっさつ『バーンコメットスプラッシュ』！」",
-  "en": "",
+  "en": "\"Nihihi. Number one is my deadly 'Burn Comet Splash'!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2418",
@@ -210,10 +210,10 @@
    338184
   ],
   "jp": "「相手にダメージを与えつつ、自分の魔法Ｌｖに応じて相手の待機時間を追加するの」",
-  "en": "",
+  "en": "\"It does damage AND adds to the enemy's wait time! How much depends on my magic LV.\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2419",
@@ -222,10 +222,10 @@
    338220
   ],
   "jp": "「詠唱したりすると、相手を押し下げる効果が上がるわけだな」",
-  "en": "",
+  "en": "\"So if you Charge first, it pushes the enemy back even farther.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2420",
@@ -234,10 +234,10 @@
    338324
   ],
   "jp": "「もう一つは、ちょーひっさつ『レギオニックウィーバー』！」",
-  "en": "",
+  "en": "\"And the other one is my super-duper deadly 'Legionic Weaver'!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2421",
@@ -246,10 +246,10 @@
    338360
   ],
   "jp": "「味方全員の魔法Ｌｖと基本攻撃力を大幅に上昇させちゃう、すんっごいサポート技なんだっ」",
-  "en": "",
+  "en": "\"It gives everyone on our side a huge boost to magic LV and base attack power! It's an amaaazing support move!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2422",
@@ -258,10 +258,10 @@
    338396
   ],
   "jp": "「卑怯くさいぜ」",
-  "en": "",
+  "en": "\"Smells like cheating to me.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2423",
@@ -270,10 +270,10 @@
    338432
   ],
   "jp": "「心意気は、いつも正々堂々っ！」",
-  "en": "",
+  "en": "\"In SPIRIT, I'm always fair and square!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2424",
@@ -282,10 +282,10 @@
    338508
   ],
   "jp": "「ちなみに、味方の各シンボルが攻撃を終了するまでその効果は継続するけど、重複はしないから注意してねっ」",
-  "en": "",
+  "en": "\"By the way, the effect lasts until each ally's symbol finishes its attack, but it doesn't stack, so watch out!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2425",
@@ -294,10 +294,10 @@
    338612
   ],
   "jp": "「使い方は、天使と同じでボタン選択型だな」",
-  "en": "",
+  "en": "\"You use it the same way as the angel's. Just pick one with the buttons.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2426",
@@ -306,10 +306,10 @@
    338680
   ],
   "jp": "「どっちを選んでも、あたしの強さは変わらないけどねっ」",
-  "en": "",
+  "en": "\"Whichever one you pick, I'm just as strong!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2427",
@@ -318,10 +318,10 @@
    338716
   ],
   "jp": "「それじゃあ、この二つのエクストラアタックを組み合わせて使ったりすると……」",
-  "en": "",
+  "en": "\"So then, if we used these two Extra Attacks in combination...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2428",
@@ -330,10 +330,10 @@
    338784
   ],
   "jp": "「ククク……その威力は、やってみてのお楽しみだぜ！」",
-  "en": "",
+  "en": "\"Heh heh heh... As for how much that'll hurt, you'll have to try it and see!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2429",
@@ -342,10 +342,10 @@
    338888
   ],
   "jp": "「これで一通り、説明は終わったんだけど……」",
-  "en": "",
+  "en": "\"So that's pretty much everything explained, but...\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2430",
@@ -354,10 +354,10 @@
    338956
   ],
   "jp": "「今回のチュートリアル、まだ復習しとくか？」",
-  "en": "",
+  "en": "\"Wanna go over this tutorial one more time?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2431",
@@ -371,10 +371,10 @@
    397552
   ],
   "jp": "「本当に？」",
-  "en": "",
+  "en": "\"Are you sure?\"",
   "box": "dialogue",
   "speaker": "マカロン / リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2432",
@@ -383,10 +383,10 @@
    339204
   ],
   "jp": "「よーし、マカロンと協力して戦うぞっ！」",
-  "en": "",
+  "en": "\"All right! Let's team up and fight, Macaroon!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2433",
@@ -395,10 +395,10 @@
    339272
   ],
   "jp": "「にひひっ。お兄ちゃんの手助けなんか、いらないけどねっ」",
-  "en": "",
+  "en": "\"Nihihi! Not that I need any help from you, Big Bro!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2434",
@@ -407,10 +407,10 @@
    345816
   ],
   "jp": "ここに来てたらエラーだよ",
-  "en": "",
+  "en": "If you're seeing this, it's an error.",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2435",
@@ -455,10 +455,10 @@
    353984
   ],
   "jp": "「あれ？　さっきとかなりテンション違いますが」",
-  "en": "",
+  "en": "\"Huh? The mood's awfully different from a moment ago.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2439",
@@ -467,10 +467,10 @@
    354044
   ],
   "jp": "「――さて！　このチュートリアルコーナーは、クル☆くるのバトルをいっぱい楽しんでもらう為のコーナーです」",
-  "en": "",
+  "en": "\"--Now then! This Tutorial Corner is here to help you have lots and lots of fun with the battles in KuruKuru!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2440",
@@ -479,10 +479,10 @@
    354072
   ],
   "jp": "「いきなりバトルと言われても、いったい何をすればいいのやら……」",
-  "en": "",
+  "en": "\"You say battles, but I have no idea what I'm supposed to do...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2441",
@@ -491,10 +491,10 @@
    354132
   ],
   "jp": "「物は試し。まずは何事もチャレンジ、だよ\\s04」",
-  "en": "",
+  "en": "\"You never know until you try. The first step is always to give it a go, okay?\\s04\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2442",
@@ -503,10 +503,10 @@
    354160
   ],
   "jp": "「は、はいっ」",
-  "en": "",
+  "en": "\"Y-Yes!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2443",
@@ -515,10 +515,10 @@
    354220
   ],
   "jp": "「じゃあ、まず……バトル画面を見てみてね」",
-  "en": "",
+  "en": "\"Then first... take a look at the battle screen.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2444",
@@ -527,10 +527,10 @@
    354288
   ],
   "jp": "「これはＨＰといって、敵と味方の体力みたいなものだね」",
-  "en": "",
+  "en": "\"This is called HP. Think of it as the stamina of your enemies and allies.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2445",
@@ -539,10 +539,10 @@
    354316
   ],
   "jp": "「攻撃を与えたり受けたりすると、ＨＰが減っていくんだ」",
-  "en": "",
+  "en": "\"When you attack, the enemy loses HP. When you get hit, you lose HP.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2446",
@@ -551,10 +551,10 @@
    354344
   ],
   "jp": "「もしかして、敵のＨＰをゼロにすれば勝ちってことですか？」",
-  "en": "",
+  "en": "\"So does that mean we win if we get the enemy's HP down to zero?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2447",
@@ -563,10 +563,10 @@
    354412
   ],
   "jp": "「そう！　その通り！」",
-  "en": "",
+  "en": "\"Yes! Exactly right!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2448",
@@ -575,10 +575,10 @@
    354440
   ],
   "jp": "「逆に、味方のＨＰがゼロになっちゃうとゲームオーバーになるから注意してね」",
-  "en": "",
+  "en": "\"But if your own side's HP drops to zero, it's game over, so be careful.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2449",
@@ -587,10 +587,10 @@
    354508
   ],
   "jp": "「そしてこっちはＳＴＵＮゲージといって、これも攻撃することによって減っていくんだよ」",
-  "en": "",
+  "en": "\"And over here is the STUN gauge. Attacks make this one go down, too.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2450",
@@ -599,10 +599,10 @@
    354536
   ],
   "jp": "「この星がなくなると、どうなるんですか？」",
-  "en": "",
+  "en": "\"What happens when these stars run out?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2451",
@@ -611,10 +611,10 @@
    354604
   ],
   "jp": "「気絶してしばらく動けなくなっちゃうの」",
-  "en": "",
+  "en": "\"They get stunned and can't move for a while.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2452",
@@ -623,10 +623,10 @@
    354632
   ],
   "jp": "「おお！　それはチャンスですね」",
-  "en": "",
+  "en": "\"Oh! That sounds like a great chance.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2453",
@@ -635,10 +635,10 @@
    354692
   ],
   "jp": "「うん。けど『ＳＴＵＮゲージがゼロになった時に攻撃を受けたキャラクター』だけが気絶するから、それは注意してね」",
-  "en": "",
+  "en": "\"Right. But only 'the character hit when the STUN gauge drops to zero' gets stunned, so keep that in mind.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2454",
@@ -647,10 +647,10 @@
    354720
   ],
   "jp": "「なるほど。じゃあ、味方のＳＴＵＮゲージがゼロになっても、僕とリア先輩が同時に気絶することはないんですね」",
-  "en": "",
+  "en": "\"I see. So even if our STUN gauge hits zero, you and I won't both be stunned at the same time, Ria-senpai.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2455",
@@ -659,10 +659,10 @@
    354780
   ],
   "jp": "「そうだね。けど、気絶をさせるタイミングは攻撃をすることだけじゃないんだ」",
-  "en": "",
+  "en": "\"That's right. But attacking isn't the only thing that can trigger a stun.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2456",
@@ -671,10 +671,10 @@
    354808
   ],
   "jp": "「そうなんですかっ！」",
-  "en": "",
+  "en": "\"It isn't!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2457",
@@ -683,10 +683,10 @@
    354868
   ],
   "jp": "「それについては、また追々話すとして――」",
-  "en": "",
+  "en": "\"I'll tell you more about that later on--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2458",
@@ -695,10 +695,10 @@
    354936
   ],
   "jp": "「次はこれを見てくれる？」",
-  "en": "",
+  "en": "\"Next, could you take a look at this?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2459",
@@ -707,10 +707,10 @@
    354964
   ],
   "jp": "「なんですか……？」",
-  "en": "",
+  "en": "\"What is it...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2460",
@@ -719,10 +719,10 @@
    354992
   ],
   "jp": "「ＥＸゲージっていうんだけど……これも後でのお楽しみ♪」",
-  "en": "",
+  "en": "\"It's called the EX gauge, but... that's another treat for later~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2461",
@@ -731,10 +731,10 @@
    355020
   ],
   "jp": "「もったいぶらないで教えて下さいよ」",
-  "en": "",
+  "en": "\"Please don't keep me in suspense. Just tell me!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2462",
@@ -743,10 +743,10 @@
    355088
   ],
   "jp": "「くすくす、焦らされるのもなかなかいいでしょ？」",
-  "en": "",
+  "en": "\"Hehe. Being kept waiting can be fun too, don't you think?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2463",
@@ -755,10 +755,10 @@
    355156
   ],
   "jp": "「次はこれ。クル☆くるバトルの状況が一目でわかる『タイムライン』を見てみてね」",
-  "en": "",
+  "en": "\"This one's next. Take a look at the 'timeline', which shows you the state of a KuruKuru battle at a glance.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2464",
@@ -767,10 +767,10 @@
    355224
   ],
   "jp": "「あれ？　なんか僕とかリア先輩のマークがありますね。あ、魔族のもある」",
-  "en": "",
+  "en": "\"Huh? There are marks here for me and Ria-senpai. Oh, and one for the demon, too.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2465",
@@ -779,10 +779,10 @@
    355252
   ],
   "jp": "「このマークは『シンボル』といって、キャラクターの位置関係を表すものだね」",
-  "en": "",
+  "en": "\"These marks are called 'symbols.' They show where the characters are in relation to each other.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2466",
@@ -791,10 +791,10 @@
    355280
   ],
   "jp": "「戦闘が始まると、このシンボルが左の方へ向かって動き出すんだ」",
-  "en": "",
+  "en": "\"When the battle starts, the symbols begin moving to the left.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2467",
@@ -803,10 +803,10 @@
    355348
   ],
   "jp": "「あれ……このＡＣＴってところが行き止まりみたいですけど」",
-  "en": "",
+  "en": "\"Huh... It looks like they hit a dead end at this ACT thing, though.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2468",
@@ -815,10 +815,10 @@
    355416
   ],
   "jp": "「シンボルがこのＡＣＴに到着すると、ようやくキャラクターの行動開始！」",
-  "en": "",
+  "en": "\"When a symbol arrives at ACT, that character finally gets to do something!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2469",
@@ -827,10 +827,10 @@
    355476
   ],
   "jp": "「行動が終了すると、また右の方に戻っていくんだ。そしてまたＡＣＴに向かって動き出すんだよ」",
-  "en": "",
+  "en": "\"Once the action is over, they go back to the right. Then they start moving toward ACT all over again.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2470",
@@ -839,10 +839,10 @@
    355504
   ],
   "jp": "「なるほど……この画面自体が時間軸のようになっているというわけですね」",
-  "en": "",
+  "en": "\"I see... So the whole screen works like one big timeline.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2471",
@@ -851,10 +851,10 @@
    355564
   ],
   "jp": "「ご名答！」",
-  "en": "",
+  "en": "\"Exactly right!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2472",
@@ -863,10 +863,10 @@
    355592
   ],
   "jp": "「左に向かっていくスピードは、敵味方共に同じか」",
-  "en": "",
+  "en": "\"And everyone moves left at the same speed, friend or foe.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2473",
@@ -875,10 +875,10 @@
    355652
   ],
   "jp": "「だから、この画面を見ることで『どちらが先に攻撃できるか』が、わかるんだよ」",
-  "en": "",
+  "en": "\"So by looking at this screen, you can tell 'who gets to attack first.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2474",
@@ -887,10 +887,10 @@
    355712
   ],
   "jp": "「じゃあ、せっかくＡＣＴに到着したわけだし、実際に何かしらやってみよう！」",
-  "en": "",
+  "en": "\"Now then, since you've made it all the way to ACT, let's actually try something!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2475",
@@ -899,10 +899,10 @@
    355788
   ],
   "jp": "「ええっと……『攻撃』と『詠唱』がありますね。あと一つ灰色のボタンがありますけど、これはお察しですか」",
-  "en": "",
+  "en": "\"Let's see... There's 'Attack' and 'Charge.' There's also a grayed-out button, but I take it I'm not supposed to ask?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2476",
@@ -911,10 +911,10 @@
    355848
   ],
   "jp": "「そうそう。まずは基本的な行動から先に覚えていこうね\\s04」",
-  "en": "",
+  "en": "\"That's right. Let's start by learning the basic actions first, okay?\\s04\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2477",
@@ -923,10 +923,10 @@
    355876
   ],
   "jp": "「攻撃……は、文字通り霊術とかいうもので攻撃をすると」",
-  "en": "",
+  "en": "\"So Attack... is just what it says. I attack with those spirit arts of ours.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2478",
@@ -935,10 +935,10 @@
    355944
   ],
   "jp": "「うん。ここに属性のマークがあるでしょ？」",
-  "en": "",
+  "en": "\"Yep. See the element mark here?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2479",
@@ -947,10 +947,10 @@
    355972
   ],
   "jp": "「はい。闇って書いてあります」",
-  "en": "",
+  "en": "\"Yes. It says Dark.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2480",
@@ -959,10 +959,10 @@
    356040
   ],
   "jp": "「この属性に応じた霊術攻撃をするんだよ。シン君は闇の属性ということだね」",
-  "en": "",
+  "en": "\"You attack with spirit arts of that element. That means your element is Dark, Synn-kun.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2481",
@@ -971,10 +971,10 @@
    356068
   ],
   "jp": "「ふむふむ。いわゆる『たたかう』コマンドですね」",
-  "en": "",
+  "en": "\"Uh-huh. So it's your standard 'Fight' command.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2482",
@@ -983,10 +983,10 @@
    356184
   ],
   "jp": "「うわ！　なんか『攻撃』を選ぼうとしたら、僕が分身しましたよ!!」",
-  "en": "",
+  "en": "\"Whoa! I went to pick 'Attack,' and I split into two!!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2483",
@@ -995,10 +995,10 @@
    356252
   ],
   "jp": "「それは分身じゃなくて、行動が終了した時に戻る時のガイドが表示されてるんだよ」",
-  "en": "",
+  "en": "\"You didn't split in two. That's a guide showing where you'll go back to when your action is over.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2484",
@@ -1007,10 +1007,10 @@
    356280
   ],
   "jp": "「そっか……要は『行動が終了したら、この位置に戻ってくる』というわけですね」",
-  "en": "",
+  "en": "\"Oh, okay... So basically, it means 'this is where you'll end up after your action.'\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2485",
@@ -1019,10 +1019,10 @@
    356340
   ],
   "jp": "「うん。で、『攻撃』を選択すると、今度は攻撃対象を選択するんだ」",
-  "en": "",
+  "en": "\"Yep. And once you select 'Attack,' you choose a target to attack.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2486",
@@ -1031,10 +1031,10 @@
    356368
   ],
   "jp": "「今は１体しかいないですけど……」",
-  "en": "",
+  "en": "\"There's only one right now, though...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2487",
@@ -1043,10 +1043,10 @@
    356428
   ],
   "jp": "「敵は必ずしも１体とは限らないからね」",
-  "en": "",
+  "en": "\"Well, there won't always be just one enemy.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2488",
@@ -1055,10 +1055,10 @@
    356544
   ],
   "jp": "「あれ？　なんか攻撃対象を選んでたら、もう一体でてきましたよ!?　仲間を呼んだんですか!?」",
-  "en": "",
+  "en": "\"Huh? I was choosing a target, and another one showed up!? Did it call for backup!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2489",
@@ -1067,10 +1067,10 @@
    356572
   ],
   "jp": "「増援じゃなくて\\s02　これは攻撃を与えた時に、どれだけ戻されるかというガイドだよ」",
-  "en": "",
+  "en": "\"Those aren't reinforcements\\s02 It's a guide to how far back the enemy gets sent when your attack hits.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2490",
@@ -1079,10 +1079,10 @@
    356600
   ],
   "jp": "「戻る……？　攻撃を受けると、ＡＣＴから遠ざかるってことですか」",
-  "en": "",
+  "en": "\"Sent back...? You mean getting hit moves you farther away from ACT?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2491",
@@ -1091,10 +1091,10 @@
    356668
   ],
   "jp": "「そうだね。だから、自然と攻撃する機会も減っちゃうってわけ」",
-  "en": "",
+  "en": "\"That's right. So naturally, you get fewer chances to attack, too.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2492",
@@ -1103,10 +1103,10 @@
    356784
   ],
   "jp": "「今度は詠唱を選ぼうとしたら……わ！　また僕が分身した！」",
-  "en": "",
+  "en": "\"Now I'm trying to pick Charge, and... whoa! I split in two again!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2493",
@@ -1115,10 +1115,10 @@
    356852
   ],
   "jp": "「だーかーらー\\s02　これも分身じゃなくて、ガイド」",
-  "en": "",
+  "en": "\"Like I saaaid\\s02 You didn't split in two. It's a guide.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2494",
@@ -1127,10 +1127,10 @@
    356880
   ],
   "jp": "「これは何をガイドしてるんですか？」",
-  "en": "",
+  "en": "\"What is this one guiding me to?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2495",
@@ -1139,10 +1139,10 @@
    356940
   ],
   "jp": "「詠唱はね。霊力を高めて、パワーアップすることが出来るんだ」",
-  "en": "",
+  "en": "\"Well, when you Charge, you build up your spirit power and make yourself stronger.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2496",
@@ -1151,10 +1151,10 @@
    357008
   ],
   "jp": "「ここに攻撃ＬＶっていうのがあるでしょ？」",
-  "en": "",
+  "en": "\"See where it says attack LV here?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2497",
@@ -1163,10 +1163,10 @@
    357104
   ],
   "jp": "「これが私達の持つ霊力の目安で、ＬＶが大きければ大きいほどダメージも大きくなるんだよ」",
-  "en": "",
+  "en": "\"That's a measure of our spirit power. The higher the LV, the more damage we do.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2498",
@@ -1175,10 +1175,10 @@
    357132
   ],
   "jp": "「ほほ～～。ということは詠唱で、この攻撃ＬＶを上昇させることが出来るということですね」",
-  "en": "",
+  "en": "\"Ohhh. So by using Charge, I can raise this attack LV.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2499",
@@ -1187,10 +1187,10 @@
    357192
   ],
   "jp": "「うん、お利口さんだ♪　けど、詠唱には少しの間だけ時間がかかっちゃうんだよ」",
-  "en": "",
+  "en": "\"Yep, what a clever boy~ But Charging does take a little bit of time.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2500",
@@ -1199,10 +1199,10 @@
    357220
   ],
   "jp": "「じゃあこのガイドは、どれだけ時間がかかるか……ってことですね」",
-  "en": "",
+  "en": "\"Then this guide shows... how much time it's going to take.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2501",
@@ -1211,10 +1211,10 @@
    357280
   ],
   "jp": "「うん。しかも詠唱中は無防備になるから、攻撃を受けたりするともう大変」",
-  "en": "",
+  "en": "\"Yep. And you're defenseless while Charging, so if you get attacked, you're in big trouble.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2502",
@@ -1223,10 +1223,10 @@
    357340
   ],
   "jp": "「詠唱はキャンセルされちゃうし、いつもよりも多く戻されちゃうんだよ」",
-  "en": "",
+  "en": "\"Your Charge gets canceled, and you're sent back even farther than usual.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2503",
@@ -1235,10 +1235,10 @@
    357368
   ],
   "jp": "「パワーアップにはリスクがつきもの、というわけですね」",
-  "en": "",
+  "en": "\"So there's no powering up without a risk.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2504",
@@ -1247,10 +1247,10 @@
    357428
   ],
   "jp": "「まあ、そのタイミングを見計らう為のガイドと思ってくれればいいと思うよ」",
-  "en": "",
+  "en": "\"Well, just think of it as a guide to help you find the right moment.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2505",
@@ -1259,10 +1259,10 @@
    357456
   ],
   "jp": "「なるほど。なんとなくわかってきたぞ」",
-  "en": "",
+  "en": "\"I see. I think I'm starting to get the hang of this.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2506",
@@ -1271,10 +1271,10 @@
    357516
   ],
   "jp": "「じゃあ、実際に試してみる？」",
-  "en": "",
+  "en": "\"Then do you want to try it for real?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2507",
@@ -1283,10 +1283,10 @@
    357544
   ],
   "jp": "「……はい！　物は試し、ですからね！」",
-  "en": "",
+  "en": "\"...Yes! You never know until you try, right?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2508",
@@ -1295,10 +1295,10 @@
    357604
   ],
   "jp": "「そうそう、その意気♪　じゃあまずは『攻撃』を選んでみてね」",
-  "en": "",
+  "en": "\"That's the spirit~ Okay, first try choosing 'Attack.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2509",
@@ -1307,10 +1307,10 @@
    357696
   ],
   "jp": "「よし、決まった！」",
-  "en": "",
+  "en": "\"All right, direct hit!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2510",
@@ -1319,10 +1319,10 @@
    357756
   ],
   "jp": "「お見事！」",
-  "en": "",
+  "en": "\"Beautifully done!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2511",
@@ -1331,10 +1331,10 @@
    358016
   ],
   "jp": "「ガイドをよく見て。詠唱が終わる前に、敵がＡＣＴに到着しちゃうでしょ？」",
-  "en": "",
+  "en": "\"Take a good look at the guide. The enemy will reach ACT before you finish Charging, see?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2512",
@@ -1343,10 +1343,10 @@
    358044
   ],
   "jp": "「けど、攻撃されない時もあるかなあと思って……」",
-  "en": "",
+  "en": "\"I know, but I thought maybe they wouldn't attack me this time...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2513",
@@ -1355,10 +1355,10 @@
    358072
   ],
   "jp": "「そういう時がないとも限らないけど、まずは定石を覚えてから応用していこうね」",
-  "en": "",
+  "en": "\"I can't say that never happens, but let's learn the standard moves before we get creative, okay?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2514",
@@ -1367,10 +1367,10 @@
    358100
   ],
   "jp": "「ほ、ほい」",
-  "en": "",
+  "en": "\"O-Okey-doke.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2515",
@@ -1379,10 +1379,10 @@
    358220
   ],
   "jp": "「じゃあ次は、私の行動の時に『詠唱』を選んでみてね」",
-  "en": "",
+  "en": "\"Next, when it's my turn to act, try choosing 'Charge.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2516",
@@ -1391,10 +1391,10 @@
    358288
   ],
   "jp": "「あれ……なんか僕の時よりも戻り幅が少ないような……」",
-  "en": "",
+  "en": "\"Huh... You don't seem to go back as far as I did...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2517",
@@ -1403,10 +1403,10 @@
    358356
   ],
   "jp": "「うん。キャラクターによって、詠唱時間に違いがあったりするんだよ」",
-  "en": "",
+  "en": "\"Yep. The time it takes to Charge is different for each character.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2518",
@@ -1416,10 +1416,10 @@
    373544
   ],
   "jp": "「へえ～～」",
-  "en": "",
+  "en": "\"Ohhh...\"",
   "box": "dialogue",
   "speaker": "シン / ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2519",
@@ -1428,10 +1428,10 @@
    358444
   ],
   "jp": "「例えば私は詠唱時間が早い代わりに、行動終了後に戻る時間が遅かったりするんだ」",
-  "en": "",
+  "en": "\"I'm quick to Charge, for example, but in exchange, it takes me longer to get back to ACT after my action is over.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2520",
@@ -1440,10 +1440,10 @@
    358472
   ],
   "jp": "「なるほど。じゃあ、リア先輩は詠唱しまくればいいのかっ」",
-  "en": "",
+  "en": "\"I see. So you should just Charge like crazy, Ria-senpai!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2521",
@@ -1452,10 +1452,10 @@
    358532
   ],
   "jp": "「それも作戦の一つだね。けど実際は、状況に応じて色々やってみる方が楽しいと思うよ♪」",
-  "en": "",
+  "en": "\"That's one strategy. But really, I think it's more fun to try all sorts of things to suit the situation~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2522",
@@ -1464,10 +1464,10 @@
    358624
   ],
   "jp": "「しくしく……先輩のお願いを聞いてくれないよう、えぐえぐ」",
-  "en": "",
+  "en": "\"Sniffle... He won't do what his senpai asks. Boo hoo hoo.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2523",
@@ -1476,10 +1476,10 @@
    358652
   ],
   "jp": "「す、すみませんっ。つい出来心で……」",
-  "en": "",
+  "en": "\"I-I'm sorry! I just couldn't resist...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2524",
@@ -1488,10 +1488,10 @@
    358712
   ],
   "jp": "「な～んちゃって♪　今回の場合は、別に『攻撃』を選んでも特に問題はないしね」",
-  "en": "",
+  "en": "\"Just kidding~ This time, there's no real problem with choosing 'Attack' anyway.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2525",
@@ -1500,10 +1500,10 @@
    358740
   ],
   "jp": "「けど、詠唱した方がダメージも多く与えられるしなあ……」",
-  "en": "",
+  "en": "\"Still, you'd do more damage if you Charged first...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526",
@@ -1512,10 +1512,10 @@
    358800
   ],
   "jp": "「じゃあ、最初からそうするようにっ」",
-  "en": "",
+  "en": "\"Then do that from the start, mister!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2527",
@@ -1524,10 +1524,10 @@
    358828
   ],
   "jp": "「ひ、ひえ～～」",
-  "en": "",
+  "en": "\"Eeeeek!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2528",
@@ -1536,10 +1536,10 @@
    359008
   ],
   "jp": "「うん。バッチリだね！」",
-  "en": "",
+  "en": "\"Yep. That's perfect!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2529",
@@ -1548,10 +1548,10 @@
    359364
   ],
   "jp": "「これで一通りかな？」",
-  "en": "",
+  "en": "\"I guess that about covers it?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2530",
@@ -1560,10 +1560,10 @@
    359424
   ],
   "jp": "「今回のチュートリアル、もう一度聞く？」",
-  "en": "",
+  "en": "\"Do you want to hear this tutorial again?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2531",
@@ -1572,10 +1572,10 @@
    359736
   ],
   "jp": "「いやあ、わかりやすい説明。さすがリア先輩」",
-  "en": "",
+  "en": "\"Wow, that was so easy to follow. That's Ria-senpai for you.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2532",
@@ -1584,10 +1584,10 @@
    359840
   ],
   "jp": "「えっへん！　なんてったって先輩だもん♪」",
-  "en": "",
+  "en": "\"Ahem! Well, I AM your senpai, after all~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2533",
@@ -1596,10 +1596,10 @@
    359900
   ],
   "jp": "「じゃあ、実戦に移っちゃおう。今度は真剣勝負だから、頑張っていこうね♪」",
-  "en": "",
+  "en": "\"Then let's move on to a real battle. This one's for keeps, so let's do our best~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2534",
@@ -1608,10 +1608,10 @@
    360104
   ],
   "jp": "「わわ！　なんかユニゾンアタックとか出たっ!?」",
-  "en": "",
+  "en": "\"Whoa! Something called a Unison Attack popped up!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2535",
@@ -1620,10 +1620,10 @@
    360164
   ],
   "jp": "「いわゆる合体攻撃だね」",
-  "en": "",
+  "en": "\"It's a combined attack. We become one!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2536",
@@ -1632,10 +1632,10 @@
    360192
   ],
   "jp": "「が、合体!?」",
-  "en": "",
+  "en": "\"B-Become one!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2537",
@@ -1644,10 +1644,10 @@
    360252
   ],
   "jp": "「うん。ユニゾンアタックは大ダメージを与えることができる戦法の一つなんだけど……」",
-  "en": "",
+  "en": "\"Yep. A Unison Attack is one of the ways you can deal massive damage, but...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2538",
@@ -1656,10 +1656,10 @@
    360312
   ],
   "jp": "「詳しくは次回のお楽しみ♪」",
-  "en": "",
+  "en": "\"You'll have to wait until next time for the details~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2539",
@@ -1668,10 +1668,10 @@
    360340
   ],
   "jp": "「えぇ～～」",
-  "en": "",
+  "en": "\"Awwww.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2540",
@@ -1680,10 +1680,10 @@
    360400
   ],
   "jp": "「とりあえずは『攻撃』を選択して、ユニゾンリーダーを選んじゃおうね」",
-  "en": "",
+  "en": "\"For now, select 'Attack' and choose a Unison leader, okay?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2541",
@@ -1692,10 +1692,10 @@
    360460
   ],
   "jp": "「あとは、普通の霊術攻撃と同じく、攻撃対象を選ぶべし」",
-  "en": "",
+  "en": "\"After that, thou shalt choose a target, just like with a normal spirit arts attack.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2542",
@@ -1704,10 +1704,10 @@
    360488
   ],
   "jp": "「これって詠唱も出来たりするんでしょうかね？」",
-  "en": "",
+  "en": "\"I wonder, can you Charge with this, too?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2543",
@@ -1716,10 +1716,10 @@
    360548
   ],
   "jp": "「してもいいけど、どうなっても知らないよ♪」",
-  "en": "",
+  "en": "\"You can, but I won't be responsible for what happens~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2544",
@@ -1728,10 +1728,10 @@
    360576
   ],
   "jp": "「ううっ、露骨な笑顔が怖いっ」",
-  "en": "",
+  "en": "\"Urgh, that great big smile is scary!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2545",
@@ -1740,10 +1740,10 @@
    360764
   ],
   "jp": "「ランブル!?　なななな、なんだこれわっ」",
-  "en": "",
+  "en": "\"A Rumble!? Wh-What in the world is thiiis!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2546",
@@ -1752,10 +1752,10 @@
    360824
   ],
   "jp": "「どうどう落ち着いて。ＡＣＴに敵と同時に到着したから『ランブルアタック』に発展したんだね」",
-  "en": "",
+  "en": "\"Whoa there, easy now. You reached ACT at the same time as an enemy, so it turned into a 'Rumble Attack.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2547",
@@ -1764,10 +1764,10 @@
    360852
   ],
   "jp": "「どういうことですかっ」",
-  "en": "",
+  "en": "\"What does that mean!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2548",
@@ -1776,10 +1776,10 @@
    360912
   ],
   "jp": "「いわゆる力と力のぶつかりあい……ランブルを制する者はクル☆くるを制す！」",
-  "en": "",
+  "en": "\"It's a clash of power against power... Whoever rules the Rumble rules KuruKuru!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2549",
@@ -1788,10 +1788,10 @@
    361000
   ],
   "jp": "「詳しくはＣＭ２の後で♪」",
-  "en": "",
+  "en": "\"More on that after commercial break number two~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2550",
@@ -1800,10 +1800,10 @@
    361028
   ],
   "jp": "「わけわかりません」",
-  "en": "",
+  "en": "\"You've completely lost me.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2551",
@@ -1812,10 +1812,10 @@
    361088
   ],
   "jp": "「とにかく、ランブルアタックのリーダーを選択してみよう。属性、または攻撃ＬＶで勝っていれば、ランブルで勝てるはずだよ」",
-  "en": "",
+  "en": "\"Anyway, pick a Rumble Attack leader. With an elemental advantage or a higher attack LV, you should win the Rumble.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2552",
@@ -1824,10 +1824,10 @@
    361276
   ],
   "jp": "「今、なんかピューッと動きませんでしたか？」",
-  "en": "",
+  "en": "\"Did I just go zooming forward?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2553",
@@ -1836,10 +1836,10 @@
    361336
   ],
   "jp": "「ＧＯのタイミングで、ついついボタンを押しちゃわなかった？」",
-  "en": "",
+  "en": "\"Did you happen to press a button right on GO?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2554",
@@ -1848,10 +1848,10 @@
    361364
   ],
   "jp": "「ええ。なんかノリノリだったんで、ついつい」",
-  "en": "",
+  "en": "\"Yeah. I got caught up in the moment and just couldn't help it.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2555",
@@ -1860,10 +1860,10 @@
    361424
   ],
   "jp": "「ずばりロケットスタートが発動したんだよ♪」",
-  "en": "",
+  "en": "\"That, my friend, was a Rocket Start~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2556",
@@ -1872,10 +1872,10 @@
    361452
   ],
   "jp": "「ロケットスタート!?」",
-  "en": "",
+  "en": "\"A Rocket Start!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2557",
@@ -1884,10 +1884,10 @@
    361512
   ],
   "jp": "「ＧＯのタイミングに合わせてうまくボタンを押すと、バトル開始時にぐぐっとＡＣＴに近づくんだ」",
-  "en": "",
+  "en": "\"If you time it right and press a button on GO, you shoot closer to ACT when the battle begins.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2558",
@@ -1896,10 +1896,10 @@
    361600
   ],
   "jp": "「そうすると、主導権を取りやすくなるでしょ。敵よりも先に攻撃できるから、バトルを有利に運ぶ為にもガンガン狙っていこうね」",
-  "en": "",
+  "en": "\"That makes it easier to take the lead. You can attack before the enemy does, so go for it every time to get the upper hand!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2559",
@@ -1908,10 +1908,10 @@
    361628
   ],
   "jp": "「なるほど……これは便利だっ」",
-  "en": "",
+  "en": "\"I see... That sure is handy!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2560",
@@ -1920,10 +1920,10 @@
    361832
   ],
   "jp": "「さて、早速ですが流星町にお住まいの牛乳バンザイ君からお便りが届いてます♪」",
-  "en": "",
+  "en": "\"Now then, first up, we have a letter from Milk Banzai-kun of Ryusei Town~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2561",
@@ -1932,10 +1932,10 @@
    361908
   ],
   "jp": "「『前回のチュートリアルで、色々と疑問が残ったままですが、いつ教えてくれるのでしょうか？』」",
-  "en": "",
+  "en": "\"'The last tutorial left me with all kinds of questions. When are you going to answer them?'\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2562",
@@ -1944,10 +1944,10 @@
    361984
   ],
   "jp": "「ズバリ、今教えちゃいます！」",
-  "en": "",
+  "en": "\"The answer is... right now!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2563",
@@ -1956,10 +1956,10 @@
    362060
   ],
   "jp": "「リアちゃんサイコー！　ヒャッフー！」",
-  "en": "",
+  "en": "\"Ria-chan, you're the greatest! Woo-hoo!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2564",
@@ -1968,10 +1968,10 @@
    362120
   ],
   "jp": "「なんだ、このノリは……？」",
-  "en": "",
+  "en": "\"What's with the vibe in here...?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2565",
@@ -1980,10 +1980,10 @@
    362208
   ],
   "jp": "「まず、今回のバトル参加者は、私と――」",
-  "en": "",
+  "en": "\"First, the fighters in today's battle are me--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2566",
@@ -1992,10 +1992,10 @@
    362452
   ],
   "jp": "「アタシと」",
-  "en": "",
+  "en": "\"Me--\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2567",
@@ -2004,10 +2004,10 @@
    362540
   ],
   "jp": "「私と」",
-  "en": "",
+  "en": "\"Me--\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2568",
@@ -2016,10 +2016,10 @@
    362680
   ],
   "jp": "「私よ」",
-  "en": "",
+  "en": "\"And me.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2569",
@@ -2028,10 +2028,10 @@
    362920
   ],
   "jp": "「俺様の出番は？」",
-  "en": "",
+  "en": "\"When do I get my turn?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2570",
@@ -2040,10 +2040,10 @@
    363012
   ],
   "jp": "「もうちょっと待っててね\\s04」",
-  "en": "",
+  "en": "\"Just wait a little bit longer, okay?\\s04\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2571",
@@ -2052,10 +2052,10 @@
    363256
   ],
   "jp": "「はーい♪」",
-  "en": "",
+  "en": "\"Okaaay~\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2572",
@@ -2064,10 +2064,10 @@
    363316
   ],
   "jp": "「私も含めて、みんなはそれぞれ違った天使の守護を受けているの。それが『属性』というものなのです」",
-  "en": "",
+  "en": "\"Each of us, me included, is protected by a different angel. And that is what we call an 'element.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2573",
@@ -2076,10 +2076,10 @@
    363400
   ],
   "jp": "「烈火の天使、ヴァルカネルってことは炎かな」",
-  "en": "",
+  "en": "\"Mine's Valkanel, the Angel of Raging Flame, so I guess that makes me Fire.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2574",
@@ -2088,10 +2088,10 @@
    363428
   ],
   "jp": "「碧水の天使、スリセル様は水の属性ですね」",
-  "en": "",
+  "en": "\"Slicel-sama is the Angel of Blue Waters, so my element is Aqua.\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2575",
@@ -2100,10 +2100,10 @@
    363456
   ],
   "jp": "「迅雷の天使、エクラエルは雷ね」",
-  "en": "",
+  "en": "\"Eclael is the Angel of Swift Lightning, so I'm Thunder.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2576",
@@ -2112,10 +2112,10 @@
    363484
   ],
   "jp": "そして私が閃光の天使、ルミエル。だから光だね。ちなみにシン君は漆黒の天使アヴァンシェル、闇の属性なんだよ」",
-  "en": "",
+  "en": "\"And mine is Lumiel, the Angel of Flashing Light, so I'm Light. Synn-kun has Avanchel, the Angel of Jet Black, so he's Dark.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2577",
@@ -2124,10 +2124,10 @@
    363512
   ],
   "jp": "「この属性には相性があって、炎と水と雷はそれぞれ３すくみになっているんだ」",
-  "en": "",
+  "en": "\"Some elements are stronger than others. Fire, Aqua and Thunder work like rock-paper-scissors.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2578",
@@ -2136,10 +2136,10 @@
    363572
   ],
   "jp": "「炎は雷に強くて」",
-  "en": "",
+  "en": "\"Fire is strong against Thunder,\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2579",
@@ -2148,10 +2148,10 @@
    363600
   ],
   "jp": "「水は炎に強くて」",
-  "en": "",
+  "en": "\"Aqua is strong against Fire,\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2580",
@@ -2160,10 +2160,10 @@
    363628
   ],
   "jp": "「雷は水に強くて」",
-  "en": "",
+  "en": "\"and Thunder is strong against Aqua.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2581",
@@ -2172,10 +2172,10 @@
    363724
   ],
   "jp": "「全員、自己主張が強いぜ」",
-  "en": "",
+  "en": "\"And all three of you come on strong.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2582",
@@ -2184,10 +2184,10 @@
    363800
   ],
   "jp": "「けど、光と闇はどうなるのかな？」",
-  "en": "",
+  "en": "\"But what about Light and Dark, I wonder?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2583",
@@ -2196,10 +2196,10 @@
    363876
   ],
   "jp": "「ククク……知ってるくせに、可愛いぜリアちゃん！」",
-  "en": "",
+  "en": "\"Heh heh heh... As if you didn't know. You're adorable, Ria-chan!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2584",
@@ -2208,10 +2208,10 @@
    363968
   ],
   "jp": "「光は、炎と水と雷に対して強い！　闇も同じだぜ！」",
-  "en": "",
+  "en": "\"Light is strong against Fire, Aqua and Thunder! And so is Dark!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2585",
@@ -2220,10 +2220,10 @@
    364092
   ],
   "jp": "「ずるいですよーー」",
-  "en": "",
+  "en": "\"That's not faaair!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2586",
@@ -2232,10 +2232,10 @@
    364236
   ],
   "jp": "「そうだそうだ！　えこひいきだ！」",
-  "en": "",
+  "en": "\"Yeah, yeah! That's favoritism!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2587",
@@ -2244,10 +2244,10 @@
    364380
   ],
   "jp": "「先輩はともかく、咲良クンは許せません！」",
-  "en": "",
+  "en": "\"I can make an exception for Senpai, but Sakura-kun doesn't deserve that advantage!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2588",
@@ -2256,10 +2256,10 @@
    364440
   ],
   "jp": "「まあまあ\\s02　その代わり、炎と水と雷の属性は属性効果が強いんだ」",
-  "en": "",
+  "en": "\"Now, now\\s02 To make up for it, Fire, Aqua and Thunder have stronger elemental effects.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2589",
@@ -2268,10 +2268,10 @@
    364528
   ],
   "jp": "「属性効果？」",
-  "en": "",
+  "en": "\"Elemental effects?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2590",
@@ -2280,10 +2280,10 @@
    364620
   ],
   "jp": "「ダメージの量や、攻撃を受けた時に戻る量が大きいんだよ」",
-  "en": "",
+  "en": "\"They do more damage, and whoever gets hit is sent back farther.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2591",
@@ -2292,10 +2292,10 @@
    364680
   ],
   "jp": "「なるほど～～。それならしょうがないですね」",
-  "en": "",
+  "en": "\"Oho! Well, in that case, I suppose it can't be helped.\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2592",
@@ -2304,10 +2304,10 @@
    364748
   ],
   "jp": "「属性の相性関係はここでいつも確認できるから、参考にしてみてね♪」",
-  "en": "",
+  "en": "\"You can always check how the elements match up right here, so use it as a reference~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2593",
@@ -2316,10 +2316,10 @@
    364816
   ],
   "jp": "「はい、お姉さま\\s04」",
-  "en": "",
+  "en": "\"Yes, Big Sister\\s04\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2594",
@@ -2328,10 +2328,10 @@
    364904
   ],
   "jp": "「じゃあ、次はようやく本番だ！　バトルの基本中の基本である『ユニゾンアタック』について説明するぜ！」",
-  "en": "",
+  "en": "\"And now, the main event at last! I'm gonna explain the 'Unison Attack,' the most basic of battle basics!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2595",
@@ -2340,10 +2340,10 @@
    364996
   ],
   "jp": "「このユニゾンアタックは、まさに私達クルセイダースの協力関係がものを言う、超強力な合体攻撃なの」",
-  "en": "",
+  "en": "\"A Unison Attack is a super-powerful combined attack where we Crusaders work together and become one!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2596",
@@ -2352,10 +2352,10 @@
    365084
   ],
   "jp": "「合体ですか～～」",
-  "en": "",
+  "en": "\"Become one, you say? Ohhh my...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2597",
@@ -2364,10 +2364,10 @@
    365376
   ],
   "jp": "「そこ！　変なところで、ときめかない！」",
-  "en": "",
+  "en": "\"You there! Don't go all aflutter over the wrong part!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2598",
@@ -2376,10 +2376,10 @@
    365452
   ],
   "jp": "「画面を見てみてね。ナナカちゃんとロロットちゃんが縦に並んでいるでしょ？」",
-  "en": "",
+  "en": "\"Take a look at the screen. See how Nanaka-chan and Lolotte-chan are lined up vertically?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2599",
@@ -2388,10 +2388,10 @@
    365480
   ],
   "jp": "「ええ。このままＡＣＴに到着すると……同じタイミングで攻撃をすることになる」",
-  "en": "",
+  "en": "\"Yeah. If we reach ACT like this... we'll attack at the same time.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2600",
@@ -2400,10 +2400,10 @@
    365576
   ],
   "jp": "「そこでユニゾンアタックが発動するというわけさ」",
-  "en": "",
+  "en": "\"And that's what sets off a Unison Attack.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2601",
@@ -2412,10 +2412,10 @@
    365652
   ],
   "jp": "「ユニゾンアタックが起きると、何かいいことがあるんですか？」",
-  "en": "",
+  "en": "\"Does something nice happen when there's a Unison Attack?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2602",
@@ -2424,10 +2424,10 @@
    365968
   ],
   "jp": "「ユニゾンアタックのいいこと、その１」",
-  "en": "",
+  "en": "\"Nice Thing About Unison Attacks, Number One.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2603",
@@ -2436,10 +2436,10 @@
    366044
   ],
   "jp": "「普通の霊術に加えて、ユニゾンアタックの攻撃が追加されます！」",
-  "en": "",
+  "en": "\"On top of your normal spirit arts, you get an extra Unison Attack!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2604",
@@ -2448,10 +2448,10 @@
    366112
   ],
   "jp": "「ということは、本来２回攻撃できるところが、＋１回で３回攻撃になるわけですね」",
-  "en": "",
+  "en": "\"So where we'd normally attack twice, we get one more, for three attacks in total.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2605",
@@ -2460,10 +2460,10 @@
    366172
   ],
   "jp": "「そうそう♪」",
-  "en": "",
+  "en": "\"That's right~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2606",
@@ -2472,10 +2472,10 @@
    366388
   ],
   "jp": "「更にユニゾンアタックのいいこと、その２」",
-  "en": "",
+  "en": "\"And now, Nice Thing About Unison Attacks, Number Two.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2607",
@@ -2484,10 +2484,10 @@
    366456
   ],
   "jp": "「ユニゾンアタックは、大ダメージ！」",
-  "en": "",
+  "en": "\"Unison Attacks deal massive damage!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2608",
@@ -2496,10 +2496,10 @@
    366484
   ],
   "jp": "「しかもユニゾンアタックに参加するキャラクターが多ければ多いほど、ダメージが大きくなっていくんだぜ」",
-  "en": "",
+  "en": "\"And the more characters join in the Unison Attack, the more damage it deals!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2609",
@@ -2508,10 +2508,10 @@
    366512
   ],
   "jp": "「２人、３人、４人と、どんどん強くなるわけね」",
-  "en": "",
+  "en": "\"So it gets stronger and stronger with two, three, then four people.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2610",
@@ -2520,10 +2520,10 @@
    366540
   ],
   "jp": "「シンも含めれば最大で５人？　なんだか、凄いことになりそうだ」",
-  "en": "",
+  "en": "\"And five at most, if you count Synn? Sounds like that'd be really something.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2611",
@@ -2532,10 +2532,10 @@
    366568
   ],
   "jp": "「今回、会長さんはおやすみ中ですけれどね～」",
-  "en": "",
+  "en": "\"Although Mr. President is having a little rest this time~\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2612",
@@ -2544,10 +2544,10 @@
    366816
   ],
   "jp": "「ユニゾンアタックのいいこと、その３」",
-  "en": "",
+  "en": "\"Nice Thing About Unison Attacks, Number Three.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2613",
@@ -2556,10 +2556,10 @@
    366892
   ],
   "jp": "「まだあるか！」",
-  "en": "",
+  "en": "\"There's MORE!?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2614",
@@ -2568,10 +2568,10 @@
    366984
   ],
   "jp": "「実はこのユニゾンアタック。詠唱をすることも出来るんだよ」",
-  "en": "",
+  "en": "\"As a matter of fact, you can also Charge with a Unison Attack.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2615",
@@ -2580,10 +2580,10 @@
    367012
   ],
   "jp": "「そうすると、詠唱時間が一番短いキャラクターに合わせることが可能になるの」",
-  "en": "",
+  "en": "\"When you do, everyone gets to match the character with the shortest Charge time.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2616",
@@ -2592,10 +2592,10 @@
    367040
   ],
   "jp": "「じゃあ詠唱速度が遅い聖沙と、詠唱速度が速いリア先輩がユニゾンアタックで詠唱したら――」",
-  "en": "",
+  "en": "\"So if Misa, who's slow to Charge, and Ria-senpai, who's fast, were to Charge in a Unison Attack--\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2617",
@@ -2604,10 +2604,10 @@
    367068
   ],
   "jp": "「先輩さんの詠唱速度が適用される、というわけですね」",
-  "en": "",
+  "en": "\"Then Miss Senpai's Charge speed would apply to both, yes?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2618",
@@ -2616,10 +2616,10 @@
    367096
   ],
   "jp": "「お姉さまと……\\s04」",
-  "en": "",
+  "en": "\"Together with Big Sister...\\s04\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2619",
@@ -2628,10 +2628,10 @@
    367228
   ],
   "jp": "「他にも色々な特典があったりするが、細かいことは実際にプレイして覚えていってくれ」",
-  "en": "",
+  "en": "\"There are other perks, too, but you can pick up the finer points by actually playing.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2620",
@@ -2640,10 +2640,10 @@
    367320
   ],
   "jp": "「とにかくユニゾンアタックは出来る限り発動していくべし！　って、ことだね」",
-  "en": "",
+  "en": "\"Long story short: set off a Unison Attack every chance you get! Right?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2621",
@@ -2652,10 +2652,10 @@
    367540
   ],
   "jp": "「けど、ユニゾンアタックを狙うのって、戻った時に一緒でないといけませんから、やや運任せですね」",
-  "en": "",
+  "en": "\"But to get a Unison Attack, we must happen to go back to the same place, so it's rather up to luck, isn't it?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2622",
@@ -2664,10 +2664,10 @@
    367624
   ],
   "jp": "「そこで『ユニゾン』を使うわけさ」",
-  "en": "",
+  "en": "\"And that's where you use 'Unison.'\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2623",
@@ -2676,10 +2676,10 @@
    367712
   ],
   "jp": "「このユニゾンを実行すると、ＡＣＴに一番近い味方が来るまで、じっと待ってるの」",
-  "en": "",
+  "en": "\"When you use Unison, you wait right there until the ally closest to ACT arrives.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2624",
@@ -2688,10 +2688,10 @@
    367856
   ],
   "jp": "「なるほど……そうすることで、意図的にユニゾンアタックを発動させることが出来るというわけですね」",
-  "en": "",
+  "en": "\"I see... So that lets us trigger a Unison Attack on purpose.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2625",
@@ -2700,10 +2700,10 @@
    368060
   ],
   "jp": "「けど、ユニゾンアタックが発動すると、ユニゾンを選ぶことができなくなっちゃうの」",
-  "en": "",
+  "en": "\"But while a Unison Attack is active, you can't choose Unison.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2626",
@@ -2712,10 +2712,10 @@
    368204
   ],
   "jp": "「あと、ユニゾンで発動させたユニゾンアタックでは、詠唱も使えなくなるから注意しろよ」",
-  "en": "",
+  "en": "\"Also, if you used Unison to set off the Unison Attack, you can't Charge with it, either. Keep that in mind.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2627",
@@ -2724,10 +2724,10 @@
    368280
   ],
   "jp": "「そして、ユニゾンを実行するときは敵がＡＣＴの近くにいないことをちゃんと確認してね」",
-  "en": "",
+  "en": "\"And before you use Unison, make sure there aren't any enemies close to ACT, okay?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2628",
@@ -2736,10 +2736,10 @@
    368356
   ],
   "jp": "「ユニゾンも詠唱と同じく無防備の状態だからな。敵が先に攻撃してくるとユニゾンが失敗になっちまうぜ」",
-  "en": "",
+  "en": "\"Unison leaves you defenseless, same as when you Charge. If an enemy attacks first, your Unison falls apart.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2629",
@@ -2748,10 +2748,10 @@
    368416
   ],
   "jp": "「さすがにメリットが大きい分、リスクも大きいってわけね」",
-  "en": "",
+  "en": "\"Big rewards, big risks. Figures.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2630",
@@ -2760,10 +2760,10 @@
    368656
   ],
   "jp": "「とにかくこのＡＣＴに皆さんが集まれば、全て解決！」",
-  "en": "",
+  "en": "\"In any case, if everybody gathers at ACT, all our problems are solved!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2631",
@@ -2772,10 +2772,10 @@
    368748
   ],
   "jp": "「実はね。ユニゾンアタックを発動させるのは、それだけじゃないんだ」",
-  "en": "",
+  "en": "\"You know, that isn't all there is to triggering a Unison Attack.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2632",
@@ -2784,10 +2784,10 @@
    368824
   ],
   "jp": "「まだあるんですか～!?」",
-  "en": "",
+  "en": "\"There's still mooore!?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2633",
@@ -2796,10 +2796,10 @@
    368900
   ],
   "jp": "「この緑色に光っているエリアがあるでしょ？」",
-  "en": "",
+  "en": "\"See this area that's glowing green?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2634",
@@ -2808,10 +2808,10 @@
    368928
   ],
   "jp": "「はい……あら？　前方にいる方も、このエリアに食い込んでいるような……」",
-  "en": "",
+  "en": "\"Yes... Oh? It looks like the person up ahead is partly inside this area, too...\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2635",
@@ -2820,10 +2820,10 @@
    368956
   ],
   "jp": "「これを『ユニゾンエリア』と言います！」",
-  "en": "",
+  "en": "\"This is called the 'Unison Area'!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2636",
@@ -2832,10 +2832,10 @@
    369024
   ],
   "jp": "「ユニゾンアタックが発動すると、このエリアにいる奴らもまとめてユニゾンアタック出来るようになるんだ」",
-  "en": "",
+  "en": "\"When a Unison Attack goes off, anybody inside this area gets to join in on it, too.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2637",
@@ -2844,10 +2844,10 @@
    369084
   ],
   "jp": "「おお！　そうすれば、より大人数でユニゾンアタック出来るね！」",
-  "en": "",
+  "en": "\"Ooh! So that way, we can do a Unison Attack with even more people!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2638",
@@ -2856,10 +2856,10 @@
    369144
   ],
   "jp": "「ただし注意。あくまでこの『ユニゾンエリア』を利用したユニゾンアタックは、ＡＣＴに二人以上いることが必須だぜ」",
-  "en": "",
+  "en": "\"One warning, though. To use the 'Unison Area' for a Unison Attack, you've gotta have at least two people at ACT.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2639",
@@ -2868,10 +2868,10 @@
    369204
   ],
   "jp": "「ＡＣＴに一人、ユニゾンエリアに一人……では、ユニゾンアタックにならないわけですね」",
-  "en": "",
+  "en": "\"So one person at ACT and one in the Unison Area... doesn't make a Unison Attack.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2640",
@@ -2880,10 +2880,10 @@
    369264
   ],
   "jp": "「なかなかややこしくなってきました……」",
-  "en": "",
+  "en": "\"This is getting rather complicated...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2641",
@@ -2892,10 +2892,10 @@
    369324
   ],
   "jp": "「難しく考えないで大丈夫。要はシンボルが１マスずれていれば、大人数でユニゾンアタックが出来るチャンスがあると思えばいいよ」",
-  "en": "",
+  "en": "\"Don't overthink it. Just remember that if symbols are one space apart, you may have a chance at a bigger Unison Attack.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2642",
@@ -2904,10 +2904,10 @@
    369384
   ],
   "jp": "「じゃあ、実際に『ユニゾン』を使って、ユニゾンアタックを発動させてみよう！」",
-  "en": "",
+  "en": "\"Okay, let's actually use 'Unison' and trigger a Unison Attack!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2643",
@@ -2916,10 +2916,10 @@
    369536
   ],
   "jp": "「おいおい。今はユニゾンアタックの練習だぜ？」",
-  "en": "",
+  "en": "\"Hey, hey. We're practicing Unison Attacks here, remember?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2644",
@@ -2928,10 +2928,10 @@
    369628
   ],
   "jp": "「けど、いい選択かもしれない。敵もユニゾンアタックが発動しそうだったから、それをずらしておくのも作戦の一つかもね」",
-  "en": "",
+  "en": "\"It might be a good choice, though. The enemy was about to do a Unison Attack, too, so breaking up their line is one strategy.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2645",
@@ -2940,10 +2940,10 @@
    369704
   ],
   "jp": "「リアちゃん、優しい！　そして聡明！」",
-  "en": "",
+  "en": "\"Ria-chan, you're so kind! And so wise!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2646",
@@ -2952,10 +2952,10 @@
    369824
   ],
   "jp": "「えっへん！」",
-  "en": "",
+  "en": "\"Ahem!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2647",
@@ -2964,10 +2964,10 @@
    370072
   ],
   "jp": "「あれ？　詠唱でもユニゾンアタックが発生した」",
-  "en": "",
+  "en": "\"Huh? I used Charge, and we still got a Unison Attack.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2648",
@@ -2976,10 +2976,10 @@
    370148
   ],
   "jp": "「いいところに気がついたね。実は詠唱を利用してでも、ユニゾンアタックを意図的に発動させることが出来るんだ」",
-  "en": "",
+  "en": "\"Good eye. You can actually use Charge to trigger a Unison Attack on purpose, too.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2649",
@@ -2988,10 +2988,10 @@
    370224
   ],
   "jp": "「ただし、ユニゾンと違っていつまでも待つわけじゃないから、これもタイミング次第っていうことだな」",
-  "en": "",
+  "en": "\"But unlike Unison, it won't wait around forever, so this one's all in the timing, too.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2650",
@@ -3000,10 +3000,10 @@
    370300
   ],
   "jp": "「けど、攻撃ＬＶが上昇している分、有利になるからね。ガンガン狙っていっていいと思うよ」",
-  "en": "",
+  "en": "\"Still, your attack LV goes up, so you'll have the advantage. I'd say go for it as often as you can.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2651",
@@ -3012,10 +3012,10 @@
    370560
   ],
   "jp": "「うん、バッチリ！　これでユニゾンエリアも利用した４人のユニゾンアタックが発動するね！」",
-  "en": "",
+  "en": "\"Yep, perfect! Now we'll get a four-person Unison Attack that uses the Unison Area, too!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2652",
@@ -3024,10 +3024,10 @@
    370636
   ],
   "jp": "「ククク……相手は涙目だぜ」",
-  "en": "",
+  "en": "\"Heh heh heh... They'll be crying for their mommies.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2653",
@@ -3036,10 +3036,10 @@
    371340
   ],
   "jp": "「とりあえず、こんな感じなんだけど……」",
-  "en": "",
+  "en": "\"Well, that's more or less how it works...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2654",
@@ -3048,10 +3048,10 @@
    371400
   ],
   "jp": "「今回のチュートリアル、もう一回聞く？」",
-  "en": "",
+  "en": "\"Do you want to hear this tutorial one more time?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2655",
@@ -3060,10 +3060,10 @@
    371748
   ],
   "jp": "「では、以上……リアと」",
-  "en": "",
+  "en": "\"Well then, this was Ria and--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2656",
@@ -3072,10 +3072,10 @@
    371840
   ],
   "jp": "「パッキーの」",
-  "en": "",
+  "en": "\"--Packy's--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2657",
@@ -3084,10 +3084,10 @@
    371916
   ],
   "jp": "「チュートリアルコーナーでした～～」",
-  "en": "",
+  "en": "\"--Tutorial Corner~!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2658",
@@ -3096,10 +3096,10 @@
    371992
   ],
   "jp": "「また次回をお楽しみにだぜ」",
-  "en": "",
+  "en": "\"Tune in again next time, folks.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2659",
@@ -3108,10 +3108,10 @@
    372052
   ],
   "jp": "「あるのかい！」",
-  "en": "",
+  "en": "\"There's gonna be a next time!?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2660",
@@ -3120,10 +3120,10 @@
    372288
   ],
   "jp": "「なんか出たっ！　ランブル!?」",
-  "en": "",
+  "en": "\"Whoa, something popped up! A Rumble!?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2661",
@@ -3132,10 +3132,10 @@
    372348
   ],
   "jp": "「ひいい！　乱暴はいけませんっ」",
-  "en": "",
+  "en": "\"Eeeek! No rough-and-tumble, please!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2662",
@@ -3144,10 +3144,10 @@
    372408
   ],
   "jp": "「みんな、落ち着いて。ランブルアタックはＡＣＴに敵と同じタイミングで到達した際に発生するんだよ」",
-  "en": "",
+  "en": "\"Calm down, everyone. A Rumble Attack happens when you reach ACT at the same time as an enemy.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2663",
@@ -3156,10 +3156,10 @@
    372468
   ],
   "jp": "「いわゆる直接勝負ということね。いいわ！　受けて立とうじゃない！」",
-  "en": "",
+  "en": "\"A direct showdown, in other words. Fine! We accept your challenge!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2664",
@@ -3168,10 +3168,10 @@
    372528
   ],
   "jp": "「けど、負けたらどうすんのさ」",
-  "en": "",
+  "en": "\"But what do we do if we lose?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2665",
@@ -3180,10 +3180,10 @@
    372588
   ],
   "jp": "「属性や、攻撃ＬＶによっては負けちゃうかもね……」",
-  "en": "",
+  "en": "\"Depending on our elements and attack LV, we just might...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2666",
@@ -3192,10 +3192,10 @@
    372648
   ],
   "jp": "「そんな!?」",
-  "en": "",
+  "en": "\"Oh, no!?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2667",
@@ -3204,10 +3204,10 @@
    372736
   ],
   "jp": "「まずは攻撃ＬＶの大きさで勝敗が決められちゃうの。攻撃ＬＶが同じ場合は属性でね」",
-  "en": "",
+  "en": "\"First, whoever has the higher attack LV wins. If the attack LV is the same, the element decides it.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2668",
@@ -3216,10 +3216,10 @@
    372812
   ],
   "jp": "「負けない為にも、今まで覚えてきた詠唱やユニゾンを活用するのさ」",
-  "en": "",
+  "en": "\"So if you don't wanna lose, make use of what you've learned so far, like Charge and Unison.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2669",
@@ -3228,10 +3228,10 @@
    372872
   ],
   "jp": "「なるほど～～。ユニゾンアタックになれば、攻撃ＬＶは参加したキャラクター分増加するわけですし」",
-  "en": "",
+  "en": "\"That makes sense. With a Unison Attack, the attack LV goes up for each character who takes part...\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2670",
@@ -3240,10 +3240,10 @@
    372932
   ],
   "jp": "「詠唱すれば攻撃ＬＶがアップしますものね」",
-  "en": "",
+  "en": "\"And if we Charge, our attack LV goes up as well.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2671",
@@ -3252,10 +3252,10 @@
    372992
   ],
   "jp": "「ま、なるようになれ！」",
-  "en": "",
+  "en": "\"Eh, whatever happens, happens!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2672",
@@ -3264,10 +3264,10 @@
    373240
   ],
   "jp": "「わあああ！　押さないでくださーい！」",
-  "en": "",
+  "en": "\"Waaah! Please don't puuush!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2673",
@@ -3276,10 +3276,10 @@
    373332
   ],
   "jp": "「落ち着いて、ロロットちゃん。これは逆にチャンス。ロケットスタートがうまくいったんだよ」",
-  "en": "",
+  "en": "\"Calm down, Lolotte-chan. This is actually our big chance. You pulled off a Rocket Start.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2674",
@@ -3288,10 +3288,10 @@
    373408
   ],
   "jp": "「ロケットスタート？」",
-  "en": "",
+  "en": "\"A Rocket Start?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2675",
@@ -3300,10 +3300,10 @@
    373484
   ],
   "jp": "「カウントダウンのＧＯが表示された時にタイミング良くボタンを押すと、バトル開始時にぐぐっとＡＣＴに近づくんだ」",
-  "en": "",
+  "en": "\"If you press a button just as the countdown shows GO, you shoot closer to ACT when the battle begins.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2676",
@@ -3312,10 +3312,10 @@
    373604
   ],
   "jp": "「そうすると、主導権を取りやすくなる。敵よりも先に攻撃できるから、バトルを有利に運ぶ為にもガンガン狙ってけ」",
-  "en": "",
+  "en": "\"That makes it easier to take the lead. You can attack before the enemy does, so go for it every time!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2677",
@@ -3324,10 +3324,10 @@
    373696
   ],
   "jp": "「聡明なパッキーさんより、可愛いパッキーさんの方が……\\s04」",
-  "en": "",
+  "en": "\"I like the cute Packy-san better than the brainy Packy-san...\\s04\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2678",
@@ -3336,10 +3336,10 @@
    373772
   ],
   "jp": "「馬鹿か、こいつは……」",
-  "en": "",
+  "en": "\"Is this girl an idiot...?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2679",
@@ -3348,10 +3348,10 @@
    373924
   ],
   "jp": "「さあ、今回はお待ちかね。『ランブルアタック』について説明しちゃうよ♪」",
-  "en": "",
+  "en": "\"All right, here's the one you've been waiting for. I'm going to explain the 'Rumble Attack'~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2680",
@@ -3360,10 +3360,10 @@
    374068
   ],
   "jp": "「ランブルとはその名の通り、ガチンコさ。さあ、後に続け」",
-  "en": "",
+  "en": "\"A Rumble is just what it sounds like: a knock-down, drag-out slugfest. Now, repeat after me.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2681",
@@ -3374,10 +3374,10 @@
    374500
   ],
   "jp": "「ガチンコ」",
-  "en": "",
+  "en": "\"Slugfest.\"",
   "box": "dialogue",
   "speaker": "ナナカ / ロロット / 聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2682",
@@ -3386,10 +3386,10 @@
    374740
   ],
   "jp": "「リアちゃんも」",
-  "en": "",
+  "en": "\"You too, Ria-chan.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2683",
@@ -3398,10 +3398,10 @@
    374880
   ],
   "jp": "「ガチンコ♪」",
-  "en": "",
+  "en": "\"Slugfest~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2684",
@@ -3410,10 +3410,10 @@
    374972
   ],
   "jp": "「このランブルは、ＡＣＴに敵と味方が同時に到達した際に発生します」",
-  "en": "",
+  "en": "\"A Rumble occurs when an enemy and an ally reach ACT at the same time.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2685",
@@ -3422,10 +3422,10 @@
    375300
   ],
   "jp": "「おい、コラ！　勝手に話を進めんじゃねえ!!」",
-  "en": "",
+  "en": "\"Hey, you! Don't go moving things along on your own!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2686",
@@ -3434,10 +3434,10 @@
    375368
   ],
   "jp": "「ランブルアタックは霊術と魔法がぶつかりあって、威力や属性が強い方が勝つという仕組みなんだ」",
-  "en": "",
+  "en": "\"In a Rumble Attack, spirit arts and magic collide. Power and elemental matchups decide who wins.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2687",
@@ -3446,10 +3446,10 @@
    375396
   ],
   "jp": "「威力ってのは、この攻撃ＬＶの数字。この数字が高ければ、ランブルを制すというわけさ」",
-  "en": "",
+  "en": "\"By power, I mean this attack LV number. The higher number rules the Rumble.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2688",
@@ -3458,10 +3458,10 @@
    375464
   ],
   "jp": "「ＬＶの数字が同じ場合はどうなるわけ？」",
-  "en": "",
+  "en": "\"What happens if the LV numbers are the same?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2689",
@@ -3470,10 +3470,10 @@
    375540
   ],
   "jp": "「威力が同じの場合は、属性で勝負!!」",
-  "en": "",
+  "en": "\"If the power is equal, it's a battle of elements!!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2690",
@@ -3482,10 +3482,10 @@
    375616
   ],
   "jp": "「炎は雷に勝ち」",
-  "en": "",
+  "en": "\"Fire beats Thunder,\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2691",
@@ -3494,10 +3494,10 @@
    375644
   ],
   "jp": "「水は炎に勝ち」",
-  "en": "",
+  "en": "\"Aqua beats Fire,\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2692",
@@ -3506,10 +3506,10 @@
    375672
   ],
   "jp": "「雷は水に勝つ」",
-  "en": "",
+  "en": "\"and Thunder beats Aqua.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2693",
@@ -3518,10 +3518,10 @@
    375732
   ],
   "jp": "「光と闇は、炎と水と雷に勝ち……」",
-  "en": "",
+  "en": "\"Light and Dark beat Fire, Aqua and Thunder...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2694",
@@ -3530,10 +3530,10 @@
    375816
   ],
   "jp": "「光と闇同士、または同じ属性同士だった場合は、\\{相殺|ドロー}になるというわけ」",
-  "en": "",
+  "en": "\"And if it's Light against Dark, or both sides have the same element, they cancel out and it's a draw.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2695",
@@ -3542,10 +3542,10 @@
    375892
   ],
   "jp": "「相殺になると、ＲＵＳＨも途切れてお互いに仕切り直しだぜ」",
-  "en": "",
+  "en": "\"A draw also cuts off your RUSH, and both sides start over from scratch.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2696",
@@ -3554,10 +3554,10 @@
    375952
   ],
   "jp": "「それで、ランブルアタックには何かいいことがあるんでしょうか」",
-  "en": "",
+  "en": "\"And does something nice happen with a Rumble Attack?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2697",
@@ -3566,10 +3566,10 @@
    376028
   ],
   "jp": "「ランブルに勝利すると、一気にＳＴＵＮゲージをゼロに出来るの」",
-  "en": "",
+  "en": "\"If you win a Rumble, you can knock the STUN gauge down to zero in one go.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2698",
@@ -3578,10 +3578,10 @@
    376256
   ],
   "jp": "「星の数が１個だろうと９個だろうと、なんでも気絶にさせるわけさ」",
-  "en": "",
+  "en": "\"One star or nine stars, doesn't matter. They're getting stunned.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2699",
@@ -3590,10 +3590,10 @@
    376284
   ],
   "jp": "「じゃあ、星の数がいっぱいある時に狙う方がお得ですね」",
-  "en": "",
+  "en": "\"Then it's a better deal to go for it when they have lots of stars left.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2700",
@@ -3602,10 +3602,10 @@
    376360
   ],
   "jp": "「しかも、ランブルに参加したキャラクター全員が気絶状態になるの！」",
-  "en": "",
+  "en": "\"On top of that, every opponent who took part in the Rumble gets stunned!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2701",
@@ -3614,10 +3614,10 @@
    376420
   ],
   "jp": "「えっ。ランブルって複数人参加できるんですか!?」",
-  "en": "",
+  "en": "\"What? More than one person per side can join a Rumble!?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2702",
@@ -3626,10 +3626,10 @@
    376648
   ],
   "jp": "「おう！　ユニゾンアタック同士のランブルとかも可能だぜ」",
-  "en": "",
+  "en": "\"You bet! You can even have a Rumble with a Unison Attack on both sides.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2703",
@@ -3638,10 +3638,10 @@
    376708
   ],
   "jp": "「てことはさ。相手がユニゾンアタックしてきたら、それに合わせてランブルを仕掛けるとかすれば大チャンス!!」",
-  "en": "",
+  "en": "\"So if they come at us with a Unison Attack, we can meet it with a Rumble, and it's our big chance!!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2704",
@@ -3650,10 +3650,10 @@
    376784
   ],
   "jp": "「もちろん。けど、もしこっちが負けちゃったら、大変なことになるから注意してね」",
-  "en": "",
+  "en": "\"Of course. But if we're the ones who lose, we'll be in real trouble, so be careful.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2705",
@@ -3662,10 +3662,10 @@
    376812
   ],
   "jp": "「ハイリスク、ハイリターンな戦法ってことか……」",
-  "en": "",
+  "en": "\"So it's a high-risk, high-reward tactic...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2706",
@@ -3674,10 +3674,10 @@
    376888
   ],
   "jp": "「じゃあ、ミッションスタート。目標はランブルを乗り切れ!!」",
-  "en": "",
+  "en": "\"Okay, mission start! Your goal: make it through the Rumble!!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2707",
@@ -3686,10 +3686,10 @@
    378392
   ],
   "jp": "「それを選ぶと、敵を１体しかずらせないから、１対２でシン君がやられちゃうよ？」",
-  "en": "",
+  "en": "\"That'll only push one enemy out of line. Synn-kun will be outnumbered two to one and lose!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2708",
@@ -3698,10 +3698,10 @@
    378492
   ],
   "jp": "「それを選ぶと、この後に１対２でシン君がやられちゃうよ？」",
-  "en": "",
+  "en": "\"If you choose that, Synn-kun will end up outnumbered two to one and lose, you know?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2709",
@@ -3710,10 +3710,10 @@
    378620
   ],
   "jp": "「バッチリ、ランブル勝利！」",
-  "en": "",
+  "en": "\"Perfect! We won the Rumble!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2710",
@@ -3722,10 +3722,10 @@
    378736
   ],
   "jp": "「お見事!!　５人のユニゾンアタックなら、怖いものなしだね！」",
-  "en": "",
+  "en": "\"Beautifully done!! With a five-person Unison Attack, there's nothing to be afraid of!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2711",
@@ -3734,10 +3734,10 @@
    378848
   ],
   "jp": "「詠唱での強化がうまくいったね。この後の展開も考えると、いい選択だったかも」",
-  "en": "",
+  "en": "\"Powering up with Charge worked out nicely. Considering what comes next, that may have been a good choice.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2712",
@@ -3746,10 +3746,10 @@
    378972
   ],
   "jp": "「うん、成功！」",
-  "en": "",
+  "en": "\"Yep, it worked!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2713",
@@ -3758,10 +3758,10 @@
    379712
   ],
   "jp": "「こんなもんかな？」",
-  "en": "",
+  "en": "\"I guess that's about it?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2714",
@@ -3770,10 +3770,10 @@
    379772
   ],
   "jp": "「今回のチュートリアル、もう一度聞いておく？」",
-  "en": "",
+  "en": "\"Do you want to hear this tutorial again, just to be sure?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2715",
@@ -3782,10 +3782,10 @@
    380112
   ],
   "jp": "「ランブルアタックは、相手からの攻撃を受けないで済む唯一の方法なんだ」",
-  "en": "",
+  "en": "\"A Rumble Attack is the only way to avoid getting hit by an enemy attack.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2716",
@@ -3794,10 +3794,10 @@
    380204
   ],
   "jp": "「だから敢えて攻撃力の高い敵をランブルで待ち受けるってのも、作戦の一つだぜ」",
-  "en": "",
+  "en": "\"So lying in wait to Rumble with an enemy who's got high attack power is one strategy, too.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2717",
@@ -3806,10 +3806,10 @@
    380288
   ],
   "jp": "「以上、リアとパッキーのチュートリアルコーナーでした～～」",
-  "en": "",
+  "en": "\"And this was Ria and Packy's Tutorial Corner~!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2718",
@@ -3818,10 +3818,10 @@
    380364
   ],
   "jp": "「まだまだ、もちっとだけ続くんだぜ！」",
-  "en": "",
+  "en": "\"We ain't done yet! This goes on for juuust a little bit longer!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2719",
@@ -3830,10 +3830,10 @@
    380524
   ],
   "jp": "「リア先輩いないよ？」",
-  "en": "",
+  "en": "\"But Ria-senpai isn't here.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2720",
@@ -3842,10 +3842,10 @@
    380736
   ],
   "jp": "「うるせえ！　俺様がリアちゃんの分まできっちり務めてやるぜ」",
-  "en": "",
+  "en": "\"Shaddap! Yours truly will do Ria-chan's share, too, and do it right.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2721",
@@ -3854,10 +3854,10 @@
    381056
   ],
   "jp": "「パンダの威を借る物の怪め！　成敗いたす！」",
-  "en": "",
+  "en": "\"Foul specter, cloaking yourself in a panda's might! Prepare to be vanquished!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2722",
@@ -3866,10 +3866,10 @@
    381116
   ],
   "jp": "「ちょっと、落ち着きなさい。パッキーさんも仲間なんだから」",
-  "en": "",
+  "en": "\"Hey, calm down. Packy-san is one of us, too.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2723",
@@ -3878,10 +3878,10 @@
    381176
   ],
   "jp": "「けどさ。仲間になるといっても、紫央ちゃんにはロザリオがないし変身できないよ？」",
-  "en": "",
+  "en": "\"But even if she joins us, Shio-chan doesn't have a rosary, so she can't transform, right?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2724",
@@ -3890,10 +3890,10 @@
    381420
   ],
   "jp": "「それがしも裸になれと仰るか!!」",
-  "en": "",
+  "en": "\"You would have me strip naked as well!?\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2725",
@@ -3902,10 +3902,10 @@
    381448
   ],
   "jp": "「いや、そうじゃなくて……霊術でしか戦えないんだよ、この魔族は」",
-  "en": "",
+  "en": "\"No, that's not it... The only way to fight this demon is with spirit arts.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2726",
@@ -3914,10 +3914,10 @@
    381508
   ],
   "jp": "「ムムム……ならば致し方あるまい。ここは皆様の支援をいたす！」",
-  "en": "",
+  "en": "\"Hrmmm... Then it cannot be helped. I shall lend you all my support!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2727",
@@ -3926,10 +3926,10 @@
    381720
   ],
   "jp": "「これがいわゆる『アシスト』だぜ」",
-  "en": "",
+  "en": "\"And that's what we call an 'Assist.'\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2728",
@@ -3938,10 +3938,10 @@
    381780
   ],
   "jp": "「バトルのストーリー背景に、アシスト出来るキャラクターがいる場合、クルセイダースの支援をしてくれるというわけさ」",
-  "en": "",
+  "en": "\"If someone who can Assist is around at that point in the story, they'll back up the Crusaders.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2729",
@@ -3950,10 +3950,10 @@
    381808
   ],
   "jp": "「今は紫央ちゃんが近くにいるから、紫央ちゃんは『アシストキャラ』になるのか」",
-  "en": "",
+  "en": "\"Shio-chan is nearby right now, so that makes her our 'Assist character.'\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2730",
@@ -3962,10 +3962,10 @@
    381960
   ],
   "jp": "「左様。それがしは武術だけに限らず、いにしえより伝わる『巫術』もまた行使できますゆえ」",
-  "en": "",
+  "en": "\"Indeed. I wield not only the martial arts, but also the 'shrine arts' passed down from days of yore.\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2731",
@@ -3974,10 +3974,10 @@
    382020
   ],
   "jp": "「巫術……？　なんかの儀式みたいなもん？」",
-  "en": "",
+  "en": "\"Shrine arts...? Is that like some kinda ritual?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2732",
@@ -3986,10 +3986,10 @@
    382080
   ],
   "jp": "「紫央の実家は神社だし、御利益じゃないかしら」",
-  "en": "",
+  "en": "\"Shio's family runs a shrine, so perhaps it's a kind of divine favor?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2733",
@@ -3998,10 +3998,10 @@
    382156
   ],
   "jp": "「その通り!!　それがしは姉上のアシストとして戦いに勇むというわけですな」",
-  "en": "",
+  "en": "\"Precisely!! I shall charge bravely into battle as my Dear Sister's Assist!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2734",
@@ -4010,10 +4010,10 @@
    382232
   ],
   "jp": "「まあ実際、こいつの攻撃自体はなんの役にも立たねえ」",
-  "en": "",
+  "en": "\"Well, truth is, her attack itself is no use whatsoever.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2735",
@@ -4022,10 +4022,10 @@
    382492
   ],
   "jp": "「なんですと!?」",
-  "en": "",
+  "en": "\"What did you just say!?\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2736",
@@ -4034,10 +4034,10 @@
    382568
   ],
   "jp": "「だが、代わりにクルセイダース全員の攻撃力と、クリティカル率がＵＰするのさ」",
-  "en": "",
+  "en": "\"But in exchange, all the Crusaders get a boost to attack power and critical rate.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2737",
@@ -4046,10 +4046,10 @@
    382704
   ],
   "jp": "「やるじゃない。後はアタシ達に任せといて！」",
-  "en": "",
+  "en": "\"Not bad at all. Just leave the rest to us!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2738",
@@ -4058,10 +4058,10 @@
    382772
   ],
   "jp": "「否！　それがし、この身が滅びようとも、不屈の精神で物の怪を成敗いたす!!」",
-  "en": "",
+  "en": "\"Nay! Though this body perish, my unyielding spirit shall vanquish the specter!!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2739",
@@ -4070,10 +4070,10 @@
    382840
   ],
   "jp": "「ちょっと！　ああっ、もうやめなさい、紫央！」",
-  "en": "",
+  "en": "\"Hey! Aah, stop it already, Shio!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2740",
@@ -4082,10 +4082,10 @@
    382900
   ],
   "jp": "「紫央ちゃん以外にもアシストしてくれる人はいるの？」",
-  "en": "",
+  "en": "\"Is there anyone besides Shio-chan who'll Assist us?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2741",
@@ -4094,10 +4094,10 @@
    382968
   ],
   "jp": "「そうだなあ。噂によると、リアちゃんの姉貴とか天使のボディーガードとかだな」",
-  "en": "",
+  "en": "\"Let's see. Rumor has it there's Ria-chan's big sis, and that angel's bodyguard, and so on.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2742",
@@ -4106,10 +4106,10 @@
    383028
   ],
   "jp": "「ヘレナさんと、リースリングさんが。なかなか頼りになりそうだ」",
-  "en": "",
+  "en": "\"Helena-san and Riesling-san, huh? They sound pretty reliable.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2743",
@@ -4118,10 +4118,10 @@
    383088
   ],
   "jp": "「あとは、なんかよくわからねー奴もアシストに参加したりする」",
-  "en": "",
+  "en": "\"And then sometimes you get an Assist from some character nobody can quite place.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2744",
@@ -4130,10 +4130,10 @@
    383148
   ],
   "jp": "「この人どこかで会ったことが……誰だったかなあ」",
-  "en": "",
+  "en": "\"I feel like I've met this person somewhere... Who was it again?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2745",
@@ -4142,10 +4142,10 @@
    383376
   ],
   "jp": "「さあ？　こいつらの他にもいたりするがまあ、それは企業秘密だぜ」",
-  "en": "",
+  "en": "\"Beats me. There are others besides this bunch, too, but that's a trade secret.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2746",
@@ -4154,10 +4154,10 @@
    383404
   ],
   "jp": "「ちなみに、俺様も気まぐれで、シン様をアシストしてやるぜ」",
-  "en": "",
+  "en": "\"By the way, when the mood strikes, yours truly will Assist you too, Synn-sama.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2747",
@@ -4166,10 +4166,10 @@
    383464
   ],
   "jp": "「最後にもう一つ。今回は特別にロケットスタートのことを教えてやるぜ」",
-  "en": "",
+  "en": "\"One last thing. As a special treat, I'm gonna teach you about the Rocket Start.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2748",
@@ -4178,10 +4178,10 @@
    383524
   ],
   "jp": "「スピードスケート？」",
-  "en": "",
+  "en": "\"Like in speed skating?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2749",
@@ -4190,10 +4190,10 @@
    383584
   ],
   "jp": "「バトル開始時に３，２，１，ＧＯ！　とカウントダウンをするだろう」",
-  "en": "",
+  "en": "\"When a battle starts, there's a countdown, right? 3, 2, 1, GO!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2750",
@@ -4202,10 +4202,10 @@
    383644
   ],
   "jp": "「ええ。ついついボタンを連打したくなっちゃうあれね」",
-  "en": "",
+  "en": "\"Yes. The one that makes you want to mash the buttons.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2751",
@@ -4214,10 +4214,10 @@
    383704
   ],
   "jp": "「そこは連打をグッと我慢だぜ。ＧＯが表示されるタイミングでボタンを押すとだな」",
-  "en": "",
+  "en": "\"That's where you hold back and don't mash. If you press a button right when GO shows up, then--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2752",
@@ -4226,10 +4226,10 @@
    383732
   ],
   "jp": "「バトル開始時にググッとＡＣＴに近づくの？」",
-  "en": "",
+  "en": "\"You shoot closer to ACT when the battle begins?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2753",
@@ -4238,10 +4238,10 @@
    383944
   ],
   "jp": "「人の台詞を取るんじゃねーよ!!」",
-  "en": "",
+  "en": "\"Quit stealing my lines!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2754",
@@ -4250,10 +4250,10 @@
    384064
   ],
   "jp": "「ちなみに、体験版じゃ使用できないが、ＥＡＳＹモードにすれば自動的にロケットスタートが発動するぞ」",
-  "en": "",
+  "en": "\"In EASY mode, you get a Rocket Start automatically. That option's not in the demo, though.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2755",
@@ -4262,10 +4262,10 @@
    384092
   ],
   "jp": "「まあ、製品版を楽しみにしていてくれや」",
-  "en": "",
+  "en": "\"Well, look forward to the full version, folks.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2756",
@@ -4274,10 +4274,10 @@
    384128
   ],
   "jp": "「ちなみにＥＡＳＹモードでは自動的にロケットスタートが発動するからな。安心しとけ」",
-  "en": "",
+  "en": "\"By the way, in EASY mode, the Rocket Start happens automatically. So don't you worry.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2757",
@@ -4288,10 +4288,10 @@
    393220
   ],
   "jp": "「これで一通り説明したわけだが……」",
-  "en": "",
+  "en": "\"Well, that about covers it, but...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2758",
@@ -4300,10 +4300,10 @@
    384248
   ],
   "jp": "「今回のチュートリアル、もう一回だけ聞きてえか？」",
-  "en": "",
+  "en": "\"You wanna hear this tutorial just one more time?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2759",
@@ -4313,10 +4313,10 @@
    389920
   ],
   "jp": "「まじで？」",
-  "en": "",
+  "en": "\"For real?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2760",
@@ -4325,10 +4325,10 @@
    384520
   ],
   "jp": "「とまあ新要素でお送りしましたチュートリアルコーナー」",
-  "en": "",
+  "en": "\"And that was the Tutorial Corner, brought to you with all-new features.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2761",
@@ -4337,10 +4337,10 @@
    384580
   ],
   "jp": "「この辺りでお開きとさせていただきます」",
-  "en": "",
+  "en": "\"With that, we shall bring things to a close.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2762",
@@ -4349,10 +4349,10 @@
    384632
   ],
   "jp": "「さよなら、さよなら、さよなら」",
-  "en": "",
+  "en": "\"Goodbye, goodbye, goodbye.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2763",
@@ -4361,10 +4361,10 @@
    384844
   ],
   "jp": "「次回もまた見ろよ！」",
-  "en": "",
+  "en": "\"And be sure to watch us next time, too!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2764",
@@ -4373,10 +4373,10 @@
    385136
   ],
   "jp": "「おい！　リアちゃんとの甘いひとときを邪魔すんじゃねーよ!!」",
-  "en": "",
+  "en": "\"Hey! Don't butt in on my sweet moment with Ria-chan!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2765",
@@ -4385,10 +4385,10 @@
    385164
   ],
   "jp": "「まあまあ\\s02」",
-  "en": "",
+  "en": "\"Now, now\\s02\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2766",
@@ -4397,10 +4397,10 @@
    385224
   ],
   "jp": "「いいじゃん、別に。今日はアタシがメインディッシュなんだから」",
-  "en": "",
+  "en": "\"Aw, who cares? I'm the main dish today.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2767",
@@ -4409,10 +4409,10 @@
    385300
   ],
   "jp": "「そう……このサリーちゃん。実は今まで戦ってきた魔族と違って、必殺技を使ってくるの」",
-  "en": "",
+  "en": "\"That's right... Unlike the demons we've fought so far, Sally-chan here actually uses a special move.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2768",
@@ -4421,10 +4421,10 @@
    385376
   ],
   "jp": "「今までずっと放置していたこのＥＸゲージを見てもらえる？」",
-  "en": "",
+  "en": "\"Could you look at this EX gauge we've been ignoring all this time?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2769",
@@ -4433,10 +4433,10 @@
    385404
   ],
   "jp": "「攻撃を与えたり受けたりすると、どんどんゲージが溜まっていったでしょ？」",
-  "en": "",
+  "en": "\"It's been filling up more and more every time you land an attack or take one, right?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2770",
@@ -4446,10 +4446,10 @@
    388620
   ],
   "jp": "「このＥＸゲージが１００％を超えると、必殺技――エクストラアタックが使えるようになるんだゾっ」",
-  "en": "",
+  "en": "\"When this EX gauge goes over 100%, ya get to use a special move: the Extra Attack!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2771",
@@ -4458,10 +4458,10 @@
    385548
   ],
   "jp": "「まあ中ボスクラスになれば、エクストラアタックの一つや二つくらい、持ってないとな」",
-  "en": "",
+  "en": "\"Well, once you're mid-boss class, you oughta have an Extra Attack or two up your sleeve.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2772",
@@ -4470,10 +4470,10 @@
    385608
   ],
   "jp": "「中ボス言うなーーっ」",
-  "en": "",
+  "en": "\"Who're you calling a mid-boss!?\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2773",
@@ -4482,10 +4482,10 @@
    385684
   ],
   "jp": "「必殺技だけあって効果は絶大だよ。なるべくサリーちゃんの動きを止める戦法が有効だね」",
-  "en": "",
+  "en": "\"It's a special move, so it's incredibly effective. Your best tactic is to keep Sally-chan from moving.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2774",
@@ -4494,10 +4494,10 @@
    385912
   ],
   "jp": "「とりあえず、こいつだけ狙ってればＯＫ」",
-  "en": "",
+  "en": "\"For now, just keep going after this one and you're golden.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2775",
@@ -4506,10 +4506,10 @@
    385972
   ],
   "jp": "「これって死亡フラグ!?　うわーーん、いじめだーー」",
-  "en": "",
+  "en": "\"Is this a death flag!? Waaaah! You're all bullyin' me!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2776",
@@ -4518,10 +4518,10 @@
    386036
   ],
   "jp": "「けど、仲間がなんとかしてくれる！　アタシばっかり狙ってると痛い目に遭うんだからー」",
-  "en": "",
+  "en": "\"But my pals'll do somethin' about it! Keep pickin' on just me and you're gonna get hurt!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2777",
@@ -4530,10 +4530,10 @@
    386112
   ],
   "jp": "「ちなみにどんな効果があるの？」",
-  "en": "",
+  "en": "\"By the way, what does yours do?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2778",
@@ -4543,10 +4543,10 @@
    388964
   ],
   "jp": "「魔界通販お取り寄せー!!」",
-  "en": "",
+  "en": "\"Special delivery from Demon Realm Mail Order!!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2779",
@@ -4556,10 +4556,10 @@
    388992
   ],
   "jp": "「魔界から、いろんなものを取り寄せてそれを武器に戦うの！　例えばピコピコハンマーとかお菓子とか爆弾とか!!」",
-  "en": "",
+  "en": "\"I order all kindsa stuff from the Demon Realm and fight with it! Like squeaky hammers, and sweets, and bombs!!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2780",
@@ -4569,10 +4569,10 @@
    389076
   ],
   "jp": "「おい、爆弾なんか使えるのか？」",
-  "en": "",
+  "en": "\"Hey, can you even handle a bomb?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2781",
@@ -4582,10 +4582,10 @@
    389136
   ],
   "jp": "「ううん。だから、いっつも自爆する」",
-  "en": "",
+  "en": "\"Nope. That's why I always blow myself up.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2782",
@@ -4594,10 +4594,10 @@
    386436
   ],
   "jp": "「使えねーぜ」",
-  "en": "",
+  "en": "\"What a dud.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2783",
@@ -4607,10 +4607,10 @@
    389272
   ],
   "jp": "「なんだとー!?」",
-  "en": "",
+  "en": "\"What'd you say!?\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2784",
@@ -4619,10 +4619,10 @@
    386572
   ],
   "jp": "「あはは……\\s02　これでわかったかな？」",
-  "en": "",
+  "en": "\"Ahaha...\\s02 Does that clear things up?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2785",
@@ -4631,10 +4631,10 @@
    386632
   ],
   "jp": "「待って待って。アタシにはもう一つ、ビッグな秘密があるんだよ」",
-  "en": "",
+  "en": "\"Wait, wait! I've got one more BIG secret!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2786",
@@ -4644,10 +4644,10 @@
    389400
   ],
   "jp": "「アタシのシンボルにくっついている属性と……」",
-  "en": "",
+  "en": "\"Y'know the element stuck to my symbol...?\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2787",
@@ -4657,10 +4657,10 @@
    389460
   ],
   "jp": "「アタシを攻撃対象に選ぶ属性が同じじゃない時がたまにあるんだ」",
-  "en": "",
+  "en": "\"Sometimes it ain't the same as the element ya see when ya pick me as a target.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2788",
@@ -4670,10 +4670,10 @@
    389488
   ],
   "jp": "「これはアタシがフツーの魔族と違うっていう証拠!!　こう見えてもアタシ、色んな魔法が使えるのさっ！」",
-  "en": "",
+  "en": "\"That's proof I ain't like regular demons!! I may not look it, but I can use all kindsa magic!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2789",
@@ -4682,10 +4682,10 @@
    386848
   ],
   "jp": "「シンボルにくっついているこのマークが『攻撃属性』を表してるんだよ」",
-  "en": "",
+  "en": "\"This mark attached to the symbol shows the 'attack element.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2790",
@@ -4694,10 +4694,10 @@
    386876
   ],
   "jp": "「サリーちゃんみたいに強い魔族は、複数の攻撃属性を持ってる場合があるの」",
-  "en": "",
+  "en": "\"Strong demons like Sally-chan sometimes have more than one attack element.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2791",
@@ -4706,10 +4706,10 @@
    386904
   ],
   "jp": "「行動が終わる度に変化したりするから、こまめにチェックしてね」",
-  "en": "",
+  "en": "\"It can change every time they finish an action, so be sure to check it often.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2792",
@@ -4719,10 +4719,10 @@
    389636
   ],
   "jp": "「そんでもって、この攻撃対象を選ぶ時に表示される属性だが、これは『守護属性』と言うんだぜ」",
-  "en": "",
+  "en": "\"Now, the element you see when you're choosing a target to attack? That's called the 'guard element.'\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2793",
@@ -4732,10 +4732,10 @@
    389664
   ],
   "jp": "「守護属性は攻撃属性と違って変化しない。まあ自分の体質を表すようなもんだからな」",
-  "en": "",
+  "en": "\"Unlike the attack element, the guard element never changes. It's kinda like what you're made of.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2794",
@@ -4745,10 +4745,10 @@
    389692
   ],
   "jp": "「敵の弱点を狙って大ダメージを与えたい時は、こっちの方を参考にしてみてくれ」",
-  "en": "",
+  "en": "\"When you wanna hit an enemy's weak point for massive damage, this is the one to go by.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2795",
@@ -4757,10 +4757,10 @@
    387104
   ],
   "jp": "「今回のチュートリアル、もう一度復習しておく？」",
-  "en": "",
+  "en": "\"Do you want to go over this tutorial again?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2796",
@@ -4770,10 +4770,10 @@
    390108
   ],
   "jp": "「というわけで――」",
-  "en": "",
+  "en": "\"And so--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2797",
@@ -4783,10 +4783,10 @@
    390360
   ],
   "jp": "「ベルリン!!」",
-  "en": "",
+  "en": "\"Berliiin!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2798",
@@ -4796,10 +4796,10 @@
    390520
   ],
   "jp": "「サリーちゃんの、チュートリアルコーナーでした～～♪」",
-  "en": "",
+  "en": "\"This was Sally-chan's Tutorial Corner~!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2799",
@@ -4808,10 +4808,10 @@
    387956
   ],
   "jp": "「敵もどんどん強くなってる……これは私達もなんとかしないと……」",
-  "en": "",
+  "en": "\"The enemies keep getting stronger, too... We'll have to do something about it ourselves...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2800",
@@ -4820,10 +4820,10 @@
    388332
   ],
   "jp": "「おい！　てめーら、リアちゃんがいないからって、調子に乗ってんじゃねーぞ!?」",
-  "en": "",
+  "en": "\"Hey! Don't you punks get cocky just 'cause Ria-chan ain't here!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2801",
@@ -4832,10 +4832,10 @@
    388392
   ],
   "jp": "「いいじゃん、別に。今日は私が主役なんだから」",
-  "en": "",
+  "en": "\"Aw, who cares? I'm the star today.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2802",
@@ -4844,10 +4844,10 @@
    388456
   ],
   "jp": "「何を隠そう、このサリーちゃん。今までの魔族と違って、必殺技を使えるのだーっ」",
-  "en": "",
+  "en": "\"And guess what! Sally-chan ain't like the demons you've met so far. I can use a special move!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2803",
@@ -4856,10 +4856,10 @@
    388524
   ],
   "jp": "「ＥＸゲージ？　なんだこれ」",
-  "en": "",
+  "en": "\"EX gauge? What's that?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2804",
@@ -4868,10 +4868,10 @@
    388552
   ],
   "jp": "「もう忘れてるし\\s02　攻撃を与えたり受けたりすると、どんどんゲージが溜まっていったじゃないか」",
-  "en": "",
+  "en": "\"You forgot already?\\s02 It's been filling up every time we land an attack or take one, remember?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2805",
@@ -4880,10 +4880,10 @@
    388696
   ],
   "jp": "「使えようが使えまいが、どうせ変わらねーけどな」",
-  "en": "",
+  "en": "\"Whether you can use one or not, it won't make a lick of difference.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2806",
@@ -4892,10 +4892,10 @@
    388756
   ],
   "jp": "「キィーー!!　馬鹿にすんなーーっ」",
-  "en": "",
+  "en": "\"Grrrr!! Don't you make fun of meee!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2807",
@@ -4904,10 +4904,10 @@
    388784
   ],
   "jp": "「必殺技か……なんだか、強そうだ」",
-  "en": "",
+  "en": "\"A special move, huh... Sounds pretty strong.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2808",
@@ -4916,10 +4916,10 @@
    388860
   ],
   "jp": "「ってことは、できるだけ『サリーちゃんをＡＣＴに到着させない』方が得策ってことか」",
-  "en": "",
+  "en": "\"So the smart thing to do is 'keep Sally-chan from reaching ACT' as much as we can.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2809",
@@ -4928,10 +4928,10 @@
    388888
   ],
   "jp": "「ちなみにどんな効果があるのかな？」",
-  "en": "",
+  "en": "\"By the way, what does yours do?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2810",
@@ -4940,10 +4940,10 @@
    389212
   ],
   "jp": "「サリーちゃんらしいや」",
-  "en": "",
+  "en": "\"That's Sally-chan for ya.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2811",
@@ -4952,10 +4952,10 @@
    389332
   ],
   "jp": "「あ、そうそう。アタシにはエクストラアタックの他にも、ビッグな秘密があるんだよ」",
-  "en": "",
+  "en": "\"Oh, right, right. Besides my Extra Attack, I've got another BIG secret!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2812",
@@ -4964,10 +4964,10 @@
    389548
   ],
   "jp": "「シンボルにくっついているこのマークが『攻撃属性』。強い魔族は、複数の攻撃属性を持ってる場合があるんだ」",
-  "en": "",
+  "en": "\"This mark attached to the symbol is the 'attack element.' Strong demons sometimes have more than one.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2813",
@@ -4976,10 +4976,10 @@
    389576
   ],
   "jp": "「行動が終わる度に変化するから、忘れずにチェックだぜ」",
-  "en": "",
+  "en": "\"It changes every time they finish an action, so don't forget to check it.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2814",
@@ -4988,10 +4988,10 @@
    389776
   ],
   "jp": "「ま、こんなところだが……今回のチュートリアル、もっかい見とくか？」",
-  "en": "",
+  "en": "\"Well, that's about the size of it... You wanna go through this tutorial again?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2815",
@@ -5000,10 +5000,10 @@
    390548
   ],
   "jp": "「必殺技……僕達も使えないのかなぁ……」",
-  "en": "",
+  "en": "\"A special move... I wonder if we could use one, too...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2816",
@@ -5012,10 +5012,10 @@
    390664
   ],
   "jp": "「さあ、お待ちかね。特訓の成果を見せるときが来たよ!!」",
-  "en": "",
+  "en": "\"All right, the moment you've been waiting for. It's time to show off the results of our special training!!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2817",
@@ -5024,10 +5024,10 @@
    390724
   ],
   "jp": "「なんでしたっけ？」",
-  "en": "",
+  "en": "\"What was that again?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2818",
@@ -5036,10 +5036,10 @@
    390784
   ],
   "jp": "「守護天使の力を引き出す練習をしてたでしょう!?」",
-  "en": "",
+  "en": "\"We were practicing how to draw out the power of our guardian angels, remember!?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2819",
@@ -5048,10 +5048,10 @@
    390952
   ],
   "jp": "「守護天使の力を借りることで、アタシ達もサリーちゃんみたいにエクストラアタックが使えるようになったってわけ」",
-  "en": "",
+  "en": "\"By borrowing our guardian angels' power, we can use Extra Attacks now, too, just like Sally-chan.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820",
@@ -5060,10 +5060,10 @@
    390980
   ],
   "jp": "「うんうん」",
-  "en": "",
+  "en": "\"Uh-huh, uh-huh!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2821",
@@ -5072,10 +5072,10 @@
    391040
   ],
   "jp": "「でさ。どうやって使うの？」",
-  "en": "",
+  "en": "\"So, uh, how do we use 'em?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2822",
@@ -5084,10 +5084,10 @@
    391068
   ],
   "jp": "「ずるー」",
-  "en": "",
+  "en": "\"*Faceplant*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2823",
@@ -5096,10 +5096,10 @@
    391136
   ],
   "jp": "「前にも言ったが、エクストラアタックはＥＸゲージが１００％を越えると発動可能だ」",
-  "en": "",
+  "en": "\"Like we said before, you can set off an Extra Attack once your EX gauge goes over 100%.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2824",
@@ -5108,10 +5108,10 @@
    391164
   ],
   "jp": "「私達の攻撃カットインが始まって霊術のエフェクトが出ると――」",
-  "en": "",
+  "en": "\"When our attack cut-in starts and the spirit art effect appears--\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2825",
@@ -5120,10 +5120,10 @@
    391240
   ],
   "jp": "「わあ!!　なんか丸い輪っかが出てきましたよ!!」",
-  "en": "",
+  "en": "\"Waaah!! Some kind of round ring popped out!!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2826",
@@ -5132,10 +5132,10 @@
    391268
   ],
   "jp": "「この輪っか。タイマーになってて、タイマーがなくなる前にボタンを押すと……」",
-  "en": "",
+  "en": "\"This ring is a timer. If you press a button before the timer runs out...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2827",
@@ -5144,10 +5144,10 @@
    391336
   ],
   "jp": "「エクストラアタックが発動されるというわけですね！」",
-  "en": "",
+  "en": "\"Then the Extra Attack is triggered!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2828",
@@ -5156,10 +5156,10 @@
    391396
   ],
   "jp": "「けど、うまく押せない場合はどうすればいいのでしょう？」",
-  "en": "",
+  "en": "\"But what should we do if we have trouble getting the timing right?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2829",
@@ -5168,10 +5168,10 @@
    391472
   ],
   "jp": "「安心しろ。ＥＡＳＹモードでは１００％を超えると操作しなくても発動するようになっているぜ」",
-  "en": "",
+  "en": "\"Relax. In EASY mode, it goes off once you're over 100%, no button needed.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2830",
@@ -5180,10 +5180,10 @@
    391532
   ],
   "jp": "「それならバッチリですね♪」",
-  "en": "",
+  "en": "\"Then we have nothing to worry about~\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2831",
@@ -5192,10 +5192,10 @@
    391608
   ],
   "jp": "「それ以外のモードだと、３００％まで溜めることができるみたいですけど」",
-  "en": "",
+  "en": "\"In the other modes, it looks like you can store up to 300%, though.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2832",
@@ -5204,10 +5204,10 @@
    391684
   ],
   "jp": "「そう！　だから、ユニゾンアタックを利用すれば３連続エクストラアタックをすることもできるんだよ」",
-  "en": "",
+  "en": "\"Right! So if you use a Unison Attack, you can even do three Extra Attacks in a row.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2833",
@@ -5216,10 +5216,10 @@
    391896
   ],
   "jp": "「なるほど！」",
-  "en": "",
+  "en": "\"Gotcha!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2834",
@@ -5228,10 +5228,10 @@
    391972
   ],
   "jp": "「ちなみに、このエクストラアタックはそれぞれの個性があってね」",
-  "en": "",
+  "en": "\"By the way, each of our Extra Attacks has its own personality.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2835",
@@ -5240,10 +5240,10 @@
    392048
   ],
   "jp": "「アタシは『レイジングノヴァ』。大ダメージを与えるぞ!!」",
-  "en": "",
+  "en": "\"Mine's 'Raging Nova.' It deals massive damage!!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2836",
@@ -5252,10 +5252,10 @@
    392108
   ],
   "jp": "「私は『セラフィックウィスパー』。ダメージはありませんが、ＨＰやＳＴＵＮゲージを回復しますよ～」",
-  "en": "",
+  "en": "\"Mine is 'Seraphic Whisper.' It does no damage, but it restores HP and the STUN gauge~\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2837",
@@ -5264,10 +5264,10 @@
    392168
   ],
   "jp": "「私は『ノーブレスレイザー』。素早い連続攻撃で、相手の動きを止めてみせるわ!!」",
-  "en": "",
+  "en": "\"Mine is 'Noblesse Razor.' I'll stop the enemy in their tracks with a flurry of rapid attacks!!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2838",
@@ -5276,10 +5276,10 @@
    392228
   ],
   "jp": "「私は『カーディナルブライティア』。相手のＥＸゲージを減少させつつ、より押し戻す特殊なエクストラアタックだよ」",
-  "en": "",
+  "en": "\"Mine is 'Cardinal Brightia,' a special Extra Attack that lowers the enemy's EX gauge and pushes them back farther.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2839",
@@ -5288,10 +5288,10 @@
    392296
   ],
   "jp": "「そして僕は『デモンズレイヴ』。闇属性のダメージに加え、相手を後方に吹き飛ばす効果がついてるんだ」",
-  "en": "",
+  "en": "\"And mine is 'Demon's Rave.' It deals Dark damage and sends the enemy flying backward.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2840",
@@ -5300,10 +5300,10 @@
    392756
   ],
   "jp": "「まずいぜ。あの野郎……結界を張りやがった」",
-  "en": "",
+  "en": "\"This is bad. That jerk... put up a boundary field.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2841",
@@ -5312,10 +5312,10 @@
    392784
   ],
   "jp": "「結界だって!?」",
-  "en": "",
+  "en": "\"A boundary!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2842",
@@ -5324,10 +5324,10 @@
    392852
   ],
   "jp": "「いつもなら、攻撃食らって吹っ飛ばされると場外に飛ばされるだろう？」",
-  "en": "",
+  "en": "\"Normally, when you take a hit and go flying, you get knocked out of bounds, right?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2843",
@@ -5336,10 +5336,10 @@
    392880
   ],
   "jp": "「だが、結界は場外に飛ばされない。その代わりにダメージを喰らっちまうんだ」",
-  "en": "",
+  "en": "\"But with a boundary up, you don't get knocked out of bounds. You take damage instead.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2844",
@@ -5348,10 +5348,10 @@
    392908
   ],
   "jp": "「そうなのか……けど、そのリスクはお互い様ってことだよね？」",
-  "en": "",
+  "en": "\"I see... But that risk goes both ways, right?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2845",
@@ -5360,10 +5360,10 @@
    392936
   ],
   "jp": "「ああ。けど、相手も強い……油断は禁物だぜ」",
-  "en": "",
+  "en": "\"Yeah. But they're strong, too... Don't let your guard down.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2846",
@@ -5372,10 +5372,10 @@
    392964
   ],
   "jp": "「わかった！」",
-  "en": "",
+  "en": "\"Got it!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2847",
@@ -5384,10 +5384,10 @@
    393288
   ],
   "jp": "「ちょっと待って、パーちゃん。まだ残ってるでしょ」",
-  "en": "",
+  "en": "\"Wait a second, Pa-chan. There's still something left, isn't there?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2848",
@@ -5396,10 +5396,10 @@
    393356
   ],
   "jp": "「ああ、あれか」",
-  "en": "",
+  "en": "\"Oh yeah, that.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2849",
@@ -5408,10 +5408,10 @@
    393424
   ],
   "jp": "「ＥＸの更なる秘密……がね♪」",
-  "en": "",
+  "en": "\"There's one more secret about EX Attacks~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2850",
@@ -5420,10 +5420,10 @@
    393460
   ],
   "jp": "「そ、それは一体……ドキドキ」",
-  "en": "",
+  "en": "\"Wh-What could it be...? *Heart racing*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2851",
@@ -5432,10 +5432,10 @@
    393528
   ],
   "jp": "「どうする？　“続・ＥＸアタックで攻撃の巻”も聞いてく？」",
-  "en": "",
+  "en": "\"What do you say? Want to hear 'Attack with EX Attacks: The Sequel,' too?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2852",
@@ -5444,10 +5444,10 @@
    393776
   ],
   "jp": "「じゃあ、さっきのチュートリアルを復習しておく？」",
-  "en": "",
+  "en": "\"Then do you want to go over the last tutorial again?\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2853",
@@ -5456,10 +5456,10 @@
    393920
   ],
   "jp": "「よしっ。がんばろう！」",
-  "en": "",
+  "en": "\"All right. Let's do our best!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2854",
@@ -5468,10 +5468,10 @@
    394100
   ],
   "jp": "「それで、ＥＸアタックの秘密とは一体？」",
-  "en": "",
+  "en": "\"So, what is this secret of EX Attacks?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2855",
@@ -5480,10 +5480,10 @@
    394168
   ],
   "jp": "「ククク……聞いて驚くなよ。なんと、ＥＸアタックにはな――」",
-  "en": "",
+  "en": "\"Heh heh heh... Brace yourself for this one. Believe it or not, EX Attacks have--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2856",
@@ -5492,10 +5492,10 @@
    394272
   ],
   "jp": "「ちょっと何これ！　詠唱したら破壊力やばいんだけど！」",
-  "en": "",
+  "en": "\"Whoa, what is this!? I used Charge, and now the power's off the charts!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2857",
@@ -5504,10 +5504,10 @@
    394392
   ],
   "jp": "「って、コルァーーー！　ネタばれすんじゃねーー！」",
-  "en": "",
+  "en": "\"HEYYYYY! No spoileeers!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2858",
@@ -5516,10 +5516,10 @@
    394444
   ],
   "jp": "「え？　詠唱したら、そりゃあ攻撃力もアップするし、普通なんじゃないの？」",
-  "en": "",
+  "en": "\"Huh? If you Charge, of course your attack power goes up. Isn't that normal?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2859",
@@ -5528,10 +5528,10 @@
    394512
   ],
   "jp": "「ブッブー、はずれ～」",
-  "en": "",
+  "en": "\"Bzzzt! Wrooong~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2860",
@@ -5540,10 +5540,10 @@
    394548
   ],
   "jp": "「なんてこったい」",
-  "en": "",
+  "en": "\"Well, I'll be darned.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2861",
@@ -5552,10 +5552,10 @@
    394616
   ],
   "jp": "「詠唱をすると、ＥＸアタックの効果が更にアップして、もっとも～っと強くなるんだよ！」",
-  "en": "",
+  "en": "\"When you Charge, the effect of your EX Attack goes up even more, and it gets way, waaay stronger!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2862",
@@ -5564,10 +5564,10 @@
    394728
   ],
   "jp": "「アタシに追加された技は『レイジングノヴァ』の強化版で、『ヴォルケインメルトスウォーム』」",
-  "en": "",
+  "en": "\"My new move's a powered-up version of 'Raging Nova,' called 'Volcanic Melt Swarm.'\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2863",
@@ -5576,10 +5576,10 @@
    394764
   ],
   "jp": "「与えるダメージがアップするばかりでなく、バリアも即破壊してダメージを与えられるようになるってわけ」",
-  "en": "",
+  "en": "\"Not only does it deal more damage, it also smashes a Barrier on the spot and still deals its damage.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2864",
@@ -5588,10 +5588,10 @@
    394832
   ],
   "jp": "「同じように聖沙ちゃんも、パワーアップ♪」",
-  "en": "",
+  "en": "\"And Misa-chan gets a power-up, too~\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2865",
@@ -5600,10 +5600,10 @@
    394868
   ],
   "jp": "「私は『ノーブレスレイザー』が強化されて、『ディメンショナルウェーヴ』になります」",
-  "en": "",
+  "en": "\"My 'Noblesse Razor' is enhanced and becomes 'Dimensional Wave.'\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2866",
@@ -5612,10 +5612,10 @@
    394904
   ],
   "jp": "「更にたくさんＳＴＵＮゲージの数を減らすことが出来るようになったというわけですね」",
-  "en": "",
+  "en": "\"In other words, I can now take even more off the STUN gauge.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2867",
@@ -5624,10 +5624,10 @@
    394940
   ],
   "jp": "「ほうほう。これでは敵さんもピヨピヨ祭りです」",
-  "en": "",
+  "en": "\"Oho! Then our dear enemies shall have a festival of little birdies going round their heads.\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2868",
@@ -5636,10 +5636,10 @@
    395008
   ],
   "jp": "「リアちゃんは『カーディナルブライティア』が強くなって『エグゼクトディヴィニティ』になるぜ」",
-  "en": "",
+  "en": "\"Ria-chan's 'Cardinal Brightia' gets stronger and turns into 'Execute Divinity.'\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2869",
@@ -5648,10 +5648,10 @@
    395044
   ],
   "jp": "「本来のＥＸゲージを減少させる効果に加えて、減少させた分のゲージをある程度吸収するんだ」",
-  "en": "",
+  "en": "\"It still lowers the EX gauge like before, but now it also absorbs some of the gauge it takes away.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2870",
@@ -5660,10 +5660,10 @@
    395080
   ],
   "jp": "「けど、相手のＥＸゲージがマイナスになった分は吸収できないから気をつけてね」",
-  "en": "",
+  "en": "\"But you can't absorb any part that would put the enemy's EX gauge below zero, so watch out for that.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2871",
@@ -5672,10 +5672,10 @@
    395116
   ],
   "jp": "「なんと恐ろしい！」",
-  "en": "",
+  "en": "\"How terrifying!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2872",
@@ -5684,10 +5684,10 @@
    395192
   ],
   "jp": "「詠唱で強化されるＥＸについては、このくらいだが……」",
-  "en": "",
+  "en": "\"That's about it for the EX Attacks that get stronger with Charge, but...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2873",
@@ -5696,10 +5696,10 @@
    395260
   ],
   "jp": "「ドキドキ……」",
-  "en": "",
+  "en": "\"*Heart racing*...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2874",
@@ -5708,10 +5708,10 @@
    395296
   ],
   "jp": "「ロロットと僕の分がまだ――」",
-  "en": "",
+  "en": "\"You still haven't covered Lolotte's and mine--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2875",
@@ -5720,10 +5720,10 @@
    395364
   ],
   "jp": "「ロロットちゃんのＥＸアタックはね！　みんなとはちょーっと違うの！」",
-  "en": "",
+  "en": "\"Lolotte-chan's EX Attack, you see, is juuust a bit different from everyone else's!\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2876",
@@ -5732,10 +5732,10 @@
    395552
   ],
   "jp": "「天使のＥＸアタックは、状況に応じて使い分けることができる特殊なＥＸアタックだ」",
-  "en": "",
+  "en": "\"The angel's EX Attack is a special one. You can switch between two kinds depending on the situation.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2877",
@@ -5744,10 +5744,10 @@
    395620
   ],
   "jp": "「とすると、本来の『セラフィックウィスパー』と同条件で発動ができる、ということですね」",
-  "en": "",
+  "en": "\"Then I can use the new one under the same conditions as my original 'Seraphic Whisper,' yes?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2878",
@@ -5756,10 +5756,10 @@
    395696
   ],
   "jp": "「ロロットちゃんが新たに使えるようになったＥＸアタックは『アブソリュートティアーズ』」",
-  "en": "",
+  "en": "\"The new EX Attack Lolotte-chan can use now is 'Absolute Tears.'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2879",
@@ -5768,10 +5768,10 @@
    395732
   ],
   "jp": "「ダメージとＳＴＵＮゲージ減少を何回かだけ無効化させる特殊なバリアを張ることができるんだ」",
-  "en": "",
+  "en": "\"It puts up a special Barrier that blocks damage and STUN gauge loss, but only a certain number of times.\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2880",
@@ -5780,10 +5780,10 @@
    395768
   ],
   "jp": "「普段の回復する効果と違うものだから、使い分ける必要があるんだぜ」",
-  "en": "",
+  "en": "\"It's not the same as her usual healing effect, so you've gotta pick the right one for the job.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2881",
@@ -5792,10 +5792,10 @@
    395844
   ],
   "jp": "「なるほど。では、どうすることで使い分けることができるのでしょう？」",
-  "en": "",
+  "en": "\"Oho! And how do I go about choosing between them?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2882",
@@ -5804,10 +5804,10 @@
    395912
   ],
   "jp": "「ＥＸリングが表示される時に、ボタンをプッシュだぜ！」",
-  "en": "",
+  "en": "\"When the EX Ring shows up, push down on a button!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2883",
@@ -5816,10 +5816,10 @@
    395980
   ],
   "jp": "「『倍プッシュだ……』」",
-  "en": "",
+  "en": "\"'Double down...'\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2884",
@@ -5828,10 +5828,10 @@
    396056
   ],
   "jp": "「ＥＸリングと一緒に技名がガイドとして表示されるから、それを見て判断してくれ」",
-  "en": "",
+  "en": "\"The names of the moves show up as a guide along with the EX Ring, so look at those and decide.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2885",
@@ -5840,10 +5840,10 @@
    396092
   ],
   "jp": "「なるほど。ロロットの場合は『○ボタン』『×ボタン』が回復で、『△ボタン』『□ボタン』がバリアに対応してるというわけか」",
-  "en": "",
+  "en": "\"I see. So for Lolotte, the 'Circle' and 'Cross' buttons heal, and the 'Triangle' and 'Square' buttons put up the Barrier.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2886",
@@ -5852,10 +5852,10 @@
    396152
   ],
   "jp": "「それで、僕のＥＸは――」",
-  "en": "",
+  "en": "\"And as for my EX--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2887",
@@ -5864,10 +5864,10 @@
    397316
   ],
   "jp": "「これで一通り説明したけど……」",
-  "en": "",
+  "en": "\"Well, that about covers it, but...\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2888",
@@ -5876,10 +5876,10 @@
    397384
   ],
   "jp": "「今回のチュートリアル、もう一回復習しとくか？」",
-  "en": "",
+  "en": "\"You wanna go over this tutorial one more time?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2889",
@@ -5888,10 +5888,10 @@
    397704
   ],
   "jp": "「よーし。美味しいもの食べ隊……覚悟するんだっ」",
-  "en": "",
+  "en": "\"All right, Tasty Treat Troop... Prepare yourselves!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890",
@@ -5900,10 +5900,10 @@
    397772
   ],
   "jp": "「ふわぁぁぁ……。んが……ようやく出番？」",
-  "en": "",
+  "en": "\"Fwaaaaah... Snrk... Is it finally my turn?\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2891",
@@ -5912,10 +5912,10 @@
    397808
   ],
   "jp": "「寝てたのかい！」",
-  "en": "",
+  "en": "\"You were asleep!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2892",
@@ -5924,10 +5924,10 @@
    397888
   ],
   "jp": "「『ティンクル☆くるせいだーす ＳＴＡＲＬＩＴ ＢＲＡＶＥ！！』ＢＲＡＶＥ ＭＯＤＥへようこそ！」",
-  "en": "",
+  "en": "\"Welcome to BRAVE MODE in 'Twinkle Crusaders: STARLIT BRAVE!!'\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2893",
@@ -5936,10 +5936,10 @@
    397956
   ],
   "jp": "「ここでは『ＳＴＡＲＬＩＴ ＢＲＡＶＥ』本編で遊んだバトルを、好きなキャラクターの組み合わせでプレイできるわ」",
-  "en": "",
+  "en": "\"Here, you can play the battles from the main story of 'STARLIT BRAVE' with any combination of characters you like.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2894",
@@ -5948,10 +5948,10 @@
    398060
   ],
   "jp": "「しかも、本編には登場しなかった『メーカーオールスターズ』、『電撃オールスターズ』、『流星クルセイダース』との対戦も可能よ！」",
-  "en": "",
+  "en": "\"You can even take on the 'Maker All-Stars', 'Dengeki All-Stars' and 'Ryusei Crusaders' in battles exclusive to BRAVE MODE!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2895",
@@ -5960,10 +5960,10 @@
    398144
   ],
   "jp": "「ちなみに、それぞれのバトルではハイスコアが記録できるようになってるわ」",
-  "en": "",
+  "en": "\"Also, each battle keeps a record of your high score.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2896",
@@ -5972,10 +5972,10 @@
    398248
   ],
   "jp": "「ま、せいぜい高得点を目指して頑張ることね」",
-  "en": "",
+  "en": "\"Well, knock yourself out trying to get a good score.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2897",
@@ -5984,10 +5984,10 @@
    398368
   ],
   "jp": "「ほら、わかったらとっとと始めなさい！」",
-  "en": "",
+  "en": "\"Come on, if you've got all that, hurry up and get started!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2898",

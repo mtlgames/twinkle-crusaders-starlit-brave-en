@@ -1,0 +1,5 @@
+# menus, option/save screens, data install, controls help, banners, result screen; drawn by tools/gfx_menus.py
+ids	rect	erase	style	align	text	opts
+e63602599465,d68da32dc6ad,2a7b4a8427b4,ff066b1ba6de,691e8fe95b28,449d82817cd1,611ee669b675,dfe4f5a12c78,58306241e828	-	py	button	-	-	-
+f39f962f513c,6109416b0bac,c6d7218fff1f,64edac6e6452,6ff5f64414df,5fe7a9c32a1e,6970e5c9cebe,c2c36f7bf7f7,675a05886e7f	-	py	button	-	-	-
+2cd8a1324f07,2aec8850c2ac,b97f911e4bea,c9e699e6c39f,36284db46dbd,95c603dc1262,922d9f79136a,a1733926ba9c,424f8755fcac	-	py	button	-	-	-

@@ -19,10 +19,10 @@
    50840
   ],
   "jp": "「ラスボスもいいけど、まずは仲間と情報を集めなきゃ。というか、誰がラスボスかまだわかってないし」",
-  "en": "",
+  "en": "\"The last boss is all well and good, but first we need allies and information. We don't even know who the last boss is yet.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "243",
@@ -31,10 +31,10 @@
    50908
   ],
   "jp": "「どうせ、どっかのお城でふんぞり返ってるんでしょ」",
-  "en": "",
+  "en": "\"Probably sitting all high and mighty in some castle.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "244",
@@ -43,10 +43,10 @@
    50944
   ],
   "jp": "「ゲームじゃあるまいし……育つ前の勇者を倒しに来た方が効率いいと思うんだけどなあ」",
-  "en": "",
+  "en": "\"This isn't a video game... Though I'd think it'd be more efficient to come and beat the hero before he levels up.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "245",
@@ -63,10 +63,10 @@
    59000
   ],
   "jp": "バイラス",
-  "en": "",
+  "en": "Bylas",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "246",
@@ -75,10 +75,10 @@
    51048
   ],
   "jp": "「待っていたぞ……」",
-  "en": "",
+  "en": "\"I have been waiting for you...\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "247",
@@ -87,10 +87,10 @@
    51108
   ],
   "jp": "「ちょっ!!」",
-  "en": "",
+  "en": "\"Wha--!!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "248",
@@ -99,10 +99,10 @@
    51224
   ],
   "jp": "「食らええええ！」",
-  "en": "",
+  "en": "\"Take thiiiis!\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "249",
@@ -111,10 +111,10 @@
    51276
   ],
   "jp": "「わあああ！」",
-  "en": "",
+  "en": "\"Waaaagh!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "250",
@@ -123,10 +123,10 @@
    51424
   ],
   "jp": "「なによ、友達？」",
-  "en": "",
+  "en": "\"What, a friend of yours?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "251",
@@ -135,10 +135,10 @@
    51484
   ],
   "jp": "「いきなり攻撃してくる友達なんて欲しくない！」",
-  "en": "",
+  "en": "\"I don't want friends who attack me out of nowhere!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "252",
@@ -147,10 +147,10 @@
    51568
   ],
   "jp": "「これくらいのスキンシップ、私んトコじゃ日常茶飯事よ」",
-  "en": "",
+  "en": "\"Where I come from, a little roughhousing like that is an everyday thing.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "253",
@@ -159,10 +159,10 @@
    51636
   ],
   "jp": "「ああああ！　僕の庭が!!　食料が!!」",
-  "en": "",
+  "en": "\"Aaaagh! My garden!! My food supply!!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "254",
@@ -171,10 +171,10 @@
    51704
   ],
   "jp": "「逃げるな、魔王！」",
-  "en": "",
+  "en": "\"Do not run, Demon Lord!\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "255",
@@ -183,10 +183,10 @@
    51740
   ],
   "jp": "「ちょっと待って！　どうしてあなたが、ここに!?　僕達との戦いに敗れて正気を取り戻したはずじゃ……」",
-  "en": "",
+  "en": "\"Wait a minute! Why are you here!? I thought you came back to your senses after you lost to us...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "256",
@@ -195,10 +195,10 @@
    51808
   ],
   "jp": "「なんだ負け犬なのね。期待して損したわ」",
-  "en": "",
+  "en": "\"Oh, so he's just a beaten dog. I got my hopes up for nothing.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "257",
@@ -207,10 +207,10 @@
    51844
   ],
   "jp": "「なんでも犬扱いですかっ」",
-  "en": "",
+  "en": "\"Is everyone a dog to you!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "258",
@@ -219,10 +219,10 @@
    51912
   ],
   "jp": "「俺は負けてなどいない！」",
-  "en": "",
+  "en": "\"I have NOT been defeated!\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "259",
@@ -231,10 +231,10 @@
    51980
   ],
   "jp": "「あーあー、いるのよね。そういう奴。認めないで、ずっとイジイジイジイジ根に持って突っかかってくるの」",
-  "en": "",
+  "en": "\"Yeah, yeah, I know the type. Won't admit it, just sulks and sulks and holds a grudge and keeps picking fights.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "260",
@@ -243,10 +243,10 @@
    52016
   ],
   "jp": "「ちょっと逢坂さん。あまり刺激しないでくれるかな。サシで勝てる相手じゃないんだから」",
-  "en": "",
+  "en": "\"Um, Aisaka-san, could you please not provoke him? He's not someone you can beat one-on-one.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "261",
@@ -255,10 +255,10 @@
    52160
   ],
   "jp": "「大丈夫よ。あんたが壁になる。私がその隙に一本！」",
-  "en": "",
+  "en": "\"It'll be fine. You be the wall. I'll use the opening to land one on him!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "262",
@@ -267,10 +267,10 @@
    52260
   ],
   "jp": "「僕が死んだらゲームオーバーだよ!?」",
-  "en": "",
+  "en": "\"You do know it's game over if I die, right!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "263",
@@ -279,10 +279,10 @@
    52328
   ],
   "jp": "「主人を守ることすらできないの？　本当に駄犬ね。Ver2.0のくせに」",
-  "en": "",
+  "en": "\"Can't even protect your own master? What a useless mutt. And you're supposed to be Ver. 2.0.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "264",
@@ -291,10 +291,10 @@
    52388
   ],
   "jp": "「上位互換なのに嬉しくない」",
-  "en": "",
+  "en": "\"I'm an upgrade, so why doesn't it make me happy?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "265",
@@ -303,10 +303,10 @@
    52456
   ],
   "jp": "「いいわ。下僕ですら勝てる相手に、主人が負けるはずないもの」",
-  "en": "",
+  "en": "\"Fine. If even my servant can beat him, there's no way his master could lose.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "266",
@@ -315,10 +315,10 @@
    52492
   ],
   "jp": "「やめなって！　さすがに二人だけじゃ無理だよっ。今、仲間を呼ぶから――」",
-  "en": "",
+  "en": "\"Don't do it! It's too much for just the two of us! I'll call the others now, so--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "267",
@@ -327,10 +327,10 @@
    52560
   ],
   "jp": "「うるさい！　ケンカを売られたら、買うしかない！」",
-  "en": "",
+  "en": "\"Shut up! If somebody picks a fight with me, I'm fighting back!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "268",
@@ -339,10 +339,10 @@
    52664
   ],
   "jp": "「先手必勝！　てえりゃああああ！」",
-  "en": "",
+  "en": "\"First strike wins! Teeeyaaaaah!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "269",
@@ -351,10 +351,10 @@
    52780
   ],
   "jp": "ササミ",
-  "en": "",
+  "en": "Sasami",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "270",
@@ -363,10 +363,10 @@
    52784
   ],
   "jp": "「コケーーッ」",
-  "en": "",
+  "en": "\"B'GAAAWK!\"",
   "box": "dialogue",
   "speaker": "ササミ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "271",
@@ -375,10 +375,10 @@
    52964
   ],
   "jp": "「い、インコちゃん……!?」",
-  "en": "",
+  "en": "\"I-Inko-chan...!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "272",
@@ -387,10 +387,10 @@
    53144
   ],
   "jp": "「あっ、きゃああああ！」",
-  "en": "",
+  "en": "\"Ah-- Eeeeek!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "273",
@@ -399,10 +399,10 @@
    53504
   ],
   "jp": "「うわぁ……なんというドジ……」",
-  "en": "",
+  "en": "\"Oh, wow... What a klutz...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "274",
@@ -411,10 +411,10 @@
    53768
   ],
   "jp": "「う……うぅ～～～っ、うるさいうるさいうるさーーーーい！」",
-  "en": "",
+  "en": "\"Nngh... Nnnngh! Shut up, shut up, shut uuuuup!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "275",
@@ -423,10 +423,10 @@
    53852
   ],
   "jp": "「無様だな」",
-  "en": "",
+  "en": "\"Pathetic.\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "276",
@@ -435,10 +435,10 @@
    53888
   ],
   "jp": "「――!!　逢坂さんっ！」",
-  "en": "",
+  "en": "\"--!! Aisaka-san!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "277",
@@ -458,10 +458,10 @@
    280004
   ],
   "jp": "「えっ」",
-  "en": "",
+  "en": "\"Huh?\"",
   "box": "dialogue",
   "speaker": "大河 / 結衣 / すずの / ナナカ / チェルシー / フィーナ / シャナ / アナ / りん / シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "278",
@@ -470,10 +470,10 @@
    54096
   ],
   "jp": "「これで、終わりだ！」",
-  "en": "",
+  "en": "\"This is the end!\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "279",
@@ -482,10 +482,10 @@
    54188
   ],
   "jp": "「いやああああ！」",
-  "en": "",
+  "en": "\"Nooooo!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "280",
@@ -667,10 +667,10 @@
    289344
   ],
   "jp": "フィーナ",
-  "en": "",
+  "en": "Feena",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "281",
@@ -679,10 +679,10 @@
    54568
   ],
   "jp": "「俺の拳を止めた……だと？」",
-  "en": "",
+  "en": "\"You stopped... my fist?\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "282",
@@ -691,10 +691,10 @@
    54636
   ],
   "jp": "「二人がかりですが、かろうじて」",
-  "en": "",
+  "en": "\"It took the two of us, and even then, only just.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "283",
@@ -703,10 +703,10 @@
    54672
   ],
   "jp": "「はぁぁ……間一髪。って、あ、あなたは!?」",
-  "en": "",
+  "en": "\"Phew... That was close. Wait, wh-who are you!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "284",
@@ -715,10 +715,10 @@
    54760
   ],
   "jp": "「今は敵を止めることが先決ですよ」",
-  "en": "",
+  "en": "\"For now, stopping the enemy comes first.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "285",
@@ -727,10 +727,10 @@
    54796
   ],
   "jp": "「た、確かに！」",
-  "en": "",
+  "en": "\"G-Good point!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "286",
@@ -739,10 +739,10 @@
    54864
   ],
   "jp": "「私一人で太刀打ちできる相手ではなさそうですから」",
-  "en": "",
+  "en": "\"He does not appear to be an opponent I could face alone.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "287",
@@ -751,10 +751,10 @@
    54900
   ],
   "jp": "「ええ。けど、僕と逢坂さんと、そして――」",
-  "en": "",
+  "en": "\"Right. But with me, and Aisaka-san, and also--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "288",
@@ -763,10 +763,10 @@
    54968
   ],
   "jp": "「私が協力すれば、勝ち目はありますか？」",
-  "en": "",
+  "en": "\"Me? With the three of us, would we stand a chance of winning?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "289",
@@ -775,10 +775,10 @@
    55072
   ],
   "jp": "「やるしかないでしょ。かっこわるいまま終わるわけには、いかないもの」",
-  "en": "",
+  "en": "\"We've just got to do it. No way am I letting this end with me looking so lame.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "290",
@@ -787,10 +787,10 @@
    55140
   ],
   "jp": "「それもそうですね」",
-  "en": "",
+  "en": "\"That is quite true.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "291",
@@ -799,10 +799,10 @@
    55244
   ],
   "jp": "「汚名挽回よ！」",
-  "en": "",
+  "en": "\"Time to restore my shame!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "292",
@@ -811,10 +811,10 @@
    55404
   ],
   "jp": "「それを言うなら汚名返上だぜ」",
-  "en": "",
+  "en": "\"I think you mean your honor.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "293",
@@ -823,10 +823,10 @@
    55532
   ],
   "jp": "「わ、わかってるわ！　それくらいっ」",
-  "en": "",
+  "en": "\"I-I know that! Obviously!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "294",
@@ -835,10 +835,10 @@
    55616
   ],
   "jp": "「くすくす……楽しい方々ね」",
-  "en": "",
+  "en": "\"*Giggle*... What delightful people.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "295",
@@ -847,10 +847,10 @@
    55652
   ],
   "jp": "「あの、めちゃめちゃ余裕そうですが……」",
-  "en": "",
+  "en": "\"Um, you seem awfully relaxed about this...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "296",
@@ -859,10 +859,10 @@
    55720
   ],
   "jp": "「こんな気持ち……久しぶりです。あの時以来かしら。剣を持つなんてこと、しばらく無かったから……」",
-  "en": "",
+  "en": "\"It has been so long since I felt this way... Not since that time, I suppose. I have not held a sword in quite a while...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "297",
@@ -871,10 +871,10 @@
    55756
   ],
   "jp": "「ま、まあ、普通は剣を持つことなんてないですからね」",
-  "en": "",
+  "en": "\"W-Well, most people never hold a sword at all.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "298",
@@ -883,10 +883,10 @@
    55824
   ],
   "jp": "「けど、安心して下さい。腕は衰えていませんから」",
-  "en": "",
+  "en": "\"But please, rest assured. My skills have not dulled.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "299",
@@ -895,10 +895,10 @@
    55860
   ],
   "jp": "「期待してます！」",
-  "en": "",
+  "en": "\"I'm counting on you!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "300",
@@ -907,10 +907,10 @@
    55988
   ],
   "jp": "「さあ、行きましょう！」",
-  "en": "",
+  "en": "\"Now, let us go!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "301",
@@ -919,10 +919,10 @@
    56044
   ],
   "jp": "チュートリアル『フィーナ・ファム・アーシュライト』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Feena Fam Earthlight'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "302",
@@ -931,10 +931,10 @@
    56844
   ],
   "jp": "「さて、今回は姫様のことについて徹底解剖していくぜ!!」",
-  "en": "",
+  "en": "\"All right! This time we're dissecting the Princess from head to toe!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "303",
@@ -943,10 +943,10 @@
    56940
   ],
   "jp": "「ふふっ、どうぞお手柔らかに」",
-  "en": "",
+  "en": "\"Hee hee. Please be gentle with me.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "304",
@@ -955,10 +955,10 @@
    57016
   ],
   "jp": "「さて、姫様はまずスピードが速い。半端ねぇぜ、その動き」",
-  "en": "",
+  "en": "\"First off, the Princess is fast. And I mean crazy fast.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "305",
@@ -967,10 +967,10 @@
    57076
   ],
   "jp": "「けど、代わりに打たれ弱い部分もあるから注意が必要よ」",
-  "en": "",
+  "en": "\"In exchange, I am rather fragile, so do be careful.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "306",
@@ -979,10 +979,10 @@
    57136
   ],
   "jp": "「攻撃力もなかなかのモンだからな。手数で押して一気に片付けるってのも手だぜ」",
-  "en": "",
+  "en": "\"Her attack power's nothing to sneeze at, either. Swarming 'em with hits to finish it fast is one way to go.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "307",
@@ -991,10 +991,10 @@
    57164
   ],
   "jp": "「ふむふむ。それで、お楽しみのＥＸアタックは？」",
-  "en": "",
+  "en": "\"Uh-huh, uh-huh. And the part we've all been waiting for, the EX Attacks?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "308",
@@ -1003,10 +1003,10 @@
    57232
   ],
   "jp": "「まず一つ目は『アーシュライト・リミットブレイク』」",
-  "en": "",
+  "en": "\"The first is 'Earthlight Limit Break'.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "309",
@@ -1015,10 +1015,10 @@
    57260
   ],
   "jp": "「ロストテクノロジーの剣の力を最大まで解放した攻撃さ。零距離で複数回の突きを行う、目にも止まらぬ早技だぜ」",
-  "en": "",
+  "en": "\"It unleashes the full power of her Lost Technology sword. A flurry of point-blank thrusts, too fast for the eye to follow.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "310",
@@ -1027,10 +1027,10 @@
    57288
   ],
   "jp": "「ＲＵＳＨ数を一度に増加することが出来るわ」",
-  "en": "",
+  "en": "\"It can raise the RUSH count by a great deal at once.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "311",
@@ -1039,10 +1039,10 @@
    57316
   ],
   "jp": "「連続攻撃の割に、一撃のダメージも大きいから、なかなか隙のない強力なＥＸアタックだぜ！」",
-  "en": "",
+  "en": "\"For a multi-hit attack, each blow does big damage, too. It's a powerful EX Attack with hardly any weak spots!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "312",
@@ -1051,10 +1051,10 @@
    57376
   ],
   "jp": "「もう一つは『ロストテクノロジー・\\{ＩＦ|インフル}』」",
-  "en": "",
+  "en": "\"The other is 'Lost Technology: IF'.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "313",
@@ -1063,10 +1063,10 @@
    57404
   ],
   "jp": "「一定時間、相手のＥＸゲージ変動を禁止する支援技だぜ」",
-  "en": "",
+  "en": "\"It's a support move that keeps the enemy's EX gauge from changing for a while.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "314",
@@ -1075,10 +1075,10 @@
    57432
   ],
   "jp": "「攻撃をしても、攻撃を受けてもＥＸゲージが上昇しなくなる……ということは？」",
-  "en": "",
+  "en": "\"So their EX gauge won't rise whether they attack or get attacked... which means?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "315",
@@ -1087,10 +1087,10 @@
    57460
   ],
   "jp": "「時と場合によっては、ＥＸアタックを使用することができなくなるということ」",
-  "en": "",
+  "en": "\"Depending on the situation, they may be unable to use their EX Attacks.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "316",
@@ -1099,10 +1099,10 @@
    57488
   ],
   "jp": "「元からＥＸゲージが溜まっている場合は、ＥＸアタックを使用することが出来る」",
-  "en": "",
+  "en": "\"If they already have enough in their EX gauge, they can still use an EX Attack.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "317",
@@ -1111,10 +1111,10 @@
    57516
   ],
   "jp": "「けど、使った分のＥＸゲージはちゃんと減少するから、そこからしばらくはＥＸアタックを使うことができなくなったりするのよ」",
-  "en": "",
+  "en": "\"However, using an EX Attack still depletes their EX gauge, so they may have to wait a while before using another.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "318",
@@ -1123,10 +1123,10 @@
    57584
   ],
   "jp": "「ここで注意。逆に相手のＥＸゲージの量を減少させる技は無効になったりするから、使いどころは慎重にな！」",
-  "en": "",
+  "en": "\"One warning, though. Moves that drain the enemy's EX gauge can end up doing nothing, so pick your moment carefully!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "319",
@@ -1135,10 +1135,10 @@
    57612
   ],
   "jp": "「なるほど。素早い動きに、様々な戦術……まさに、王家の血を引くに相応しいバトルスタンス」",
-  "en": "",
+  "en": "\"I see. Swift movements, varied tactics... Truly a fighting style worthy of royalty.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "320",
@@ -1147,10 +1147,10 @@
    57696
   ],
   "jp": "「魔王様も、王族なんだけどな」",
-  "en": "",
+  "en": "\"You're royalty too, y'know, Demon Lord.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "321",
@@ -1159,10 +1159,10 @@
    57724
   ],
   "jp": "「全然、品格が違うけどね。悲しいことに」",
-  "en": "",
+  "en": "\"She's in a whole different class from me, though. Sadly.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "322",
@@ -1171,10 +1171,10 @@
    57784
   ],
   "jp": "「ふふっ、そんなことはないですよ」",
-  "en": "",
+  "en": "\"Hee hee. That is not true at all.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "323",
@@ -1183,10 +1183,10 @@
    57844
   ],
   "jp": "「とまあ、こういった感じの凛々しい姫君が仲間になってくれたというわけだが」",
-  "en": "",
+  "en": "\"And so, that's the kind of gallant princess we've got on our side now, but...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "324",
@@ -1195,10 +1195,10 @@
    57904
   ],
   "jp": "「月と地球を舞台に繰り広げられる月のお姫様ホームステイＡＤＶ『夜明け前より瑠璃色な』でも会えるから、私の世界にも是非遊びに来てね」",
-  "en": "",
+  "en": "\"You can also meet me in 'Yoake Mae yori Ruriiro na', a moon princess homestay ADV set on the moon and Earth. Do come visit my world, too.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "325",
@@ -1207,10 +1207,10 @@
    58024
   ],
   "jp": "「フィーナと――」",
-  "en": "",
+  "en": "\"This was Feena and--\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "326",
@@ -1222,9 +1222,9 @@
    275872
   ],
   "jp": "「チュートリアルコーナーでした」",
-  "en": "",
+  "en": "\"--Tutorial Corner.\"",
   "box": "dialogue",
   "speaker": "フィーナ / 手鞠 / チェルシー / アゼル",
-  "status": "todo"
+  "status": "done"
  }
 ]

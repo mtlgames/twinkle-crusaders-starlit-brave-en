@@ -18,10 +18,10 @@
    268456
   ],
   "jp": "「あれがフィーニスの塔……」",
-  "en": "",
+  "en": "\"So that's the Tower of Finis...\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2183",
@@ -30,10 +30,10 @@
    268600
   ],
   "jp": "「結界は全て消えた。さっさと行くわよ」",
-  "en": "",
+  "en": "\"All the barriers around the tower are gone. Let's move.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2184",
@@ -42,10 +42,10 @@
    268672
   ],
   "jp": "「それ以上、近づくな」",
-  "en": "",
+  "en": "\"Come no closer.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2185",
@@ -54,10 +54,10 @@
    268708
   ],
   "jp": "「アゼル……！」",
-  "en": "",
+  "en": "\"Azel...!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186",
@@ -66,10 +66,10 @@
    269032
   ],
   "jp": "「あそこは主が作られし聖域。だが、主はもはやそれを必要としない」",
-  "en": "",
+  "en": "\"That place is a sanctuary built by the Lord. Yet the Lord has need of it no longer.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187",
@@ -78,10 +78,10 @@
    269108
   ],
   "jp": "「フィーニスの塔は世界を繋ぐ支柱――いや、世界を隔てる境界のそれ」",
-  "en": "",
+  "en": "\"The Tower of Finis is the pillar that joins the worlds... No. It is the very border that divides them.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2188",
@@ -90,10 +90,10 @@
    269200
   ],
   "jp": "「その境目を無くしたら、世界の秩序が乱れるはず。それをわかっているの？」",
-  "en": "",
+  "en": "\"Without that border, the order of the worlds would fall into chaos. Do you understand that?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2189",
@@ -102,10 +102,10 @@
    269292
   ],
   "jp": "「乱れることはない。全てを無に返すのだから」",
-  "en": "",
+  "en": "\"There shall be no chaos. For all will be returned to nothing.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190",
@@ -114,10 +114,10 @@
    269400
   ],
   "jp": "「それは、あなたの望み？」",
-  "en": "",
+  "en": "\"Is that what YOU want?\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2191",
@@ -126,10 +126,10 @@
    269492
   ],
   "jp": "「主のご意志だ。再び、それを果たすようにと啓示が下された」",
-  "en": "",
+  "en": "\"It is the will of the Lord. Once more, I received a revelation commanding me to fulfill it.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2192",
@@ -138,10 +138,10 @@
    269528
   ],
   "jp": "「どうしてまた！　わかってくれたはずなのに……君はリ・クリエの意志に打ち勝ったはずなのに！」",
-  "en": "",
+  "en": "\"Why, after all that!? I thought you understood... You overcame the will of the Re-Create, Azel!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193",
@@ -150,10 +150,10 @@
    269612
   ],
   "jp": "「主の怒りは計り知れぬ……それこそ、私という器で耐えきれるものではない」",
-  "en": "",
+  "en": "\"The wrath of the Lord cannot be measured... No vessel such as I could hope to withstand it.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2194",
@@ -162,10 +162,10 @@
    269688
   ],
   "jp": "「この体が壊れる前に、私は……」",
-  "en": "",
+  "en": "\"Before this body breaks, I must...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2195",
@@ -174,10 +174,10 @@
    269724
   ],
   "jp": "「あ、アゼル……」",
-  "en": "",
+  "en": "\"A-Azel...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196",
@@ -186,10 +186,10 @@
    269792
   ],
   "jp": "「お前達が敵うものではない！　早々に立ち去れ！」",
-  "en": "",
+  "en": "\"This is no foe that you can match! Leave this place at once!\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2197",
@@ -198,10 +198,10 @@
    269884
   ],
   "jp": "「あんたねえ。さっきからグダグダグダグダ、うるっさいのよ」",
-  "en": "",
+  "en": "\"Listen, you. Blah, blah, blah, on and on and on. You're getting on my nerves!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198",
@@ -210,10 +210,10 @@
    269972
   ],
   "jp": "「アゼルさん……あなたはリ・クリエに、一人で立ち向かうつもりなの？」",
-  "en": "",
+  "en": "\"Azel-san... Do you mean to face the Re-Create all on your own?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199",
@@ -222,10 +222,10 @@
    270040
   ],
   "jp": "「そんなのダメだよ。ここにいるみんなが、世界を守るために集まったんだから」",
-  "en": "",
+  "en": "\"You can't do that! Everyone here came together to protect the world, you know.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2200",
@@ -234,10 +234,10 @@
    270108
   ],
   "jp": "「そうですわ！　皆さんと力を合わせることで、ここまで来ることが出来たんですもの」",
-  "en": "",
+  "en": "\"Quite so! It was by joining forces with everyone that we were able to come this far!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201",
@@ -246,10 +246,10 @@
    270176
   ],
   "jp": "「加算より強い力。乗算をも越える絆。それこそ計算では導き出せない答え」",
-  "en": "",
+  "en": "\"A power stronger than addition. A bond surpassing even multiplication. It is an answer no calculation can produce.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2202",
@@ -258,10 +258,10 @@
    270244
   ],
   "jp": "「運命はね。変わるものじゃなくて、変えてゆくものなんです」",
-  "en": "",
+  "en": "\"You know, fate isn't something that changes. It's something you go out and change yourself.\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2203",
@@ -270,10 +270,10 @@
    270312
   ],
   "jp": "「天使だって、魔族だって、人間だって。みんなの力を合わせれば未来だって変えられる」",
-  "en": "",
+  "en": "\"Angels, and demons, and humans, too! If we all put our powers together, we can even change the future.\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2204",
@@ -282,10 +282,10 @@
    270380
   ],
   "jp": "「星に導かれし者達……。そう、この流れ星のように、あなたもその一人」",
-  "en": "",
+  "en": "\"We who are guided by the stars... Yes, Azel, you too are one of us. One shooting star among many.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2205",
@@ -294,9 +294,9 @@
    270472
   ],
   "jp": "「僕達は、どこまでも突き進んでいく。このきらめく星達を勇気にかえて！」",
-  "en": "",
+  "en": "\"We'll press on, no matter how far it takes us. We'll turn these glittering stars into courage!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  }
 ]

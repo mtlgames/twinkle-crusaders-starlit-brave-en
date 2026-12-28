@@ -8,7 +8,8 @@
 regen cold-boots the bases it needs (title, msg, unlocked, cont), then loads a base state for each row of scenes.tsv
 (name, base, kind, arg, proof), acts, checks the proof and writes <out>/<name>.png and .ppst. Exit 0: every row passed.
   kind warp: arg = a label scene name or a hex script offset. keys: arg = presses ("circle down -"; "-" waits).
-  proof pc=LO-HI: the script position was inside that range. screen=N: the screen word ends at N."""
+  proof pc=LO-HI: the script position was inside that range. screen=N: the screen word ends at N.
+  pixels=x,y,RRGGBB;..: those points of the shot have those colours (for screens whose object count drifts)."""
 import argparse
 import base64
 import csv
@@ -123,8 +124,21 @@ def warp(g, target):
     g.write(PC, struct.pack("<I", target))
 
 
-def check(proof, seen_pc, screen):
+def pixels(value, shot):
+    """x,y,RRGGBB;.. all found in the 480x272 shot, within 12 levels."""
+    from PIL import Image
+    im, seen = Image.open(shot).convert("RGB"), []
+    for point in value.split(";"):
+        x, y, colour = point.split(",")
+        seen.append((im.getpixel((int(x), int(y))), tuple(bytes.fromhex(colour))))
+    ok = all(abs(a - b) <= 12 for got, want in seen for a, b in zip(got, want))
+    return ok, "pixels=" + ";".join("%02x%02x%02x" % got for got, _ in seen)
+
+
+def check(proof, seen_pc, screen, shot):
     kind, value = proof.split("=")
+    if kind == "pixels":
+        return pixels(value, shot)
     if kind == "screen":
         return screen == int(value), f"screen={screen}"
     lo, hi = (int(x, 16) for x in value.split("-"))
@@ -149,10 +163,10 @@ def scene(row, iso, out, base, targets):
             for token in row["arg"].split():
                 g.press(token)
                 seen.append(g.u32(PC))
-        ok, got = check(row["proof"], seen, g.u32(SCREEN))
         shot = g.out / "first.png"
         if not shot.exists():
             g.run.shot("first.png")
+        ok, got = check(row["proof"], seen, g.u32(SCREEN), shot)
         if psp.blank(str(shot)):
             ok, got = False, got + " (blank proof shot)"
         shutil.copy(shot, out / f"{name}.png")
@@ -218,7 +232,7 @@ def view(a):
             message = struct.pack("<4B6I", 7, 3, 0, 0x80, 0, who, table[n][0], 0, 0x30000, 1)
             g.write(addr, message + struct.pack("<4BI", 2, 2, 0, 1, here))
             g.press("circle")
-            g.step((), a.settle or WAIT)
+            g.step((), a.settle or max(WAIT, 3 * len(table[n][1])))  # long lines: let the typewriter finish
             g.run.shot("v.png")
             shutil.copy(g.out / "v.png", out / f"{n:05d}.png")
             assert here <= g.u32(PC) <= here + 36, f"string {n}: the script left the viewer"

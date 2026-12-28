@@ -18,10 +18,10 @@
    59004
   ],
   "jp": "「ぐっ……ううっ……」",
-  "en": "",
+  "en": "\"Guh... Urgh...\"",
   "box": "dialogue",
   "speaker": "バイラス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "329",
@@ -30,10 +30,10 @@
    59324
   ],
   "jp": "「……！　バイラスが、羽に……!?」",
-  "en": "",
+  "en": "\"...! Bylas is... turning into feathers!?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "330",
@@ -42,10 +42,10 @@
    59360
   ],
   "jp": "「パッキー、これは一体……」",
-  "en": "",
+  "en": "\"Packy, what does this mean...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "331",
@@ -54,10 +54,10 @@
    59440
   ],
   "jp": "「こいつは誰かに作られた偽物だってことだぜ」",
-  "en": "",
+  "en": "\"It means this guy's a fake that somebody made.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "332",
@@ -66,10 +66,10 @@
    59476
   ],
   "jp": "「誰か……って、こんなことを出来るのは、きっと……」",
-  "en": "",
+  "en": "\"Somebody... The only one who could do something like this has to be...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "333",
@@ -78,10 +78,10 @@
    59544
   ],
   "jp": "「ああ、間違いねえぜ……」",
-  "en": "",
+  "en": "\"Yeah, no doubt about it...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "334",
@@ -90,10 +90,10 @@
    59580
   ],
   "jp": "「しかし、ラスボス級の敵が、いきなり出てくるなんて……」",
-  "en": "",
+  "en": "\"Still, for a last-boss-class enemy to show up right off the bat...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "335",
@@ -102,10 +102,10 @@
    59772
   ],
   "jp": "「ま、こんくらい余裕よね」",
-  "en": "",
+  "en": "\"Eh, that was a piece of cake.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "336",
@@ -114,10 +114,10 @@
    59892
   ],
   "jp": "「いい勝負でした」",
-  "en": "",
+  "en": "\"It was a good match.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "337",
@@ -126,10 +126,10 @@
    59984
   ],
   "jp": "「それにしても、ただならぬ気品の持ち主ね」",
-  "en": "",
+  "en": "\"Still, you don't see that kind of grace and elegance every day.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "338",
@@ -138,10 +138,10 @@
    60076
   ],
   "jp": "「えっ？　僕？　そ、そうかな……\\s03」",
-  "en": "",
+  "en": "\"Huh? Me? Y-You think so...\\s03\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "339",
@@ -150,10 +150,10 @@
    60212
   ],
   "jp": "「あんたは犬！　あの人よ。なんか凄い豪華な服まで着てるし」",
-  "en": "",
+  "en": "\"You're a dog! I mean HER. She's even wearing some crazy fancy dress.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "340",
@@ -162,10 +162,10 @@
    60296
   ],
   "jp": "「某国の王女……と聞いても、果たして信じてもらえるでしょうか」",
-  "en": "",
+  "en": "\"If I told you that I am the princess of a certain country... would you believe me, I wonder?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "341",
@@ -174,10 +174,10 @@
    60332
   ],
   "jp": "「いやいや、どう見てもお姫様です。本当にありがとうございました。えっと――」",
-  "en": "",
+  "en": "\"No, no, you're clearly a princess. Thank you very much. Um--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "342",
@@ -186,10 +186,10 @@
    60436
   ],
   "jp": "「初めまして。フィーナ・ファム・アーシュライトと申します」",
-  "en": "",
+  "en": "\"How do you do? My name is Feena Fam Earthlight.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "343",
@@ -198,10 +198,10 @@
    60596
   ],
   "jp": "「あ、生徒会長の咲良シンです。ど、どうも」",
-  "en": "",
+  "en": "\"Oh, I'm Synn Sakura, student council president. N-Nice to meet you.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "344",
@@ -210,10 +210,10 @@
    60680
   ],
   "jp": "「逢坂大河よ。助けてくれて、ありがとう」",
-  "en": "",
+  "en": "\"I'm Taiga Aisaka. Thanks for saving me.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "345",
@@ -222,10 +222,10 @@
    60824
   ],
   "jp": "「って、お姫様ぁ!?」",
-  "en": "",
+  "en": "\"Wait, a PRINCESS!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "346",
@@ -234,10 +234,10 @@
    60900
   ],
   "jp": "「反応遅いよ！」",
-  "en": "",
+  "en": "\"That took you long enough!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "347",
@@ -246,10 +246,10 @@
    60976
   ],
   "jp": "「ふふっ……けど、今はそんな身分も関係ありません。意図せず別世界に留学してしまったみたいですし」",
-  "en": "",
+  "en": "\"Hee hee... But my station means nothing now. It seems I am studying abroad in another world, quite without intending to.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "348",
@@ -258,10 +258,10 @@
    61044
   ],
   "jp": "「留学……？　外国人？」",
-  "en": "",
+  "en": "\"Studying abroad...? You're a foreigner?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "349",
@@ -270,10 +270,10 @@
    61112
   ],
   "jp": "「月の王国から、やって来たんです」",
-  "en": "",
+  "en": "\"I have come from the kingdom on the moon.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "350",
@@ -282,10 +282,10 @@
    61216
   ],
   "jp": "「かぐや姫！」",
-  "en": "",
+  "en": "\"Princess Kaguya!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "351",
@@ -294,10 +294,10 @@
    61268
   ],
   "jp": "「突っ込むところはそこより、別世界ってトコじゃないの!?」",
-  "en": "",
+  "en": "\"Shouldn't you be jumping on the 'another world' part instead!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "352",
@@ -306,10 +306,10 @@
    61336
   ],
   "jp": "「もしかして、あなた方もですか？」",
-  "en": "",
+  "en": "\"Could it be that you two are in the same position?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "353",
@@ -318,10 +318,10 @@
    61372
   ],
   "jp": "「いえ、ここは流星町。僕達の住む世界です。でも、逢坂さんは――」",
-  "en": "",
+  "en": "\"No, this is Ryusei Town. It's the world we live in. But Aisaka-san is--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "354",
@@ -330,10 +330,10 @@
    61440
   ],
   "jp": "「じゃあフィーナもリ・クリエで、飛ばされて来た仲間ってことね。詳しくは以下略」",
-  "en": "",
+  "en": "\"So Feena got blown here by the Re-Create too, which makes her one of us. As for the details, etc., etc.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "355",
@@ -342,10 +342,10 @@
    61508
   ],
   "jp": "「お姫様相手に呼び捨てはまずいよ！」",
-  "en": "",
+  "en": "\"You can't just drop the honorific with a princess!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "356",
@@ -354,10 +354,10 @@
    61576
   ],
   "jp": "「あんたこそ魔王でしょう！　何ビビってんのよ！」",
-  "en": "",
+  "en": "\"And you're supposed to be a Demon Lord! What are you so scared of!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357",
@@ -366,10 +366,10 @@
    61612
   ],
   "jp": "「ずっと家畜扱いしてたくせに！」",
-  "en": "",
+  "en": "\"Says the one who's been treating me like livestock this whole time!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "358",
@@ -378,10 +378,10 @@
    61688
   ],
   "jp": "「ふふっ、呼び捨てで構いませんよ。その方が、私も嬉しいですから」",
-  "en": "",
+  "en": "\"Hee hee. Please, just 'Feena' is fine. It would make me happy, too.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "359",
@@ -390,10 +390,10 @@
    61756
   ],
   "jp": "「そう。じゃあ、ついでにその敬語も堅苦しいから禁止ね」",
-  "en": "",
+  "en": "\"Okay. Then while we're at it, that polite talk is way too stiff, so it's banned.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "360",
@@ -402,10 +402,10 @@
    61824
   ],
   "jp": "「えっ……」",
-  "en": "",
+  "en": "\"Oh...?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "361",
@@ -414,10 +414,10 @@
    61892
   ],
   "jp": "「どうせ、あんたも一緒に来るんでしょう？　だったら、仲間。タメ口でオッケー」",
-  "en": "",
+  "en": "\"You're coming with us anyway, right? Then we're friends. Talk to us like it.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "362",
@@ -426,10 +426,10 @@
    61960
   ],
   "jp": "「……なかなか、強引なんですね」",
-  "en": "",
+  "en": "\"...You are rather forceful, aren't you?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "363",
@@ -438,10 +438,10 @@
    62028
   ],
   "jp": "「次、敬語使ったら１００円よ」",
-  "en": "",
+  "en": "\"Next time you talk polite, it's a 100 yen fine.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "364",
@@ -450,10 +450,10 @@
    62096
   ],
   "jp": "「……わかったわ。代わりに私もあなたのこと……大河、と呼んでもいいかしら？」",
-  "en": "",
+  "en": "\"...All right, then. Can I call you... Taiga?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "365",
@@ -462,10 +462,10 @@
    62200
   ],
   "jp": "「もっちろん」",
-  "en": "",
+  "en": "\"You bet.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "366",
@@ -474,10 +474,10 @@
    62308
   ],
   "jp": "「た、大河……」",
-  "en": "",
+  "en": "\"T-Taiga...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "367",
@@ -486,10 +486,10 @@
    62444
   ],
   "jp": "「あんたは大河様と呼べ！」",
-  "en": "",
+  "en": "\"YOU call me Taiga-sama!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "368",
@@ -498,10 +498,10 @@
    62552
   ],
   "jp": "「ひどい……魔王なのに……」",
-  "en": "",
+  "en": "\"So mean... And I'm the Demon Lord, too...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "369",
@@ -510,10 +510,10 @@
    62628
   ],
   "jp": "「くすくす……面白い旅になりそうね」",
-  "en": "",
+  "en": "\"*Giggle*... I think we're going to have fun on this trip.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "370",
@@ -522,10 +522,10 @@
    62696
   ],
   "jp": "「目的は一緒。ラスボスをぶっ潰す！」",
-  "en": "",
+  "en": "\"We've all got the same goal. Smash the last boss!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "371",
@@ -534,10 +534,10 @@
    62764
   ],
   "jp": "「元のラスボスは今しがた、フルボッコにされてたけどな」",
-  "en": "",
+  "en": "\"The original last boss just got beaten to a pulp, though.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "372",
@@ -546,10 +546,10 @@
    62800
   ],
   "jp": "「じゃあ、改めてよろしく。フィーナ」",
-  "en": "",
+  "en": "\"Well then, let me say it properly. Glad to have you with us, Feena.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "373",
@@ -558,10 +558,10 @@
    62904
   ],
   "jp": "「ええ、こちらこそ」",
-  "en": "",
+  "en": "\"I'm glad to be here, too.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "374",
@@ -581,10 +581,10 @@
    126904
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "375",
@@ -593,10 +593,10 @@
    63272
   ],
   "jp": "「星が一つ、堕ちたか」",
-  "en": "",
+  "en": "\"So one star has fallen.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "376",
@@ -605,10 +605,10 @@
    63308
   ],
   "jp": "「だが、刺客はこれだけに限らない」",
-  "en": "",
+  "en": "\"Yet this assassin is but the first.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "377",
@@ -617,10 +617,10 @@
    63344
   ],
   "jp": "「リ・クリエが過ぎてもなお、空から流れ星が降りそそいでいる」",
-  "en": "",
+  "en": "\"Though the Re-Create has passed, falling stars still rain from the sky.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "378",
@@ -629,10 +629,10 @@
    63380
   ],
   "jp": "「更なる巨星が、再び魔王の前に立ちはだかるであろう」",
-  "en": "",
+  "en": "\"Greater stars still shall rise to bar the Demon Lord's path once more.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "379",
@@ -641,10 +641,10 @@
    63416
   ],
   "jp": "「果たすべき使命。避けられぬ運命」",
-  "en": "",
+  "en": "\"A mission that must be fulfilled. A fate that cannot be escaped.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "380",
@@ -653,9 +653,9 @@
    63452
   ],
   "jp": "「そう。これらの全ては、主の思し召しなのだから……」",
-  "en": "",
+  "en": "\"Yes. For all of this is the will of the Lord...\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  }
 ]

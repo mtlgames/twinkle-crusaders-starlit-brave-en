@@ -1,0 +1,11 @@
+offset	old	new	note
+0x17fda8	430,36,140,104,34,17	389,36,172,398,75,17	out-of-bounds marker widened for English
+0x17fdc0	430,55,140,104,34,17	389,55,172,398,75,17	out-of-bounds marker widened for English
+0x17fdd8	430,74,140,104,34,17	389,74,172,398,75,17	out-of-bounds marker widened for English
+0x17fdf0	430,93,140,104,34,17	389,93,172,398,75,17	out-of-bounds marker widened for English
+0x17fe08	430,112,140,104,34,17	389,112,172,398,75,17	out-of-bounds marker widened for English
+0x17fe20	430,143,140,121,34,17	389,143,248,398,75,17	out-of-bounds marker widened for English
+0x17fe38	430,162,140,121,34,17	389,162,248,398,75,17	out-of-bounds marker widened for English
+0x17fe50	430,181,140,121,34,17	389,181,248,398,75,17	out-of-bounds marker widened for English
+0x17fe68	430,200,140,121,34,17	389,200,248,398,75,17	out-of-bounds marker widened for English
+0x17fe80	430,219,140,121,34,17	389,219,248,398,75,17	out-of-bounds marker widened for English

@@ -581,10 +581,10 @@
    397804
   ],
   "jp": "シン",
-  "en": "",
+  "en": "Synn",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "61",
@@ -593,10 +593,10 @@
    36304
   ],
   "jp": "「星は夜更け過ぎに、雪へと変わる」",
-  "en": "",
+  "en": "\"Late in the night, the stars turn into snow.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "62",
@@ -605,10 +605,10 @@
    36340
   ],
   "jp": "「流星町は危機を免れ、聖夜祭も無事に閉幕となった」",
-  "en": "",
+  "en": "\"Ryusei Town was saved from disaster, and the Holy Night Festival came to a close without a hitch.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "63",
@@ -617,10 +617,10 @@
    36376
   ],
   "jp": "「アゼルを説得し、バイラスとの死闘を終え、世界は平和を取り戻したかのように見えた」",
-  "en": "",
+  "en": "\"We won Azel over, our fight to the death with Bylas ended, and it looked as though the world was at peace once more.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "64",
@@ -629,10 +629,10 @@
    36732
   ],
   "jp": "「そう。いつもと同じ朝が来たはずなのに……」",
-  "en": "",
+  "en": "\"Yes. It should have been a morning just like any other...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "65",
@@ -913,10 +913,10 @@
    398364
   ],
   "jp": "大河",
-  "en": "",
+  "en": "Taiga",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "66",
@@ -925,10 +925,10 @@
    36768
   ],
   "jp": "「ん……んん～～。むにゃむにゃ……ふへっ、ふへへへ……」",
-  "en": "",
+  "en": "\"Mm... Mmmh... Mumble, mumble... Heh, heh heh heh...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "67",
@@ -969,10 +969,10 @@
    360940
   ],
   "jp": "「……」",
-  "en": "",
+  "en": "\"...\"",
   "box": "dialogue",
   "speaker": "シン / 大河 / バイラス / フィーナ / パッキー / ドクロちゃん / ？？？ / みんな / アナ / 手鞠 / 結衣 / シャナ / アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "68",
@@ -981,10 +981,10 @@
    36840
   ],
   "jp": "「聖夜祭の翌日――１２月２５日」",
-  "en": "",
+  "en": "\"The day after the Holy Night Festival--December 25.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "69",
@@ -993,10 +993,10 @@
    36876
   ],
   "jp": "「僕は見知らぬ女性と、どうやら一夜を共に過ごしていたらしい」",
-  "en": "",
+  "en": "\"It seems I had spent the night with a woman I'd never seen before.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "70",
@@ -1005,10 +1005,10 @@
    37100
   ],
   "jp": "「――!?」",
-  "en": "",
+  "en": "\"--!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "71",
@@ -1017,10 +1017,10 @@
    37160
   ],
   "jp": "「わあ!!」",
-  "en": "",
+  "en": "\"Whoa!!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "72",
@@ -1029,10 +1029,10 @@
    37196
   ],
   "jp": "「な、なぁ～～んだ。夢か、そうよね。はぁぁ……びっくりした」",
-  "en": "",
+  "en": "\"O-Ohhh. It's just a dream. Of course it is. Haaah... That scared me.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "73",
@@ -1042,10 +1042,10 @@
    97372
   ],
   "jp": "「あ、あの……」",
-  "en": "",
+  "en": "\"U-Um...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "74",
@@ -1054,10 +1054,10 @@
    37268
   ],
   "jp": "「というわけで、おやすみなさ～い」",
-  "en": "",
+  "en": "\"So anyway, good niiight.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "75",
@@ -1066,10 +1066,10 @@
    37372
   ],
   "jp": "「何が一体、どうなっているんだ」",
-  "en": "",
+  "en": "\"What in the world is going on?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "76",
@@ -1436,10 +1436,10 @@
    397380
   ],
   "jp": "パッキー",
-  "en": "",
+  "en": "Packy",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "77",
@@ -1448,10 +1448,10 @@
    37448
   ],
   "jp": "「ククク……生徒会長のくせして他校の生徒に容赦なく手を出しちまうとは、さすがだぜ魔王様」",
-  "en": "",
+  "en": "\"Heh heh heh... A council president who doesn't think twice about nabbing girls from other schools. That's my Demon Lord.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "78",
@@ -1460,10 +1460,10 @@
    37484
   ],
   "jp": "「身に覚えがない！　というか、制服で寝たらシワになっちゃうよ！」",
-  "en": "",
+  "en": "\"I don't remember doing anything! And if you sleep in your uniform, it'll get all wrinkled!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "79",
@@ -1472,10 +1472,10 @@
    37544
   ],
   "jp": "「うるふぁいわねぇ。あとであんたがアイロンかけてくれれば済むことじゃないのよぉ」",
-  "en": "",
+  "en": "\"Oh, shaddup. You can just iron it for me later, and that'll be that.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "80",
@@ -1484,10 +1484,10 @@
    37580
   ],
   "jp": "「そういう問題じゃないし、ここにそんな文明の利器はないよ」",
-  "en": "",
+  "en": "\"That's not the problem, and we don't have modern marvels like that here.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "81",
@@ -1496,10 +1496,10 @@
    37616
   ],
   "jp": "「わかったわよぉ……ん、んしょ……っ」",
-  "en": "",
+  "en": "\"All riiight, already... Mm... Hnngh...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "82",
@@ -1508,10 +1508,10 @@
    37652
   ],
   "jp": "「ちょっ、ちょっと！　何してるのっ」",
-  "en": "",
+  "en": "\"H-Hey, wait! What are you doing!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "83",
@@ -1520,10 +1520,10 @@
    37688
   ],
   "jp": "「ほ～ら～、早く着替え寄越しなさいよー」",
-  "en": "",
+  "en": "\"C'mooon, hurry up and hand me my change of clothes.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "84",
@@ -1532,10 +1532,10 @@
    37724
   ],
   "jp": "「そ、そんなの、あるわけが――」",
-  "en": "",
+  "en": "\"I-I don't have anything like--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "85",
@@ -1544,10 +1544,10 @@
    37760
   ],
   "jp": "「はっ!?」",
-  "en": "",
+  "en": "\"Ah!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "86",
@@ -1556,10 +1556,10 @@
    37820
   ],
   "jp": "「ひっ！」",
-  "en": "",
+  "en": "\"Yikes!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "87",
@@ -1568,10 +1568,10 @@
    37880
   ],
   "jp": "「あ、あんた……誰？」",
-  "en": "",
+  "en": "\"Y-You... Who are you?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "88",
@@ -1580,10 +1580,10 @@
    37916
   ],
   "jp": "「それはこっちの台詞っ！　いいから、服をちゃんと着てっ」",
-  "en": "",
+  "en": "\"That's MY line! Never mind that, put your clothes on properly!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "89",
@@ -1592,10 +1592,10 @@
    37952
   ],
   "jp": "「あっ、やあ！　あっち向けえ！」",
-  "en": "",
+  "en": "\"Ah, no! Look the other waaay!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "90",
@@ -1604,10 +1604,10 @@
    37996
   ],
   "jp": "「は、はひっ！」",
-  "en": "",
+  "en": "\"Y-Yeth, ma'am!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "91",
@@ -1616,10 +1616,10 @@
    38140
   ],
   "jp": "「見たわね……」",
-  "en": "",
+  "en": "\"You looked, didn't you...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "92",
@@ -1628,10 +1628,10 @@
    38176
   ],
   "jp": "「見てない見てない」",
-  "en": "",
+  "en": "\"I saw nothing. Nothing at all.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "93",
@@ -1640,10 +1640,10 @@
    38284
   ],
   "jp": "「見えて困るものなんか、何も無い……ですって？」",
-  "en": "",
+  "en": "\"There was nothing there worth seeing... Is that what you said?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "94",
@@ -1652,10 +1652,10 @@
    38344
   ],
   "jp": "「どうしてそういう解釈に!?」",
-  "en": "",
+  "en": "\"How did you get THAT out of it!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "95",
@@ -1664,10 +1664,10 @@
    38420
   ],
   "jp": "「そんなことより、どうして私がここにいるの!?　あんた何！」",
-  "en": "",
+  "en": "\"Forget that! Why am I here!? What ARE you!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "96",
@@ -1676,10 +1676,10 @@
    38456
   ],
   "jp": "「い、いやあ、起きたら君が僕の隣に寝ていてね」",
-  "en": "",
+  "en": "\"W-Well, you see, when I woke up, you were sleeping right next to me.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "97",
@@ -1688,10 +1688,10 @@
    38524
   ],
   "jp": "「ええ……!?」",
-  "en": "",
+  "en": "\"What...!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "98",
@@ -1700,10 +1700,10 @@
    38560
   ],
   "jp": "「ち、ちなみに、生徒会長の咲良シンです。よろしく……」",
-  "en": "",
+  "en": "\"B-By the way, I'm Synn Sakura, student council president. Nice to meet you...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "99",
@@ -1712,10 +1712,10 @@
    38740
   ],
   "jp": "「っ～～～っ！」",
-  "en": "",
+  "en": "\"Nnnnnngh--!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "100",
@@ -1724,10 +1724,10 @@
    38912
   ],
   "jp": "「ばかばかばかばかばか！　すけべ変態性欲魔神！」",
-  "en": "",
+  "en": "\"Stupid, stupid, stupid, stupid, stupid! You dirty, twisted sex fiend!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "101",
@@ -1736,10 +1736,10 @@
    39004
   ],
   "jp": "「わっ、やっ！　ちょっと！　ひとん家のモノを投げないでっ」",
-  "en": "",
+  "en": "\"Whoa, hey! Wait! Don't throw other people's stuff around!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "102",
@@ -1748,10 +1748,10 @@
    39132
   ],
   "jp": "「どうしてくれるのよっ！　嫁入り前に、見知らぬ男と、こ、こんなこと……っ」",
-  "en": "",
+  "en": "\"How are you going to make this right!? I'm not even married yet, and I d-did something like that with a total stranger...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "103",
@@ -1760,10 +1760,10 @@
    39292
   ],
   "jp": "「死ね死ね死ね死ねーーー！」",
-  "en": "",
+  "en": "\"Die! Die, die, diiiie!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "104",
@@ -1772,10 +1772,10 @@
    39368
   ],
   "jp": "「や、やめてーー！　家が崩れるーー！」",
-  "en": "",
+  "en": "\"S-Stop! You'll bring the whole house down!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "105",
@@ -1784,10 +1784,10 @@
    39800
   ],
   "jp": "「おい、魔王様。このまま更地にされたら、不動産屋が黙っちゃいねえぜ」",
-  "en": "",
+  "en": "\"Hey, Demon Lord. If she flattens the place, the realtor's gonna have words for us.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "106",
@@ -1796,10 +1796,10 @@
    39852
   ],
   "jp": "「父さんに大家を任された以上、なんとしてもグランドパレス咲良を守らなくっちゃ……っ！」",
-  "en": "",
+  "en": "\"My father left me in charge as landlord. I have to protect Grand Palace Sakura, whatever it takes...!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "107",
@@ -1808,10 +1808,10 @@
    39920
   ],
   "jp": "「なによ、やる気……？」",
-  "en": "",
+  "en": "\"What, you want a fight...?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "108",
@@ -1820,10 +1820,10 @@
    39988
   ],
   "jp": "「ま、魔王様……あいつの背後から何か見えるぜ……あ、あれは……」",
-  "en": "",
+  "en": "\"D-Demon Lord... I can see something behind her... Is that...?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "109",
@@ -1832,10 +1832,10 @@
    40024
   ],
   "jp": "「と、虎だ……竜虎相打つあの\\{虎|タイガー}だ！」",
-  "en": "",
+  "en": "\"A t-tiger! The Tiger from the clash of tiger and dragon!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "110",
@@ -1844,10 +1844,10 @@
    40156
   ],
   "jp": "「タイガー言うな！　私は、大河……逢坂大河だーーっ!!」",
-  "en": "",
+  "en": "\"Don't call me Tiger! I'm Taiga! Taiga Aisakaaa!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "111",
@@ -1856,10 +1856,10 @@
    40336
   ],
   "jp": "チュートリアル『咲良シン』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Synn Sakura'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "112",
@@ -1868,10 +1868,10 @@
    41072
   ],
   "jp": "「やだなあ、パッキー。主人公の僕にこんな説明コーナー必要ないでしょ」",
-  "en": "",
+  "en": "\"Oh, come on, Packy. I'm the hero. Do I really need my own tutorial?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "113",
@@ -1880,10 +1880,10 @@
    41132
   ],
   "jp": "「なに言ってんだよ。一番、本編と変わってるのは魔王様なんだぜ？」",
-  "en": "",
+  "en": "\"What're you talking about? Nobody's changed more from the original game than you, Demon Lord.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "114",
@@ -1892,10 +1892,10 @@
    41184
   ],
   "jp": "「な、なんだってー!?」",
-  "en": "",
+  "en": "\"Wh-Whaaaat!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "115",
@@ -1904,10 +1904,10 @@
    41244
   ],
   "jp": "「それに、この『ＳＴＡＲＬＩＴ　ＢＲＡＶＥ』で初めてクルくるを知った人もいたりするかもしれないんだぞ」",
-  "en": "",
+  "en": "\"Besides, 'STARLIT BRAVE' might be some folks' first taste of KuruKuru.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "116",
@@ -1916,10 +1916,10 @@
    41272
   ],
   "jp": "「なるほど。じゃあしっかりやらないとね」",
-  "en": "",
+  "en": "\"I see. Then I'd better do this properly.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "117",
@@ -1928,10 +1928,10 @@
    41356
   ],
   "jp": "「基本的な遊び方も、タイトル画面の『チュートリアル』で説明してるから、初めてプレイしている人はそっちを見てくれよな！」",
-  "en": "",
+  "en": "\"The basics are explained under 'Tutorial' on the title screen, so if this is your first time playing, go check that out!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "118",
@@ -1940,10 +1940,10 @@
    41384
   ],
   "jp": "「ぼ、僕も念のため復習をしておこう……」",
-  "en": "",
+  "en": "\"M-Maybe I'll brush up too, just in case...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "119",
@@ -1952,10 +1952,10 @@
    41504
   ],
   "jp": "「つーわけで、この魔王様。本編じゃ弱いトコから成長していくんだが、今回は最初から魔王全開ステータスだぜ！」",
-  "en": "",
+  "en": "\"So, our Demon Lord here. In the original game he starts out weak and grows, but this time he's got full-on Demon Lord stats from the get-go!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "120",
@@ -1964,10 +1964,10 @@
    41548
   ],
   "jp": "「うわ！　なんて邪悪なんだっ」",
-  "en": "",
+  "en": "\"Whoa! I'm so evil!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "121",
@@ -1976,10 +1976,10 @@
    41608
   ],
   "jp": "「そして使えるＥＸアタックは二種類だ」",
-  "en": "",
+  "en": "\"And he's got two EX Attacks to play with.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "122",
@@ -1992,10 +1992,10 @@
    395468
   ],
   "jp": "「おお！」",
-  "en": "",
+  "en": "\"Ooh!\"",
   "box": "dialogue",
   "speaker": "シン / ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "123",
@@ -2004,10 +2004,10 @@
    41704
   ],
   "jp": "「まず紹介するのは『デモンズレイヴ』。闇属性のダメージに加え、相手を後方に吹っ飛ばす効果がついてるぜ」",
-  "en": "",
+  "en": "\"First up is 'Demon's Rave'. It deals Dark damage, plus it sends the enemy flying backward.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "124",
@@ -2017,10 +2017,10 @@
    392324
   ],
   "jp": "「攻撃を受けたキャラクターの行動を遅らせることが出来るってことだね」",
-  "en": "",
+  "en": "\"So it can delay the next move of whoever gets hit.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "125",
@@ -2030,10 +2030,10 @@
    396212
   ],
   "jp": "「そしてお待ちかね。魔王様ならではの必殺技、ＥＸゲージが２００％以上の時に使用できる『アルケインメテオストリーム』だぜ！」",
-  "en": "",
+  "en": "\"And now, what you've been waiting for: 'Arcane Meteor Stream', the Demon Lord's own finisher, usable with the EX gauge at 200% or more!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "126",
@@ -2043,10 +2043,10 @@
    396240
   ],
   "jp": "「おおおお！」",
-  "en": "",
+  "en": "\"Ooooooh!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "127",
@@ -2056,10 +2056,10 @@
    396292
   ],
   "jp": "「ちょっと待って。なにか余計な条件がついてない？　２００％以上とか」",
-  "en": "",
+  "en": "\"Wait a second. Wasn't there an extra condition in there? Something about 200% or more?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "128",
@@ -2069,10 +2069,10 @@
    396320
   ],
   "jp": "「いつでも使えたら強すぎるだろうが」",
-  "en": "",
+  "en": "\"It'd be way too strong if you could use it anytime.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "129",
@@ -2082,10 +2082,10 @@
    396348
   ],
   "jp": "「ま、まあ、そうかもしれないけど……」",
-  "en": "",
+  "en": "\"W-Well, maybe so, but...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "130",
@@ -2095,10 +2095,10 @@
    396376
   ],
   "jp": "「これはＥＸゲージを２００％消費して、魔王様が契約した仲間を呼び出す技さ。息もつかせぬ連続技で相手を攻撃するぞ」",
-  "en": "",
+  "en": "\"It burns 200% of the EX gauge to call in the friends you've made pacts with, Demon Lord. They hit the enemy with a nonstop combo!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "131",
@@ -2108,10 +2108,10 @@
    396404
   ],
   "jp": "「ええっと契約した仲間っていうのは……」",
-  "en": "",
+  "en": "\"Um, and the friends I've made pacts with are...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "132",
@@ -2121,10 +2121,10 @@
    396464
   ],
   "jp": "「まずは俺様。普通にボールをぶつけてダメージを与える」",
-  "en": "",
+  "en": "\"First, yours truly. I just chuck a ball at 'em for damage.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "133",
@@ -2134,10 +2134,10 @@
    396524
   ],
   "jp": "「次はサリーちゃん。どでかいハンマーで相手を攻撃する」",
-  "en": "",
+  "en": "\"Next is Sally-chan. She attacks the enemy with a gigantic hammer.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "134",
@@ -2147,10 +2147,10 @@
    396584
   ],
   "jp": "「次は元傭兵の執事が、ピストルで援護してくれるぜ」",
-  "en": "",
+  "en": "\"Then a certain ex-mercenary butler backs you up with his pistol.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "135",
@@ -2160,10 +2160,10 @@
    396644
   ],
   "jp": "「紫央ちゃんも一緒に戦ってくれるんだよね。なんか色々とステータスがアップするんだって」",
-  "en": "",
+  "en": "\"Shio-chan fights alongside us too, right? I hear all sorts of stats go up.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "136",
@@ -2173,10 +2173,10 @@
    396704
   ],
   "jp": "「それだけじゃないぜ。あの暴れん坊の理事長もいる。こいつがいたら、ＳＴＵＮゲージもイチコロだぜ」",
-  "en": "",
+  "en": "\"And that ain't all. There's that wild chairwoman, too. With her around, even the STUN gauge goes down in a flash.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "137",
@@ -2186,10 +2186,10 @@
    396764
   ],
   "jp": "「他にも、オデロークや――」",
-  "en": "",
+  "en": "\"There's also Odelock, and--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "138",
@@ -2199,10 +2199,10 @@
    396824
   ],
   "jp": "「アーディン――」",
-  "en": "",
+  "en": "\"Ardin--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "139",
@@ -2212,10 +2212,10 @@
    396884
   ],
   "jp": "「パスタに――」",
-  "en": "",
+  "en": "\"And Pasta, and--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "140",
@@ -2225,10 +2225,10 @@
    396944
   ],
   "jp": "「メリロット――」",
-  "en": "",
+  "en": "\"Melilot--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "141",
@@ -2238,10 +2238,10 @@
    397012
   ],
   "jp": "「アゼルまで!?　ちょっと、それはどーなの!?」",
-  "en": "",
+  "en": "\"Even Azel!? Hold on, is that really okay!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "142",
@@ -2251,10 +2251,10 @@
    397080
   ],
   "jp": "「こんだけの仲間が手伝ってくれるんだ。発動条件が厳しくなるのも、しょうがないぜ」",
-  "en": "",
+  "en": "\"With that many friends pitching in, you can't complain if the conditions are tough.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "143",
@@ -2264,10 +2264,10 @@
    397108
   ],
   "jp": "「た、確かに……」",
-  "en": "",
+  "en": "\"T-True...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "144",
@@ -2277,10 +2277,10 @@
    397204
   ],
   "jp": "「ま、来てくれるかどうかは運次第だけどな」",
-  "en": "",
+  "en": "\"'Course, whether they show up or not is down to luck.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "145",
@@ -2290,10 +2290,10 @@
    397248
   ],
   "jp": "「そ、そうなのかーー」",
-  "en": "",
+  "en": "\"O-Oh, so that's how it iiis...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "146",
@@ -2316,10 +2316,10 @@
    275692
   ],
   "jp": "「――というわけで」",
-  "en": "",
+  "en": "\"--And with that...\"",
   "box": "dialogue",
   "speaker": "パッキー / ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "147",
@@ -2328,10 +2328,10 @@
    42916
   ],
   "jp": "「シンと――」",
-  "en": "",
+  "en": "\"This was Synn and--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "148",
@@ -2352,10 +2352,10 @@
    275812
   ],
   "jp": "「パッキーの――」",
-  "en": "",
+  "en": "\"--Packy's--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "149",
@@ -2365,10 +2365,10 @@
    50612
   ],
   "jp": "「チュートリアルコーナーでした！」",
-  "en": "",
+  "en": "\"--Tutorial Corner!\"",
   "box": "dialogue",
   "speaker": "シン / 大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "150",
@@ -2377,10 +2377,10 @@
    43064
   ],
   "jp": "「ちょっと、あんた達!!　いつまで待たせんのよ!!」",
-  "en": "",
+  "en": "\"Hey, you two!! How long are you gonna keep me waiting!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "151",
@@ -2400,9 +2400,9 @@
    280936
   ],
   "jp": "バトルをスキップしますか？",
-  "en": "",
+  "en": "Skip the battle?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  }
 ]

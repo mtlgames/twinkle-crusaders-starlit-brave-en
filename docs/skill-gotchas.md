@@ -13,3 +13,13 @@
 - pipeline.md §Marker: an executable's name table can form section keys with a suffix. Restore just that table in RAM and replay the same battle before translating names.
 - platform-psp.md: the firmware dialog builder can insert trademark signs at hard-coded offsets after conversion. Check the final rendered message even when the source contains no trademark character.
 - emulator-qa.md: for long PSP markers let the typewriter finish both before reading the viewer PC and after each step. A press while printing completes the old line instead of advancing.
+- platform-psp.md: menu sprites can be named records in a packed archive (GraphicARC.bin here), not a table in the executable. Look for the texture's file name inside each unpacked entry; the cell integers sit at the end of the record.
+- translation.md §Review: the pairs file lists no speaker, so a reviewer guesses who talks (3 wrong voice fixes here, caught by the story pass). Pairs should carry the speaker column.
+- assets/batches.py: `check` passes a script with no English at all; only `lint` proves that every line is translated. Use lint for the phase 6 check.
+- translation.md §Review: a line shared by several scenes appears once in the chapter file. Print the script's message order around it before accepting a sign-off or retort fix.
+- graphics.md §Parallel redraws: a texture that pastes another group's result (title screens with the logo) must draw it on demand and never fall back to the original without an error; on a fresh clone the fallback ships Japanese.
+- scripts/review_agent.py: a codex review can hang without an end. Give each call a timeout and list the reports with their times before writing verdicts: an old report looks like a fresh one.
+- platform-psp.md: a menu item whose sprite cell was moved can vanish although record and texture are right: the button's box and its animation record hold copies of the cell. Search for the old numbers scaled (here x2 and x2.4), and dump the drawn vertices from RAM.
+- emulator-qa.md §Debug tool: a fixed-press route to "the first message" stops earlier in the English build, because longer lines take longer to type out. End the route with a long wait and one more press.
+- emulator-qa.md §Debug tool: a RAM word used as a screen's proof may count objects and drift. A few exact pixels of art that is the same in both languages are a safer proof.
+- platform-psp.md: two RGB copies of a whole 114 s movie (1.3 GB each) kill a Python build without a message on a 16 GB machine; keep one.

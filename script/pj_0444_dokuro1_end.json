@@ -18,10 +18,10 @@
    71240
   ],
   "jp": "「う、うわあ……また復活した！」",
-  "en": "",
+  "en": "\"W-Whoa... She's back to life again!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "446",
@@ -30,10 +30,10 @@
    71308
   ],
   "jp": "「いくらやっつけても『ぴぴるぴるぴるぴぴるぴ～♪』されちゃうわね……」",
-  "en": "",
+  "en": "\"No matter how many times we beat her, she just goes 'Pipiru piru piru pipiru pi~!' on us...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "447",
@@ -42,10 +42,10 @@
    71344
   ],
   "jp": "「それ、言ってて恥ずかしくない？」",
-  "en": "",
+  "en": "\"Isn't it embarrassing to say that out loud?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "448",
@@ -54,10 +54,10 @@
    71472
   ],
   "jp": "「うるさい、バカ犬！　喋る暇があったら、弱点でも探せ！」",
-  "en": "",
+  "en": "\"Shut up, stupid dog! If you've got time to yap, go find her weak point!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "449",
@@ -66,10 +66,10 @@
    71524
   ],
   "jp": "「きっとあれは天使の力……ということは、天使の証を奪ってしまえば……」",
-  "en": "",
+  "en": "\"That has to be her angel power... So if we could take away the thing that proves she's an angel...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "450",
@@ -78,10 +78,10 @@
    71628
   ],
   "jp": "「えーーーい！」",
-  "en": "",
+  "en": "\"Hiyaaah!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "451",
@@ -91,10 +91,10 @@
    142300
   ],
   "jp": "「きゃあっ！」",
-  "en": "",
+  "en": "\"Eeek!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん / 紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "452",
@@ -103,10 +103,10 @@
    71840
   ],
   "jp": "「――!!　今だっ、パッキー！」",
-  "en": "",
+  "en": "\"--!! Now, Packy!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "453",
@@ -115,10 +115,10 @@
    72168
   ],
   "jp": "「あっ、それは!!」",
-  "en": "",
+  "en": "\"Ah! Not that!!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "454",
@@ -127,10 +127,10 @@
    72552
   ],
   "jp": "「天使の輪……」",
-  "en": "",
+  "en": "\"Her halo...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "455",
@@ -139,10 +139,10 @@
    72768
   ],
   "jp": "「ひいいいいい！　これはまさに備前岡崎同田貫越前上長船五郎正国村正宗といった日本刀並の切れ味!!」",
-  "en": "",
+  "en": "\"Eeeeek! This thing's as sharp as a genuine Bizen Okazaki Dotanuki Echizen Kozuke Osafune Goro Masakuni Muramasamune katana!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "456",
@@ -151,10 +151,10 @@
    72884
   ],
   "jp": "「だ、だめ！　それを早く返して、さもないとボク――」",
-  "en": "",
+  "en": "\"N-No! Give that back right now, or else I'll--\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "457",
@@ -163,10 +163,10 @@
    73004
   ],
   "jp": "「いいい、いてえええよおおおお！　こんなもの――えいっ！」",
-  "en": "",
+  "en": "\"Ow ow owwwww, that huuuurts! Get this thing-- offa me!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "458",
@@ -175,10 +175,10 @@
    73156
   ],
   "jp": "「なかなかやるじゃない。円盤投げ新記録、達成？」",
-  "en": "",
+  "en": "\"Not bad at all. Is that a new discus record?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "459",
@@ -187,10 +187,10 @@
    73260
   ],
   "jp": "「あ……あが……あばばばば……」",
-  "en": "",
+  "en": "\"Ah... Agah... Abababababa...\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "460",
@@ -199,10 +199,10 @@
    73312
   ],
   "jp": "「あの……ドクロちゃん？」",
-  "en": "",
+  "en": "\"Um... Dokuro-chan?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "461",
@@ -211,10 +211,10 @@
    73416
   ],
   "jp": "「天使の輪っかをはずされると、とてつもない腹痛と共に――うぐっ」",
-  "en": "",
+  "en": "\"When an angel's halo gets taken off, she gets the most awful tummy ache ever, and-- Urk!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "462",
@@ -223,10 +223,10 @@
    73492
   ],
   "jp": "「ど、ドクロちゃん!?」",
-  "en": "",
+  "en": "\"D-Dokuro-chan!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "463",
@@ -235,10 +235,10 @@
    73596
   ],
   "jp": "「い、いぎ……い、い……」",
-  "en": "",
+  "en": "\"N-Ngh... N... Nn...\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "464",
@@ -247,10 +247,10 @@
    73780
   ],
   "jp": "「いぃ～～～～～やぁ～～～～～～～～～～！」",
-  "en": "",
+  "en": "\"Nnnnnnnnoooooooooooooooooooo!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "465",
@@ -259,10 +259,10 @@
    73964
   ],
   "jp": "「尻隠して、行っちまったぜ……」",
-  "en": "",
+  "en": "\"There she goes, turning tail... and covering it with both hands...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "466",
@@ -271,10 +271,10 @@
    74112
   ],
   "jp": "「ふふん。勝ったわ♪」",
-  "en": "",
+  "en": "\"Hmph. I win~\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "467",
@@ -283,10 +283,10 @@
    74164
   ],
   "jp": "「ううむ……天使だから、いい情報が聞ければと思ったんだけど……」",
-  "en": "",
+  "en": "\"Hmm... She's an angel, so I was hoping she could tell us something useful...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "468",
@@ -295,10 +295,10 @@
    74348
   ],
   "jp": "「あんなのじゃ、どうせ役に立たないわよ。ほら、次行くわよ次！」",
-  "en": "",
+  "en": "\"That one wouldn't have been any use anyway. Come on, on to the next! Next!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "469",
@@ -307,9 +307,9 @@
    74408
   ],
   "jp": "「わ、わわっ！　わかったから、引っ張らないで～～～っ」",
-  "en": "",
+  "en": "\"Wh-Whoa! Okay, okay, just stop pulling meee!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  }
 ]

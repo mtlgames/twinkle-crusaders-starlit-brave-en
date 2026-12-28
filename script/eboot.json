@@ -4,9 +4,9 @@
   "offset": 1564020,
   "size": 42,
   "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!",
-  "en": "",
+  "en": "Twinkle Crusaders STARLIT BRAVE!!",
   "box": "save_info",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -14,9 +14,9 @@
   "offset": 1564148,
   "size": 12,
   "jp": "セーブデータ",
-  "en": "",
+  "en": "Save Data",
   "box": "save_info",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -24,9 +24,9 @@
   "offset": 1564276,
   "size": 61,
   "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!{lf}セーブデータです。",
-  "en": "",
+  "en": "Twinkle Crusaders STARLIT BRAVE!!{lf}Save data.",
   "box": "save_info",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -366,9 +366,9 @@
   "offset": 1644456,
   "size": 22,
   "jp": "よろしくおねがいします",
-  "en": "",
+  "en": "Nice to meet you!",
   "box": "greeting",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -376,9 +376,9 @@
   "offset": 1645792,
   "size": 22,
   "jp": "名前を入力してください",
-  "en": "",
+  "en": "Enter your name.",
   "box": "input_prompt",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -386,9 +386,9 @@
   "offset": 1645816,
   "size": 26,
   "jp": "あいさつを入力してください",
-  "en": "",
+  "en": "Enter your greeting.",
   "box": "input_prompt",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -396,9 +396,9 @@
   "offset": 1646604,
   "size": 42,
   "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!",
-  "en": "",
+  "en": "Twinkle Crusaders STARLIT BRAVE!!",
   "box": "install_info",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -406,9 +406,9 @@
   "offset": 1646648,
   "size": 18,
   "jp": "インストールデータ",
-  "en": "",
+  "en": "Install Data",
   "box": "install_info",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -416,9 +416,9 @@
   "offset": 1646668,
   "size": 69,
   "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!の{lf}インストールデータです。",
-  "en": "",
+  "en": "Twinkle Crusaders STARLIT BRAVE!!{lf}Install data.",
   "box": "install_info",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -426,9 +426,9 @@
   "offset": 1647620,
   "size": 172,
   "jp": "メモリースティックが挿入されていません。{lf}インストールデータがロードできなかったため{lf}UMDのみからロードを行います。{lf}{lf}データインストールの機能を＜＜ＯＦＦ＞＞に{lf}設定しました。",
-  "en": "",
+  "en": "No Memory Stick found.{lf}Couldn't load install{lf}data. Using UMD only.{lf}Data Install has been{lf}set to <<OFF>>.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -436,9 +436,9 @@
   "offset": 1647804,
   "size": 131,
   "jp": "インストールデータがロードできなかったため{lf}UMDのみからロードを行います。{lf}{lf}データインストールの機能を＜＜ＯＦＦ＞＞に{lf}設定しました。",
-  "en": "",
+  "en": "Couldn't load install{lf}data. Using UMD only.{lf}{lf}Data Install has been{lf}set to <<OFF>>.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -446,9 +446,9 @@
   "offset": 1648664,
   "size": 71,
   "jp": "メモリースティックが挿入されていません。{lf}このままゲームを開始しますか？",
-  "en": "",
+  "en": "No Memory Stick found.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -456,9 +456,9 @@
   "offset": 1648736,
   "size": 59,
   "jp": "メモリースティックが挿入されていません。{lf}処理を中断します。",
-  "en": "",
+  "en": "No Memory Stick found.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -466,9 +466,9 @@
   "offset": 1648796,
   "size": 61,
   "jp": "メモリースティックが挿入されていません。{lf}処理を中断しますか？",
-  "en": "",
+  "en": "No Memory Stick found.{lf}Cancel operation?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -476,9 +476,9 @@
   "offset": 1648860,
   "size": 65,
   "jp": "メモリースティックが抜かれました。{lf}このままゲームを開始しますか？",
-  "en": "",
+  "en": "Memory Stick removed.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -486,9 +486,9 @@
   "offset": 1648928,
   "size": 51,
   "jp": "メモリースティックが抜かれました。{lf}処理を中断します",
-  "en": "",
+  "en": "Memory Stick removed.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -496,9 +496,9 @@
   "offset": 1648980,
   "size": 55,
   "jp": "メモリースティックが抜かれました。{lf}処理を中断しますか？",
-  "en": "",
+  "en": "Memory Stick removed.{lf}Cancel operation?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -506,9 +506,9 @@
   "offset": 1649036,
   "size": 164,
   "jp": "記録メディアの空き容量が不足しています。{lf}{tab}{tab}{tab}{tab}{tab}システムデータとセーブデータを一つ以上保存するために%dKB以上の空き容量が必要です。{lf}{tab}{tab}{tab}{tab}{tab}このままゲームを開始しますか？",
-  "en": "",
+  "en": "Not enough free space.{lf}System data and 1 save{lf}need at least{lf}%dKB free.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -516,9 +516,9 @@
   "offset": 1649204,
   "size": 156,
   "jp": "記録メディアの空き容量が不足しています。{lf}{tab}{tab}{tab}{tab}{tab}システムデータとセーブデータを一つ以上保存するために%dKB以上の空き容量が必要です。{lf}{tab}{tab}{tab}{tab}{tab}セーブを中止しますか？",
-  "en": "",
+  "en": "Not enough free space.{lf}System data and 1 save{lf}need at least{lf}%dKB free.{lf}Cancel saving?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -526,9 +526,9 @@
   "offset": 1649364,
   "size": 140,
   "jp": "記録メディアの空き容量が不足しています。{lf}{tab}{tab}{tab}{tab}{tab}このゲームのデータを保存するには、あと%s以上の空き容量が必要です。{lf}{tab}{tab}{tab}{tab}{tab}セーブを中止しますか？",
-  "en": "",
+  "en": "Not enough free space.{lf}Saving this game needs{lf}at least %s{lf}more free space.{lf}Cancel saving?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -536,9 +536,9 @@
   "offset": 1649508,
   "size": 93,
   "jp": "メモリースティックが書込み保護されてアクセスできませんでした。{lf}このままゲームを開始しますか？",
-  "en": "",
+  "en": "The Memory Stick is{lf}write-protected and{lf}can't be accessed.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -546,9 +546,9 @@
   "offset": 1649604,
   "size": 83,
   "jp": "メモリースティックが書込み保護されてアクセスできませんでした。{lf}処理を中断しますか？",
-  "en": "",
+  "en": "The Memory Stick is{lf}write-protected and{lf}can't be accessed.{lf}Cancel operation?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -556,9 +556,9 @@
   "offset": 1649688,
   "size": 61,
   "jp": "アクセスエラーが発生しました。{lf}このままゲームを開始しますか？",
-  "en": "",
+  "en": "Access error occurred.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -566,9 +566,9 @@
   "offset": 1649752,
   "size": 49,
   "jp": "アクセスエラーが発生しました。{lf}処理を中断します。",
-  "en": "",
+  "en": "Access error occurred.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -576,9 +576,9 @@
   "offset": 1649804,
   "size": 51,
   "jp": "アクセスエラーが発生しました。{lf}処理を中断しますか？",
-  "en": "",
+  "en": "Access error occurred.{lf}Cancel operation?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -586,9 +586,9 @@
   "offset": 1649856,
   "size": 59,
   "jp": "データが破損しています。{lf}システムデータを新規作成しますか？",
-  "en": "",
+  "en": "Data is corrupted.{lf}Create new{lf}system data?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -596,9 +596,9 @@
   "offset": 1649916,
   "size": 43,
   "jp": "データが破損しています。{lf}処理を中断します。",
-  "en": "",
+  "en": "Data is corrupted.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -606,9 +606,9 @@
   "offset": 1649960,
   "size": 47,
   "jp": "システムデータがありません。{lf}新規作成しますか？",
-  "en": "",
+  "en": "No system data found.{lf}Create it now?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -616,9 +616,9 @@
   "offset": 1650008,
   "size": 44,
   "jp": "システムデータがないため、ロードを行えません",
-  "en": "",
+  "en": "No system data found.{lf}Unable to load.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -626,9 +626,9 @@
   "offset": 1650056,
   "size": 47,
   "jp": "システムデータがありません。{lf}処理を中断します。",
-  "en": "",
+  "en": "No system data found.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -636,9 +636,9 @@
   "offset": 1650104,
   "size": 49,
   "jp": "システムデータがありません。{lf}処理を中断しますか？",
-  "en": "",
+  "en": "No system data found.{lf}Cancel operation?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -646,9 +646,9 @@
   "offset": 1650156,
   "size": 45,
   "jp": "セーブデータがありません。{lf}処理を中断します。",
-  "en": "",
+  "en": "No save data found.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -656,9 +656,9 @@
   "offset": 1650204,
   "size": 69,
   "jp": "パラメータが不正でユーティリティが動作できません。{lf}処理を中断します。",
-  "en": "",
+  "en": "Utility can't run:{lf}invalid parameters.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -666,9 +666,9 @@
   "offset": 1650276,
   "size": 48,
   "jp": "スリープモードに移行したため、処理を中断します。",
-  "en": "",
+  "en": "Entered sleep mode.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -676,9 +676,9 @@
   "offset": 1650328,
   "size": 31,
   "jp": "内部エラー。{lf}処理を中断します。",
-  "en": "",
+  "en": "Internal error.{lf}Canceling.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -686,9 +686,9 @@
   "offset": 1650360,
   "size": 39,
   "jp": "連続呼び出しエラー。{lf}処理を中断します。",
-  "en": "",
+  "en": "Repeated call error.{lf}Canceling.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -696,9 +696,9 @@
   "offset": 1650400,
   "size": 53,
   "jp": "ファイルがこれ以上追加できません。{lf}処理を中断します。",
-  "en": "",
+  "en": "Cannot add more files.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -706,9 +706,9 @@
   "offset": 1650456,
   "size": 35,
   "jp": "起動タイプエラー{lf}処理を中断します。",
-  "en": "",
+  "en": "Launch type error.{lf}Canceling.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -716,9 +716,9 @@
   "offset": 1650492,
   "size": 33,
   "jp": "パラメータ不正{lf}処理を中断します。",
-  "en": "",
+  "en": "Invalid parameter.{lf}Canceling.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -726,9 +726,9 @@
   "offset": 1650528,
   "size": 58,
   "jp": "エラーが発生しました。{lf}処理を中断します。{lf}エラーコード　%x",
-  "en": "",
+  "en": "An error occurred.{lf}Canceling operation.{lf}Error code: %x",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -736,9 +736,9 @@
   "offset": 1650588,
   "size": 51,
   "jp": "起動に失敗しました。{lf}このままゲームを開始しますか？",
-  "en": "",
+  "en": "Startup failed.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -746,9 +746,9 @@
   "offset": 1650640,
   "size": 41,
   "jp": "セーブに失敗しました。{lf}操作を中断します。",
-  "en": "",
+  "en": "Save failed.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -756,9 +756,9 @@
   "offset": 1650684,
   "size": 41,
   "jp": "ロードに失敗しました。{lf}操作を中断します。",
-  "en": "",
+  "en": "Load failed.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -766,9 +766,9 @@
   "offset": 1650728,
   "size": 39,
   "jp": "削除に失敗しました。{lf}操作を中断します。",
-  "en": "",
+  "en": "Delete failed.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -776,9 +776,9 @@
   "offset": 1650768,
   "size": 73,
   "jp": "不正な操作によりロード／セーブ処理が中断されました。{lf}操作を終了しますか？",
-  "en": "",
+  "en": "Load/save interrupted{lf}by an invalid action.{lf}End operation?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -786,9 +786,9 @@
   "offset": 1650844,
   "size": 32,
   "jp": "システムデータを読み込みました。",
-  "en": "",
+  "en": "System data loaded.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -796,9 +796,9 @@
   "offset": 1650880,
   "size": 30,
   "jp": "システムデータを作成しました。",
-  "en": "",
+  "en": "System data created.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -806,9 +806,9 @@
   "offset": 1650912,
   "size": 22,
   "jp": "セーブを完了しました。",
-  "en": "",
+  "en": "Save complete.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -816,9 +816,9 @@
   "offset": 1650936,
   "size": 24,
   "jp": "データをロードしました。",
-  "en": "",
+  "en": "Data loaded.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -826,9 +826,9 @@
   "offset": 1650964,
   "size": 22,
   "jp": "データを削除しました。",
-  "en": "",
+  "en": "Data deleted.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -836,9 +836,9 @@
   "offset": 1650988,
   "size": 83,
   "jp": "スリープモードに移行したため、処理が中断されました。{lf}このままゲームを開始しますか？",
-  "en": "",
+  "en": "Entering sleep mode{lf}interrupted the{lf}operation.{lf}Start the game anyway?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -846,9 +846,9 @@
   "offset": 1651072,
   "size": 46,
   "jp": "セーブデータを削除して空き容量を確保しますか？",
-  "en": "",
+  "en": "Delete save data{lf}to free up space?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -856,9 +856,9 @@
   "offset": 1651120,
   "size": 195,
   "jp": "本ゲームはオートセーブ機能に対応しています。{lf}{tab}{tab}{tab}オートセーブ中にはメモリースティック{lf}アクセスランプが点滅しますので、{lf}その間はメモリースティックを抜いたり、{lf}本体の電源を切ったりしないでください。",
-  "en": "",
+  "en": "This game autosaves.{lf}While the access lamp{lf}flashes, do not remove{lf}the Memory Stick or{lf}turn off the PSP.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -866,9 +866,9 @@
   "offset": 1651316,
   "size": 97,
   "jp": "現在のシステムデータと違うシステムデータを検知しました。{lf}システムデータの再読み込みを行いますか？",
-  "en": "",
+  "en": "Different system data{lf}detected.{lf}Reload system data?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -876,9 +876,9 @@
   "offset": 1651416,
   "size": 80,
   "jp": "このままセーブすると、以前のセーブデータが使用できなくなりますがよろしいですか？",
-  "en": "",
+  "en": "If you save now, your{lf}old save data will be{lf}unusable. Continue?",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -886,9 +886,9 @@
   "offset": 1651500,
   "size": 18,
   "jp": "処理を中断します。",
-  "en": "",
+  "en": "Canceling.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -896,9 +896,9 @@
   "offset": 1651520,
   "size": 84,
   "jp": "メッセージダイアログ表示中に{lf}メモリースティックが操作されました。{lf}処理を中断します。",
-  "en": "",
+  "en": "Memory Stick disturbed{lf}while a message was{lf}displayed.{lf}Canceling operation.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -906,9 +906,9 @@
   "offset": 1651608,
   "size": 49,
   "jp": "定員オーバーです。{lf}他のロビーを選択してください。",
-  "en": "",
+  "en": "This lobby is full.{lf}Choose another lobby.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {
@@ -916,9 +916,9 @@
   "offset": 1651660,
   "size": 55,
   "jp": "ネットワークが切断されました。{lf}タイトル画面に戻ります。",
-  "en": "",
+  "en": "Network disconnected.{lf}Returning to title.",
   "box": "dialog",
-  "status": "todo",
+  "status": "done",
   "ptr": []
  },
  {

@@ -1,0 +1,18 @@
+{
+ "_doc": "Shared label classes, see tools/gfx.py. One entry per class; a colour '@ink' takes the dominant saturated colour of the original inside the rect. Group files override with opts.",
+
+ "round": {"font": "MPLUSRounded1c-Black.ttf", "size": 14, "min": 10, "xmin": 0.62, "fill": "#ffffff"},
+ "body": {"font": "Nunito-wght.ttf@800", "size": 13, "min": 10, "xmin": 0.75, "fill": "#ffffff"},
+ "cond": {"font": "SairaCondensed-ExtraBold.ttf", "size": 14, "min": 10, "xmin": 0.7, "fill": "#ffffff"},
+ "slant": {"font": "Kanit-BlackItalic.ttf", "size": 16, "min": 10, "xmin": 0.6, "fill": "#ffffff"},
+ "brush": {"font": "KaushanScript-Regular.ttf", "size": 60, "min": 30, "xmin": 0.7, "fill": "#ffffff"},
+ "serif": {"font": "PlayfairDisplay-wght.ttf@900", "size": 24, "min": 14, "xmin": 0.65, "fill": "#ffffff"},
+
+ "plate_name": {"base": "round", "size": 38, "min": 24, "xmin": 0.62, "glow": [3, "@ink", 2.2]},
+ "plate_kind": {"base": "body", "size": 11.5, "min": 9.5, "xmin": 0.7, "glow": [2, "@ink", 2.2]},
+ "plate_skill": {"base": "round", "size": 16, "min": 12, "xmin": 0.62, "glow": [2.5, "@ink", 2.2]},
+
+ "versus": {"base": "round", "size": 23, "min": 16, "fill": ["#f0002c", "#b4003c"], "strokes": [[2, "#ffffff"]], "glow": [1.5, "#ff9ad5", 1.6]},
+ "exname": {"base": "slant", "font": "Kanit-BoldItalic.ttf", "size": 13.5, "min": 10.5, "xmin": 0.6, "fill": "#e60012", "strokes": [[1.4, "#ffffff"]]},
+ "button": {"base": "body", "font": "Nunito-wght.ttf@900", "size": 13, "min": 10, "xmin": 0.65, "fill": "#ffffff"}
+}

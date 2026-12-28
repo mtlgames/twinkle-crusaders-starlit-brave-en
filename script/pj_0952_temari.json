@@ -18,10 +18,10 @@
    127084
   ],
   "jp": "「じゃじゃーーん！　ここが、僕の通う流星学園――」",
-  "en": "",
+  "en": "\"Ta-daaa! This is Ryusei Academy, the school I go to--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "954",
@@ -30,10 +30,10 @@
    127208
   ],
   "jp": "「の入り口」",
-  "en": "",
+  "en": "\"--or the entrance to it, anyway.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "955",
@@ -42,10 +42,10 @@
    127276
   ],
   "jp": "「あんたの見た目に似合わず、なかなかお耽美な学校じゃない」",
-  "en": "",
+  "en": "\"You'd never guess it from looking at you, but your school's pretty classy.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "956",
@@ -54,10 +54,10 @@
    127344
   ],
   "jp": "「素敵な学校ね」",
-  "en": "",
+  "en": "\"What a lovely school.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "957",
@@ -66,10 +66,10 @@
    127380
   ],
   "jp": "「フィーナはお姫様だから、こういうのも珍しいんじゃない？」",
-  "en": "",
+  "en": "\"You're a princess, Feena, so I guess a place like this must be a novelty for you?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "958",
@@ -78,10 +78,10 @@
    127448
   ],
   "jp": "「いいえ。ちゃんと私も学校に通っているのよ」",
-  "en": "",
+  "en": "\"Not at all. I attend school too, you know.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "959",
@@ -90,10 +90,10 @@
    127508
   ],
   "jp": "「その格好でかー」",
-  "en": "",
+  "en": "\"In that outfit, huh...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "960",
@@ -102,10 +102,10 @@
    127576
   ],
   "jp": "「さすがお姫様よね……」",
-  "en": "",
+  "en": "\"That's a princess for you...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "961",
@@ -114,10 +114,10 @@
    127644
   ],
   "jp": "「そんなわけありませんっ！　そういうシンの学校の制服だって――ほら、あそこに」",
-  "en": "",
+  "en": "\"Of course I do not! And what about your own school's uniform, Synn? Look, just over there--\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "962",
@@ -126,10 +126,10 @@
    127688
   ],
   "jp": "「ん？　校門に誰かいる」",
-  "en": "",
+  "en": "\"Hm? There's someone at the school gate.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "963",
@@ -273,10 +273,10 @@
    292288
   ],
   "jp": "手鞠",
-  "en": "",
+  "en": "Temari",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "964",
@@ -287,10 +287,10 @@
    128352
   ],
   "jp": "「てまてまてまてまてま」",
-  "en": "",
+  "en": "\"Tematematematematema.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "965",
@@ -299,10 +299,10 @@
    127948
   ],
   "jp": "「確かに。なかなか……独特な制服ね」",
-  "en": "",
+  "en": "\"You're right. That's a pretty... unique uniform.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "966",
@@ -311,10 +311,10 @@
    128008
   ],
   "jp": "「いや、どう見ても違うでしょ」",
-  "en": "",
+  "en": "\"No, that's obviously not ours.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "967",
@@ -323,10 +323,10 @@
    128140
   ],
   "jp": "「うう～ん。見たことないな……」",
-  "en": "",
+  "en": "\"Hmm... I don't think I've ever seen her before...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "968",
@@ -335,10 +335,10 @@
    128224
   ],
   "jp": "「女の顔は一度見たなら忘れないってやつ？　変態、スケベ、痴漢犬！」",
-  "en": "",
+  "en": "\"Oh, so you never forget a girl's face once you've seen it? Pervert! Lecher! Groping mutt!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "969",
@@ -347,10 +347,10 @@
    128292
   ],
   "jp": "「こんなところで、何をしているのかしら」",
-  "en": "",
+  "en": "\"I wonder what she is doing in a place like this.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "970",
@@ -359,10 +359,10 @@
    128388
   ],
   "jp": "「なんかカタカタやってる。凄いスピードだ！」",
-  "en": "",
+  "en": "\"She's clacking away at something. Look at that speed!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "971",
@@ -371,10 +371,10 @@
    128492
   ],
   "jp": "「あんたもガタガタ言ってる場合じゃないでしょうが」",
-  "en": "",
+  "en": "\"Well, this is no time for YOU to be yakking away.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "972",
@@ -383,10 +383,10 @@
    128544
   ],
   "jp": "「そ、そうだね。生徒でないなら、何をしてるか聞いてこないと……」",
-  "en": "",
+  "en": "\"R-Right. If she's not a student, I'd better go and ask what she's up to...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "973",
@@ -396,10 +396,10 @@
    204756
   ],
   "jp": "「こんにちは～」",
-  "en": "",
+  "en": "\"Hello there!\"",
   "box": "dialogue",
   "speaker": "フィーナ / シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "974",
@@ -408,10 +408,10 @@
    128672
   ],
   "jp": "「行動、早！」",
-  "en": "",
+  "en": "\"That was fast!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "975",
@@ -420,10 +420,10 @@
    128804
   ],
   "jp": "「……こんにちは」",
-  "en": "",
+  "en": "\"...Hello.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "976",
@@ -432,10 +432,10 @@
    128888
   ],
   "jp": "「あなたも、別の世界から飛んで来た――」",
-  "en": "",
+  "en": "\"Did you come flying here from another world as well--\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "977",
@@ -448,10 +448,10 @@
    277776
   ],
   "jp": "「……！」",
-  "en": "",
+  "en": "\"...!\"",
   "box": "dialogue",
   "speaker": "手鞠 / シン / チェルシー / アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "978",
@@ -460,10 +460,10 @@
    129076
   ],
   "jp": "「その顔は、どうやら当たりのようね」",
-  "en": "",
+  "en": "\"From the look on your face, I would say I guessed right.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "979",
@@ -472,10 +472,10 @@
    129144
   ],
   "jp": "「ということは、皆さんも……」",
-  "en": "",
+  "en": "\"Which means that all of you are also...\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "980",
@@ -484,10 +484,10 @@
    129212
   ],
   "jp": "「ええ、そうよ。困ったことにね」",
-  "en": "",
+  "en": "\"Yeah, we are. And it's a royal pain.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "981",
@@ -496,10 +496,10 @@
    129280
   ],
   "jp": "「そうなのですか。非常に興味深いです。いったい何が起きているのでしょう」",
-  "en": "",
+  "en": "\"Is that so. That is extremely interesting. What in the world could be happening?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "982",
@@ -508,10 +508,10 @@
    129316
   ],
   "jp": "「僕たちは、この異変の原因を探しているんだけど、何か知らないかな？」",
-  "en": "",
+  "en": "\"We're looking for the cause of all these strange events. Do you know anything about it?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "983",
@@ -520,10 +520,10 @@
    129384
   ],
   "jp": "「そうですね……。原因でしたら、あの塔にあると考えて間違いないでしょう」",
-  "en": "",
+  "en": "\"Let me see... As for the cause, it can safely be assumed to lie in that tower.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "984",
@@ -532,10 +532,10 @@
    129464
   ],
   "jp": "「フィーニスの塔かい？」",
-  "en": "",
+  "en": "\"The Tower of Finis?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "985",
@@ -544,10 +544,10 @@
    129500
   ],
   "jp": "「あの塔から危険度ＧＯＤクラスのエネルギーが検出されています。おそらく――」",
-  "en": "",
+  "en": "\"I have detected energy emanating from that tower. Danger level GOD. In all likelihood--\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "986",
@@ -556,10 +556,10 @@
    129536
   ],
   "jp": "「十中八九……そこで何かが起きている。聖夜祭のときもそうだった！」",
-  "en": "",
+  "en": "\"Ten to one... something's going on in there. It was the same at the Holy Night Festival!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "987",
@@ -568,10 +568,10 @@
    129612
   ],
   "jp": "「なによ。それならさっさと行って確かめればいいじゃない」",
-  "en": "",
+  "en": "\"Oh, come on. Then let's just hurry up and go see for ourselves.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "988",
@@ -580,10 +580,10 @@
    129680
   ],
   "jp": "「ですが、不用意に入ることは出来ません」",
-  "en": "",
+  "en": "\"However, we cannot simply enter without taking precautions.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "989",
@@ -592,10 +592,10 @@
    129748
   ],
   "jp": "「ええ……もしかしたら、何か罠が仕掛けられているかもしれない」",
-  "en": "",
+  "en": "\"Yes... There may be some kind of trap waiting for us.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "990",
@@ -604,10 +604,10 @@
    129784
   ],
   "jp": "「なるほど。だから、ここで調査をしていたんだ」",
-  "en": "",
+  "en": "\"I see. So that's why you were investigating from here.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "991",
@@ -616,10 +616,10 @@
    129852
   ],
   "jp": "「いいえ。私は、この学園の生徒ではありませんから。侵入がバレたら不法侵入罪で掴まってしまいます」",
-  "en": "",
+  "en": "\"No. I am not a student of this academy. If I were caught sneaking in, I would be arrested for trespassing.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "992",
@@ -628,10 +628,10 @@
    129980
   ],
   "jp": "「それで、学園の警備システムが制御するセキュリティのパスワードを解析していたんです」",
-  "en": "",
+  "en": "\"I was therefore cracking the password for the academy's security system.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "993",
@@ -640,10 +640,10 @@
    130016
   ],
   "jp": "「せ、セキュリティ……？」",
-  "en": "",
+  "en": "\"S-Security...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "994",
@@ -652,10 +652,10 @@
    130084
   ],
   "jp": "「どっちにしろ忍び込むつもりだったってことでしょ」",
-  "en": "",
+  "en": "\"So you were planning to sneak in either way.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "995",
@@ -664,10 +664,10 @@
    130212
   ],
   "jp": "「そうとも言います」",
-  "en": "",
+  "en": "\"It could also be put like that.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "996",
@@ -676,10 +676,10 @@
    130264
   ],
   "jp": "「大丈夫だよ。今は冬休みだから、図書館の利用ついでに誰でも入っていいことになってるし」",
-  "en": "",
+  "en": "\"It's all right. It's winter break, so anyone's allowed in, since they might want to use the library.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "997",
@@ -688,10 +688,10 @@
    130332
   ],
   "jp": "「そうなんですか」",
-  "en": "",
+  "en": "\"Is that so.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "998",
@@ -700,10 +700,10 @@
    130400
   ],
   "jp": "「こんな時に、不用心ね」",
-  "en": "",
+  "en": "\"At a time like this? Talk about careless.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "999",
@@ -712,10 +712,10 @@
    130468
   ],
   "jp": "「けど、それって、誰でもあの塔に近づけてしまうということではないの？」",
-  "en": "",
+  "en": "\"But does that not mean that anyone at all could get close to that tower?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1000",
@@ -724,10 +724,10 @@
    130536
   ],
   "jp": "「それは平気です。フィーニスの塔へはそう簡単に近づけないよう、ファイアーウォールが設置されていますから」",
-  "en": "",
+  "en": "\"That is not a concern. A firewall has been installed so that the Tower of Finis cannot be approached so easily.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1001",
@@ -736,10 +736,10 @@
    130572
   ],
   "jp": "「ファイアーウォール……？」",
-  "en": "",
+  "en": "\"A firewall...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1002",
@@ -748,10 +748,10 @@
    130640
   ],
   "jp": "「はい。先ほどは、それを突破しようと試みていたのですが……」",
-  "en": "",
+  "en": "\"Yes. I was attempting to break through it a moment ago. However...\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1003",
@@ -760,10 +760,10 @@
    130708
   ],
   "jp": "「ファイアーウォールとリンクした高エネルギー反応が、あの塔を囲むようにして、複数の場所で確認されました」",
-  "en": "",
+  "en": "\"High-energy readings linked to the firewall were confirmed at multiple locations, forming a ring around that tower.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1004",
@@ -772,10 +772,10 @@
    130744
   ],
   "jp": "「パッキー、それって……」",
-  "en": "",
+  "en": "\"Packy, does that mean...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1005",
@@ -784,10 +784,10 @@
    130812
   ],
   "jp": "「ああ、間違いねえ……魔将達が作った魔法陣のことだぜ」",
-  "en": "",
+  "en": "\"Yeah, no doubt about it... She's talking about the magic circles the demon generals made.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1006",
@@ -796,10 +796,10 @@
    130880
   ],
   "jp": "「フィーニスの塔へ近づくには、エネルギー源の全てを無力化しなければいけないようです」",
-  "en": "",
+  "en": "\"To approach the Tower of Finis, it appears that every one of the energy sources must be neutralized.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1007",
@@ -809,10 +809,10 @@
    338544
   ],
   "jp": "「なるほど……」",
-  "en": "",
+  "en": "\"I see...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1008",
@@ -821,10 +821,10 @@
    130984
   ],
   "jp": "「というか、あんた。別世界の住人が、どうしてそんなこと知ってんのよ」",
-  "en": "",
+  "en": "\"Hang on, you. How come somebody from another world knows all that?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1009",
@@ -833,10 +833,10 @@
    131060
   ],
   "jp": "「自己紹介が遅れました。十倉手鞠と申します」",
-  "en": "",
+  "en": "\"I apologize for the late introduction. My name is Temari Tokura.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1010",
@@ -845,10 +845,10 @@
    131204
   ],
   "jp": "「手鞠……さん」",
-  "en": "",
+  "en": "\"Temari... -san.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1011",
@@ -857,10 +857,10 @@
    131376
   ],
   "jp": "「というのは、世を忍ぶ仮の姿。実は私、世界の平和を守る正義の魔女っ娘ヒロイン『ラビかるてまりん』だったのです」",
-  "en": "",
+  "en": "\"That is merely my cover identity. I am 'Rabical Temarin', a magical girl who fights for justice and world peace.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1012",
@@ -869,10 +869,10 @@
    131488
   ],
   "jp": "「面倒でしたら、単に『てまりん』と呼んでいただいて結構です」",
-  "en": "",
+  "en": "\"If that is too much trouble, you may simply call me 'Temarin'.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1013",
@@ -881,10 +881,10 @@
    131524
   ],
   "jp": "「てま、りん？」",
-  "en": "",
+  "en": "\"Tema... rin?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1014",
@@ -894,10 +894,10 @@
    134048
   ],
   "jp": "「てまー」",
-  "en": "",
+  "en": "\"Temaaa.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1015",
@@ -906,10 +906,10 @@
    131704
   ],
   "jp": "「てまっ!?」",
-  "en": "",
+  "en": "\"Tema!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1016",
@@ -918,10 +918,10 @@
    131824
   ],
   "jp": "「てままー」",
-  "en": "",
+  "en": "\"Temamaaa.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1017",
@@ -930,10 +930,10 @@
    131908
   ],
   "jp": "「えーっと……初めまして。流星学園の生徒会長咲良シンです」",
-  "en": "",
+  "en": "\"Umm... Nice to meet you. I'm Synn Sakura, student council president of Ryusei Academy.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1018",
@@ -942,10 +942,10 @@
    131976
   ],
   "jp": "「はい、初めまして。早速ですが、この衣装……どう思われますか？」",
-  "en": "",
+  "en": "\"Yes, nice to meet you. To come straight to the point, what do you think of this costume?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1019",
@@ -954,10 +954,10 @@
    132044
   ],
   "jp": "「とっても素敵なお洋服ね」",
-  "en": "",
+  "en": "\"It is a very lovely outfit.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1020",
@@ -966,10 +966,10 @@
    132112
   ],
   "jp": "「本当ですか？」",
-  "en": "",
+  "en": "\"Do you really think so?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1021",
@@ -978,10 +978,10 @@
    132180
   ],
   "jp": "「そうね。なかなか似合ってるじゃない」",
-  "en": "",
+  "en": "\"Yeah. It looks pretty good on you.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1022",
@@ -990,10 +990,10 @@
    132284
   ],
   "jp": "「ぐっ。鷹ちゃんの目に狂いはありませんでした」",
-  "en": "",
+  "en": "\"Thumbs up. Taka-chan's judgment was sound.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1023",
@@ -1002,10 +1002,10 @@
    132344
   ],
   "jp": "「なるほど。じゃあ、君も魔法の国からやってきたお姫様というわけだなっ」",
-  "en": "",
+  "en": "\"I see. Then you're a princess too, all the way from the land of magic!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1024",
@@ -1014,10 +1014,10 @@
    132452
   ],
   "jp": "「いいえ、実のところ至って普通の学生です。残念ですが」",
-  "en": "",
+  "en": "\"No. In actual fact, I am an extremely ordinary student. Regrettably.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1025",
@@ -1026,10 +1026,10 @@
    132512
   ],
   "jp": "「さっきのは嘘だったのかー」",
-  "en": "",
+  "en": "\"So what you said before was a lie, huh...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1026",
@@ -1038,10 +1038,10 @@
    132608
   ],
   "jp": "「嘘ではなく、願望です」",
-  "en": "",
+  "en": "\"It was not a lie. It was a wish.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1027",
@@ -1050,10 +1050,10 @@
    132676
   ],
   "jp": "「じゃあ、普通の学生のあなたが、どうしてそのような格好を？」",
-  "en": "",
+  "en": "\"Then why would an ordinary student like you be dressed like that?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1028",
@@ -1062,10 +1062,10 @@
    132744
   ],
   "jp": "「この服は、こんなこともあろうかと思って用意しておいた、とっておきの一張羅です」",
-  "en": "",
+  "en": "\"I prepared this outfit in case just such an occasion should arise. It is the very best one I own.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1029",
@@ -1074,10 +1074,10 @@
    132812
   ],
   "jp": "「個人的な趣味から見た目には拘りました。魔法少女は乙女の夢ですから」",
-  "en": "",
+  "en": "\"As a matter of personal taste, I was particular about its appearance. Magical girls are every maiden's dream.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1030",
@@ -1086,10 +1086,10 @@
    132848
   ],
   "jp": "「そ、そうだったのかー。それじゃあ、魔法が使えたりするわけじゃないんだね」",
-  "en": "",
+  "en": "\"O-Oh, so that's it. Then it's not like you can actually use magic.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1031",
@@ -1098,10 +1098,10 @@
    132916
   ],
   "jp": "「いいえ。そういうわけでもありません」",
-  "en": "",
+  "en": "\"No. That is not quite the case either.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1032",
@@ -1110,10 +1110,10 @@
    132984
   ],
   "jp": "「確かに、この外見には個人的な趣味が含まれていますが、実のところ趣味の要素は半分だけ」",
-  "en": "",
+  "en": "\"It is true that my personal taste is part of this design. In fact, however, taste accounts for only half of it.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1033",
@@ -1122,10 +1122,10 @@
    133052
   ],
   "jp": "「では、もう半分は――」",
-  "en": "",
+  "en": "\"Then the other half is--\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1034",
@@ -1134,10 +1134,10 @@
    133120
   ],
   "jp": "「はい。この衣装は見た目通りのマジカルな機能も持ち合わせています。可愛らしさと実用性の両立というやつですね」",
-  "en": "",
+  "en": "\"Yes. This costume also has magical functions to match its looks. It is what one calls cuteness combined with utility.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1035",
@@ -1146,10 +1146,10 @@
    133188
   ],
   "jp": "「ただ、十分なテスト運用を行っていないので、実際にどれだけの性能を発揮できるかはわからないのですが」",
-  "en": "",
+  "en": "\"However, it has not undergone sufficient field testing, so its actual performance is unknown.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1036",
@@ -1158,10 +1158,10 @@
    133300
   ],
   "jp": "「というわけで、私と戦っていただけませんか？」",
-  "en": "",
+  "en": "\"With that in mind, would you please fight me?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1037",
@@ -1170,10 +1170,10 @@
    133360
   ],
   "jp": "「ええ？」",
-  "en": "",
+  "en": "\"What?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1038",
@@ -1182,10 +1182,10 @@
    133448
   ],
   "jp": "「全ての機能を開放するつもりなので、皆さん全力でかかってきて下さい」",
-  "en": "",
+  "en": "\"I intend to unlock every function, so please come at me with everything you have.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1039",
@@ -1194,10 +1194,10 @@
    133516
   ],
   "jp": "「検証が済めば、私達に協力してくれる……そういうこと？」",
-  "en": "",
+  "en": "\"And once your test is complete, you will help us... Is that the idea?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1040",
@@ -1206,10 +1206,10 @@
    133620
   ],
   "jp": "「もちろんです。ただし、私に負けるようでは、リ・クリエに対抗することは計算上不可能ですから、予めご了承下さい」",
-  "en": "",
+  "en": "\"Of course. Please note, however, that if you lose to me, countering the Re-Create will be mathematically impossible for you.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1041",
@@ -1218,10 +1218,10 @@
    133704
   ],
   "jp": "「可愛い顔して、なかなか言ってくれるじゃない」",
-  "en": "",
+  "en": "\"That's some big talk from such a cute little face.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1042",
@@ -1230,10 +1230,10 @@
    133772
   ],
   "jp": "「手加減はしませんよ」",
-  "en": "",
+  "en": "\"We will not go easy on you.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1043",
@@ -1242,10 +1242,10 @@
    133840
   ],
   "jp": "「こちらもそのつもりです」",
-  "en": "",
+  "en": "\"Nor do I intend to.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1044",
@@ -1254,10 +1254,10 @@
    133908
   ],
   "jp": "「どうするんだ、魔王様。女共はみんなやる気だぜ」",
-  "en": "",
+  "en": "\"What'll it be, Demon Lord? The ladies are all raring to go.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1045",
@@ -1266,9 +1266,9 @@
    133944
   ],
   "jp": "「僕も負けてられないさ！　いざ、尋常に――」",
-  "en": "",
+  "en": "\"Well, I can't let them outdo me! Now, let's fight fair and--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  }
 ]

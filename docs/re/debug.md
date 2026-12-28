@@ -15,7 +15,7 @@ python -X utf8 tools/debug/warp.py view 146,200-260      # string ids drawn in t
 |---|---|
 | 0x089CE408 | u32 script position: offset in the joined scenario.bin of the next record. Writing it warps |
 | 0x089CE504 | u32 pointer to the loaded 16 KB scenario chunk (chunk = position // 0x4000, loaded on demand) |
-| 0x089BA190 | u32 that differs per screen (title 16, message box 13, VS battle 45, ...): the menu scenes' proof. Its meaning is unknown (guess: a count of loaded objects) |
+| 0x089BA190 | u32 that differs per screen (title 16, message box 13, VS battle 45, ...): the menu scenes' proof. Its meaning is unknown (guess: a count of loaded objects). It drifts where clouds move, so `story_pause` is proven by `pixels=` of the MENU sign |
 
 - A warp starts from the first message box of a new game and writes the position; the next circle press runs from
   there. Script variables keep their new-game values, so a scene that tests flags shows its new-game branch.

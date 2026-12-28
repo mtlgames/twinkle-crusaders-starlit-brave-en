@@ -19,10 +19,10 @@
    271472
   ],
   "jp": "「くっ……見事、だ……」",
-  "en": "",
+  "en": "\"Ngh... Splendidly... done...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2208",
@@ -31,10 +31,10 @@
    271688
   ],
   "jp": "「これでようやく、全てが元通りになる」",
-  "en": "",
+  "en": "\"Now everything will finally go back to normal.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2209",
@@ -43,10 +43,10 @@
    271772
   ],
   "jp": "「――待って！　流れ星が……」",
-  "en": "",
+  "en": "\"--Wait! The shooting stars...\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2210",
@@ -55,10 +55,10 @@
    271956
   ],
   "jp": "「まだ降り止まない……」",
-  "en": "",
+  "en": "\"They are still falling...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211",
@@ -67,10 +67,10 @@
    271992
   ],
   "jp": "「やはり、か……」",
-  "en": "",
+  "en": "\"So it is as I thought...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2212",
@@ -79,10 +79,10 @@
    272028
   ],
   "jp": "「え……それって、どういうことなんですの？」",
-  "en": "",
+  "en": "\"Eh...? Whatever do you mean by that?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213",
@@ -91,10 +91,10 @@
    272208
   ],
   "jp": "「私だけでは、為し得ない。そう判断したのだな、主……いや、神は」",
-  "en": "",
+  "en": "\"That I alone could not accomplish it. Such was the judgment of the Lord... No. Of God.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2214",
@@ -103,10 +103,10 @@
    272276
   ],
   "jp": "「アゼルさんの他にも啓示を受けた人がいるということですか？」",
-  "en": "",
+  "en": "\"Do you mean that someone besides you received a revelation, Azel-san?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2215",
@@ -115,10 +115,10 @@
    272344
   ],
   "jp": "「啓示とはよく言ったものだ。いわゆる、洗脳……私もまた、懲りもせず同じ過ちを犯した」",
-  "en": "",
+  "en": "\"'Revelation' is a fine word for it. It is what men call brainwashing... Having learned nothing, I erred the same way again.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216",
@@ -127,10 +127,10 @@
    272412
   ],
   "jp": "「そして結局、叶うことはなかった」",
-  "en": "",
+  "en": "\"And in the end, I failed to carry out that command.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2217",
@@ -139,10 +139,10 @@
    272448
   ],
   "jp": "「でも、実際はそれを望んでいたんじゃないのかい、アゼルは」",
-  "en": "",
+  "en": "\"But isn't that what you were really hoping for, Azel?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218",
@@ -151,10 +151,10 @@
    272644
   ],
   "jp": "「それでなければ、逐一あなたの痕跡を残す必要は無かったはず」",
-  "en": "",
+  "en": "\"Otherwise, there would have been no need for you to leave traces of yourself at every turn.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219",
@@ -163,10 +163,10 @@
    272712
   ],
   "jp": "「本当は、止めて欲しかったんだよね」",
-  "en": "",
+  "en": "\"You really wanted somebody to stop you, didn't you?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220",
@@ -175,10 +175,10 @@
    272780
   ],
   "jp": "「羽を追い続けていれば、いずれ私達がここに辿り着くと思って……」",
-  "en": "",
+  "en": "\"You thought that if we kept following the feathers, sooner or later we'd find our way here...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2221",
@@ -187,10 +187,10 @@
    272936
   ],
   "jp": "「わたし達をこの世界に呼び寄せたのも、仲間を増やす為だったんじゃないかな？」",
-  "en": "",
+  "en": "\"And maybe you called us all to this world so there'd be more friends to help?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222",
@@ -199,10 +199,10 @@
    273004
   ],
   "jp": "「買いかぶるのはよせ。私はただ、操られていたに過ぎないのだから」",
-  "en": "",
+  "en": "\"Do not think so well of me. I was merely being controlled, nothing more.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2223",
@@ -211,10 +211,10 @@
    273072
   ],
   "jp": "「その操っていた奴をぶっ潰せばいいだけでしょ」",
-  "en": "",
+  "en": "\"So we just have to smash whoever was controlling you, right?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224",
@@ -223,10 +223,10 @@
    273140
   ],
   "jp": "「常人には触れられぬ領域……だが、今のお前達なら、手が届くのかもしれない」",
-  "en": "",
+  "en": "\"That is a realm no ordinary being may touch... And yet, as you are now, it may lie within your reach.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225",
@@ -235,10 +235,10 @@
    273208
   ],
   "jp": "「何言ってるの」",
-  "en": "",
+  "en": "\"What are you talking about?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2226",
@@ -247,10 +247,10 @@
    273292
   ],
   "jp": "「お前達じゃなくて、私達……でしょ」",
-  "en": "",
+  "en": "\"Not 'your reach'. OUR reach... Right?\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227",
@@ -259,10 +259,10 @@
    273428
   ],
   "jp": "「ちゃんとお返ししなくちゃ、気が済まないんじゃない？」",
-  "en": "",
+  "en": "\"Surely you won't be satisfied until you have paid them back properly?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228",
@@ -271,10 +271,10 @@
    273496
   ],
   "jp": "「ふふ……」",
-  "en": "",
+  "en": "\"Heh...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229",
@@ -283,10 +283,10 @@
    273532
   ],
   "jp": "「一緒に行こう、アゼル」",
-  "en": "",
+  "en": "\"Let's go together, Azel.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2230",
@@ -295,10 +295,10 @@
    273600
   ],
   "jp": "「ああ、そうだな！」",
-  "en": "",
+  "en": "\"Yes. Let us go!\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2231",
@@ -307,10 +307,10 @@
    273828
   ],
   "jp": "チュートリアル『アゼル』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Azel'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2232",
@@ -319,10 +319,10 @@
    274640
   ],
   "jp": "「まったくやりにくいな。テンションあげていこうぜ！」",
-  "en": "",
+  "en": "\"Man, this one's tough to work with. C'mon, let's get some energy in here!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233",
@@ -331,10 +331,10 @@
    274776
   ],
   "jp": "「あまり、慣れていないのだ。騒がしい場というものは」",
-  "en": "",
+  "en": "\"I am not much accustomed to it. To lively gatherings, that is.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2234",
@@ -343,10 +343,10 @@
    274852
   ],
   "jp": "「今更カマトトぶってんじゃねーよ！　散々、うちらを手こずらせた相手が仲間になるっていうんだぜ？」",
-  "en": "",
+  "en": "\"Bit late to play innocent! The one who gave us no end of grief is joining our side, y'know?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2235",
@@ -355,10 +355,10 @@
    274912
   ],
   "jp": "「昨夜の敵は今日の友というわけだな」",
-  "en": "",
+  "en": "\"Last night's foe is today's friend, then.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2236",
@@ -367,10 +367,10 @@
    275008
   ],
   "jp": "「みんなが待ち望んでいた熱い展開だぞ!?　一番の盛り上がりどころだろうが！」",
-  "en": "",
+  "en": "\"It's the epic twist everybody's been waiting for! This is where the crowd's supposed to go wild!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2237",
@@ -379,10 +379,10 @@
    275084
   ],
   "jp": "「む、無理を言うな……\\s03」",
-  "en": "",
+  "en": "\"D-Do not ask the impossible of me...\\s03\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2238",
@@ -391,10 +391,10 @@
    275144
   ],
   "jp": "「ちっ、ノリの悪い野郎だぜ」",
-  "en": "",
+  "en": "\"Tch. What a wet blanket.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2239",
@@ -403,10 +403,10 @@
    275204
   ],
   "jp": "「人によっては、私と何度も戦っているだろうから、ある程度わかるとは思うが……」",
-  "en": "",
+  "en": "\"Some of you will have fought me many times over, and so will know something of this already...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2240",
@@ -415,10 +415,10 @@
    275264
   ],
   "jp": "「こいつは元々、天使の中でもかなりの凄腕だ。だから、パラメータは総じて高い。いくら、リ・クリエの力を失ったとしても、な」",
-  "en": "",
+  "en": "\"Even among angels, this one's a real ace. So the stats are high across the board, even with the power of the Re-Create gone.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2241",
@@ -427,10 +427,10 @@
    275324
   ],
   "jp": "「そして、ＥＸアタックだが、二つの技を使い分ける事が出来るぞ」",
-  "en": "",
+  "en": "\"As for my EX Attacks, I have two techniques to choose between.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2242",
@@ -439,10 +439,10 @@
    275392
   ],
   "jp": "「まず一つめは『最終審判の時・光の制裁』。ダメージに加え、相手のＥＸゲージを完全になくすことが出来る」",
-  "en": "",
+  "en": "\"The first is 'Hour of Final Judgment: Sanction of Light'. It deals damage and empties the opponent's EX gauge entirely.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2243",
@@ -451,10 +451,10 @@
    275420
   ],
   "jp": "「ただ、ＥＸゲージがゼロ以下――マイナス状態の相手には、ダメージしか与えられない」",
-  "en": "",
+  "en": "\"But if their EX gauge is at zero or below, the attack deals damage alone.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2244",
@@ -463,10 +463,10 @@
    275448
   ],
   "jp": "「相手がバリアを張っている時や、ＥＸゲージ変動を禁止されている場合もＥＸゲージを減らすことは出来ないぞ」",
-  "en": "",
+  "en": "\"Nor can it reduce the EX gauge of an opponent who has a Barrier up, or whose EX gauge is locked against change.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2245",
@@ -475,10 +475,10 @@
    275508
   ],
   "jp": "「もう一つは、ＥＸゲージが２００％以上の時に使用可能な『霊験なる加護・光の障壁』だ」",
-  "en": "",
+  "en": "\"The other is 'Miraculous Blessing: Wall of Light', available when the EX gauge is at 200% or more.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2246",
@@ -487,10 +487,10 @@
    275536
   ],
   "jp": "「相手の攻撃を防ぐバリアだな。１０ＨＩＴまでの攻撃をダメージ１に抑えることが出来る」",
-  "en": "",
+  "en": "\"It is a Barrier that wards off enemy attacks. For up to 10 hits, it holds the damage of each to 1.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2247",
@@ -499,10 +499,10 @@
    275564
   ],
   "jp": "「だが、一部の特殊な攻撃や、バリアを破壊するＥＸアタックには効果がないぜ」",
-  "en": "",
+  "en": "\"But it won't do squat against certain special attacks, or EX Attacks that break Barriers.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2248",
@@ -511,10 +511,10 @@
    275632
   ],
   "jp": "「リ・クリエの力を失ったとはいえ、充分戦力になると思う。助けが欲しい時は、遠慮なく呼んでくれ」",
-  "en": "",
+  "en": "\"Though I have lost the power of the Re-Create, I believe I can be of use. When you need aid, do not hesitate to call me.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2249",
@@ -523,9 +523,9 @@
    275752
   ],
   "jp": "「アゼルと――」",
-  "en": "",
+  "en": "\"This was Azel and--\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  }
 ]

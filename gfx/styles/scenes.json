@@ -1,0 +1,15 @@
+{
+  "scenes_btn": {"font": "MPLUSRounded1c-Black.ttf", "size": 12, "min": 9, "xmin": 0.55, "fill": ["#ff8a40", "#ff6010"], "strokes": [[1.6, "#ffffff"]], "glow": [1, "#606060", 0.8]},
+  "scenes_head": {"base": "scenes_btn", "size": 16, "min": 12, "xmin": 0.65},
+  "scenes_title": {"font": "MPLUSRounded1c-Black.ttf", "size": 15, "min": 11, "xmin": 0.65, "fill": "#ffffff", "strokes": [[1.7, "#9000ff"]], "shadow": [1, 1, "#00000080"]},
+  "scenes_name": {"font": "MPLUSRounded1c-Black.ttf", "size": 16, "min": 11, "xmin": 0.55, "fill": "#ffef90", "strokes": [[1.2, "#ff9020"], [1.6, "#ff5000"]]},
+  "scenes_plate": {"font": "MPLUSRounded1c-Black.ttf", "size": 11.5, "min": 8.5, "xmin": 0.55, "fill": "#ffffff", "shadow": [0.7, 0.7, "#00000070"]},
+  "scenes_label": {"font": "MPLUSRounded1c-Black.ttf", "size": 12, "min": 10, "xmin": 0.6, "fill": "#ffffff", "strokes": [[1.6, "#181818d0"]]},
+  "scenes_friend": {"base": "scenes_label", "size": 13, "min": 9, "xmin": 0.6},
+  "scenes_search": {"font": "MPLUSRounded1c-Black.ttf", "size": 17, "min": 13, "xmin": 0.7, "fill": "#e00878", "strokes": [[2.2, "#ffffff"]], "glow": [2, "#402040", 1.3], "tracking": 0.6},
+  "scenes_rank": {"font": "MPLUSRounded1c-Black.ttf", "size": 18, "min": 12, "xmin": 0.55, "fill": "#ffaaf0", "strokes": [[2, "#d8409a"]], "glow": [1.5, "#ff90d0", 1.4]},
+  "scenes_done": {"base": "scenes_btn", "size": 12.5, "fill": "#ff6a18", "strokes": [[1.6, "#ffffff"]]},
+  "scenes_install": {"font": "MPLUSRounded1c-Black.ttf", "size": 18, "min": 14, "xmin": 0.7, "fill": "#ffffff", "strokes": [[1.3, "#9a28e0"], [1.5, "#e0006c"]]},
+  "scenes_sorry": {"font": "MPLUSRounded1c-Black.ttf", "size": 36, "min": 26, "xmin": 0.7, "fill": "#d80014", "strokes": [[3, "#ffffff"]], "tracking": 3},
+  "scenes_apology": {"font": "MPLUSRounded1c-Black.ttf", "size": 18, "min": 13, "xmin": 0.75, "fill": "#ffffff", "strokes": [[1.6, "#000000"]], "leading": 1.25}
+}

@@ -94,10 +94,10 @@
    394760
   ],
   "jp": "ナナカ",
-  "en": "",
+  "en": "Nanaka",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1662",
@@ -106,10 +106,10 @@
    204952
   ],
   "jp": "「おろっ、シン！　いらっしゃい――」",
-  "en": "",
+  "en": "\"Oh, hey, Synn! Come on in--\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1663",
@@ -118,10 +118,10 @@
    205056
   ],
   "jp": "「と、言いたいところなんだけど、もう閉店なんだよね\\s02」",
-  "en": "",
+  "en": "\"--is what I'd like to say, but we're already closed for the day.\\s02\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1664",
@@ -130,10 +130,10 @@
    205132
   ],
   "jp": "「あら、そうなんだ」",
-  "en": "",
+  "en": "\"Oh, you are?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1665",
@@ -142,10 +142,10 @@
    205200
   ],
   "jp": "「実を言うと、アンタん家の居候が……」",
-  "en": "",
+  "en": "\"Truth is, that freeloader from your place...\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1666",
@@ -154,10 +154,10 @@
    205344
   ],
   "jp": "「うへへへ、もう食べられない～」",
-  "en": "",
+  "en": "\"Eheheheh, I can't eat another biiite...\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1667",
@@ -166,10 +166,10 @@
    205480
   ],
   "jp": "「本日、めでたく完売御礼ってね」",
-  "en": "",
+  "en": "\"And so, I'm happy to announce we're all sold out for today.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1668",
@@ -178,10 +178,10 @@
    205624
   ],
   "jp": "「あーーっ！　サリーちゃん、ずるい！」",
-  "en": "",
+  "en": "\"Aaah! No fair, Sally-chan!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1669",
@@ -190,10 +190,10 @@
    205744
   ],
   "jp": "「失礼します」",
-  "en": "",
+  "en": "\"Pardon the intrusion.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1670",
@@ -202,10 +202,10 @@
    205864
   ],
   "jp": "「お、お邪魔いたします」",
-  "en": "",
+  "en": "\"P-Please excuse us.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1671",
@@ -214,10 +214,10 @@
    205964
   ],
   "jp": "「って、まあ！　せっかくお客さん連れてきてくれたのに……」",
-  "en": "",
+  "en": "\"Oh, no! And here you went and brought me customers...\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1672",
@@ -226,10 +226,10 @@
    206000
   ],
   "jp": "「お客さんというか、なんというか……」",
-  "en": "",
+  "en": "\"I'm not sure 'customers' is quite the word...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1673",
@@ -238,10 +238,10 @@
    206068
   ],
   "jp": "「そういえば、よく見たら女の子……。しかも可愛い子ばかり」",
-  "en": "",
+  "en": "\"Come to think of it, they're all girls... And every one of 'em's a cutie.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1674",
@@ -250,10 +250,10 @@
    206192
   ],
   "jp": "「……？」",
-  "en": "",
+  "en": "\"...?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1675",
@@ -262,10 +262,10 @@
    206328
   ],
   "jp": "「まさか、ね」",
-  "en": "",
+  "en": "\"It couldn't be... Nah.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1676",
@@ -274,10 +274,10 @@
    206404
   ],
   "jp": "「違うよ、ナナカ！　みんな、仲間みたいなもんで、特別な感情というか」",
-  "en": "",
+  "en": "\"You've got it all wrong, Nanaka! They're more like comrades, and it's not like I have any special feelings or--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1677",
@@ -286,10 +286,10 @@
    206472
   ],
   "jp": "「なに焦ってんのさ。アタシはまだ、なんも言ってない」",
-  "en": "",
+  "en": "\"What're you so flustered for? I haven't said a thing yet.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1678",
@@ -298,10 +298,10 @@
    206540
   ],
   "jp": "「全くの無関心ですか。それはそれで残念です」",
-  "en": "",
+  "en": "\"So you have no interest in us whatsoever. That is disappointing in its own way.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1679",
@@ -310,10 +310,10 @@
    206616
   ],
   "jp": "「えっ、ええーーっ!!」",
-  "en": "",
+  "en": "\"Huh? Whaaaat!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1680",
@@ -322,10 +322,10 @@
    206684
   ],
   "jp": "「くす……冗談です」",
-  "en": "",
+  "en": "\"Hehe... It was a joke.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1681",
@@ -334,10 +334,10 @@
    206812
   ],
   "jp": "「うう～～。お食事処でご飯が食べられないなんて、残酷過ぎるぅ～」",
-  "en": "",
+  "en": "\"Uuugh... A restaurant where you can't get any food! That's just too cruuuel!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1682",
@@ -346,10 +346,10 @@
    206896
   ],
   "jp": "「しょーがない。まだ他のお店も開いてるだろうし……」",
-  "en": "",
+  "en": "\"Oh, well. The other shops should still be open...\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1683",
@@ -358,10 +358,10 @@
    206932
   ],
   "jp": "「あれ、ナナカ。どこ行くの」",
-  "en": "",
+  "en": "\"Huh? Nanaka, where are you going?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1684",
@@ -370,10 +370,10 @@
    207000
   ],
   "jp": "「材料の買い出し。せっかく来てくれたお客さんに申し訳ないもん」",
-  "en": "",
+  "en": "\"To buy more ingredients. I'd feel bad for the customers, after they came all this way.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1685",
@@ -382,10 +382,10 @@
    207092
   ],
   "jp": "「いやあ、職人ミョーリに尽きるねえ」",
-  "en": "",
+  "en": "\"Ahh, that's the greatest satis-fraction a craftsman can get!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1686",
@@ -394,10 +394,10 @@
    207220
   ],
   "jp": "「アンタが言うな!!」",
-  "en": "",
+  "en": "\"You're one to talk!!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1687",
@@ -406,10 +406,10 @@
    208584
   ],
   "jp": "「ご、ごめんなさい。ビックリさせちゃって……」",
-  "en": "",
+  "en": "\"I-I am so sorry. We must have startled you...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1688",
@@ -418,10 +418,10 @@
    208652
   ],
   "jp": "「もう、フルシアンテ。大人しくしてなさいって言ったでしょう」",
-  "en": "",
+  "en": "\"Honestly, Frusciante. Did I not tell you to behave yourself?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1689",
@@ -430,10 +430,10 @@
    208856
   ],
   "jp": "「や、やだ、ちょっと！」",
-  "en": "",
+  "en": "\"H-Hey, cut it out!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1690",
@@ -442,10 +442,10 @@
    209056
   ],
   "jp": "「懐かれてますね」",
-  "en": "",
+  "en": "\"Someone has taken a liking to you.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1691",
@@ -454,10 +454,10 @@
    209124
   ],
   "jp": "「しかも執拗に」",
-  "en": "",
+  "en": "\"And won't take no for an answer.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1692",
@@ -466,10 +466,10 @@
    209192
   ],
   "jp": "「スカートん中に、潜り込もうとしてる」",
-  "en": "",
+  "en": "\"That dog's tryin' to crawl right up her skirt!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1693",
@@ -478,10 +478,10 @@
    209364
   ],
   "jp": "「こ、こらっ、やめなさっ！　あっ、やっ、ダメっ！」",
-  "en": "",
+  "en": "\"H-Hey, stop tha--! Ah, eek, no!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1694",
@@ -490,10 +490,10 @@
    209564
   ],
   "jp": "「な～に、そんなんで恥ずかしがってんだよ。スカートめくれるくらい、大した問題じゃないだろうが」",
-  "en": "",
+  "en": "\"What're ya gettin' all shy over that for? So your skirt gets flipped a little. Big deal.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1695",
@@ -502,10 +502,10 @@
    209724
   ],
   "jp": "「ななな、何言ってんのさ！　こう見えて、花も恥じらう乙女なんだい！」",
-  "en": "",
+  "en": "\"W-What're you saying!? I may not look it, but I'm a pure and blushing maiden, I'll have you know!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1696",
@@ -514,10 +514,10 @@
    209824
   ],
   "jp": "「普段から変身してるくせになあ？　シン様」",
-  "en": "",
+  "en": "\"And yet she transforms all the time, eh, Synn-sama?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1697",
@@ -526,10 +526,10 @@
    209884
   ],
   "jp": "「どうして僕に振るんだ！」",
-  "en": "",
+  "en": "\"Why are you dragging me into this!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1698",
@@ -538,10 +538,10 @@
    209976
   ],
   "jp": "「変身……？」",
-  "en": "",
+  "en": "\"Transforms...?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1699",
@@ -550,10 +550,10 @@
    210044
   ],
   "jp": "「この方も、結衣さん達のように、変身が出来るのですか？」",
-  "en": "",
+  "en": "\"Can this lady transform as well, just like Yui-san and the others?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1700",
@@ -562,10 +562,10 @@
    210080
   ],
   "jp": "「ま、まあ、そうだね」",
-  "en": "",
+  "en": "\"W-Well, yeah, she can.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1701",
@@ -574,10 +574,10 @@
    210240
   ],
   "jp": "「すずのちゃん、すずのちゃん！　またしても変身美少女現る！　だよ！」",
-  "en": "",
+  "en": "\"Suzuno-chan, Suzuno-chan! Yet another beautiful transforming girl has appeared!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1702",
@@ -586,10 +586,10 @@
    210388
   ],
   "jp": "「ななな、なんとーっ。ここに来て伝説の戦士がまた一人増えるというのですかーっ」",
-  "en": "",
+  "en": "\"W-What!? Are we really gaining yet another legendary warrior now!?\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1703",
@@ -598,10 +598,10 @@
    210464
   ],
   "jp": "「まあ、お蕎麦を食べに来たというより、仲間を集めに来たというのが目的だったんだけどね……」",
-  "en": "",
+  "en": "\"Well, we didn't really come here to eat soba. We came to gather allies...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1704",
@@ -610,10 +610,10 @@
    210532
   ],
   "jp": "「非常に興味深いですね、変身」",
-  "en": "",
+  "en": "\"Transformation. A most intriguing subject.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1705",
@@ -622,10 +622,10 @@
    210636
   ],
   "jp": "「うんうん！　ナナカちゃんも、正義の味方ってことだよね！」",
-  "en": "",
+  "en": "\"Yeah, yeah! So that means Nanaka-chan's a hero of justice, too!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1706",
@@ -634,10 +634,10 @@
    210720
   ],
   "jp": "「皆さん、変身できて羨ましいですわ……」",
-  "en": "",
+  "en": "\"I do envy all of you, being able to transform...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1707",
@@ -646,10 +646,10 @@
    211176
   ],
   "jp": "「いいから、このワンちゃんをなんとかして！」",
-  "en": "",
+  "en": "\"Never mind that, somebody do something about this doggy!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1708",
@@ -658,10 +658,10 @@
    211236
   ],
   "jp": "「どうどう」",
-  "en": "",
+  "en": "\"Whoa, there. Easy, easy.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1709",
@@ -670,10 +670,10 @@
    211452
   ],
   "jp": "「はぁはぁ……助かった……」",
-  "en": "",
+  "en": "\"Hahh, hahh... What a relief...\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1710",
@@ -682,10 +682,10 @@
    211536
   ],
   "jp": "「というわけで、変身してみてもらえませんか？」",
-  "en": "",
+  "en": "\"With that settled, would you please transform for us?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1711",
@@ -694,10 +694,10 @@
    211672
   ],
   "jp": "「見たい見たい！　格好いいトコ、見てみたい！」",
-  "en": "",
+  "en": "\"I wanna see, I wanna see! Show us how cool you are!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1712",
@@ -706,10 +706,10 @@
    211776
   ],
   "jp": "「か、格好いいだなんて、そんな……\\s03」",
-  "en": "",
+  "en": "\"C-Cool? Me? Oh, stop...\\s03\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1713",
@@ -718,10 +718,10 @@
    211860
   ],
   "jp": "「是非、今後の参考に。主に決めポーズなど」",
-  "en": "",
+  "en": "\"Please do. For future reference. Particularly the signature poses.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1714",
@@ -730,10 +730,10 @@
    211896
   ],
   "jp": "「それを学んでどうするつもりだい」",
-  "en": "",
+  "en": "\"And what are you planning to do with that knowledge?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1715",
@@ -742,10 +742,10 @@
    211964
   ],
   "jp": "「しょ、しょうがないなあ。そこまで言うなら……」",
-  "en": "",
+  "en": "\"W-Well, I guess I've got no choice. If you insist...\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1716",
@@ -754,10 +754,10 @@
    212000
   ],
   "jp": "「な、ナナカ……悪いことは言わないから――」",
-  "en": "",
+  "en": "\"N-Nanaka... I'm telling you this for your own good--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1717",
@@ -766,10 +766,10 @@
    212144
   ],
   "jp": "「やってやろうじゃないのさ！」",
-  "en": "",
+  "en": "\"You betcha I'll do it!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1718",
@@ -778,10 +778,10 @@
    212236
   ],
   "jp": "「やんや、やんや」",
-  "en": "",
+  "en": "\"Bravo! Bravo!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1719",
@@ -790,10 +790,10 @@
    212272
   ],
   "jp": "「ああ……」",
-  "en": "",
+  "en": "\"Oh, no...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1720",
@@ -802,10 +802,10 @@
    212340
   ],
   "jp": "「目ん玉かっぽじって、よく見とけーーい！」",
-  "en": "",
+  "en": "\"Dig the wax outta your eyeballs and watch this!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1721",
@@ -814,10 +814,10 @@
    212576
   ],
   "jp": "「どんなもんでい！」",
-  "en": "",
+  "en": "\"How d'ya like that!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1722",
@@ -826,10 +826,10 @@
    212908
   ],
   "jp": "「素晴らしい！　素敵です！」",
-  "en": "",
+  "en": "\"Magnificent! How splendid!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1723",
@@ -838,10 +838,10 @@
    213028
   ],
   "jp": "「はっはー。グウの音も出ないときたもんだ」",
-  "en": "",
+  "en": "\"Ha haaa! Got you all lost for words, huh?\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1724",
@@ -850,10 +850,10 @@
    213112
   ],
   "jp": "「み、みんな……今の、見たよね？」",
-  "en": "",
+  "en": "\"H-Hey, everyone... You saw that just now, right?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1725",
@@ -862,10 +862,10 @@
    213180
   ],
   "jp": "「……はい。ハッキリ、くっきり、ドッキリでした」",
-  "en": "",
+  "en": "\"...Yes. Loud, clear and lewd.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1726",
@@ -874,10 +874,10 @@
    213248
   ],
   "jp": "「変身って……大変なんですね……」",
-  "en": "",
+  "en": "\"Transforming is... quite an ordeal, is it not...?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1727",
@@ -886,10 +886,10 @@
    213284
   ],
   "jp": "「どう、アナちゃん。これでも変身願望がある？」",
-  "en": "",
+  "en": "\"Well, Ana-chan? Do you still wish you could transform?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1728",
@@ -898,10 +898,10 @@
    213412
   ],
   "jp": "「い、いえいえいえ！　丁重にお断り申し上げますわっ」",
-  "en": "",
+  "en": "\"N-No, no, no! I must most respectfully decline, thank you very much!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1729",
@@ -910,10 +910,10 @@
    213512
   ],
   "jp": "「ねえねえ、すずのちゃん。わたしももしかして――」",
-  "en": "",
+  "en": "\"Hey, hey, Suzuno-chan. When I do it, do I maybe also--\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1730",
@@ -922,10 +922,10 @@
    213600
   ],
   "jp": "「どうして恥ずかしがっているのですか……？　私は、ずっとこの格好ですよ」",
-  "en": "",
+  "en": "\"Why are you embarrassed...? I am dressed like this all the time.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1731",
@@ -934,10 +934,10 @@
    213728
   ],
   "jp": "「そ、そっかー！　そうだったー」",
-  "en": "",
+  "en": "\"O-Oh, yeah! I forgot!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1732",
@@ -946,10 +946,10 @@
    213804
   ],
   "jp": "「この戦いが終わるまで、変身は解除しない方が良さそうですね」",
-  "en": "",
+  "en": "\"It would seem best not to undo our transformations until this battle is over.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1733",
@@ -958,10 +958,10 @@
    213840
   ],
   "jp": "「少なくとも、公衆の面前ではね」",
-  "en": "",
+  "en": "\"At least not in public.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1734",
@@ -970,10 +970,10 @@
    213924
   ],
   "jp": "「よーし、なんかやる気出てきた！　魔族だろうが、リ・クリエだろうが、なんでも来いってんだ！」",
-  "en": "",
+  "en": "\"All riiight, now I'm fired up! Demons, the Re-Create, whatever! Bring it on!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1735",
@@ -982,10 +982,10 @@
    214248
   ],
   "jp": "「で、お蕎麦はどうすんの？」",
-  "en": "",
+  "en": "\"So, what about the soba?\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1736",
@@ -994,10 +994,10 @@
    214340
   ],
   "jp": "「てめーはたらふく食っただろうが！」",
-  "en": "",
+  "en": "\"You already stuffed your face with it!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1737",
@@ -1006,10 +1006,10 @@
    214388
   ],
   "jp": "チュートリアル『夕霧ナナカ』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Nanaka Yugiri'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1738",
@@ -1019,10 +1019,10 @@
    216876
   ],
   "jp": "「ナナカと――」",
-  "en": "",
+  "en": "\"Nanaka and--\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1739",
@@ -1031,10 +1031,10 @@
    215352
   ],
   "jp": "「美味しいもの！万才」",
-  "en": "",
+  "en": "\"--Tasty Eats! Banzai!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1740",
@@ -1043,10 +1043,10 @@
    215628
   ],
   "jp": "「違う！　チュートリアルコーナー！」",
-  "en": "",
+  "en": "\"No! It's the Tutorial Corner!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1741",
@@ -1055,10 +1055,10 @@
    215704
   ],
   "jp": "「まあ、攻撃一辺倒のソバなんて、紹介する必要もないぜ」",
-  "en": "",
+  "en": "\"Eh, Soba here's all offense and nothin' else. Hardly even worth introducin'.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1742",
@@ -1067,10 +1067,10 @@
    215824
   ],
   "jp": "「身も蓋もないこと言うなー！」",
-  "en": "",
+  "en": "\"Don't be so blunt about it!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1743",
@@ -1079,10 +1079,10 @@
    215900
   ],
   "jp": "「ナナカの属性は熱血の『炎』」",
-  "en": "",
+  "en": "\"Nanaka's element is the hot-blooded 'Fire'!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1744",
@@ -1091,10 +1091,10 @@
    215960
   ],
   "jp": "「おっ、なんかいいフレーズ」",
-  "en": "",
+  "en": "\"Ooh, I like the sound of that.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1745",
@@ -1103,10 +1103,10 @@
    216020
   ],
   "jp": "「すぐ焦げついちゃう」",
-  "en": "",
+  "en": "\"Burns to a crisp in no time.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1746",
@@ -1115,10 +1115,10 @@
    216140
   ],
   "jp": "「って、オいィー！」",
-  "en": "",
+  "en": "\"Hey, waaait!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1747",
@@ -1127,10 +1127,10 @@
    216224
   ],
   "jp": "「ステータスは至って普通だが、凶悪なのはこいつのＥＸアタックだぜ」",
-  "en": "",
+  "en": "\"Her stats are as average as they come, but her EX Attacks are vicious.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1748",
@@ -1139,10 +1139,10 @@
    216292
   ],
   "jp": "「アタシの技は『レイジングノヴァ』。瞬間的に攻撃力を上昇させて、大ダメージを与えるのさっ」",
-  "en": "",
+  "en": "\"My move is 'Raging Nova'. It boosts my attack for a moment and deals massive damage!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1749",
@@ -1151,10 +1151,10 @@
    216320
   ],
   "jp": "「攻撃力がアップするってことは、その後のユニゾンアタックも威力が向上する。ここは、要チェックだぜ」",
-  "en": "",
+  "en": "\"With her attack up, the Unison Attack that follows gets stronger, too. That's one to remember.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1750",
@@ -1163,10 +1163,10 @@
    216348
   ],
   "jp": "「それに加えて、詠唱状態でＥＸアタックを発動すれば、な、なんと……」",
-  "en": "",
+  "en": "\"And on top of that, if she sets off her EX Attack while she's Charging, then, b-believe it or not...\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1751",
@@ -1175,10 +1175,10 @@
    216408
   ],
   "jp": "「必殺奥義『ヴォルケインメルトスウォーム』！」",
-  "en": "",
+  "en": "\"It's my secret finisher, 'Volcanic Melt Swarm'!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1752",
@@ -1187,10 +1187,10 @@
    216436
   ],
   "jp": "「従来の効果に加えて、相手のバリアを破壊したり、防御力を無視したりと、色々なオマケつきだぜ」",
-  "en": "",
+  "en": "\"Besides the usual effect, it comes with all kinds of extras, like breakin' the enemy's Barrier and ignorin' defense.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1753",
@@ -1199,10 +1199,10 @@
    216464
   ],
   "jp": "「これさえあれば、どんなに頑丈な相手でも一網打尽というわけさ！」",
-  "en": "",
+  "en": "\"With this baby, I can take down the whole lot of 'em, no matter how tough they are!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1754",
@@ -1211,10 +1211,10 @@
    216532
   ],
   "jp": "「ナナカが燃えてる！　これは、アタシも負けらんない！」",
-  "en": "",
+  "en": "\"Nanaka's on fire! I ain't gonna let her beat me!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1755",
@@ -1223,10 +1223,10 @@
    216600
   ],
   "jp": "「なんと、アタシの攻撃の後にはサリーちゃんがしっかりアシストしてくれるんだ」",
-  "en": "",
+  "en": "\"And get this: after I attack, Sally-chan's right there to back me up with an Assist.\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1756",
@@ -1235,10 +1235,10 @@
    216628
   ],
   "jp": "「これで更にダメージアーーーップ！」",
-  "en": "",
+  "en": "\"And that makes the damage go uuuuup!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1757",
@@ -1247,10 +1247,10 @@
    216696
   ],
   "jp": "「蕎麦で買収されたな」",
-  "en": "",
+  "en": "\"She got bribed with soba.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1758",
@@ -1259,10 +1259,10 @@
    216756
   ],
   "jp": "「ちち、違うもーん！　女同士の友情ってやつだーい！」",
-  "en": "",
+  "en": "\"N-Nuh-uh! It's called friendship between girls, so there!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1759",
@@ -1271,10 +1271,10 @@
    217056
   ],
   "jp": "「そんなことより、次回はおうどん食べたいなぁ」",
-  "en": "",
+  "en": "\"Anyways, next time I wanna eat some udon.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1760",
@@ -1283,9 +1283,9 @@
    217116
   ],
   "jp": "「番組違うから！」",
-  "en": "",
+  "en": "\"Wrong show!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  }
 ]

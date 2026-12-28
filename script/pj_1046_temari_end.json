@@ -19,10 +19,10 @@
    134936
   ],
   "jp": "「……お見事でした」",
-  "en": "",
+  "en": "\"...That was splendid.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1048",
@@ -31,10 +31,10 @@
    135056
   ],
   "jp": "「当然！」",
-  "en": "",
+  "en": "\"Naturally!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1049",
@@ -43,10 +43,10 @@
    135164
   ],
   "jp": "「それで……結果は？」",
-  "en": "",
+  "en": "\"And... the results?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1050",
@@ -55,10 +55,10 @@
    135232
   ],
   "jp": "「さすがに最大出力を継続すると、コスチュームが耐えきれそうにありません。ファイナルてまりんは、今回限りの出血大サービスですね」",
-  "en": "",
+  "en": "\"The costume does not appear able to withstand sustained maximum output. Final Temarin was a blowout special, this one time only.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1051",
@@ -67,10 +67,10 @@
    135268
   ],
   "jp": "「そっか……それは残念だ」",
-  "en": "",
+  "en": "\"Oh... That's a shame.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1052",
@@ -79,10 +79,10 @@
    135336
   ],
   "jp": "「……もしかして、裸になってしまうのを期待していましたか？」",
-  "en": "",
+  "en": "\"...Were you perhaps hoping that I would end up naked?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1053",
@@ -91,10 +91,10 @@
    135396
   ],
   "jp": "「なっ、そ、そういうことじゃないよっ」",
-  "en": "",
+  "en": "\"Wha-- N-No, that's not what I meant!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1054",
@@ -103,10 +103,10 @@
    135540
   ],
   "jp": "「がーん」",
-  "en": "",
+  "en": "\"Shock.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1055",
@@ -115,10 +115,10 @@
    135632
   ],
   "jp": "「ファイナルてまりんでなくても充分、心強いわ」",
-  "en": "",
+  "en": "\"Even without Final Temarin, you are a most reassuring ally.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1056",
@@ -127,10 +127,10 @@
    135700
   ],
   "jp": "「そうそう。駄犬より今回の事件について詳しそうだし、結構頼りになるんじゃない？」",
-  "en": "",
+  "en": "\"Yeah. She seems to know more about this whole mess than the mutt does. She could come in pretty handy, right?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1057",
@@ -139,10 +139,10 @@
    135736
   ],
   "jp": "「そうだ！　どうしてリ・クリエのことを知ってるの？」",
-  "en": "",
+  "en": "\"That's right! How do you know about the Re-Create?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1058",
@@ -151,10 +151,10 @@
    135804
   ],
   "jp": "「先ほど、ここの理事長さんらしき人からいろいろお話を伺いました。あ、ついでにお茶菓子も頂きましたよ」",
-  "en": "",
+  "en": "\"I heard about various things earlier from a person who appeared to be the chairwoman here. Ah. I was also given tea and sweets.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1059",
@@ -163,10 +163,10 @@
    135840
   ],
   "jp": "「ヘレナさんか……」",
-  "en": "",
+  "en": "\"Helena-san, huh...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1060",
@@ -175,10 +175,10 @@
    135916
   ],
   "jp": "「親切な方ですよね。お返しにちーかまを差し上げました」",
-  "en": "",
+  "en": "\"She is a kind person. I gave her a cheese kamaboko in return. A Chee-Kama, for short.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1061",
@@ -187,10 +187,10 @@
    135976
   ],
   "jp": "「ちーかま？」",
-  "en": "",
+  "en": "\"A Chee-Kama?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1062",
@@ -199,10 +199,10 @@
    136168
   ],
   "jp": "「よろしければどうぞ」",
-  "en": "",
+  "en": "\"Please have one, if you like.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1063",
@@ -211,10 +211,10 @@
    136248
   ],
   "jp": "「くれるの!?」",
-  "en": "",
+  "en": "\"You're giving me one!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1064",
@@ -223,10 +223,10 @@
    136324
   ],
   "jp": "「あ、私も欲しい！」",
-  "en": "",
+  "en": "\"Ah, I want one too!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1065",
@@ -235,10 +235,10 @@
    136392
   ],
   "jp": "「じゃ、じゃあ……私も」",
-  "en": "",
+  "en": "\"W-Well then... I will have one, too.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1066",
@@ -247,10 +247,10 @@
    136496
   ],
   "jp": "「くすくす。今回限りの、出血大サービスですよ♪」",
-  "en": "",
+  "en": "\"Giggle, giggle. It is a blowout special, this one time only~\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1067",
@@ -259,10 +259,10 @@
    136740
   ],
   "jp": "チュートリアル『十倉手鞠』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Temari Tokura'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1068",
@@ -271,10 +271,10 @@
    137516
   ],
   "jp": "「私、十倉手鞠は一見普通の女の子。けれども、実は夢を忘れた大人達のあくどい野望を打ち砕く、正義の魔法少女だったのです！」",
-  "en": "",
+  "en": "\"I, Temari Tokura, look like a normal girl. In truth, I am a magical girl of justice, foiling the vile plots of adults who forgot to dream.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1069",
@@ -283,10 +283,10 @@
    137684
   ],
   "jp": "「詳しくは、絶体絶命ロマンティック魔法少女死闘バトル『てとてトライオン』を見て下さい」",
-  "en": "",
+  "en": "\"For details, please see the do-or-die romantic magical girl death battle, 'Tetote Trion'.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1070",
@@ -295,10 +295,10 @@
    137712
   ],
   "jp": "「こ、これは、そういう作品だったのかー」",
-  "en": "",
+  "en": "\"S-So that's the kind of story it was...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1071",
@@ -307,10 +307,10 @@
    137808
   ],
   "jp": "「いいえ。タイトル以外は嘘八百です」",
-  "en": "",
+  "en": "\"No. Everything except the title is a pack of lies.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1072",
@@ -319,10 +319,10 @@
    137876
   ],
   "jp": "「ええー!?」",
-  "en": "",
+  "en": "\"Whaaat!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1073",
@@ -331,10 +331,10 @@
    137936
   ],
   "jp": "「真実を知りたければ、ＰＵＬＬＴＯＰのホームページをチェックすることだぜ」",
-  "en": "",
+  "en": "\"If it's the truth you're after, go check out the PULLTOP homepage.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1074",
@@ -343,10 +343,10 @@
    137996
   ],
   "jp": "「ですが、性能は魔法少女そのものです」",
-  "en": "",
+  "en": "\"My performance, however, is that of a true magical girl.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1075",
@@ -355,10 +355,10 @@
    138056
   ],
   "jp": "「なんてったって、基本属性である『炎・水・雷』の力を全て扱うことが出来るからな」",
-  "en": "",
+  "en": "\"I'll say. She can handle the power of all the basic elements: Fire, Aqua and Thunder.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1076",
@@ -367,10 +367,10 @@
    138116
   ],
   "jp": "「しかも属性の数だけ、ＥＸアタックも使えるんだぜ！」",
-  "en": "",
+  "en": "\"And she's got an EX Attack for every one of those elements!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1077",
@@ -379,10 +379,10 @@
    138184
   ],
   "jp": "「まず一つ目は炎の『ラブリーラビットダンシング』」",
-  "en": "",
+  "en": "\"The first is the Fire attack, 'Lovely Rabbit Dancing'.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1078",
@@ -391,10 +391,10 @@
    138212
   ],
   "jp": "「ダメージを与えると同時に、対象をより押し戻すことが可能になるぞ」",
-  "en": "",
+  "en": "\"It deals damage, and at the same time it can push the target back farther.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1079",
@@ -403,10 +403,10 @@
    138240
   ],
   "jp": "「押し戻しづらい相手には、更に効果がアップしますよ」",
-  "en": "",
+  "en": "\"Against opponents who are hard to push back, it is even more effective.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1080",
@@ -415,10 +415,10 @@
    138300
   ],
   "jp": "「次は水の『ちーかまスコール』だぜ」",
-  "en": "",
+  "en": "\"Next up is the Aqua one, 'Chee-Kama Squall'.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1081",
@@ -427,10 +427,10 @@
    138328
   ],
   "jp": "「美味しいちーかまが雨のように降り注ぎます。次回行動時まで、継続してＨＰが回復しますよ」",
-  "en": "",
+  "en": "\"Delicious Chee-Kama pour down like rain. HP is restored continuously until the next action.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1082",
@@ -439,10 +439,10 @@
    138356
   ],
   "jp": "「ちーかま……\\s04」",
-  "en": "",
+  "en": "\"Chee-Kama...\\s04\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1083",
@@ -451,10 +451,10 @@
    138416
   ],
   "jp": "「最後は雷の『エレクトリカルカモフラージュ』だ」",
-  "en": "",
+  "en": "\"And last, the Thunder one, 'Electrical Camouflage'.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1084",
@@ -463,10 +463,10 @@
    138444
   ],
   "jp": "「一見、ぼーっと立っているだけのように見えますが……」",
-  "en": "",
+  "en": "\"At first glance, I appear to be merely standing there in a daze. However...\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1085",
@@ -475,10 +475,10 @@
    138472
   ],
   "jp": "「次の行動時まで光学迷彩を発動――いわゆるステルス状態になる。要は『攻撃対象に選ぶことが出来ない』んだぜ」",
-  "en": "",
+  "en": "\"She's got optical camouflage up till her next action. Stealth mode, as they say. In short, she 'can't be picked as a target'.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1086",
@@ -487,10 +487,10 @@
    138500
   ],
   "jp": "「更に私の位置を、相手は特定することが出来ません。まさに、科学と魔法の融合です」",
-  "en": "",
+  "en": "\"Furthermore, the enemy cannot determine my position. It is a true fusion of science and magic.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1087",
@@ -499,10 +499,10 @@
    138568
   ],
   "jp": "「ただ、位置さえ合っていれば範囲ダメージのＥＸアタックには巻き込まれちまう」",
-  "en": "",
+  "en": "\"Thing is, if she's standing in the right spot, she'll still get caught in EX Attacks that do area damage.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1088",
@@ -511,10 +511,10 @@
    138628
   ],
   "jp": "「しかも、ダメージを受けた瞬間に光学迷彩は解除されるぞ」",
-  "en": "",
+  "en": "\"And the second she takes damage, the optical camouflage drops.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1089",
@@ -523,10 +523,10 @@
    138688
   ],
   "jp": "「完全ではないところがまた魅力的ですね」",
-  "en": "",
+  "en": "\"The fact that it is not perfect is also part of its charm.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1090",
@@ -535,9 +535,9 @@
    138808
   ],
   "jp": "「ラビかるてまりんと――」",
-  "en": "",
+  "en": "\"This was Rabical Temarin and--\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -18,10 +18,10 @@
    85764
   ],
   "jp": "「魔王様……腹が減ったぜ……」",
-  "en": "",
+  "en": "\"Demon Lord... I'm starvin' here...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "559",
@@ -30,10 +30,10 @@
    85800
   ],
   "jp": "「ああ、そういえば朝ご飯食べてなかったなあ」",
-  "en": "",
+  "en": "\"Oh, right. Come to think of it, we never had breakfast.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "560",
@@ -42,10 +42,10 @@
    85868
   ],
   "jp": "「誰かさんのせいで？　とでも言いたそうな顔してるわね」",
-  "en": "",
+  "en": "\"'And whose fault is that?' Is that what that look on your face is trying to say?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "561",
@@ -54,10 +54,10 @@
    85904
   ],
   "jp": "「そ、そんなことは――」",
-  "en": "",
+  "en": "\"N-No, I'd never--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "562",
@@ -66,10 +66,10 @@
    85972
   ],
   "jp": "「あら、あそこ……」",
-  "en": "",
+  "en": "\"Oh my, over there...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "563",
@@ -78,10 +78,10 @@
    86036
   ],
   "jp": "「おや、クランキークリームドーナツだ」",
-  "en": "",
+  "en": "\"Hey, it's Cranky Cream Donuts.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "564",
@@ -90,10 +90,10 @@
    86128
   ],
   "jp": "「なにそれ」",
-  "en": "",
+  "en": "\"What's that?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "565",
@@ -102,10 +102,10 @@
    86164
   ],
   "jp": "「知らないの!?　ＴＶでも有名になった、とってもうまいドーナツ屋さん――」",
-  "en": "",
+  "en": "\"You don't know it!? Their donuts are amazing! They even got famous on TV--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "566",
@@ -114,10 +114,10 @@
    86200
   ],
   "jp": "「って、ナナカが言ってた」",
-  "en": "",
+  "en": "\"--or so Nanaka said.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "567",
@@ -126,10 +126,10 @@
    86328
   ],
   "jp": "「受け売りなのね\\s02」",
-  "en": "",
+  "en": "\"So you are only repeating what you heard.\\s02\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "568",
@@ -138,10 +138,10 @@
    86428
   ],
   "jp": "「へぇ……確かに、美味しそうな匂い……」",
-  "en": "",
+  "en": "\"Huh... It does smell pretty good, actually...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "569",
@@ -285,10 +285,10 @@
    291564
   ],
   "jp": "結衣",
-  "en": "",
+  "en": "Yui",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "570",
@@ -297,10 +297,10 @@
    86492
   ],
   "jp": "「いらっしゃいませーー３時のおやつに、いかがですかーー」",
-  "en": "",
+  "en": "\"Welcomeee! How about a little something for your three o'clock snack?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "571",
@@ -309,10 +309,10 @@
    86528
   ],
   "jp": "「お、店員さんも張り切ってる！　けど、僕のお財布には――」",
-  "en": "",
+  "en": "\"Ooh, the shop girl's really fired up! But my wallet's a bit--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "572",
@@ -321,10 +321,10 @@
    86632
   ],
   "jp": "「しょぼーん」",
-  "en": "",
+  "en": "\"*Droop*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "573",
@@ -333,10 +333,10 @@
    86768
   ],
   "jp": "「情けないったらありゃしない！」",
-  "en": "",
+  "en": "\"You are so pathetic it's not even funny!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "574",
@@ -345,10 +345,10 @@
    86888
   ],
   "jp": "「まあまあ。ここは、お世話になってる恩返しということで」",
-  "en": "",
+  "en": "\"Now, now. Let me take care of this one, as thanks for all your help.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "575",
@@ -357,10 +357,10 @@
    87012
   ],
   "jp": "「ああ、女神様……」",
-  "en": "",
+  "en": "\"Ahh, my goddess...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "576",
@@ -369,10 +369,10 @@
    87088
   ],
   "jp": "「ったく……女子に奢ってもらうなんて、どうかしてるわ」",
-  "en": "",
+  "en": "\"Sheesh... Letting a girl pay for your food? What is wrong with you?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "577",
@@ -381,10 +381,10 @@
    87200
   ],
   "jp": "「いらっしゃいませー。店内でお召し上がりですか？」",
-  "en": "",
+  "en": "\"Welcome! Will you be eating in today?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "578",
@@ -393,10 +393,10 @@
    87276
   ],
   "jp": "「持ち帰りでお願いします」",
-  "en": "",
+  "en": "\"We would like them to go, please.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "579",
@@ -405,10 +405,10 @@
    87344
   ],
   "jp": "「ここのドーナツ。美味しいんでしょうね」",
-  "en": "",
+  "en": "\"These donuts of yours had better be good.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "580",
@@ -417,10 +417,10 @@
    87448
   ],
   "jp": "「はい、もっちろん！　limelightのケーキと同じくらい美味しいですよっ♪」",
-  "en": "",
+  "en": "\"Yep, you bet they are! They're every bit as yummy as the cakes at limelight~\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "581",
@@ -429,10 +429,10 @@
    87500
   ],
   "jp": "「らいむらいと？　聞いたこと無いな」",
-  "en": "",
+  "en": "\"Limelight? Never heard of it.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "582",
@@ -441,10 +441,10 @@
    87604
   ],
   "jp": "「あっ！　わたしの知ってるお店なんですけど……って、こっちには無かったんだった」",
-  "en": "",
+  "en": "\"Oh! It's just a shop I know, and... Oh, right, they don't have it over here.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "583",
@@ -453,10 +453,10 @@
    87680
   ],
   "jp": "「こっち？」",
-  "en": "",
+  "en": "\"Over here?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "584",
@@ -465,10 +465,10 @@
    87748
   ],
   "jp": "「あっち……」",
-  "en": "",
+  "en": "\"As opposed to over there...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "585",
@@ -477,10 +477,10 @@
    87852
   ],
   "jp": "「いえいえいえ！　とにかく、ここのドーナツはとっても美味しいんですっ！」",
-  "en": "",
+  "en": "\"No no no, never mind! Anyway, the donuts here are super-duper yummy!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "586",
@@ -489,10 +489,10 @@
    88012
   ],
   "jp": "「はぁぁ……ドーナツ……\\s04」",
-  "en": "",
+  "en": "\"Haaah... Donuts...\\s04\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "587",
@@ -501,10 +501,10 @@
    88136
   ],
   "jp": "「大丈夫か、こいつ」",
-  "en": "",
+  "en": "\"Is this one all right in the head?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "588",
@@ -513,10 +513,10 @@
    88172
   ],
   "jp": "「こんなにも恍惚としてしまうほど、うまいってことだよ」",
-  "en": "",
+  "en": "\"It just means they're so tasty, they send you into raptures like that.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "589",
@@ -525,10 +525,10 @@
    88240
   ],
   "jp": "「あら？　あそこにもドーナツがあるじゃない」",
-  "en": "",
+  "en": "\"Hm? Hey, there are more donuts over there.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "590",
@@ -537,10 +537,10 @@
    88348
   ],
   "jp": "「えっ！　あ、あれは……」",
-  "en": "",
+  "en": "\"Eep! Th-Those are, um...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "591",
@@ -549,10 +549,10 @@
    88540
   ],
   "jp": "「確か、限定のクランキースペシャルドーナツ。朝一番で並んでも買えるかどうかわからない極上のドーナツなんだ――」",
-  "en": "",
+  "en": "\"I think those are the limited-edition Cranky Special Donuts. Even if you line up first thing, you might miss out--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "592",
@@ -561,10 +561,10 @@
    88616
   ],
   "jp": "「って、そのナナカさんが言っていたのね」",
-  "en": "",
+  "en": "\"--or so that same Nanaka-san told you.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "593",
@@ -573,10 +573,10 @@
    88676
   ],
   "jp": "「素早い突っ込みありがとう」",
-  "en": "",
+  "en": "\"Thanks for the speedy comeback.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "594",
@@ -585,10 +585,10 @@
    88744
   ],
   "jp": "「というわけで、クランキースペシャルドーナツを全部」",
-  "en": "",
+  "en": "\"So there you have it. We'll take every last one of those Cranky Special Donuts.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "595",
@@ -597,10 +597,10 @@
    88848
   ],
   "jp": "「そ、それは、ダメーー！」",
-  "en": "",
+  "en": "\"Y-You caaan't!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "596",
@@ -609,10 +609,10 @@
    89000
   ],
   "jp": "「何よ、いきなり」",
-  "en": "",
+  "en": "\"What's your problem all of a sudden?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "597",
@@ -672,10 +672,10 @@
    397768
   ],
   "jp": "サリー",
-  "en": "",
+  "en": "Sally",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "598",
@@ -684,10 +684,10 @@
    89112
   ],
   "jp": "「ちょぉーーーっと待ったーーーぁあああああ！」",
-  "en": "",
+  "en": "\"Hooold iiiiiiiiiiit!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "599",
@@ -696,10 +696,10 @@
    89148
   ],
   "jp": "「あ、あれ？　サリーちゃん？」",
-  "en": "",
+  "en": "\"H-Huh? Sally-chan?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "600",
@@ -708,10 +708,10 @@
    89328
   ],
   "jp": "「これは売り物じゃないの！　シロウトは大人しく定番メニューでも頼んでろってんだ！」",
-  "en": "",
+  "en": "\"Those ain't for sale! Amateurs oughta pipe down and order off the regular menu!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "601",
@@ -720,10 +720,10 @@
    89396
   ],
   "jp": "「もしかして、これは……店員さんの取り置き？」",
-  "en": "",
+  "en": "\"Could it be... that the staff have set these aside for themselves?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "602",
@@ -732,10 +732,10 @@
    89500
   ],
   "jp": "「そそそ、そうなの！　これが食べたくて……けど、そう簡単には食べられないって言うから――」",
-  "en": "",
+  "en": "\"Y-Yeah, that's it! I really wanted to eat these... but I heard they're not that easy to get, so--\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "603",
@@ -744,10 +744,10 @@
    89576
   ],
   "jp": "「アルバイトして、きっちり確保していたというわけか」",
-  "en": "",
+  "en": "\"So you took a part-time job here and made absolutely sure of your share.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "604",
@@ -756,10 +756,10 @@
    89704
   ],
   "jp": "「そうなのでする！」",
-  "en": "",
+  "en": "\"Verily, 'tis so!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "605",
@@ -768,10 +768,10 @@
    89788
   ],
   "jp": "「あっそ。なら、いつでも食べられるってことでしょ。私達に二度目はないの。だから売りなさい」",
-  "en": "",
+  "en": "\"Uh-huh. So you can eat them whenever you like, right? We won't get a second chance. So sell them to us.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "606",
@@ -780,10 +780,10 @@
    89916
   ],
   "jp": "「えっ、ええっ！」",
-  "en": "",
+  "en": "\"Huh? Whaaat!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "607",
@@ -792,10 +792,10 @@
    90000
   ],
   "jp": "「じゃ、じゃあ、せ、せめて３……ううん、１つだけでも残してもらえませぬか！」",
-  "en": "",
+  "en": "\"T-Then at least three... No, one! Prithee, spare me but a single one!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "608",
@@ -804,10 +804,10 @@
    90128
   ],
   "jp": "「あーーー！　自分の分だけずるーーーい！」",
-  "en": "",
+  "en": "\"Heeey! You're only savin' one for yourself! No faaair!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "609",
@@ -816,10 +816,10 @@
    90248
   ],
   "jp": "「違うよ、違うよーー！　１つをみんなで仲良く分けようと思ってたんだよーー！」",
-  "en": "",
+  "en": "\"No, no, you've got it wrong! I was gonna split that one so we could all share it like good friends!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "610",
@@ -828,10 +828,10 @@
    90392
   ],
   "jp": "「そんなんで満足できるかーー！」",
-  "en": "",
+  "en": "\"Like that's gonna fill anybody up!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "611",
@@ -840,10 +840,10 @@
    90476
   ],
   "jp": "「だって、せっかく来てくれたんだし、美味しいものは、色んな人に食べてもらいたい……」",
-  "en": "",
+  "en": "\"But they came all this way, and when something's yummy, I want all kinds of people to get to eat it...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "612",
@@ -852,10 +852,10 @@
    90600
   ],
   "jp": "「その方がね。ドーナツも嬉しいと思うんだ♪」",
-  "en": "",
+  "en": "\"And, you know, I think that'd make the donuts happier, too~\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "613",
@@ -864,10 +864,10 @@
    90700
   ],
   "jp": "「全身、食べられちまうけどな」",
-  "en": "",
+  "en": "\"They're still gettin' eaten alive, though.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "614",
@@ -876,10 +876,10 @@
    90736
   ],
   "jp": "「君は相変わらず空気が読めないね」",
-  "en": "",
+  "en": "\"You never could read the room, could you?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "615",
@@ -888,10 +888,10 @@
    90840
   ],
   "jp": "「だから今日は我慢っ」",
-  "en": "",
+  "en": "\"So today, I'll be strong and go without!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "616",
@@ -900,10 +900,10 @@
    91016
   ],
   "jp": "「ええーーーい！　新人のくせに、わかった風な口をきくなぁーーっ」",
-  "en": "",
+  "en": "\"Graaah! You're just a newbie, so quit talkin' like you know it aaall!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "617",
@@ -912,10 +912,10 @@
    91068
   ],
   "jp": "「え、新人？」",
-  "en": "",
+  "en": "\"Huh? A newbie?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "618",
@@ -924,10 +924,10 @@
    91144
   ],
   "jp": "「うん。バイトは一緒に始めたんだ。なんと今日から！」",
-  "en": "",
+  "en": "\"Yeah. We both started working here together. Today, in fact!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "619",
@@ -936,10 +936,10 @@
    91180
   ],
   "jp": "「ということはサリーちゃんも同期じゃ――」",
-  "en": "",
+  "en": "\"Then doesn't that make Sally-chan just as much of a--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "620",
@@ -948,10 +948,10 @@
    91352
   ],
   "jp": "「違う違ーーう！　バイトじゃなーい！　新人ゆーのは、こっちのことだよ。せーのっ」",
-  "en": "",
+  "en": "\"Nuh-uh, nuh-uh! Not the job! I mean she's a newbie at THIS! Ready, and...\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "621",
@@ -960,10 +960,10 @@
    91480
   ],
   "jp": "「美味しいもの食べ隊～♪」",
-  "en": "",
+  "en": "\"Tasty Treat Troop~\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "622",
@@ -972,10 +972,10 @@
    91564
   ],
   "jp": "「入隊希望者がいたとは……」",
-  "en": "",
+  "en": "\"To think somebody actually wanted to join that...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "623",
@@ -984,10 +984,10 @@
    91632
   ],
   "jp": "「それで、結局ドーナツはどうするの？」",
-  "en": "",
+  "en": "\"So, what is to become of the donuts in the end?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "624",
@@ -996,10 +996,10 @@
    91736
   ],
   "jp": "「じゃ、じゃあ……こうしませんかッ」",
-  "en": "",
+  "en": "\"O-Okay, then... how about we do this!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "625",
@@ -1008,10 +1008,10 @@
    91844
   ],
   "jp": "「アタシ達とショーブして、勝った方がドーナツ食べ放題！」",
-  "en": "",
+  "en": "\"You guys fight us, and whoever wins gets all the donuts they can eat!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "626",
@@ -1020,10 +1020,10 @@
    91972
   ],
   "jp": "「えええええ!?　みんなで仲良く一緒に食べようよーー」",
-  "en": "",
+  "en": "\"Whaaaaat!? Let's just all be friends and eat them togetherrr!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "627",
@@ -1032,10 +1032,10 @@
    92100
   ],
   "jp": "「上等じゃない。その方が話も早いわ」",
-  "en": "",
+  "en": "\"Bring it on. That'll settle things a lot faster, too.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "628",
@@ -1044,10 +1044,10 @@
    92224
   ],
   "jp": "「うわっ、やる気だぁっ」",
-  "en": "",
+  "en": "\"Uh-oh, she's raring to go!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "629",
@@ -1056,10 +1056,10 @@
    92328
   ],
   "jp": "「あわわ……一体、どうすれば……」",
-  "en": "",
+  "en": "\"Awawa... What in the world do I do...?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "630",
@@ -1068,10 +1068,10 @@
    92420
   ],
   "jp": "「まずは、この騒ぎを一刻も早く終わらせるべきではないかしら？」",
-  "en": "",
+  "en": "\"Should we not begin by putting an end to this commotion as quickly as possible?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "631",
@@ -1080,10 +1080,10 @@
    92488
   ],
   "jp": "「そ、そうだね」",
-  "en": "",
+  "en": "\"Y-Yeah, you're right.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "632",
@@ -1092,10 +1092,10 @@
    92616
   ],
   "jp": "「まあ、もちろん。やるからには勝ちを狙っていくけれど」",
-  "en": "",
+  "en": "\"Although naturally, if I am going to do this, I am going to win.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "633",
@@ -1104,10 +1104,10 @@
    92760
   ],
   "jp": "「ひえええっ、殿中でござるーー」",
-  "en": "",
+  "en": "\"Eeek! Sheathe thy blades! We're inside the castle!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "634",
@@ -1116,10 +1116,10 @@
    92812
   ],
   "jp": "「そっか～～。フィーナもなんだかんだで、ドーナツが食べたいんだね」",
-  "en": "",
+  "en": "\"Ohhh, I get it. When all's said and done, you want to eat those donuts too, Feena.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "635",
@@ -1128,10 +1128,10 @@
    92940
   ],
   "jp": "「なっ!?」",
-  "en": "",
+  "en": "\"Wha--!?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "636",
@@ -1140,10 +1140,10 @@
    93040
   ],
   "jp": "「ううう、仕方ないなぁ……今更、美味しいもの食べ隊のみんなを裏切ることもできないし……」",
-  "en": "",
+  "en": "\"Uuu, I guess there's no way out... I can't go and betray everybody in the Tasty Treat Troop now...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "637",
@@ -1152,10 +1152,10 @@
    93152
   ],
   "jp": "「……うん！　わたし、頑張るっ！　愛しいドーナツの為にっ」",
-  "en": "",
+  "en": "\"...Okay! I'm gonna do my best! For my beloved donuts!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "638",
@@ -1164,10 +1164,10 @@
    93260
   ],
   "jp": "「そうと決まれば、結衣！　あとは頼んだ！」",
-  "en": "",
+  "en": "\"Then it's settled! Yui! The rest is up to you!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "639",
@@ -1176,10 +1176,10 @@
    93364
   ],
   "jp": "「ええっ!?　サリーちゃん、どこ行くのっ!?」",
-  "en": "",
+  "en": "\"Whaaat!? Sally-chan, where are you going!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "640",
@@ -1188,10 +1188,10 @@
    93472
   ],
   "jp": "「だって、なんかこいつら強そうなんだもん。それにカイチョーってば、魔王になっちゃってるし」",
-  "en": "",
+  "en": "\"But they look kinda strong! And the Prez has gone and turned all Demon Lord on us.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "641",
@@ -1200,10 +1200,10 @@
    93548
   ],
   "jp": "「え……カイチョーさんが、魔王？」",
-  "en": "",
+  "en": "\"Huh...? Mr. Prez is a Demon Lord?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "642",
@@ -1212,10 +1212,10 @@
    93584
   ],
   "jp": "「どうも、流星学園の生徒会長、咲良シンです。ワケあって魔王業を営んでおります」",
-  "en": "",
+  "en": "\"Hello. Synn Sakura, president of Ryusei Academy's student council. For various reasons, I'm also in the Demon Lord business.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "643",
@@ -1258,10 +1258,10 @@
    291824
   ],
   "jp": "すずの",
-  "en": "",
+  "en": "Suzuno",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "644",
@@ -1270,10 +1270,10 @@
    93620
   ],
   "jp": "「魔王なのですか!?」",
-  "en": "",
+  "en": "\"You are a Demon Lord!?\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "645",
@@ -1282,10 +1282,10 @@
    93724
   ],
   "jp": "「すずのちゃんっ！」",
-  "en": "",
+  "en": "\"Suzuno-chan!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "646",
@@ -1294,10 +1294,10 @@
    93920
   ],
   "jp": "「魔王と言えば、悪の化身。それを率いる生徒会長。これは悪の生徒会に、間違いありません！」",
-  "en": "",
+  "en": "\"A Demon Lord is evil incarnate! And he is a council president? Then this can only be the Evil Student Council!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "647",
@@ -1306,10 +1306,10 @@
    94028
   ],
   "jp": "「ええ!?　でも、ちょんまげが無いよ……？」",
-  "en": "",
+  "en": "\"Whaaat!? But he doesn't have a topknot...?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "648",
@@ -1318,10 +1318,10 @@
    94104
   ],
   "jp": "「結衣さん……ここは希望の戦士フライアドーナツに変身です！」",
-  "en": "",
+  "en": "\"Yui-san... This is the moment to transform into Flya Donut, the warrior of hope!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "649",
@@ -1330,10 +1330,10 @@
    94172
   ],
   "jp": "「えっ、私一人でも変身できるの？」",
-  "en": "",
+  "en": "\"Huh? I can transform all by myself?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "650",
@@ -1342,10 +1342,10 @@
    94468
   ],
   "jp": "「愛するドーナツを守る為ならきっと大丈夫です！」",
-  "en": "",
+  "en": "\"If it is to protect the donuts you love, I am certain you can!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "651",
@@ -1354,10 +1354,10 @@
    94608
   ],
   "jp": "「――そうだ、ドーナツ!!」",
-  "en": "",
+  "en": "\"--That's right, the donuts!!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "652",
@@ -1366,10 +1366,10 @@
    94756
   ],
   "jp": "「お腹もペコペコだし、今なら――わかった！　やってみる！」",
-  "en": "",
+  "en": "\"And my tummy's rumbling like crazy, so right now, maybe... Okay! I'll give it a try!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "653",
@@ -1378,10 +1378,10 @@
    94860
   ],
   "jp": "「正義の為、ドーナツの為……み、皆さ～～ん。お覚悟を！」",
-  "en": "",
+  "en": "\"For justice, and for donuts... E-Everyone, prepare to meet your doom!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "654",
@@ -1390,9 +1390,9 @@
    94984
   ],
   "jp": "「プリズム・コンフェクション!!」",
-  "en": "",
+  "en": "\"Prism Confection!!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  }
 ]

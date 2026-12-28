@@ -1,0 +1,5 @@
+{
+ "joins_title": {"font": "MPLUSRounded1c-Black.ttf", "size": 14.5, "min": 11, "xmin": 0.62, "fill": ["#ffcc37", "#fff055"], "strokes": [[1.5, "#fe6801"], [1.5, "#ffffff"]]},
+ "joins_name": {"font": "MPLUSRounded1c-Black.ttf", "size": 28, "min": 22, "xmin": 0.7, "fill": ["#fff68e", "#fffef6"], "strokes": [[2, "#fe6801"], [1.8, "#ffffff"]]},
+ "joins_msg": {"font": "MPLUSRounded1c-Black.ttf", "size": 13, "min": 12.5, "xmin": 0.9, "fill": "#ffffff", "dy": -1, "pad": 1}
+}

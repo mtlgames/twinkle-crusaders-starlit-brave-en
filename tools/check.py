@@ -2,7 +2,7 @@
 
     python -X utf8 tools/check.py
 
-Runs pytest, then `batches.py check` once tools/batches.py exists. Exits with the first failing step's code."""
+Runs pytest, then `batches.py lint` once tools/batches.py exists. Exits with the first failing step's code."""
 import subprocess
 import sys
 from pathlib import Path
@@ -19,7 +19,7 @@ def main():
     if rc:
         return rc
     if (ROOT / "tools" / "batches.py").exists():
-        return run(["tools/batches.py", "check"])
+        return run(["tools/batches.py", "lint"])  # check, and no line without English
     return 0
 
 

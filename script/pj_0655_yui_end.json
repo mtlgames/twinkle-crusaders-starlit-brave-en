@@ -19,10 +19,10 @@
    95864
   ],
   "jp": "「うう……」",
-  "en": "",
+  "en": "\"Uuu...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "657",
@@ -31,10 +31,10 @@
    95968
   ],
   "jp": "「そ、そんな……くるり博士の最高傑作が……。正義は勝つはずなのに……」",
-  "en": "",
+  "en": "\"Th-This cannot be... Dr. Kururi's greatest masterpiece... Justice is supposed to prevail...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "658",
@@ -43,10 +43,10 @@
    96116
   ],
   "jp": "「ちょんまげゲットならず～～」",
-  "en": "",
+  "en": "\"And I didn't even win a topknooot...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "659",
@@ -55,10 +55,10 @@
    96200
   ],
   "jp": "「とにかくこのドーナツは頂くわよ」",
-  "en": "",
+  "en": "\"Anyway, these donuts are ours now.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "660",
@@ -67,10 +67,10 @@
    96320
   ],
   "jp": "「ううーー。鬼ーー！　悪魔ーー！」",
-  "en": "",
+  "en": "\"Waaah! You meanies! You devils!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "661",
@@ -79,10 +79,10 @@
    96436
   ],
   "jp": "「そんなことするから、悪の生徒会とか言われちゃうんだよ。はい、どうぞ」",
-  "en": "",
+  "en": "\"That's exactly why people call us the Evil Student Council. Here, help yourselves.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "662",
@@ -91,10 +91,10 @@
    96520
   ],
   "jp": "「えっ！　くれるの？」",
-  "en": "",
+  "en": "\"Huh!? We can have them?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "663",
@@ -103,10 +103,10 @@
    96556
   ],
   "jp": "「そもそも僕、お金払ってないし」",
-  "en": "",
+  "en": "\"I'm not the one who paid for them in the first place.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "664",
@@ -116,10 +116,10 @@
    172144
   ],
   "jp": "「そんな理由かよ」",
-  "en": "",
+  "en": "\"THAT'S your reason!?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "665",
@@ -128,10 +128,10 @@
    96684
   ],
   "jp": "「サリーちゃんと、そのお隣の女の子と仲良くわけてね」",
-  "en": "",
+  "en": "\"Share them nicely with Sally-chan and the girl next to you, okay?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "666",
@@ -140,10 +140,10 @@
    96768
   ],
   "jp": "「え……!?　あなた……私が見えるのですか!?」",
-  "en": "",
+  "en": "\"Huh...!? You... You can see me!?\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "667",
@@ -152,10 +152,10 @@
    96804
   ],
   "jp": "「それはもうバッチリ」",
-  "en": "",
+  "en": "\"Oh, clear as day.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "668",
@@ -164,10 +164,10 @@
    96928
   ],
   "jp": "「な、なんと……」",
-  "en": "",
+  "en": "\"G-Good gracious...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "669",
@@ -176,10 +176,10 @@
    97068
   ],
   "jp": "「ねえ、すずのちゃん！　もしかして、この人も……伝説の戦士達の一人なんじゃないの!?」",
-  "en": "",
+  "en": "\"Hey, Suzuno-chan! Do you think maybe he's... one of the legendary warriors, too!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "670",
@@ -189,10 +189,10 @@
    199388
   ],
   "jp": "「そんな……」",
-  "en": "",
+  "en": "\"It can't be...\"",
   "box": "dialogue",
   "speaker": "すずの / フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "671",
@@ -201,10 +201,10 @@
    97320
   ],
   "jp": "「かつての敵は今日の友！　きっとフライア・パッションなんだよ！」",
-  "en": "",
+  "en": "\"Yesterday's foe is today's friend! He's gotta be Flya Passion, I just know it!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "672",
@@ -213,10 +213,10 @@
    97496
   ],
   "jp": "「申し遅れました。私、鳳綾蘭会の精霊すずのと言います」",
-  "en": "",
+  "en": "\"Please forgive the late introduction. My name is Suzuno, and I am the spirit of the Otori Ryoran Society.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "673",
@@ -225,10 +225,10 @@
    97800
   ],
   "jp": "「稲羽結衣っていう、しがねえ遊び人でさあ」",
-  "en": "",
+  "en": "\"And I'm Yui Inaba, just a humble wastrel, at yer service.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "674",
@@ -237,10 +237,10 @@
    98164
   ],
   "jp": "「金さんですか」",
-  "en": "",
+  "en": "\"What are you, a magistrate in disguise?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "675",
@@ -249,10 +249,10 @@
    98252
   ],
   "jp": "「こんなに優しい人が悪人のはずないよね。それに、ちょんまげもないし！」",
-  "en": "",
+  "en": "\"Nobody this nice could ever be a bad guy. And besides, he's got no topknot!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "676",
@@ -261,10 +261,10 @@
    98340
   ],
   "jp": "「ふみゅ～～早とちりしてしまって、すみませんでした……」",
-  "en": "",
+  "en": "\"Fmyuu... I jumped to conclusions. I am terribly sorry...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "677",
@@ -273,10 +273,10 @@
    98376
   ],
   "jp": "「生徒会長はちょんまげをつけなくちゃいけないの？」",
-  "en": "",
+  "en": "\"Do student council presidents have to wear a topknot?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "678",
@@ -285,10 +285,10 @@
    98464
   ],
   "jp": "「い、いえ……そういうわけではないのですが……」",
-  "en": "",
+  "en": "\"N-No... It is not that they have to, exactly...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "679",
@@ -297,10 +297,10 @@
    98536
   ],
   "jp": "「結衣さんの世界では、生徒会長がちょんまげをつけているのね」",
-  "en": "",
+  "en": "\"So in Yui-san's world, the student council president wears a topknot.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "680",
@@ -309,10 +309,10 @@
    98604
   ],
   "jp": "「うんうん。そうそう――」",
-  "en": "",
+  "en": "\"Yep, yep. That's right--\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "681",
@@ -321,10 +321,10 @@
    98732
   ],
   "jp": "「って!!　わたしの世界とか、どうしておわかりに!?」",
-  "en": "",
+  "en": "\"Wait!! My world!? How did you know about that!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "682",
@@ -333,10 +333,10 @@
    98816
   ],
   "jp": "「あっちこっちとか言っていたから、もしやと思ったけど……やっぱりそうだったのね」",
-  "en": "",
+  "en": "\"When you said 'over here', I did wonder... It seems I was right.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "683",
@@ -345,10 +345,10 @@
    98884
   ],
   "jp": "「その割に、なんの危機感もなくアルバイトとは……」",
-  "en": "",
+  "en": "\"And with all that going on, she gets a part-time job without a care in the world...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "684",
@@ -357,10 +357,10 @@
    98988
   ],
   "jp": "「だ、だってぇ！　ドーナツは命の源だもん！」",
-  "en": "",
+  "en": "\"B-But! Donuts are the source of all life!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "685",
@@ -369,10 +369,10 @@
    99048
   ],
   "jp": "「腹が減っては戦が出来ぬ……と」",
-  "en": "",
+  "en": "\"You can't fight on an empty stomach... I suppose.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "686",
@@ -381,10 +381,10 @@
    99184
   ],
   "jp": "「お腹空いたねぇ」",
-  "en": "",
+  "en": "\"I'm so hungry...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "687",
@@ -393,10 +393,10 @@
    99284
   ],
   "jp": "「パンの耳でもかじってようぜ」",
-  "en": "",
+  "en": "\"Let's go gnaw on some bread crusts.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "688",
@@ -405,10 +405,10 @@
    99352
   ],
   "jp": "「はぁ……しょうがないわねぇ。別のドーナツもちょうだい。あるだけ全部」",
-  "en": "",
+  "en": "\"Haah... Oh, all right. Give me the other donuts, too. Everything you've got.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "689",
@@ -417,10 +417,10 @@
    99444
   ],
   "jp": "「あんたは、これで我慢なさい。ほら、そこにいる腹ペコ軍団の子達も３等分じゃ足りないでしょ」",
-  "en": "",
+  "en": "\"You make do with these. And here, you starving kids over there. Splitting those three ways won't be enough, right?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "690",
@@ -429,10 +429,10 @@
    99552
   ],
   "jp": "「うわーーーい！」",
-  "en": "",
+  "en": "\"Woo-hooooo!\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "691",
@@ -441,10 +441,10 @@
    99664
   ],
   "jp": "「大河も、優しいのね」",
-  "en": "",
+  "en": "\"You can be so kind, Taiga.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "692",
@@ -453,10 +453,10 @@
    99784
   ],
   "jp": "「べ、別にっ。お腹の音がうるさいから、静かにしてもらっただけよっ」",
-  "en": "",
+  "en": "\"D-Don't get the wrong idea! Their stomachs were making a racket, so I shut them up. That's all!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "693",
@@ -465,10 +465,10 @@
    99940
   ],
   "jp": "「う……うまい！」",
-  "en": "",
+  "en": "\"Th... These are great!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "694",
@@ -477,10 +477,10 @@
    100028
   ],
   "jp": "「美味しい～～っ」",
-  "en": "",
+  "en": "\"Yummyyy!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "695",
@@ -489,10 +489,10 @@
    100116
   ],
   "jp": "「はぁぁ……幽霊なのに、ここでは食べられる幸せ……」",
-  "en": "",
+  "en": "\"Haaah... Though I am a ghost, here I can taste the joy of eating...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "696",
@@ -501,10 +501,10 @@
    100192
   ],
   "jp": "「ふふっ……ねえ、結衣さん。もし、良かったらだけど……私達と一緒に来ない？」",
-  "en": "",
+  "en": "\"Hehe... Say, Yui-san. Only if you would like to, of course, but... won't you come along with us?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "697",
@@ -513,10 +513,10 @@
    100344
   ],
   "jp": "「元の世界に戻りたくないの？」",
-  "en": "",
+  "en": "\"Don't you want to get back to your own world?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "698",
@@ -525,10 +525,10 @@
    100464
   ],
   "jp": "「う、うん……それは、そうなんだけど……」",
-  "en": "",
+  "en": "\"Y-Yeah... I mean, I do, but...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "699",
@@ -537,10 +537,10 @@
    100568
   ],
   "jp": "「素敵な案だと思いますよ、結衣さん。それに伝説の戦士が仲間にいるのですから、心配はいらないと……」",
-  "en": "",
+  "en": "\"I think it is a lovely idea, Yui-san. And with a legendary warrior among them, I am sure there is nothing to worry about...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "700",
@@ -549,10 +549,10 @@
    100656
   ],
   "jp": "「そ、そうじゃなくて！　まあ、一応……バイトしてるから……お仕事中だし……」",
-  "en": "",
+  "en": "\"N-No, that's not it! It's just, well... I do kinda have this job... and I'm on shift right now...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "701",
@@ -561,10 +561,10 @@
    100724
   ],
   "jp": "「ああ。お客さんとドンパチしちゃったから、アタシ達クビだって」",
-  "en": "",
+  "en": "\"Oh, yeah. They said we're fired for brawlin' with the customers.\"",
   "box": "dialogue",
   "speaker": "サリー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "702",
@@ -573,10 +573,10 @@
    100972
   ],
   "jp": "「がびーーん」",
-  "en": "",
+  "en": "\"Gaaah!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "703",
@@ -585,10 +585,10 @@
    101108
   ],
   "jp": "「だったら決まりね！」",
-  "en": "",
+  "en": "\"Then that settles it!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "704",
@@ -597,10 +597,10 @@
    101160
   ],
   "jp": "「それに、一緒に来ればうまいドーナツが食べ放題！　もぐもぐっ」",
-  "en": "",
+  "en": "\"Besides, if you come with us, it's all the tasty donuts you can eat! *Munch munch*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "705",
@@ -609,10 +609,10 @@
    101304
   ],
   "jp": "「ドーナツ!!」",
-  "en": "",
+  "en": "\"Donuts!!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "706",
@@ -621,10 +621,10 @@
    101456
   ],
   "jp": "「お前は、いつまで食べてんだ!!」",
-  "en": "",
+  "en": "\"How long are YOU going to keep eating!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "707",
@@ -633,10 +633,10 @@
    101748
   ],
   "jp": "チュートリアル『稲羽結衣（フライアドーナツ）』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Yui Inaba (Flya Donut)'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "708",
@@ -645,10 +645,10 @@
    102556
   ],
   "jp": "「ダブル生徒会に巻き込まれちゃう！学園ラブコメＡＤＶ『Flyable Heart』より、フライアドーナツこと――」",
-  "en": "",
+  "en": "\"Caught between two student councils! From the school rom-com adventure game 'Flyable Heart', here's Flya Donut, also known as--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "709",
@@ -657,10 +657,10 @@
    102616
   ],
   "jp": "「稲羽結衣と！」",
-  "en": "",
+  "en": "\"Yui Inaba! And...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "710",
@@ -669,10 +669,10 @@
    102676
   ],
   "jp": "「鳳綾蘭会の幽霊――じゃなくて、精霊のすずのと一緒に盛り上げていくこのコーナー」",
-  "en": "",
+  "en": "\"...the ghost of the Otori Ryoran Society-- I mean, the spirit, Suzuno! Together they'll be livenin' up this corner.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "711",
@@ -681,10 +681,10 @@
    102736
   ],
   "jp": "「凄い！　パッキーさんも、私が見えるんですね」",
-  "en": "",
+  "en": "\"Amazing! You can see me too, Packy-san!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "712",
@@ -693,10 +693,10 @@
    102820
   ],
   "jp": "「おうともさ！　今回は伝説の戦士たくさんでお届けするぜ！」",
-  "en": "",
+  "en": "\"You bet I can! This time we're bringin' you legendary warriors by the bunch!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "713",
@@ -705,10 +705,10 @@
    102896
   ],
   "jp": "「普段は至って普通のちょっとごはんの好きな女の子のわたし」",
-  "en": "",
+  "en": "\"Most of the time, I'm just a totally ordinary girl who kinda likes to eat.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "714",
@@ -717,10 +717,10 @@
    102976
   ],
   "jp": "「ですが、愛と勇気とドーナツの力を借りて、伝説の戦士の１人……希望の戦士『フライアドーナツ』に変身することが出来るのです」",
-  "en": "",
+  "en": "\"But with the power of love, courage and donuts, she can transform into one of the legendary warriors... Flya Donut, the warrior of hope!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "715",
@@ -729,10 +729,10 @@
    103056
   ],
   "jp": "「で、フライアドーナツになると何が出来るようになるのかな？」",
-  "en": "",
+  "en": "\"So, what do I get to do once I'm Flya Donut?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "716",
@@ -741,10 +741,10 @@
    103136
   ],
   "jp": "「えっ……さっき、皆さんと戦っていたじゃないですか」",
-  "en": "",
+  "en": "\"Huh...? But you were fighting everyone just a moment ago.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "717",
@@ -753,10 +753,10 @@
    103276
   ],
   "jp": "「いや～～。無我夢中だったから、よく覚えてなくって。あはは」",
-  "en": "",
+  "en": "\"Weeell, I was kinda in a frenzy, so I don't really remember. Ahaha.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "718",
@@ -765,10 +765,10 @@
    103536
   ],
   "jp": "「フライアドーナツの武器は情熱の炎」",
-  "en": "",
+  "en": "\"Flya Donut's weapon is the flame of passion.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "719",
@@ -777,10 +777,10 @@
    103596
   ],
   "jp": "「攻守共に炎の属性だぜ」",
-  "en": "",
+  "en": "\"She's got the Fire element on both attack and guard.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "720",
@@ -791,10 +791,10 @@
    338256
   ],
   "jp": "「ふむふむ」",
-  "en": "",
+  "en": "\"Mm-hm, mm-hm.\"",
   "box": "dialogue",
   "speaker": "結衣 / シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "721",
@@ -803,10 +803,10 @@
    103768
   ],
   "jp": "「必殺技は『プリズム・フライアファイア』と『隠し持っていたおやつ』の２種類を使うことができます」",
-  "en": "",
+  "en": "\"She has two special moves at her command: 'Prism Flya Fire' and 'Secret Snack Stash'.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "722",
@@ -815,10 +815,10 @@
    103836
   ],
   "jp": "「『プリズム・フライアファイア』はダメージを与える攻撃技だね！」",
-  "en": "",
+  "en": "\"'Prism Flya Fire' is the one that deals damage, right?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "723",
@@ -827,10 +827,10 @@
    103864
   ],
   "jp": "「さらにバリアも粉砕できるので、お堅い敵にピッタリだと思います」",
-  "en": "",
+  "en": "\"It can also smash through Barriers, so I believe it is perfect against foes with a tough shell.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "724",
@@ -839,10 +839,10 @@
    103892
   ],
   "jp": "「ほうほう。そんな効果もあったんだ～。メモメモ」",
-  "en": "",
+  "en": "\"Ooh, ooh. So it does that too, huh? Gotta write that down.\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "725",
@@ -851,10 +851,10 @@
    103944
   ],
   "jp": "「自分の技くらい覚えとけよ!!」",
-  "en": "",
+  "en": "\"At least learn your own moves!!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "726",
@@ -863,10 +863,10 @@
    104004
   ],
   "jp": "「もう一つの『隠し持っていたおやつ』は、ＨＰの回復に加えて、出てきた種類によって結衣さんのステータスが色々と変化します」",
-  "en": "",
+  "en": "\"The other one, 'Secret Snack Stash', restores HP and also changes Yui-san's stats in various ways, depending on which snack comes out.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "727",
@@ -875,10 +875,10 @@
    104032
   ],
   "jp": "「攻撃力があがったり、スピードがあがったり……」",
-  "en": "",
+  "en": "\"Like my attack going up, or my speed going up...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "728",
@@ -887,10 +887,10 @@
    104060
   ],
   "jp": "「他にも色々ありますけど、はずれはありませんから心おきなく食べて下さい」",
-  "en": "",
+  "en": "\"There are many others as well, but not one of them is a dud, so please eat to your heart's content.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "729",
@@ -899,10 +899,10 @@
    104144
   ],
   "jp": "「じゃあじゃあ、お腹が空いたらいつでも食べていいの!?」",
-  "en": "",
+  "en": "\"Then, then, I can eat whenever I get hungry!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "730",
@@ -911,10 +911,10 @@
    104224
   ],
   "jp": "「うふふ、結衣さんは食いしん坊ですね。でも、ＥＸゲージを溜めないと、食べられませんよ」",
-  "en": "",
+  "en": "\"Hehe, you do love your food, Yui-san. But you cannot eat until you have filled up the EX gauge.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "731",
@@ -923,10 +923,10 @@
    104304
   ],
   "jp": "「がーん、そうだったー」",
-  "en": "",
+  "en": "\"Oh nooo, I forgot!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "732",
@@ -935,10 +935,10 @@
    104364
   ],
   "jp": "「ま、こんな感じで……伝説の戦士『フライアドーナツ』は、攻撃と支援技の両方を兼ね備えた心強い仲間だぜ」",
-  "en": "",
+  "en": "\"Well, that's about it... The legendary warrior Flya Donut can attack and support, so she's a mighty reassurin' ally.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "733",
@@ -947,10 +947,10 @@
    104424
   ],
   "jp": "「う～～ん。『隠し持っていたおやつ』もいいけど、ドーナツも食べたい……じゅるじゅる」",
-  "en": "",
+  "en": "\"Hmmm. 'Secret Snack Stash' is nice and all, but I wanna eat donuts, too... *Drool*\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "734",
@@ -959,10 +959,10 @@
    104544
   ],
   "jp": "「結衣と――」",
-  "en": "",
+  "en": "\"This was Yui and--\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "735",
@@ -971,10 +971,10 @@
    104604
   ],
   "jp": "「すずのと――」",
-  "en": "",
+  "en": "\"--Suzuno and--\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "736",
@@ -983,10 +983,10 @@
    104740
   ],
   "jp": "「チュートリアルコーナーでしたっ」",
-  "en": "",
+  "en": "\"--Tutorial Corner!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "737",
@@ -995,10 +995,10 @@
    104820
   ],
   "jp": "「なおFlyable Heart本編は伝説の戦士などまったく関係ないお話ですので、ご注意下さい」",
-  "en": "",
+  "en": "\"Please note that the actual story of Flyable Heart has nothing whatsoever to do with legendary warriors.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "738",
@@ -1007,9 +1007,9 @@
    104940
   ],
   "jp": "「関係ねーのかよ！」",
-  "en": "",
+  "en": "\"Nothin' to do with 'em!?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  }
 ]

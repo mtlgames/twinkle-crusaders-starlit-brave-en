@@ -18,10 +18,10 @@
    276896
   ],
   "jp": "「ようやく、ここまで来たか……」",
-  "en": "",
+  "en": "\"We've finally made it this far...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2252",
@@ -30,10 +30,10 @@
    276980
   ],
   "jp": "「いかにもって、感じよね」",
-  "en": "",
+  "en": "\"It sure looks the part, doesn't it?\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2253",
@@ -42,10 +42,10 @@
    277064
   ],
   "jp": "「ここが最後の砦というわけですか」",
-  "en": "",
+  "en": "\"So this is the final stronghold.\"",
   "box": "dialogue",
   "speaker": "せいばー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2254",
@@ -54,10 +54,10 @@
    277132
   ],
   "jp": "「そう。この天変地異を生み出した張本人であり、私を操っていた主なる存在が座す場所」",
-  "en": "",
+  "en": "\"Yes. Here sits the one who brought about this upheaval, the being I called Lord, by whom I was controlled.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2255",
@@ -66,10 +66,10 @@
    277484
   ],
   "jp": "「お、落ち着いて、フルシアンテっ！」",
-  "en": "",
+  "en": "\"C-Calm down, Frusciante!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2256",
@@ -78,10 +78,10 @@
    277568
   ],
   "jp": "「悪意に満ちた波動……邪悪な気配を感じます」",
-  "en": "",
+  "en": "\"These waves are filled with malice... I sense an evil presence.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2257",
@@ -90,10 +90,10 @@
    277652
   ],
   "jp": "「みんな、気を抜くんじゃないわよ」",
-  "en": "",
+  "en": "\"Nobody let your guard down, got it?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2258",
@@ -137,10 +137,10 @@
    339268
   ],
   "jp": "マカロン",
-  "en": "",
+  "en": "Macaroon",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2259",
@@ -149,10 +149,10 @@
    277740
   ],
   "jp": "「ぬっふっふ……よくここまで辿り着いたね、勇者のみんなっ！」",
-  "en": "",
+  "en": "\"Nyeh heh heh... You did well to make it this far, heroes!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2260",
@@ -161,10 +161,10 @@
    277812
   ],
   "jp": "「でも、みんなの運命もここまでだよっ。墜ちゆく流れ星と共に、朽ち果てるんだからっ！」",
-  "en": "",
+  "en": "\"But this is the end of the line for you! You're gonna crumble to dust along with the falling stars!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2261",
@@ -173,10 +173,10 @@
    277848
   ],
   "jp": "「こ、この声は……」",
-  "en": "",
+  "en": "\"Th-That voice...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2262",
@@ -185,10 +185,10 @@
    278064
   ],
   "jp": "「あたしこそっ、大魔王マカロン様であーーるっ!!」",
-  "en": "",
+  "en": "\"I am none other than the Great Demon Lord! The one and only Macaroon-samaaaaa!!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2263",
@@ -197,10 +197,10 @@
    278124
   ],
   "jp": "「えっ、ええーー!?」",
-  "en": "",
+  "en": "\"Huh? Whaaat!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2264",
@@ -209,10 +209,10 @@
    278272
   ],
   "jp": "「ぬっふっふ……ぶあーっはっはっは!!」",
-  "en": "",
+  "en": "\"Nyeh heh heh... Bwaaa ha ha ha!!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2265",
@@ -221,10 +221,10 @@
    278324
   ],
   "jp": "「ま、マカロンが、アゼルを操っていたってことぉ!?」",
-  "en": "",
+  "en": "\"M-Macaroon was the one controlling Azel!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2266",
@@ -233,10 +233,10 @@
    278428
   ],
   "jp": "「にひひっ。どう、お兄ちゃん。びっくりした？」",
-  "en": "",
+  "en": "\"Nihihi! Well, Big Bro? Surprised?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2267",
@@ -245,10 +245,10 @@
    278512
   ],
   "jp": "「そ、そんな……まさか……私が、このような奴に……」",
-  "en": "",
+  "en": "\"N-No... It cannot be... That I should have fallen under the sway of such a creature...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2268",
@@ -257,10 +257,10 @@
    278616
   ],
   "jp": "「むぅっ！　ちょっと、それどういう意味っ!!」",
-  "en": "",
+  "en": "\"Grr! Hey, what's THAT supposed to mean!?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2269",
@@ -269,10 +269,10 @@
    278760
   ],
   "jp": "「自分が情けなくて、仕方がない……」",
-  "en": "",
+  "en": "\"Never have I been so ashamed of myself...\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2270",
@@ -281,10 +281,10 @@
    278904
   ],
   "jp": "「うがーーっ！　真のラスボスを前にして、なんたる言い草っ！」",
-  "en": "",
+  "en": "\"Grraaah! You're standing before the TRUE last boss, and that's how you talk!?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2271",
@@ -293,10 +293,10 @@
    278988
   ],
   "jp": "「せっかくみんなだけは、生き残らせてあげようと思ってたのに……」",
-  "en": "",
+  "en": "\"And here I was gonna be nice and let you guys be the only ones to survive...\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2272",
@@ -305,10 +305,10 @@
    279128
   ],
   "jp": "「やっぱりみんなも、この世界と一緒に滅亡しちゃえばいいんだーーっ！」",
-  "en": "",
+  "en": "\"Fine! Then you can all just go and perish along with this world!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2273",
@@ -317,10 +317,10 @@
    279484
   ],
   "jp": "「な、なに、この力……！」",
-  "en": "",
+  "en": "\"Wh-What is this power...!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2274",
@@ -329,10 +329,10 @@
    279568
   ],
   "jp": "「気をつけて、皆さん！」",
-  "en": "",
+  "en": "\"Please be careful, everyone!\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2275",
@@ -341,10 +341,10 @@
    279636
   ],
   "jp": "「ありえぬ！　全盛の私をも越える力だと……!?」",
-  "en": "",
+  "en": "\"Impossible! A power surpassing even my own at its height...!?\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2276",
@@ -353,10 +353,10 @@
    279740
   ],
   "jp": "「リ・クリエばんざーい！」",
-  "en": "",
+  "en": "\"Hooray for the Re-Create!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2277",
@@ -365,10 +365,10 @@
    279816
   ],
   "jp": "「マカロン！　落ち着いて！」",
-  "en": "",
+  "en": "\"Macaroon! Calm down!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2278",
@@ -377,10 +377,10 @@
    279952
   ],
   "jp": "「まさか、奴も……神に操られているというのか!!」",
-  "en": "",
+  "en": "\"Can it be... that she too is being controlled by God!?\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2279",
@@ -389,10 +389,10 @@
    280092
   ],
   "jp": "「だったら、やらなきゃいけないことは一つだよね」",
-  "en": "",
+  "en": "\"Then there's only one thing we've gotta do, right?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2280",
@@ -401,10 +401,10 @@
    280160
   ],
   "jp": "「あの子を止めなければ、私達に未来はない」",
-  "en": "",
+  "en": "\"Unless we stop that girl, we have no future.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2281",
@@ -413,10 +413,10 @@
    280264
   ],
   "jp": "「未来は自らの手で、切り開いていくものだから」",
-  "en": "",
+  "en": "\"The future is something we carve out with our own two hands!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2282",
@@ -425,10 +425,10 @@
    280348
   ],
   "jp": "「これが最後の戦いよ。みんな、覚悟はいい？」",
-  "en": "",
+  "en": "\"This is the final battle. Is everyone ready?\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2283",
@@ -437,10 +437,10 @@
    280452
   ],
   "jp": "「準備完了。いつでもいけます」",
-  "en": "",
+  "en": "\"Preparations complete. We can begin at any time.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2284",
@@ -449,9 +449,9 @@
    280608
   ],
   "jp": "「はっはっはー！　大魔王マカロン様のお通りだーー！」",
-  "en": "",
+  "en": "\"Ha ha haaa! Make way for the Great Demon Lord, Macaroon-sama!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  }
 ]

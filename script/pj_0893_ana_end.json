@@ -18,10 +18,10 @@
    120864
   ],
   "jp": "「ぐごおああああああっ！」",
-  "en": "",
+  "en": "\"Grrgoaaaaaaaaah!\"",
   "box": "dialogue",
   "speaker": "アーディン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "895",
@@ -30,10 +30,10 @@
    120956
   ],
   "jp": "「ぱ、パスタ、ちゃん……」",
-  "en": "",
+  "en": "\"P-Pasta... chan...\"",
   "box": "dialogue",
   "speaker": "アーディン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "896",
@@ -42,10 +42,10 @@
    121148
   ],
   "jp": "「消えた……！」",
-  "en": "",
+  "en": "\"He vanished...!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "897",
@@ -54,10 +54,10 @@
    121332
   ],
   "jp": "「バイラスの時と同じだ……」",
-  "en": "",
+  "en": "\"It's just like what happened with Bylas...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "898",
@@ -66,10 +66,10 @@
    121408
   ],
   "jp": "「魔王様……」",
-  "en": "",
+  "en": "\"Demon Lord...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "899",
@@ -78,10 +78,10 @@
    121444
   ],
   "jp": "「うん……この鮮やかな光の羽の持ち主といったら……」",
-  "en": "",
+  "en": "\"Yeah... Feathers of light this brilliant could only belong to...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "900",
@@ -90,10 +90,10 @@
    121608
   ],
   "jp": "「あ～～。……ったく、散々な目に遭ったわ……」",
-  "en": "",
+  "en": "\"Ugggh... Sheesh, that was a total nightmare...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "901",
@@ -102,10 +102,10 @@
    121684
   ],
   "jp": "「大丈夫だった？　ええと――」",
-  "en": "",
+  "en": "\"Are you all right? Um, your name is--\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "902",
@@ -114,10 +114,10 @@
    121788
   ],
   "jp": "「あ、アナ・コッ――」",
-  "en": "",
+  "en": "\"I-I am Ana Co--\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "903",
@@ -126,10 +126,10 @@
    121908
   ],
   "jp": "「こほん、こほん！」",
-  "en": "",
+  "en": "\"Ahem, ahem!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "904",
@@ -138,10 +138,10 @@
    121992
   ],
   "jp": "「アナと申しますわっ」",
-  "en": "",
+  "en": "\"My name is Ana!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "905",
@@ -150,10 +150,10 @@
    122168
   ],
   "jp": "「そう。アナちゃん、どこも痛いところはない？」",
-  "en": "",
+  "en": "\"I see. Ana-chan, does it hurt anywhere?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "906",
@@ -162,10 +162,10 @@
    122272
   ],
   "jp": "「はい。お姉様たちが、守って下さいましたから」",
-  "en": "",
+  "en": "\"No. You and the others protected me, Big Sister.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "907",
@@ -174,10 +174,10 @@
    122356
   ],
   "jp": "「まあ。当然よ。だって可愛いんだもの」",
-  "en": "",
+  "en": "\"Oh my, but of course we did. You are so adorable, after all.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "908",
@@ -186,10 +186,10 @@
    122460
   ],
   "jp": "「は、はぁ……」",
-  "en": "",
+  "en": "\"I-Is that so...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "909",
@@ -198,10 +198,10 @@
    122544
   ],
   "jp": "「そういえば、自己紹介がまだだったわね」",
-  "en": "",
+  "en": "\"Come to think of it, I have yet to introduce myself.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "910",
@@ -210,10 +210,10 @@
    122612
   ],
   "jp": "「私は、フィーナ・ファム・アーシュライト」",
-  "en": "",
+  "en": "\"I am Feena Fam Earthlight.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "911",
@@ -222,10 +222,10 @@
    122680
   ],
   "jp": "「フィーナと呼んでくれても……お姉様でも、構わないわ」",
-  "en": "",
+  "en": "\"You may call me Feena... or Big Sister. I would not mind that at all.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "912",
@@ -234,10 +234,10 @@
    122748
   ],
   "jp": "「は、はい……お姉様……」",
-  "en": "",
+  "en": "\"V-Very well... Big Sister...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "913",
@@ -246,10 +246,10 @@
    122872
   ],
   "jp": "「うふふ……」",
-  "en": "",
+  "en": "\"Hehehe...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "914",
@@ -258,10 +258,10 @@
    122948
   ],
   "jp": "「くすくす……」",
-  "en": "",
+  "en": "\"Teehee...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "915",
@@ -270,10 +270,10 @@
    123040
   ],
   "jp": "「なぜでしょう……この方には、従っておいた方がいいような気がしますわ……」",
-  "en": "",
+  "en": "\"I wonder why... I have a feeling that it would be wise to do as this lady says...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "916",
@@ -282,10 +282,10 @@
    123108
   ],
   "jp": "「さあ、もう用は済んだでしょ」",
-  "en": "",
+  "en": "\"Okay, we're done here now, right?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "917",
@@ -294,10 +294,10 @@
    123184
   ],
   "jp": "「さっさと先に……」",
-  "en": "",
+  "en": "\"Let's hurry up and get--\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "918",
@@ -306,10 +306,10 @@
    123340
   ],
   "jp": "「って、何っ!?」",
-  "en": "",
+  "en": "\"Hey, what the!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "919",
@@ -318,10 +318,10 @@
    123424
   ],
   "jp": "「あっ、フルシアンテ……」",
-  "en": "",
+  "en": "\"Oh! Frusciante...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "920",
@@ -330,10 +330,10 @@
    123492
   ],
   "jp": "「ククク……次の遊び相手を見つけたようだぜ」",
-  "en": "",
+  "en": "\"Heh heh heh... Looks like somebody's found their next playmate.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "921",
@@ -342,10 +342,10 @@
    123788
   ],
   "jp": "「うげっ!?　なんでよバカっ！　こっち来んなっ！」",
-  "en": "",
+  "en": "\"Ugh!? Why me, stupid!? Don't come over here!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "922",
@@ -354,10 +354,10 @@
    123896
   ],
   "jp": "「アーディンの次は逢坂さんか……」",
-  "en": "",
+  "en": "\"First Ardin, and now it's Aisaka-san's turn...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "923",
@@ -366,10 +366,10 @@
    124008
   ],
   "jp": "「も、申し訳ありませんわ……」",
-  "en": "",
+  "en": "\"I-I am terribly sorry...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "924",
@@ -378,10 +378,10 @@
    124092
   ],
   "jp": "「普段は、もう少し大人しい子なんですけど……」",
-  "en": "",
+  "en": "\"Frusciante is normally rather better behaved than this...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "925",
@@ -390,10 +390,10 @@
    124160
   ],
   "jp": "「いいのよ。アナちゃんが気にすることはないわ」",
-  "en": "",
+  "en": "\"It's quite all right. You have nothing to worry about, Ana-chan.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "926",
@@ -402,10 +402,10 @@
    124228
   ],
   "jp": "「元気なのはいいことよ、フルシアンテ」",
-  "en": "",
+  "en": "\"It is good to be full of energy, Frusciante.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "927",
@@ -414,10 +414,10 @@
    124472
   ],
   "jp": "「ぎゃあーっ!?　やだやだっ、ちょっとっ、誰か助けなさいよーっ！」",
-  "en": "",
+  "en": "\"Gyaaah!? No, no, no! Hey! Somebody help me already!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "928",
@@ -426,10 +426,10 @@
    124524
   ],
   "jp": "「転ばないようにねー」",
-  "en": "",
+  "en": "\"Be careful not to triiip!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "929",
@@ -438,10 +438,10 @@
    124628
   ],
   "jp": "「やぁーーだぁーーーっ！」",
-  "en": "",
+  "en": "\"Nooooo waaaaaaay!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "930",
@@ -450,10 +450,10 @@
    124952
   ],
   "jp": "「まぁ、動物は動物同士、じゃれあうってことか」",
-  "en": "",
+  "en": "\"Well, I guess it's just animals playin' with their fellow animals.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "931",
@@ -462,10 +462,10 @@
    124988
   ],
   "jp": "「そういえば、アナちゃんはどうしてこんな所に？」",
-  "en": "",
+  "en": "\"By the way, Ana-chan, what brings you to a place like this?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "932",
@@ -474,10 +474,10 @@
    125024
   ],
   "jp": "「流星町で見かけない顔ってことは……」",
-  "en": "",
+  "en": "\"I haven't seen you around Ryusei Town before, so that means...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "933",
@@ -486,10 +486,10 @@
    125092
   ],
   "jp": "「はい……」",
-  "en": "",
+  "en": "\"Yes...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "934",
@@ -498,10 +498,10 @@
    125160
   ],
   "jp": "「実はついさっきまで、フルシアンテとお散歩している途中だったんですけど……」",
-  "en": "",
+  "en": "\"To tell the truth, until just a little while ago, I was out taking Frusciante for a walk, but...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "935",
@@ -510,10 +510,10 @@
    125352
   ],
   "jp": "「話を聞く限り、アナちゃんも別の世界からやってきたということらしい」",
-  "en": "",
+  "en": "\"From what she tells us, it sounds like Ana-chan has come here from another world, too.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "936",
@@ -522,10 +522,10 @@
    125388
   ],
   "jp": "「それなら、元の世界へ帰ろうとする者同士、協力しない手はないだろう」",
-  "en": "",
+  "en": "\"Since they're all trying to get back to their own worlds, it only makes sense for them to work together.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "937",
@@ -534,10 +534,10 @@
    125592
   ],
   "jp": "「では、アナちゃんも私たちに同行するということで、どうかしら？」",
-  "en": "",
+  "en": "\"Then what would you say to having Ana-chan accompany us?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "938",
@@ -546,10 +546,10 @@
    125660
   ],
   "jp": "「その方が、危険も少ないでしょうし」",
-  "en": "",
+  "en": "\"I imagine it would be less dangerous for her that way.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "939",
@@ -558,10 +558,10 @@
    125728
   ],
   "jp": "「そうですわね……」",
-  "en": "",
+  "en": "\"Let me see...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "940",
@@ -570,10 +570,10 @@
    125848
   ],
   "jp": "「なぜか、身の危険を禁じ得ませんけど……」",
-  "en": "",
+  "en": "\"For some reason, I cannot help but fear for my own safety...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "941",
@@ -582,10 +582,10 @@
    125932
   ],
   "jp": "「この方たちについていった方が、楽に帰れそうですし……」",
-  "en": "",
+  "en": "\"But going along with these people does seem the easiest way to get home...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "942",
@@ -594,10 +594,10 @@
    126044
   ],
   "jp": "「わかりました。それでは、ご一緒させていただきますわ」",
-  "en": "",
+  "en": "\"Very well. In that case, I shall be glad to accompany you.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "943",
@@ -607,10 +607,10 @@
    357036
   ],
   "jp": "「ええ」",
-  "en": "",
+  "en": "\"Yes.\"",
   "box": "dialogue",
   "speaker": "フィーナ / シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "944",
@@ -619,10 +619,10 @@
    126164
   ],
   "jp": "「改めて、よろしくね」",
-  "en": "",
+  "en": "\"Then once again, it's nice to have you with us.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "945",
@@ -631,10 +631,10 @@
    126232
   ],
   "jp": "「はい」",
-  "en": "",
+  "en": "\"Thank you!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "946",
@@ -643,10 +643,10 @@
    126540
   ],
   "jp": "「って、名字をバラさないでーーっ!?」",
-  "en": "",
+  "en": "\"Wait, do not go giving away my surnaaame!?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "947",
@@ -655,10 +655,10 @@
    126764
   ],
   "jp": "「所詮はレプリカ……やはり、敗れたか」",
-  "en": "",
+  "en": "\"A mere replica, in the end... As expected, it has fallen.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "948",
@@ -667,10 +667,10 @@
    126800
   ],
   "jp": "「だが、終わりはしない。終わることは許されない」",
-  "en": "",
+  "en": "\"Yet this shall not end. It is not permitted to end.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "949",
@@ -679,10 +679,10 @@
    126836
   ],
   "jp": "「終わりは始まり、新しき世界へと変わりゆくのだ」",
-  "en": "",
+  "en": "\"The end is a beginning. All shall change, and become a new world.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "950",
@@ -691,10 +691,10 @@
    126872
   ],
   "jp": "「使命に囚われた私の元へ、早く来い」",
-  "en": "",
+  "en": "\"Come swiftly to me, a prisoner of my own mission.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "951",
@@ -703,9 +703,9 @@
    126908
   ],
   "jp": "「決着をつけよう」",
-  "en": "",
+  "en": "\"Let us settle this.\"",
   "box": "dialogue",
   "speaker": "？？？",
-  "status": "todo"
+  "status": "done"
  }
 ]

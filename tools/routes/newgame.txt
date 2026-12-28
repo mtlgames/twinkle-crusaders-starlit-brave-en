@@ -39,3 +39,7 @@
 240 -
 6 circle
 240 -
+# the English lines take longer to type out: let one finish, go on, and end on a finished message
+600 -
+6 circle
+500 -

@@ -19,10 +19,10 @@
    140360
   ],
   "jp": "「な、なんだ。いきなり、木々がざわめきだしたぞ」",
-  "en": "",
+  "en": "\"Wh-What's going on? The trees just started rustling all of a sudden.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1093",
@@ -31,10 +31,10 @@
    140428
   ],
   "jp": "「これは……」",
-  "en": "",
+  "en": "\"This is...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1094",
@@ -73,10 +73,10 @@
    382768
   ],
   "jp": "紫央",
-  "en": "",
+  "en": "Shio",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1095",
@@ -85,10 +85,10 @@
    140472
   ],
   "jp": "「隙あり！」",
-  "en": "",
+  "en": "\"Your guard is down!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1096",
@@ -97,10 +97,10 @@
    140540
   ],
   "jp": "「させません！」",
-  "en": "",
+  "en": "\"I will not let you!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1097",
@@ -109,10 +109,10 @@
    141088
   ],
   "jp": "「それがしの不意打ちを、見事に受け流すとは……」",
-  "en": "",
+  "en": "\"To turn aside my surprise attack with such mastery...\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1098",
@@ -121,10 +121,10 @@
    141192
   ],
   "jp": "「あなたこそ、細い薙刀でよくさばけましたね」",
-  "en": "",
+  "en": "\"I could say the same of you. You parried well with so slender a naginata.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1099",
@@ -133,10 +133,10 @@
    141320
   ],
   "jp": "「いやはや、とんだご無礼をば。それがし、強者の気配を感じると体が勝手に動いてしまって……」",
-  "en": "",
+  "en": "\"Pray forgive my dreadful discourtesy. Whenever I sense a mighty foe, my body moves of its own accord...\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1100",
@@ -145,10 +145,10 @@
    141356
   ],
   "jp": "「し、紫央ちゃん……フィーナだったから良かったものの……」",
-  "en": "",
+  "en": "\"Sh-Shio-chan... Lucky for us it was Feena, but still...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1101",
@@ -157,10 +157,10 @@
    141460
   ],
   "jp": "「ご安心めされよ！　もしもの時でも峰打ちで済むようにしておりましたからな、はっはっは」",
-  "en": "",
+  "en": "\"Fear not! Had the worst come to pass, 'twould only have been the blunt edge! Ha ha ha!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1102",
@@ -169,10 +169,10 @@
    141560
   ],
   "jp": "「随分、余裕だこと」",
-  "en": "",
+  "en": "\"My, you certainly seem sure of yourself.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1103",
@@ -181,10 +181,10 @@
    141628
   ],
   "jp": "「ま、フィーナの方こそ、下着のゴムだけを斬り落とすなんて、相当余裕だったみたいだぜ？」",
-  "en": "",
+  "en": "\"Heck, Feena's the one who could afford to take it easy. She sliced through just the elastic on Shio's undies, didn't she?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1104",
@@ -193,10 +193,10 @@
    141756
   ],
   "jp": "「な、なんとー!?」",
-  "en": "",
+  "en": "\"Wh-What say you!?\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1105",
@@ -205,10 +205,10 @@
    141908
   ],
   "jp": "「そ、そんなことはしていませんっ！」",
-  "en": "",
+  "en": "\"I-I did nothing of the sort!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1106",
@@ -217,10 +217,10 @@
    141992
   ],
   "jp": "「ま、まあ、とにかく……準備運動は、このくらいにして」",
-  "en": "",
+  "en": "\"W-Well, be that as it may... let that suffice for a warm-up.\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1107",
@@ -229,10 +229,10 @@
    142060
   ],
   "jp": "「そろそろ、本番？」",
-  "en": "",
+  "en": "\"Then it is time for the real thing?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1108",
@@ -241,10 +241,10 @@
    142128
   ],
   "jp": "「いざ尋常に――」",
-  "en": "",
+  "en": "\"Now, let us duel fair and--\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1109",
@@ -310,10 +310,10 @@
    394900
   ],
   "jp": "聖沙",
-  "en": "",
+  "en": "Misa",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1110",
@@ -322,10 +322,10 @@
    142164
   ],
   "jp": "「コラ！」",
-  "en": "",
+  "en": "\"Stop that!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1111",
@@ -334,10 +334,10 @@
    142616
   ],
   "jp": "「もう！　この娘ったら、相変わらずＴＰＯを考えないんだから！」",
-  "en": "",
+  "en": "\"Honestly! This girl never, ever thinks about the time or the place!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1112",
@@ -346,10 +346,10 @@
    142776
   ],
   "jp": "「あ、姉上ぇ～～。不意打ちとは卑怯でございますぞ～」",
-  "en": "",
+  "en": "\"D-Dear Sisterrr! A surprise attack is most unfair!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1113",
@@ -358,10 +358,10 @@
    142900
   ],
   "jp": "「アンタが言うか」",
-  "en": "",
+  "en": "\"You're one to talk.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1114",
@@ -370,10 +370,10 @@
    142992
   ],
   "jp": "「本当にごめんなさいっ！　私の教育が行き届いていないばっかりに、とんだ失礼を！」",
-  "en": "",
+  "en": "\"I am so, so sorry! It's all because I haven't taught her better. How terribly rude of us!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1115",
@@ -382,10 +382,10 @@
    143060
   ],
   "jp": "「い、いえ、別に……」",
-  "en": "",
+  "en": "\"N-No, really, it is nothing...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1116",
@@ -394,10 +394,10 @@
    143180
   ],
   "jp": "「ほら！　紫央も謝りなさい！」",
-  "en": "",
+  "en": "\"Come on! You apologize too, Shio!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1117",
@@ -406,10 +406,10 @@
    143448
   ],
   "jp": "「あ、姉上っ、く、首がっ、もげ、もげっ！」",
-  "en": "",
+  "en": "\"D-Dear Sister, my neck! My head is coming off!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1118",
@@ -418,10 +418,10 @@
    143788
   ],
   "jp": "「あ、あの……大丈夫、です。怪我もないですし、その……」",
-  "en": "",
+  "en": "\"U-Um... It is quite all right. I am not hurt, and, well...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1119",
@@ -430,10 +430,10 @@
    143856
   ],
   "jp": "「もう、顔を上げてもらえない……かしら？」",
-  "en": "",
+  "en": "\"Would you please... raise your heads now?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1120",
@@ -442,10 +442,10 @@
    143932
   ],
   "jp": "「は、はい……本当に、すみま――」",
-  "en": "",
+  "en": "\"Y-Yes... We really are terribly sor--\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1121",
@@ -454,10 +454,10 @@
    144036
   ],
   "jp": "「は――!?」",
-  "en": "",
+  "en": "\"Oh--!?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1122",
@@ -466,10 +466,10 @@
    144408
   ],
   "jp": "「な、なんという……幻想の令嬢!!」",
-  "en": "",
+  "en": "\"Wh-What a... what a vision of a fairy-tale maiden!!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1123",
@@ -478,10 +478,10 @@
    144508
   ],
   "jp": "「あ、姉上？」",
-  "en": "",
+  "en": "\"D-Dear Sister?\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1124",
@@ -490,10 +490,10 @@
    144608
   ],
   "jp": "「わ、私ったら……おとぎ話にでも迷い込んでしまったのかしら……！」",
-  "en": "",
+  "en": "\"G-Goodness me... Have I wandered into the pages of a fairy tale...!?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1125",
@@ -502,10 +502,10 @@
    144684
   ],
   "jp": "「私の顔に、何か……？」",
-  "en": "",
+  "en": "\"Is there something on my face...?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1126",
@@ -514,10 +514,10 @@
    144812
   ],
   "jp": "「いえいえいえいえ！　そんな畏れ多い！」",
-  "en": "",
+  "en": "\"No, no, no, no, no! I wouldn't dare suggest such a thing!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1127",
@@ -526,10 +526,10 @@
    144904
   ],
   "jp": "「どうしたんだろう、聖沙」",
-  "en": "",
+  "en": "\"I wonder what's come over Misa.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1128",
@@ -538,10 +538,10 @@
    144972
   ],
   "jp": "「もしかしたら、フィーナの高貴な視線にあてられちゃったのかもしれないわね」",
-  "en": "",
+  "en": "\"Maybe she got a little too much of Feena's noble gaze.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1129",
@@ -550,10 +550,10 @@
    145040
   ],
   "jp": "「あ、あの……失礼ですが、どこかの国のお姫様だったり……」",
-  "en": "",
+  "en": "\"U-Um... Forgive me for asking, but might you be the princess of some country...?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1130",
@@ -562,10 +562,10 @@
    145108
   ],
   "jp": "「信じてもらえるかどうかわからないけど……その通りです」",
-  "en": "",
+  "en": "\"I do not know whether you will believe me... but yes, I am.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1131",
@@ -574,10 +574,10 @@
    145252
   ],
   "jp": "「きゃああああ、やっぱりーー!!」",
-  "en": "",
+  "en": "\"Eeeeeek, I knew iiiit!!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1132",
@@ -586,10 +586,10 @@
    145404
   ],
   "jp": "「なんとーーー!!」",
-  "en": "",
+  "en": "\"Good graciouuus!!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1133",
@@ -598,10 +598,10 @@
    145456
   ],
   "jp": "「しかも、月の国のお姫様なんだって」",
-  "en": "",
+  "en": "\"And the princess of the kingdom on the moon, no less.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1134",
@@ -610,10 +610,10 @@
    145548
   ],
   "jp": "「お月様!?　な、なんてロマンティックな……」",
-  "en": "",
+  "en": "\"The moon!? H-How utterly romantic...\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1135",
@@ -622,10 +622,10 @@
    145692
   ],
   "jp": "「ななな、なんということを……他国の姫君に、刃を向けてしまうとは……」",
-  "en": "",
+  "en": "\"Wh-What have I done... To have turned my blade upon the princess of another realm...\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1136",
@@ -634,10 +634,10 @@
    145784
   ],
   "jp": "「空を見上げて月に映るは、華麗なプリンセスの憂い顔」",
-  "en": "",
+  "en": "\"Gaze up at the sky, and there upon the moon: the wistful face of a princess in bloom...\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1137",
@@ -646,10 +646,10 @@
    145888
   ],
   "jp": "「これは腹を切って詫びても詫びきれぬ失態！　介錯をお頼み申す！」",
-  "en": "",
+  "en": "\"Slitting my belly could never atone for such disgrace! I beg of you, be my second!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1138",
@@ -658,10 +658,10 @@
    146040
   ],
   "jp": "「か、介錯!?」",
-  "en": "",
+  "en": "\"Y-Your second!?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1139",
@@ -670,10 +670,10 @@
    146204
   ],
   "jp": "「ちょっと咲良クン！　どうして、あなたがこんなに素敵な人と一緒に冬休みを有意義に過ごしているの!?」",
-  "en": "",
+  "en": "\"Hold it, Sakura-kun! Why are YOU spending such a meaningful winter break with someone this lovely!?\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1140",
@@ -682,10 +682,10 @@
    146280
   ],
   "jp": "「どこをどう見たらそう映るワケ!?」",
-  "en": "",
+  "en": "\"What part of this looks like that to you!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1141",
@@ -694,10 +694,10 @@
    146384
   ],
   "jp": "「シン殿！　これは国際問題として、一大事が起きてしまうかもしれませぬ！　そうなる前に、バッサリと！」",
-  "en": "",
+  "en": "\"Synn-dono! This may well become a grave international incident! Ere it does, cut me down in one stroke!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1142",
@@ -706,10 +706,10 @@
    146460
   ],
   "jp": "「いや、落ち着こうよね。とりあえず短刀は捨てよう」",
-  "en": "",
+  "en": "\"No, let's all calm down, okay? And put away the dagger, for a start.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1143",
@@ -718,10 +718,10 @@
    146560
   ],
   "jp": "「二人とも!!　今は、それどころじゃないでしょう!!」",
-  "en": "",
+  "en": "\"Both of you!! This is hardly the time!!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1144",
@@ -730,10 +730,10 @@
    146664
   ],
   "jp": "「きゃあ!!」",
-  "en": "",
+  "en": "\"Eeek!!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1145",
@@ -742,10 +742,10 @@
    146784
   ],
   "jp": "「ひいっ!!」",
-  "en": "",
+  "en": "\"Yikes!!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1146",
@@ -754,10 +754,10 @@
    146868
   ],
   "jp": "「フィーナの言うとおりね。こんなところで油を売ってる暇はないのよ」",
-  "en": "",
+  "en": "\"Feena's right. We don't have time to goof off here.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1147",
@@ -766,10 +766,10 @@
    146956
   ],
   "jp": "「ご、ごめんなさい……つい、取り乱しちゃって……」",
-  "en": "",
+  "en": "\"I-I'm sorry... I got a little carried away...\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1148",
@@ -778,10 +778,10 @@
    147024
   ],
   "jp": "「こ、こちらこそ、ごめんなさい。いきなり大きな声を出してしまって……」",
-  "en": "",
+  "en": "\"N-No, I am the one who should apologize. I raised my voice so suddenly...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1149",
@@ -790,10 +790,10 @@
    147148
   ],
   "jp": "「ううん！　とても痺れましたわ!!」",
-  "en": "",
+  "en": "\"Not at all! It was simply electrifying!!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1150",
@@ -802,10 +802,10 @@
    147260
   ],
   "jp": "「アンタの知り合いってこんなのばっか？」",
-  "en": "",
+  "en": "\"Is everybody you know like this?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1151",
@@ -814,10 +814,10 @@
    147336
   ],
   "jp": "「た、頼りになるんだよっ」",
-  "en": "",
+  "en": "\"Th-They're great when you need them!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1152",
@@ -826,10 +826,10 @@
    147412
   ],
   "jp": "「それじゃあ、あなたも私達と一緒に？」",
-  "en": "",
+  "en": "\"Then will you be joining us as well?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1153",
@@ -838,10 +838,10 @@
    147532
   ],
   "jp": "「ええ、もちろん！　地の果てまでお供いたしますわ！」",
-  "en": "",
+  "en": "\"Why, of course! I shall follow you to the very ends of the earth!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1154",
@@ -850,10 +850,10 @@
    147656
   ],
   "jp": "「ああ。私は、姫を護る騎士様……\\s04」",
-  "en": "",
+  "en": "\"Aah. I am the gallant knight who guards the princess...\\s04\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1155",
@@ -862,10 +862,10 @@
    147740
   ],
   "jp": "「主君に仕えるは、武士の務め。それがしも同行いたしますぞ！」",
-  "en": "",
+  "en": "\"To serve one's liege is a warrior's duty. I, too, shall accompany you!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1156",
@@ -874,10 +874,10 @@
    147832
   ],
   "jp": "「よ、よろしく……ね。二人とも\\s02」",
-  "en": "",
+  "en": "\"I-I look forward to it... Both of you.\\s02\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1157",
@@ -886,10 +886,10 @@
    148116
   ],
   "jp": "チュートリアル『聖沙・Ｂ・クリステレス』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Misa B. Cristelis'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1158",
@@ -898,10 +898,10 @@
    149072
   ],
   "jp": "「この番組は、飛鳥井神社の提供でお送りいたしますぞ」",
-  "en": "",
+  "en": "\"This program is brought to you by the good graces of Asukai Shrine!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1159",
@@ -910,10 +910,10 @@
    149148
   ],
   "jp": "「私の属性は『雷』。素早い動きで相手を翻弄するのが得意なのよ」",
-  "en": "",
+  "en": "\"My element is 'Thunder'. I'm good at running circles around my opponents with my quick movements.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1160",
@@ -922,10 +922,10 @@
    149208
   ],
   "jp": "「けど、代わりに詠唱速度はメチャクチャ遅いぜ」",
-  "en": "",
+  "en": "\"In exchange, her Charge speed is slow as molasses.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1161",
@@ -934,10 +934,10 @@
    149304
   ],
   "jp": "「ぐっ……けど、いいのよ！　手数が多ければ、それだけ敵の動きも封じられるってことなんだから」",
-  "en": "",
+  "en": "\"Ngh... Well, that's fine! The more often I strike, the more I keep the enemy from moving!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1162",
@@ -946,10 +946,10 @@
    149380
   ],
   "jp": "「姉上のＥＸアタックは、まさにその性質を生かしたものになっておりますぞ」",
-  "en": "",
+  "en": "\"Dear Sister's EX Attacks make full use of that very quality!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1163",
@@ -958,10 +958,10 @@
    149448
   ],
   "jp": "「『ノーブレスレイザー』は、複数回の攻撃と共にＳＴＵＮゲージを大幅に減らすことが出来るの」",
-  "en": "",
+  "en": "\"'Noblesse Razor' hits several times, and takes a big chunk off the STUN gauge while it's at it.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1164",
@@ -970,10 +970,10 @@
    149476
   ],
   "jp": "「ダメージは少ないが、相手をＳＴＵＮ状態にする能力はピカイチだぜ」",
-  "en": "",
+  "en": "\"It doesn't do much damage, but for putting a foe in STUN, it's top of the line.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1165",
@@ -982,10 +982,10 @@
    149504
   ],
   "jp": "「また、詠唱をすると『ディメンショナルウェーヴ』というＥＸアタックにパワーアップするわ」",
-  "en": "",
+  "en": "\"And if I Charge, it powers up into an EX Attack called 'Dimensional Wave'.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1166",
@@ -994,10 +994,10 @@
    149564
   ],
   "jp": "「『ノーブレスレイザー』に比べて更に多くのＳＴＵＮゲージを減少させることが出来るとのこと」",
-  "en": "",
+  "en": "\"'Tis said to drain the STUN gauge by an even greater measure than 'Noblesse Razor'.\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1167",
@@ -1006,10 +1006,10 @@
    149592
   ],
   "jp": "「なるほど。この技があれば、一人だけで敵をＳＴＵＮ状態にさせることも出来るってわけだ」",
-  "en": "",
+  "en": "\"I see. So with this move, you can even put an enemy in STUN all by yourself.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1168",
@@ -1018,10 +1018,10 @@
    149620
   ],
   "jp": "「ふふん。一人だけでＳＴＵＮ状態に出来るのが、咲良クンだけだと思ったら大間違いよ」",
-  "en": "",
+  "en": "\"Hmph. If you thought you were the only one who could STUN an enemy alone, Sakura-kun, you were sorely mistaken.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1169",
@@ -1030,10 +1030,10 @@
    149648
   ],
   "jp": "「まあ、他にもいるけどね」",
-  "en": "",
+  "en": "\"Well, there are others who can do it, too.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1170",
@@ -1042,10 +1042,10 @@
    149700
   ],
   "jp": "「咲良クンに勝てればいいの！」",
-  "en": "",
+  "en": "\"As long as I beat Sakura-kun, that's all that matters!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1171",
@@ -1054,10 +1054,10 @@
    149804
   ],
   "jp": "「更に、姉上のアシストとしてそれがしも参戦いたします」",
-  "en": "",
+  "en": "\"Furthermore, I too shall join the fray as Dear Sister's Assist!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1172",
@@ -1066,10 +1066,10 @@
    149888
   ],
   "jp": "「紫央の攻撃は一定時間、味方の攻撃力とクリティカル率を上昇させる効果を持っているわ」",
-  "en": "",
+  "en": "\"Shio's attack raises our side's attack power and critical rate for a set time.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1173",
@@ -1078,10 +1078,10 @@
    149992
   ],
   "jp": "「ちゃ、ちゃんとダメージも与えておりますぞーっ！」",
-  "en": "",
+  "en": "\"I-I do deal damage as well, I assure you!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1174",
@@ -1090,10 +1090,10 @@
    150092
   ],
   "jp": "「ま、雀の涙だけどな」",
-  "en": "",
+  "en": "\"Yeah, about a teardrop's worth.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1175",
@@ -1102,10 +1102,10 @@
    150188
   ],
   "jp": "「バリアの効果を無視するんですぞーっ！」",
-  "en": "",
+  "en": "\"It ignores the effect of Barriers, I tell you!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1176",
@@ -1114,10 +1114,10 @@
    150288
   ],
   "jp": "「はいはい、わかったから薙刀振り回さないの」",
-  "en": "",
+  "en": "\"Yes, yes, I get it, so stop swinging that naginata around.\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1177",
@@ -1126,10 +1126,10 @@
    150408
   ],
   "jp": "「聖沙と――」",
-  "en": "",
+  "en": "\"This was Misa and--\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1178",
@@ -1138,10 +1138,10 @@
    150468
   ],
   "jp": "「パッキーと――」",
-  "en": "",
+  "en": "\"--Packy and--\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1179",
@@ -1150,9 +1150,9 @@
    150528
   ],
   "jp": "「飛鳥井紫央でお送りしました、チュートリアルコーナーにてござ候」",
-  "en": "",
+  "en": "\"--Shio Asukai, and thus, by your leave, ends the Tutorial Corner!\"",
   "box": "dialogue",
   "speaker": "紫央",
-  "status": "todo"
+  "status": "done"
  }
 ]

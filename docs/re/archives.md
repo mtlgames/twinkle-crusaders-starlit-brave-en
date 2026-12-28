@@ -50,5 +50,9 @@ on physical hardware remains untested. Use `engine.disc_archives` in the transla
 ## Movie
 
 `MOVIE/SB.PMF` (114 s, 480x272): the opening. Japanese on screen: title logo, a name card per guest and original
-character with the source work and voice actor (`CV:`), and a block of copyright lines. Rulings D3/D5: translate
-(subtitles or re-encode; decide in phase 6). Frames: `ffmpeg -i SB.PMF -vf fps=1/2 ...`.
+character with the source work and voice actor (`CV:`), and a block of copyright lines. Rulings D3/D5: translated.
+`tools/movie.py` draws the English into the frames (texts in `gfx/movie.json`) and `tools/pmf.py` puts them back: a PMF is
+a 0x800 byte PSMF header and 2048 byte MPEG-PS packs (H.264 Main@2.1, 29.97 fps, ATRAC3plus). Only groups of pictures with
+a changed frame are encoded again, into their own packs, so the file keeps its size and layout (`pmf.py problems`). The
+first build of the movie takes about 4 minutes and 3 GB of memory; `work/moviecache/` keeps the result. ffmpeg with
+libx264 must be on PATH. Route to watch it in the game: `tools/routes/movie.txt`.

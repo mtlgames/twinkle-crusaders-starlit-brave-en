@@ -1,0 +1,21 @@
+ids	rect	erase	style	align	text	opts
+# name plate + skill list: name rect y20-61; skill n (0..3): kind row y64+38n, skill row y78+38n
+dc17cb70bda5	215,0,25,21	clear	-	-	-	-
+e1cfb7956d82	133,0,139,21	clear	-	-	-	-
+dc17cb70bda5	0,21,240,41	clear	plate_name	lm	Odelock	pad=14
+dc17cb70bda5	50,62,190,50	clear	-	-	-	-
+dc17cb70bda5	50,64,190,14	none	plate_kind	lm	Absorbing Attack	pad=5
+dc17cb70bda5	50,78,190,18	none	plate_skill	lm	Ether Scavenger	pad=5
+e1cfb7956d82	0,21,272,41	clear	plate_name	lm	Synn Sakura	pad=14
+e1cfb7956d82	50,62,222,82	clear	-	-	-	-
+e1cfb7956d82	50,64,117,14	none	plate_kind	lm	Greater Ally Summon	pad=5
+e1cfb7956d82	165,64,107,14	none	plate_kind	lm	*EX Gauge 200%+	pad=3 fill="#d2e600" glow=[2,"@60,83",1.8]
+e1cfb7956d82	50,78,222,18	none	plate_skill	lm	Arcane Meteor Stream	pad=5
+e1cfb7956d82	50,102,222,14	none	plate_kind	lm	Attack	pad=5
+e1cfb7956d82	50,116,222,18	none	plate_skill	lm	Demon's Rave	pad=5
+# skill buttons: four rows, icon then text; text x = 60/45/31/17, y = 2+16n. Greyed variants: fill="#808080"
+adb0ba9697e1	59,1,69,17	clear	exname	lm	Heaven's Note	pad=1
+adb0ba9697e1	45,17,83,17	clear	exname	lm	Aqua Salvation	pad=1 fill="#00a63c"
+adb0ba9697e1	31,33,97,17	clear	exname	lm	Boost Frenzy	pad=1
+adb0ba9697e1	17,49,111,17	clear	exname	lm	Bolt Stinger	pad=1
+5f7a008eb467	134,14,122,34	clear	versus	lm	Soltia	pad=8

@@ -30,8 +30,43 @@ def visible(text):
     return text.replace("{lf}", "\n").replace("{tab}", "    ").replace(r"\n", "\n")
 
 
+SHORT = 12  # a wrapped last line below this many cells looks like an orphan: spread the paragraph instead
+
+
 def wrap(text, box):
     """Word wrap printable ASCII, respecting deliberate breaks and inline icons."""
+    lines = greedy(text, box)
+    if r"\n" not in text and 1 < len(lines) and len(visible(lines[-1])) < SHORT:
+        lines = balance(text, box, len(lines)) or lines
+    return r"\n".join(lines)
+
+
+def balance(text, box, count):
+    """The split into count lines whose shortest line is longest, or None."""
+    words, limits = text.split(" "), LINES[box]
+    best = None
+
+    def walk(start, line, done):
+        nonlocal best
+        if line == count - 1:
+            last = " ".join(words[start:])
+            if start < len(words) and len(visible(last)) <= limits[line]:
+                rows = done + [last]
+                score = min(len(visible(r)) for r in rows)
+                if best is None or score > best[0]:
+                    best = score, rows
+            return
+        for end in range(start + 1, len(words)):
+            row = " ".join(words[start:end])
+            if len(visible(row)) > limits[line]:
+                break
+            walk(end, line + 1, done + [row])
+
+    walk(0, 0, [])
+    return best and best[1]
+
+
+def greedy(text, box):
     limits = LINES[box]
     lines = []
     pending = text.split(r"\n")
@@ -42,13 +77,27 @@ def wrap(text, box):
         line = pending.pop(0)
         if len(visible(line)) > limit:
             cuts = [i for i, c in enumerate(line) if c == " " and i and len(visible(line[:i])) <= limit]
-            if not cuts or box not in ("dialogue", "prompt", "tutorial"):
+            if not cuts or box not in ("dialogue", "prompt", "tutorial", "dialog"):
                 raise ValueError(f"cannot fit {box}: {line}")
             cut = cuts[-1]
             pending.insert(0, line[cut + 1:])
             line = line[:cut]
         lines.append(line)
-    return r"\n".join(lines)
+    return lines
+
+
+def final(row):
+    """The bytes-to-be of one translated entry: story text word wrapped, dialogs with real line feeds, checked."""
+    value = row["en"]
+    box = group(row)
+    if row["box"] == "dialogue":
+        value = wrap(value, box)
+    elif row["box"] == "dialog":
+        value = "\n".join(greedy(value.replace("{lf}", r"\n"), "dialog"))
+    else:
+        value = value.replace("{lf}", "\n")
+    check_fit(row, value)
+    return value
 
 
 def check_fit(row, value):

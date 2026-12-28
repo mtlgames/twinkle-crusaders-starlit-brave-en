@@ -1,0 +1,4 @@
+# Survey rows that need no redraw (style keep; the reason is the text)
+4c0dbe8c9b16,ba096fb87e37,27a8855ed889	-	none	keep	-	font sheets: the engine font, handled by tools/engine.py	-
+bee804f40b31,48c5cec6fe78,8414acf27fe7,ccba20478156,37bc479194b3,096fb378ccae,815abbf249ec,a070f8c8d6ef,abaa0c25aacd,897a705cd77f,510ed6c5fc37,bfa417bd3209	-	none	keep	-	lightning bolts and energy rings around the punch, no legible lettering (D12)	-
+bf827dc373fd,7317d9b7d7f1,a407865e2f39,7a43fc372250,dd490d779113,e9849338bc0f,9721d301b7fa,4fbf48a837c7,755999e3c140,944c7f564dee,e777d2aa20a6,e27fc350e7f5	-	none	keep	-	lightning bolts and energy rings around the punch, no legible lettering (D12)	-

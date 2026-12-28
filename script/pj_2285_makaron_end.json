@@ -18,10 +18,10 @@
    281960
   ],
   "jp": "「空から流れ星が消えていく――」",
-  "en": "",
+  "en": "\"The shooting stars are fading from the sky--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2287",
@@ -30,10 +30,10 @@
    282032
   ],
   "jp": "「一緒に戦ってきた仲間達の姿も流星と同じようにして、空に溶けていく――」",
-  "en": "",
+  "en": "\"And like those stars, the friends who fought beside me are melting away into the sky--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2288",
@@ -42,10 +42,10 @@
    282068
   ],
   "jp": "「別れの言葉を交わす間もなく、自分たちの世界へと戻っていった」",
-  "en": "",
+  "en": "\"Without even time to exchange goodbyes, they returned to their own worlds.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2289",
@@ -54,10 +54,10 @@
    282096
   ],
   "jp": "「けど、僕は忘れない」",
-  "en": "",
+  "en": "\"But I will never forget.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2290",
@@ -66,10 +66,10 @@
    282124
   ],
   "jp": "「共に手を取り、死闘をくぐり抜けていった、\\n\\{勇気ある星の戦士達|ＳＴＡＲＬＩＴ　ＢＲＡＶＥＲＳ}を」",
-  "en": "",
+  "en": "\"Those brave warriors of the stars who fought hand in hand with me to the bitter end... the STARLIT BRAVERS.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2291",
@@ -78,10 +78,10 @@
    282152
   ],
   "jp": "「こうして、僕達の長い長い戦いが終わった」",
-  "en": "",
+  "en": "\"And so, our long, long battle came to an end.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2292",
@@ -90,10 +90,10 @@
    282180
   ],
   "jp": "「流星町からリ・クリエが過ぎ、ようやく真の平和が戻ったのだ」",
-  "en": "",
+  "en": "\"The Re-Create had passed from Ryusei Town, and true peace had returned at last.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2293",
@@ -102,10 +102,10 @@
    282380
   ],
   "jp": "「って、アホか！」",
-  "en": "",
+  "en": "\"What are you, an idiot!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2294",
@@ -114,10 +114,10 @@
    282456
   ],
   "jp": "「あいたっ！」",
-  "en": "",
+  "en": "\"Ow!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2295",
@@ -126,10 +126,10 @@
    282556
   ],
   "jp": "「何、私達を星に喩えてんのよ。まだ生きてるわ、失礼ね」",
-  "en": "",
+  "en": "\"What's with comparing us to stars? We're still alive, you know. How rude!\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2296",
@@ -138,10 +138,10 @@
    282592
   ],
   "jp": "「い、いや、さすがにそろそろ元の世界に戻らないと、そっちはそっちで大変なんじゃ――」",
-  "en": "",
+  "en": "\"W-Well, I mean, if you don't get back to your own worlds soon, won't things get pretty bad over there--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2297",
@@ -150,10 +150,10 @@
    282696
   ],
   "jp": "「これじゃ、ストレス解消にもならない」",
-  "en": "",
+  "en": "\"That wasn't even enough to blow off steam.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2298",
@@ -162,10 +162,10 @@
    282812
   ],
   "jp": "「あら、あなたも？　気が合うわね」",
-  "en": "",
+  "en": "\"Oh, you too? Looks like we get along.\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2299",
@@ -174,10 +174,10 @@
    282916
   ],
   "jp": "「皆さんの腕前を見て、私も少し触発されてしまいました」",
-  "en": "",
+  "en": "\"Seeing how skilled everyone is, I must admit I feel a little inspired myself.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2300",
@@ -186,10 +186,10 @@
    283000
   ],
   "jp": "「貴重なデータは多くて困ることはありませんしね」",
-  "en": "",
+  "en": "\"And one can never have too much valuable data.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2301",
@@ -198,10 +198,10 @@
    283128
   ],
   "jp": "「なになに!?　みんなでチャンバラするの!?　ボクもやるー！」",
-  "en": "",
+  "en": "\"What, what!? Are we all gonna have a sword fight!? Me too, me toooo!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2302",
@@ -210,10 +210,10 @@
    283244
   ],
   "jp": "「な、なんでしょう？　この危険な雰囲気は……」",
-  "en": "",
+  "en": "\"Oh dear, what could this be? There is something dangerous in the air...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2303",
@@ -222,10 +222,10 @@
    283388
   ],
   "jp": "「私、お腹ペコペコでもう動けない～～」",
-  "en": "",
+  "en": "\"I'm starving! I can't take another steeep...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2304",
@@ -234,10 +234,10 @@
    283480
   ],
   "jp": "「ＥＸアタックを使えば、隠し持っていたおやつを食べられるんじゃない？」",
-  "en": "",
+  "en": "\"If you used your EX Attack, couldn't you dig into your Secret Snack Stash?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2305",
@@ -246,10 +246,10 @@
    283548
   ],
   "jp": "「そこまで、煽らなくても……」",
-  "en": "",
+  "en": "\"There is no need to egg them on quite that much...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2306",
@@ -258,10 +258,10 @@
    283612
   ],
   "jp": "「ま、まずい……みんなが殺気立ってる……早くなんとかしなくちゃ……」",
-  "en": "",
+  "en": "\"Th-This is bad... Everyone's out for blood... I've got to do something, fast...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2307",
@@ -270,10 +270,10 @@
    283648
   ],
   "jp": "「う、う～～ん……」",
-  "en": "",
+  "en": "\"Nn... Nnngh...\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2308",
@@ -282,10 +282,10 @@
    283684
   ],
   "jp": "「あ、マカロン！」",
-  "en": "",
+  "en": "\"Ah, Macaroon!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2309",
@@ -294,10 +294,10 @@
    283792
   ],
   "jp": "「はっ！　あたしバイトしてたはずなのに、こんなところで何やってんだろ……」",
-  "en": "",
+  "en": "\"Huh!? I was working my shift! What am I doing in a place like this...?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2310",
@@ -306,10 +306,10 @@
    283876
   ],
   "jp": "「やはりお前も操られていたのか」",
-  "en": "",
+  "en": "\"So you too were being controlled.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2311",
@@ -318,10 +318,10 @@
    283968
   ],
   "jp": "「え？　なんのこと？」",
-  "en": "",
+  "en": "\"Huh? What're you talking about?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2312",
@@ -330,10 +330,10 @@
    284036
   ],
   "jp": "「いや、無事で何よりだ」",
-  "en": "",
+  "en": "\"No, it is nothing. I am glad that you are unharmed.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2313",
@@ -342,10 +342,10 @@
    284104
   ],
   "jp": "「むぅ……変なのっ」",
-  "en": "",
+  "en": "\"Hmph... You're weird!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2314",
@@ -354,10 +354,10 @@
    284140
   ],
   "jp": "「アゼル、マカロンが真の黒幕じゃなかったんだね」",
-  "en": "",
+  "en": "\"So Macaroon wasn't the real mastermind after all, Azel.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2315",
@@ -366,10 +366,10 @@
    284244
   ],
   "jp": "「ああ、その通りだ」",
-  "en": "",
+  "en": "\"Yes. It is just as you say.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2316",
@@ -378,10 +378,10 @@
    284344
   ],
   "jp": "「ほっ、これで私の威厳も保たれた」",
-  "en": "",
+  "en": "\"Phew. With this, my dignity remains intact.\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2317",
@@ -390,10 +390,10 @@
    284404
   ],
   "jp": "「アゼル？」",
-  "en": "",
+  "en": "\"Azel?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2318",
@@ -402,10 +402,10 @@
    284516
   ],
   "jp": "「い、いや、なんでもないっ」",
-  "en": "",
+  "en": "\"N-No, it is nothing!\"",
   "box": "dialogue",
   "speaker": "アゼル",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2319",
@@ -414,10 +414,10 @@
    284616
   ],
   "jp": "「この子が違うとしたら、いったいどこのどいつなのよ」",
-  "en": "",
+  "en": "\"If it's not this kid, then just who the heck is it?\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2320",
@@ -426,10 +426,10 @@
    284684
   ],
   "jp": "「世界に破滅と不幸を呼び起こす大魔王……」",
-  "en": "",
+  "en": "\"The Great Demon Lord who calls down ruin and misery on the world...\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2321",
@@ -438,10 +438,10 @@
    284776
   ],
   "jp": "「大魔王？　それって、お兄ちゃんのこと？」",
-  "en": "",
+  "en": "\"Great Demon Lord? You mean Big Bro?\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2322",
@@ -450,10 +450,10 @@
    284880
   ],
   "jp": "「サクラくんが？」",
-  "en": "",
+  "en": "\"Sakura-kun?\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2323",
@@ -462,10 +462,10 @@
    284984
   ],
   "jp": "「お兄ちゃんだって、一応魔王なんだし」",
-  "en": "",
+  "en": "\"Well, Big Bro IS a Demon Lord. Sort of.\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2324",
@@ -474,10 +474,10 @@
    285092
   ],
   "jp": "「ちょ、ちょっと待って。そんな勘違いされるようなこと……」",
-  "en": "",
+  "en": "\"W-Wait a second. Don't say things people could take the wrong way...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2325",
@@ -486,10 +486,10 @@
    285200
   ],
   "jp": "「そう……敵は、内にあり、と」",
-  "en": "",
+  "en": "\"I see... So the enemy was among us all along.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2326",
@@ -498,10 +498,10 @@
    285276
   ],
   "jp": "「そういえば、私みたいに最初からシンと仲間だった人もいたんじゃないかしら？」",
-  "en": "",
+  "en": "\"Come to think of it, weren't some of us, like me, on Synn's side from the very beginning?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2327",
@@ -510,10 +510,10 @@
    285344
   ],
   "jp": "「確かに。敵として剣を交えたことはなかったですね」",
-  "en": "",
+  "en": "\"Indeed. I have never crossed swords with him as an enemy.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2328",
@@ -522,10 +522,10 @@
    285436
   ],
   "jp": "「あ、あの……皆さん？　もしかして、やる気満々？」",
-  "en": "",
+  "en": "\"U-Um... Everyone? Are you, by any chance, raring to go?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2329",
@@ -534,10 +534,10 @@
    285552
   ],
   "jp": "「大丈夫ですよ。私に戦う気はありませんから」",
-  "en": "",
+  "en": "\"Do not worry. I have no intention of fighting.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2330",
@@ -546,10 +546,10 @@
    285696
   ],
   "jp": "「じゃあ、アナちゃんも敵だね♪　一緒に、エスカリボルグで――」",
-  "en": "",
+  "en": "\"Then you're an enemy too, Ana-chan~ I'll use Excalibolg on the both of you--\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2331",
@@ -558,10 +558,10 @@
    285824
   ],
   "jp": "「ひいいっ！　やっぱり戦います！」",
-  "en": "",
+  "en": "\"Eeeek! I shall fight after all!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2332",
@@ -570,10 +570,10 @@
    285968
   ],
   "jp": "「ああっ……救いの天使が……」",
-  "en": "",
+  "en": "\"Aaah... There goes my angel of mercy...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2333",
@@ -582,10 +582,10 @@
    286044
   ],
   "jp": "「さあ、大魔王咲良シン。観念することね」",
-  "en": "",
+  "en": "\"Now, Great Demon Lord Synn Sakura. Give it up.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2334",
@@ -594,10 +594,10 @@
    286148
   ],
   "jp": "「にひひっ、なんか面白そう！　あたしも、お兄ちゃんやっつけちゃうんだからっ！」",
-  "en": "",
+  "en": "\"Nihihi! This looks like fun! I'm gonna beat up Big Bro too!\"",
   "box": "dialogue",
   "speaker": "マカロン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2335",
@@ -606,10 +606,10 @@
    286396
   ],
   "jp": "「くっ、万事休すか……」",
-  "en": "",
+  "en": "\"Ngh, is this the end of the line...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2336",
@@ -618,10 +618,10 @@
    286440
   ],
   "jp": "「ちょっと待ったー！」",
-  "en": "",
+  "en": "\"Hold it right there!\"",
   "box": "dialogue",
   "speaker": "ナナカ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2337",
@@ -630,10 +630,10 @@
    286476
   ],
   "jp": "「こ、この声は――」",
-  "en": "",
+  "en": "\"Th-That voice--\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2338",
@@ -642,10 +642,10 @@
    286712
   ],
   "jp": "「流星クルセイダース、参上！」",
-  "en": "",
+  "en": "\"The Ryusei Crusaders are here!\"",
   "box": "dialogue",
   "speaker": "みんな",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2339",
@@ -654,10 +654,10 @@
    286748
   ],
   "jp": "「会長さんをいじめたら許しませんよ！」",
-  "en": "",
+  "en": "\"I won't forgive anyone who bullies Mr. President!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2340",
@@ -666,10 +666,10 @@
    286832
   ],
   "jp": "「咲良クンを倒すのは私の使命なんだから！」",
-  "en": "",
+  "en": "\"Defeating Sakura-kun is MY mission in life!\"",
   "box": "dialogue",
   "speaker": "聖沙",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2341",
@@ -678,10 +678,10 @@
    286940
   ],
   "jp": "「聖沙ちゃん……\\s02」",
-  "en": "",
+  "en": "\"Misa-chan...\\s02\"",
   "box": "dialogue",
   "speaker": "リア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2342",
@@ -690,10 +690,10 @@
    287000
   ],
   "jp": "「み、みんな……！」",
-  "en": "",
+  "en": "\"E-Everyone...!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2343",
@@ -702,10 +702,10 @@
    287036
   ],
   "jp": "「よーし！　みんながいれば、百人力だっ！」",
-  "en": "",
+  "en": "\"All right! With all of you here, I've got the strength of a hundred!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2344",
@@ -714,10 +714,10 @@
    287104
   ],
   "jp": "「威勢だけはいいようね」",
-  "en": "",
+  "en": "\"You talk big, at least.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2345",
@@ -726,10 +726,10 @@
    287188
   ],
   "jp": "「ふふん。そういうあなただって」",
-  "en": "",
+  "en": "\"Heheh. You're one to talk.\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2346",
@@ -738,10 +738,10 @@
    287256
   ],
   "jp": "「どういう意味？　あなた達には戦う理由がないでしょ」",
-  "en": "",
+  "en": "\"What do you mean? You people have no reason to fight.\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2347",
@@ -750,10 +750,10 @@
    287340
   ],
   "jp": "「理由がないなら……作るまで！」",
-  "en": "",
+  "en": "\"If there's no reason... I'll just make one!\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2348",
@@ -762,10 +762,10 @@
    287532
   ],
   "jp": "「――!!」",
-  "en": "",
+  "en": "\"--!!\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2349",
@@ -774,10 +774,10 @@
    287632
   ],
   "jp": "「りん。無闇に敵を増やして、どうするつもりですか」",
-  "en": "",
+  "en": "\"Rin. What do you hope to achieve by making enemies left and right?\"",
   "box": "dialogue",
   "speaker": "せいばー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2350",
@@ -786,10 +786,10 @@
    287716
   ],
   "jp": "「はっ!!　もしや、彼女達もジュエルトレーサー!?」",
-  "en": "",
+  "en": "\"Ah!! Could it be that these girls are Jewel Tracers as well!?\"",
   "box": "dialogue",
   "speaker": "せいばー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2351",
@@ -798,10 +798,10 @@
    287840
   ],
   "jp": "「いや、違うと思うけど\\s02」",
-  "en": "",
+  "en": "\"No, I really don't think so.\\s02\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2352",
@@ -810,10 +810,10 @@
    287976
   ],
   "jp": "「だったらどうして？」",
-  "en": "",
+  "en": "\"Then why?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2353",
@@ -822,10 +822,10 @@
    288076
   ],
   "jp": "「そう言いながら身構える。油断も隙もないお姫様ね」",
-  "en": "",
+  "en": "\"She asks, while taking a fighting stance. I can't let my guard down around you for a second, Princess.\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2354",
@@ -834,10 +834,10 @@
    288144
   ],
   "jp": "「この世界に自ら来てはみたものの、帰る手段を忘れてしまった」",
-  "en": "",
+  "en": "\"She came to this world of her own accord, only to forget the way home.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2355",
@@ -846,10 +846,10 @@
    288740
   ],
   "jp": "「知らないトコで道に迷っちゃったら、大変だもんねぇ～」",
-  "en": "",
+  "en": "\"It's just awful, getting lost someplace you don't know, huh?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2356",
@@ -858,10 +858,10 @@
    288992
   ],
   "jp": "「いてもたってもいられなくて、なんだかヤケっぱちになってきた」",
-  "en": "",
+  "en": "\"Unable to sit still any longer, she has decided to throw caution to the wind.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2357",
@@ -870,10 +870,10 @@
    289076
   ],
   "jp": "「ち、ちちっ、違うわよ！」",
-  "en": "",
+  "en": "\"N-No! That's not it!\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2358",
@@ -882,10 +882,10 @@
    289348
   ],
   "jp": "「くすっ。落ち着かないなら、体を動かしていたい。そういうことかしら？」",
-  "en": "",
+  "en": "\"Hehe. You're restless, so you would like to keep your body moving. Is that it?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2359",
@@ -894,10 +894,10 @@
    289456
   ],
   "jp": "「そうそう！　そうよ！」",
-  "en": "",
+  "en": "\"Yes, yes! That's it!\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2360",
@@ -906,10 +906,10 @@
    289636
   ],
   "jp": "「どっちも同じ意味のような気がします……」",
-  "en": "",
+  "en": "\"I have a feeling that both of those mean the same thing...\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2361",
@@ -918,10 +918,10 @@
    289744
   ],
   "jp": "「だからね！　勝負なさい！」",
-  "en": "",
+  "en": "\"And THAT'S why you're going to fight me!\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2362",
@@ -930,10 +930,10 @@
    289836
   ],
   "jp": "「ええっ!!　私達が!?　そ、そんなこと……誰もしたがりませんよ。ねえ、皆さん」",
-  "en": "",
+  "en": "\"What!? All of us!? B-But nobody would ever want to do such a thing. Isn't that right, everyone?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2363",
@@ -942,10 +942,10 @@
    289980
   ],
   "jp": "「楽しそう！」",
-  "en": "",
+  "en": "\"Sounds like fun!\"",
   "box": "dialogue",
   "speaker": "ドクロちゃん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2364",
@@ -954,10 +954,10 @@
    290132
   ],
   "jp": "「ええっ！」",
-  "en": "",
+  "en": "\"What!?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2365",
@@ -966,10 +966,10 @@
    290276
   ],
   "jp": "「ここでバトルをすれば、気になるあの人と急接近!?　恋の運勢がバッチリ上昇です♪」",
-  "en": "",
+  "en": "\"Battle here, and you'll get super close to that special someone!? Your luck in love is shooting right up~\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2366",
@@ -978,10 +978,10 @@
    290384
   ],
   "jp": "「なんて局地的な占い……」",
-  "en": "",
+  "en": "\"That's an awfully specific prediction...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2367",
@@ -990,10 +990,10 @@
    290516
   ],
   "jp": "「別にいいわよ。ギッタギタの返り討ちにしてあげる」",
-  "en": "",
+  "en": "\"Fine by me. I'll beat the lot of you to a pulp.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2368",
@@ -1002,10 +1002,10 @@
    290720
   ],
   "jp": "「うう……そう言うと思いましたわ……」",
-  "en": "",
+  "en": "\"Ohh... I just knew you would say that...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2369",
@@ -1014,10 +1014,10 @@
    290804
   ],
   "jp": "「もし私達に勝つことができたら――」",
-  "en": "",
+  "en": "\"If you manage to beat us--\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2370",
@@ -1026,10 +1026,10 @@
    291020
   ],
   "jp": "「メロンパンちょうだい！」",
-  "en": "",
+  "en": "\"Gimme some melon bread!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2371",
@@ -1038,10 +1038,10 @@
    291160
   ],
   "jp": "「やだッ！」",
-  "en": "",
+  "en": "\"No way!\"",
   "box": "dialogue",
   "speaker": "シャナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2372",
@@ -1050,10 +1050,10 @@
    291304
   ],
   "jp": "「あうー。さすがにこのままじゃ、ハラペコゲージが――」",
-  "en": "",
+  "en": "\"Awww. But at this rate, my hunger gauge is gonna--\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2373",
@@ -1062,10 +1062,10 @@
    291424
   ],
   "jp": "「予備のちーかまです」",
-  "en": "",
+  "en": "\"Here is a spare Chee-Kama.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2374",
@@ -1074,10 +1074,10 @@
    291568
   ],
   "jp": "「わーい！」",
-  "en": "",
+  "en": "\"Yaaay!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2375",
@@ -1086,10 +1086,10 @@
    291676
   ],
   "jp": "「希望の戦士というより、食欲の戦士になってきましたね」",
-  "en": "",
+  "en": "\"You are turning from a warrior of hope into something more like a warrior of appetite.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2376",
@@ -1098,10 +1098,10 @@
    291760
   ],
   "jp": "「それはそうと、なぜあなたは服を着ていないのだ？」",
-  "en": "",
+  "en": "\"That aside, why are you not wearing any clothes?\"",
   "box": "dialogue",
   "speaker": "せいばー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2377",
@@ -1110,10 +1110,10 @@
    291828
   ],
   "jp": "「精霊は、この格好が世界基準なのですよ」",
-  "en": "",
+  "en": "\"For spirits, this attire is the global standard.\"",
   "box": "dialogue",
   "speaker": "すずの",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2378",
@@ -1122,10 +1122,10 @@
    291972
   ],
   "jp": "「そ、そんな馬鹿なことっ、あるわけがない！」",
-  "en": "",
+  "en": "\"P-Preposterous! That cannot possibly be true!\"",
   "box": "dialogue",
   "speaker": "せいばー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2379",
@@ -1134,10 +1134,10 @@
    292132
   ],
   "jp": "「ちょっと二人とも！　こんな時になんて会話してるの！」",
-  "en": "",
+  "en": "\"Hey, you two! What kind of conversation is that to have at a time like this!?\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2380",
@@ -1146,10 +1146,10 @@
    292216
   ],
   "jp": "「緊張を解しているのでしょう。これから始まるバトルロワイヤルの為に」",
-  "en": "",
+  "en": "\"They must be easing the tension. In preparation for the battle royal that is about to begin.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2381",
@@ -1158,10 +1158,10 @@
    292292
   ],
   "jp": "「皆さん、楽しんでいるようにしか見えないのですが」",
-  "en": "",
+  "en": "\"To me, everyone simply appears to be having fun.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2382",
@@ -1170,10 +1170,10 @@
    292396
   ],
   "jp": "「私の占いによると、この戦いの結果は……ひいい！　怖くて言えません！」",
-  "en": "",
+  "en": "\"According to my fortune-telling, this battle will end in... Eeeek! It's too scary to say!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2383",
@@ -1182,10 +1182,10 @@
    292616
   ],
   "jp": "「だったら、運命を自分の手で切り開くしかない！　いざ出陣！　流星クルセイダース！」",
-  "en": "",
+  "en": "\"Then we'll just have to carve out our fate with our own hands! Move out, Ryusei Crusaders!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2384",
@@ -1196,10 +1196,10 @@
    293428
   ],
   "jp": "「おーー！」",
-  "en": "",
+  "en": "\"Yeaaah!\"",
   "box": "dialogue",
   "speaker": "みんな",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2385",
@@ -1208,10 +1208,10 @@
    292848
   ],
   "jp": "「みんな！　準備はいい!?」",
-  "en": "",
+  "en": "\"Everybody! Are you ready!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2386",
@@ -1220,10 +1220,10 @@
    293252
   ],
   "jp": "「気合い入れて行くわよ！」",
-  "en": "",
+  "en": "\"Let's give it all we've got!\"",
   "box": "dialogue",
   "speaker": "りん",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2387",
@@ -1232,10 +1232,10 @@
    293516
   ],
   "jp": "「こうして、リ・クリエとの戦いは終わり、流星が空から消えていった」",
-  "en": "",
+  "en": "\"And so, the battle with the Re-Create ended, and the shooting stars vanished from the sky.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2388",
@@ -1244,10 +1244,10 @@
    293560
   ],
   "jp": "「だけど、みんな元気いっぱい。きっと今まで一緒に戦ってきて、ずーっとウズウズしていたんだろう」",
-  "en": "",
+  "en": "\"But everyone's still bursting with energy. I bet they've been itching for this the whole time we were fighting together.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2389",
@@ -1256,9 +1256,9 @@
    293660
   ],
   "jp": "「そう！　僕達の、ハチャメチャなお祭り騒ぎは、まだまだ始まったばかりなんだ！」",
-  "en": "",
+  "en": "\"That's right! This wild and crazy festival of ours has only just begun!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  }
 ]

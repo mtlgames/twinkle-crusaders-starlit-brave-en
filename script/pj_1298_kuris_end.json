@@ -19,10 +19,10 @@
    164696
   ],
   "jp": "「はぁ、はぁ……も、もうダメ～～」",
-  "en": "",
+  "en": "\"Haah, haah... I-I can't go on...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1300",
@@ -31,10 +31,10 @@
    164764
   ],
   "jp": "「どうよ！　これで満足？」",
-  "en": "",
+  "en": "\"How's that! Satisfied now?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1301",
@@ -43,10 +43,10 @@
    164868
   ],
   "jp": "「うう……痛い……けど、これも修行の一つと思えば……」",
-  "en": "",
+  "en": "\"Ooh... That hurt... But if I think of it as part of my training...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1302",
@@ -55,10 +55,10 @@
    165028
   ],
   "jp": "「――そう！　これできっとみんなの運勢が良くなってるはずだもん！」",
-  "en": "",
+  "en": "\"--That's it! Now everybody's luck must have gotten better!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1303",
@@ -67,10 +67,10 @@
    165080
   ],
   "jp": "「立ち直り早！」",
-  "en": "",
+  "en": "\"That was a fast recovery!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1304",
@@ -79,10 +79,10 @@
    165180
   ],
   "jp": "「それではお待ちかね！　もう一回だけ、みんなの未来を占います！」",
-  "en": "",
+  "en": "\"And now, the moment you've been waiting for! I'll tell everybody's future one more time!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1305",
@@ -91,10 +91,10 @@
    165248
   ],
   "jp": "「でも、水晶玉はほとんど壊れてしまったのでは？」",
-  "en": "",
+  "en": "\"But didn't nearly all your crystal balls break?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1306",
@@ -103,10 +103,10 @@
    165448
   ],
   "jp": "「じゃじゃーーん！　これが本当にとっておきのラスト一個！」",
-  "en": "",
+  "en": "\"Ta-daa! This is my extra, extra special, very last one!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1307",
@@ -115,10 +115,10 @@
    165484
   ],
   "jp": "「まだあったんだ……」",
-  "en": "",
+  "en": "\"She still had another one...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1308",
@@ -127,10 +127,10 @@
    165520
   ],
   "jp": "「占い師より、手品師みたい……」",
-  "en": "",
+  "en": "\"She seems less a fortune-teller than a magician...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1309",
@@ -139,10 +139,10 @@
    165624
   ],
   "jp": "「では早速――」",
-  "en": "",
+  "en": "\"Okay, let's get started--\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1310",
@@ -151,10 +151,10 @@
    165692
   ],
   "jp": "「ちょっと待って下さい」",
-  "en": "",
+  "en": "\"Please wait a moment.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1311",
@@ -163,10 +163,10 @@
    165796
   ],
   "jp": "「推測ではありますが、占いに悪い結果が出たのは能力の問題ではないかもしれませんよ」",
-  "en": "",
+  "en": "\"This is only a hypothesis, but the bad result may not have been due to a lack of ability on your part.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1312",
@@ -175,10 +175,10 @@
    165932
   ],
   "jp": "「ここには悪意のある魔法陣が設置されています。もしかしたら、その影響で――」",
-  "en": "",
+  "en": "\"A magic circle with malicious intent has been set up here. It is possible that its influence--\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1313",
@@ -187,10 +187,10 @@
    166000
   ],
   "jp": "「悪い結果が出たのかもしれない。そういうことね」",
-  "en": "",
+  "en": "\"--caused the bad result. Is that what you mean?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1314",
@@ -199,10 +199,10 @@
    166068
   ],
   "jp": "「なるほど。そういうことなら――」",
-  "en": "",
+  "en": "\"I understand now. In that case--\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1315",
@@ -211,10 +211,10 @@
    166320
   ],
   "jp": "「ほい、いっちょあがりぃ～！」",
-  "en": "",
+  "en": "\"Hup! One magic circle, gone!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1316",
@@ -223,10 +223,10 @@
    166372
   ],
   "jp": "「よし、魔法陣を解除したぞ!!」",
-  "en": "",
+  "en": "\"All right, the magic circle's been dispelled!!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1317",
@@ -235,10 +235,10 @@
    166440
   ],
   "jp": "「これでもう不安材料は残ってないでしょ」",
-  "en": "",
+  "en": "\"Now there's nothing left to worry about, right?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1318",
@@ -247,10 +247,10 @@
    166508
   ],
   "jp": "「う、うん！　よーし、じゃあ占ってみる！」",
-  "en": "",
+  "en": "\"Y-Yeah! Okay, I'll give it a try!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1319",
@@ -259,10 +259,10 @@
    166796
   ],
   "jp": "「どれどれ……む……」",
-  "en": "",
+  "en": "\"Let's see, let's see... Hmm...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1320",
@@ -271,10 +271,10 @@
    166888
   ],
   "jp": "「あ、良かった……みんな、笑ってる……とっても幸せそう……」",
-  "en": "",
+  "en": "\"Oh, thank goodness... Everybody's smiling... You all look so happy...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1321",
@@ -283,10 +283,10 @@
    166964
   ],
   "jp": "「良かった♪　今度は素敵な結果が出たようですね」",
-  "en": "",
+  "en": "\"I am so glad~ It seems we have a lovely result this time.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1322",
@@ -295,10 +295,10 @@
    167032
   ],
   "jp": "「さっすが、クリスちゃん！」",
-  "en": "",
+  "en": "\"Way to go, Crys-chan!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1323",
@@ -307,10 +307,10 @@
    167160
   ],
   "jp": "「……あ、あれれっ!?　ちょっと待って！」",
-  "en": "",
+  "en": "\"...H-Huh!? Wait a second!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1324",
@@ -319,10 +319,10 @@
    167244
   ],
   "jp": "「みんなと一緒に、どうして私がいるの……？」",
-  "en": "",
+  "en": "\"Why am I there together with everybody...?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1325",
@@ -331,10 +331,10 @@
    167312
   ],
   "jp": "「それはきっと、あなたも導かれた勇者の一人だからです」",
-  "en": "",
+  "en": "\"That is surely because you, too, are one of the chosen heroes.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1326",
@@ -345,10 +345,10 @@
    199320
   ],
   "jp": "「え……」",
-  "en": "",
+  "en": "\"Huh...?\"",
   "box": "dialogue",
   "speaker": "クリス / 結衣 / 手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1327",
@@ -357,10 +357,10 @@
    167448
   ],
   "jp": "「ゆ、勇者……？」",
-  "en": "",
+  "en": "\"H-Heroes...?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1328",
@@ -369,10 +369,10 @@
    167516
   ],
   "jp": "「わ、私達が……？」",
-  "en": "",
+  "en": "\"U-Us...?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1329",
@@ -381,10 +381,10 @@
    167636
   ],
   "jp": "「すみません。一度、言ってみたかっただけです」",
-  "en": "",
+  "en": "\"I apologize. I simply wanted to say it once.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1330",
@@ -393,10 +393,10 @@
    167696
   ],
   "jp": "「ズコーー！」",
-  "en": "",
+  "en": "\"*Faceplant*\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1331",
@@ -405,10 +405,10 @@
    167780
   ],
   "jp": "「一緒にいらっしゃいよ。ちょっとドジっぽいけど、なかなか戦力になりそうじゃない」",
-  "en": "",
+  "en": "\"Come along with us. You seem like a bit of a klutz, but you could be pretty useful in a fight.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1332",
@@ -417,10 +417,10 @@
    167884
   ],
   "jp": "「わっ、私ドジなんかじゃないよ～っ！」",
-  "en": "",
+  "en": "\"I-I am not a klutz!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1333",
@@ -429,10 +429,10 @@
    168132
   ],
   "jp": "「あ、水晶玉が――」",
-  "en": "",
+  "en": "\"Oh, your crystal ball is--\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1334",
@@ -441,10 +441,10 @@
    168216
   ],
   "jp": "「海へ向かって一直線に――」",
-  "en": "",
+  "en": "\"--heading in a straight line for the sea--\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1335",
@@ -453,10 +453,10 @@
    168336
   ],
   "jp": "「え……あ、あっ、ああーーーー！　ま、待ってーー！　最後の一個なのにーーー！」",
-  "en": "",
+  "en": "\"Huh...? Ah, aaaah! W-Waaait! You're my very last onnne!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1336",
@@ -473,10 +473,10 @@
    293424
   ],
   "jp": "みんな",
-  "en": "",
+  "en": "Everyone",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1337",
@@ -485,10 +485,10 @@
    168788
   ],
   "jp": "チュートリアル『星河クリスタル』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Crystal Hoshikawa'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1338",
@@ -497,10 +497,10 @@
    169564
   ],
   "jp": "「電撃Ｇ'sマガジンの読者コーナーより出張してきましたー！」",
-  "en": "",
+  "en": "\"I've come all the way from the readers' corner of Dengeki G's Magazine!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1339",
@@ -509,10 +509,10 @@
    169624
   ],
   "jp": "「『おひめさまナビゲーション』から、星河クリスタルことクリスちゃんの登場だぜ！」",
-  "en": "",
+  "en": "\"From 'Ohime-sama Navigation', it's Crystal Hoshikawa, better known as Crys-chan!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1340",
@@ -521,10 +521,10 @@
    169684
   ],
   "jp": "「私は、立派な占い師になる為、占術学校の開占学園に通っている学生なのですっ」",
-  "en": "",
+  "en": "\"I'm a student at Kaisen Academy, a school for fortune-telling, and I'm training to be a first-rate fortune-teller!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1341",
@@ -533,10 +533,10 @@
    169744
   ],
   "jp": "「ということは、某褐色肌の妹みたいに、回復の呪文が優れているとかか？」",
-  "en": "",
+  "en": "\"So does that mean you're a whiz at healing spells, like a certain dark-skinned little sister?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1342",
@@ -545,10 +545,10 @@
    169880
   ],
   "jp": "「いいえ！　水晶玉をぶつけます！」",
-  "en": "",
+  "en": "\"Nope! I hit people with crystal balls!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1343",
@@ -557,10 +557,10 @@
    170048
   ],
   "jp": "「結構、痛いんだよ？」",
-  "en": "",
+  "en": "\"It hurts quite a bit, you know?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1344",
@@ -569,10 +569,10 @@
    170108
   ],
   "jp": "「なんで当てる側のお前が知ってるんだよ」",
-  "en": "",
+  "en": "\"You're the one throwing 'em. How would YOU know?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1345",
@@ -581,10 +581,10 @@
    170168
   ],
   "jp": "「たまにドジして自分に当たっちゃうんだ。えへへ」",
-  "en": "",
+  "en": "\"Sometimes I goof up and hit myself. Ehehe.\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1346",
@@ -593,10 +593,10 @@
    170236
   ],
   "jp": "「とまあ、今言ったように……こいつのＥＸは、水晶玉をぶつける連続攻撃だぜ」",
-  "en": "",
+  "en": "\"So, like she just said... her EX is a string of attacks where she pelts you with crystal balls.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1347",
@@ -605,10 +605,10 @@
    170264
   ],
   "jp": "「ごく希に、自分にも飛んできちゃう場合があるので注意してね」",
-  "en": "",
+  "en": "\"Very, very rarely, one comes flying back at me, too, so watch out, okay?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1348",
@@ -617,10 +617,10 @@
    170292
   ],
   "jp": "「本当に、たまになのか？」",
-  "en": "",
+  "en": "\"You sure it's only sometimes?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1349",
@@ -629,10 +629,10 @@
    170344
   ],
   "jp": "「たぶん！」",
-  "en": "",
+  "en": "\"Probably!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1350",
@@ -641,10 +641,10 @@
    170372
   ],
   "jp": "「おいおい……」",
-  "en": "",
+  "en": "\"Oh, brother...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1351",
@@ -653,10 +653,10 @@
    170440
   ],
   "jp": "「他にもね。水晶玉の代わりに爆弾を投げちゃうこともあるんだよ！」",
-  "en": "",
+  "en": "\"And there's more! Sometimes I throw a bomb instead of a crystal ball!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1352",
@@ -665,10 +665,10 @@
    170560
   ],
   "jp": "「なんでそんな危ねーもん持ってんだ!!」",
-  "en": "",
+  "en": "\"Why the heck are you carrying something that dangerous!?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1353",
@@ -677,10 +677,10 @@
    170636
   ],
   "jp": "「形が似てるからね～～。水晶玉が足りなくなった時に、ちょっと借りるんだ♪」",
-  "en": "",
+  "en": "\"Well, they're the same shape. When I run out of crystal balls, I just borrow a few~\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1354",
@@ -689,10 +689,10 @@
    170704
   ],
   "jp": "「爆弾は時限式になっているのか……」",
-  "en": "",
+  "en": "\"So the bombs are on a timer, huh...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1355",
@@ -701,10 +701,10 @@
    170732
   ],
   "jp": "「うん。攻撃した瞬間にはダメージがないけど、しばらくすると……」",
-  "en": "",
+  "en": "\"Yep. They don't do any damage the moment I attack, but after a little while...\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1356",
@@ -713,10 +713,10 @@
    170760
   ],
   "jp": "「すると？」",
-  "en": "",
+  "en": "\"After a little while?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1357",
@@ -725,10 +725,10 @@
    170788
   ],
   "jp": "「ドッカーーーン!!」",
-  "en": "",
+  "en": "\"KABOOOOM!!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1358",
@@ -737,10 +737,10 @@
    170832
   ],
   "jp": "「って、なるの」",
-  "en": "",
+  "en": "\"...is what happens.\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1359",
@@ -749,10 +749,10 @@
    170900
   ],
   "jp": "「時間差攻撃か。なかなか頭を混乱させやがるぜ」",
-  "en": "",
+  "en": "\"A delayed attack, eh? That's gonna scramble some brains.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1360",
@@ -761,10 +761,10 @@
    170960
   ],
   "jp": "「けど、それを解除できちゃうＥＸアタックもあるから、爆発させたくない時は時間内にお願いしまーす」",
-  "en": "",
+  "en": "\"There are EX Attacks that can defuse them, though, so if you don't want them to go off, please do it before time's up!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1361",
@@ -773,10 +773,10 @@
    171020
   ],
   "jp": "「赤い方か青い方か、さてどっち……」",
-  "en": "",
+  "en": "\"The red wire or the blue wire... Now, which one do I cut?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1362",
@@ -785,10 +785,10 @@
    171080
   ],
   "jp": "「占ってみる？」",
-  "en": "",
+  "en": "\"Want me to ask my crystal ball?\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1363",
@@ -797,10 +797,10 @@
    171200
   ],
   "jp": "「い、いいや、遠慮しとくぜ」",
-  "en": "",
+  "en": "\"N-Nah, I think I'll pass.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1364",
@@ -809,10 +809,10 @@
    171276
   ],
   "jp": "「基本性能は平均的だけど、相手の裏をかくにはもってこいだよ♪」",
-  "en": "",
+  "en": "\"My basic stats are average, but I'm perfect for catching the enemy off guard~\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1365",
@@ -821,10 +821,10 @@
    171396
   ],
   "jp": "「クリスと――」",
-  "en": "",
+  "en": "\"This was Crys and--\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1366",
@@ -833,9 +833,9 @@
    171516
   ],
   "jp": "「チュートリアルコーナーでしたーっ」",
-  "en": "",
+  "en": "\"--Tutorial Cornerrr!\"",
   "box": "dialogue",
   "speaker": "クリス",
-  "status": "todo"
+  "status": "done"
  }
 ]

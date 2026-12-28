@@ -19,10 +19,10 @@
    171844
   ],
   "jp": "「えっ、いや……ちょっとね」",
-  "en": "",
+  "en": "\"Huh? Oh, no... It's just a little something.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1369",
@@ -31,10 +31,10 @@
    171912
   ],
   "jp": "「あいつのことか？　魔王様」",
-  "en": "",
+  "en": "\"Is it about her, Demon Lord?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1370",
@@ -43,10 +43,10 @@
    171948
   ],
   "jp": "「僕の憶測がはずれてくれればいいんだよ。部屋で一人、ベッドに寝転がりながら本でも読んでいたりなんかしてさ」",
-  "en": "",
+  "en": "\"I just hope my guess turns out wrong. Maybe she's alone in her room, sprawled on her bed with a book or something.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1371",
@@ -55,10 +55,10 @@
    172016
   ],
   "jp": "「確かめたくないってわけか。もし、ここにいなかったとしたら……」",
-  "en": "",
+  "en": "\"So you'd rather not find out, huh? 'Cause if it turned out she wasn't here...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1372",
@@ -67,10 +67,10 @@
    172052
   ],
   "jp": "「いや、女子寮だから僕入れない」",
-  "en": "",
+  "en": "\"No, it's the girls' dorm, so I can't go in.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1373",
@@ -79,10 +79,10 @@
    172212
   ],
   "jp": "「ここにその、魔法陣が？」",
-  "en": "",
+  "en": "\"So the magic circle is here?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1374",
@@ -91,10 +91,10 @@
    172280
   ],
   "jp": "「はい。そのはずです」",
-  "en": "",
+  "en": "\"Yes. It should be.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1375",
@@ -103,10 +103,10 @@
    172364
   ],
   "jp": "「さっさとブチ壊して次に行くわよ」",
-  "en": "",
+  "en": "\"Let's smash it to bits already and get to the next one.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1376",
@@ -115,10 +115,10 @@
    172432
   ],
   "jp": "「あら？　あそこにいらっしゃるのは……」",
-  "en": "",
+  "en": "\"Oh? Who might that be over there...?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1377",
@@ -224,10 +224,10 @@
    292212
   ],
   "jp": "チェルシー",
-  "en": "",
+  "en": "Chelsea",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1378",
@@ -236,10 +236,10 @@
    172528
   ],
   "jp": "「ここは……一体……」",
-  "en": "",
+  "en": "\"Where... am I...?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1379",
@@ -248,10 +248,10 @@
    173076
   ],
   "jp": "「また学生さん？」",
-  "en": "",
+  "en": "\"Another student?\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1380",
@@ -260,10 +260,10 @@
    173184
   ],
   "jp": "「どんだけ制服の種類があんのよ」",
-  "en": "",
+  "en": "\"Just how many kinds of uniforms have you people GOT?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1381",
@@ -272,10 +272,10 @@
    173220
   ],
   "jp": "「なんでもかんでもうちの生徒にすりゃいいってもんじゃないけどね。それに……」",
-  "en": "",
+  "en": "\"You can't just assume everyone we meet goes to our school, you know. Besides...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1382",
@@ -284,10 +284,10 @@
    173308
   ],
   "jp": "「大丈夫。流れ星は……こっちに向かっている……」",
-  "en": "",
+  "en": "\"All is well. The shooting stars... are heading this way...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1383",
@@ -296,10 +296,10 @@
    173372
   ],
   "jp": "「流星の存在に気づいている……もしかしたら、リ・クリエのことを何か知っているのかもしれない！」",
-  "en": "",
+  "en": "\"She's noticed the shooting stars... Maybe she knows something about the Re-Create!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1384",
@@ -308,10 +308,10 @@
    173476
   ],
   "jp": "「だったら、さっさととっつかまえて尋問ね！」",
-  "en": "",
+  "en": "\"Then let's hurry up, nab her and interrogate her!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1385",
@@ -320,10 +320,10 @@
    173744
   ],
   "jp": "「ええーー!?」",
-  "en": "",
+  "en": "\"Whaaat!?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1386",
@@ -332,10 +332,10 @@
    173780
   ],
   "jp": "「ちょっとちょっと。味方かもしれないのに、物騒なことしちゃダメだって」",
-  "en": "",
+  "en": "\"Whoa, whoa. She might be on our side, so let's not do anything violent.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1387",
@@ -344,10 +344,10 @@
    173848
   ],
   "jp": "「逆に言えば、敵かもしれないわ」",
-  "en": "",
+  "en": "\"Conversely, she might be an enemy.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1388",
@@ -356,10 +356,10 @@
    173956
   ],
   "jp": "「て、敵……!?」",
-  "en": "",
+  "en": "\"A-An enemy...!?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1389",
@@ -368,10 +368,10 @@
    174024
   ],
   "jp": "「あの凛然とした出で立ち……敵だとすれば、相当厄介な相手かもしれません」",
-  "en": "",
+  "en": "\"That gallant bearing... If she is an enemy, she may prove quite a formidable opponent.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1390",
@@ -380,10 +380,10 @@
    174060
   ],
   "jp": "「そんなまさか……」",
-  "en": "",
+  "en": "\"Oh, surely not...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1391",
@@ -392,10 +392,10 @@
    174236
   ],
   "jp": "「おや？　あちらの方々は……」",
-  "en": "",
+  "en": "\"Hm? Those people over there...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1392",
@@ -404,10 +404,10 @@
    174304
   ],
   "jp": "「こ、こちらに気づきましたわ！」",
-  "en": "",
+  "en": "\"Sh-She has noticed us!\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1393",
@@ -416,10 +416,10 @@
    174372
   ],
   "jp": "「あ、あのーー！」",
-  "en": "",
+  "en": "\"E-Excuse meee!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1394",
@@ -428,10 +428,10 @@
    174524
   ],
   "jp": "「わっ……きゃああ！」",
-  "en": "",
+  "en": "\"Wah... Eeeek!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1395",
@@ -440,10 +440,10 @@
    174900
   ],
   "jp": "「あら……」",
-  "en": "",
+  "en": "\"Oh dear...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1396",
@@ -452,10 +452,10 @@
    174968
   ],
   "jp": "「何もないところで、転びましたわ……」",
-  "en": "",
+  "en": "\"She tripped... over nothing at all...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1397",
@@ -464,10 +464,10 @@
    175060
   ],
   "jp": "「凛然……ねえ……」",
-  "en": "",
+  "en": "\"'Gallant'... Riiight...\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1398",
@@ -476,10 +476,10 @@
    175096
   ],
   "jp": "「逢坂さんもびっくりなくらい、派手に転んだよ」",
-  "en": "",
+  "en": "\"That was a spectacular fall. Even Aisaka-san would be amazed.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1399",
@@ -488,10 +488,10 @@
    175240
   ],
   "jp": "「ちょっとそれどういう意味!?」",
-  "en": "",
+  "en": "\"Hey, what's that supposed to mean!?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1400",
@@ -500,10 +500,10 @@
    175332
   ],
   "jp": "「あそこまでお見事なのは、わたしもはじめて……」",
-  "en": "",
+  "en": "\"Even I've never seen anybody do it that perfectly...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1401",
@@ -512,10 +512,10 @@
    175408
   ],
   "jp": "「だ、大丈夫ですか？」",
-  "en": "",
+  "en": "\"A-Are you all right?\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1402",
@@ -524,10 +524,10 @@
    175548
   ],
   "jp": "「……！　いけません！」",
-  "en": "",
+  "en": "\"...! No, stay back!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1403",
@@ -537,10 +537,10 @@
    182608
   ],
   "jp": "「えっ!?」",
-  "en": "",
+  "en": "\"Huh!?\"",
   "box": "dialogue",
   "speaker": "アナ / 手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1404",
@@ -549,10 +549,10 @@
    175736
   ],
   "jp": "「アナちゃん、危ない！」",
-  "en": "",
+  "en": "\"Ana-chan, look out!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1405",
@@ -561,10 +561,10 @@
    175844
   ],
   "jp": "「アラート!?　周囲の魔法陣が暴走しています！」",
-  "en": "",
+  "en": "\"Alert!? The surrounding magic circle is running wild!\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1406",
@@ -573,10 +573,10 @@
    175940
   ],
   "jp": "「この感じ……エールが溢れ出ている！　みなさん、離れて！」",
-  "en": "",
+  "en": "\"This sensation... Ell is pouring out! Everyone, get away!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1407",
@@ -585,10 +585,10 @@
    176368
   ],
   "jp": "「間一髪……でしたね」",
-  "en": "",
+  "en": "\"That was... a very close call.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1408",
@@ -597,10 +597,10 @@
    176420
   ],
   "jp": "「あ、あなたは一体……」",
-  "en": "",
+  "en": "\"Wh-Who in the world are you...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1409",
@@ -609,10 +609,10 @@
    176488
   ],
   "jp": "「話は後で。今はあの――」",
-  "en": "",
+  "en": "\"We shall talk later. For now, that--\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1410",
@@ -636,10 +636,10 @@
    189020
   ],
   "jp": "ソルティア",
-  "en": "",
+  "en": "Soltia",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1411",
@@ -648,10 +648,10 @@
    176628
   ],
   "jp": "「いずれ、ここに来ると思っていたわ」",
-  "en": "",
+  "en": "\"I thought you would come here sooner or later.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1412",
@@ -660,10 +660,10 @@
    176664
   ],
   "jp": "「ソルティア……あなたがなぜ、ここに……」",
-  "en": "",
+  "en": "\"Soltia... Why are you here...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1413",
@@ -672,10 +672,10 @@
    176732
   ],
   "jp": "「魔界に戻ったはずだろうが！」",
-  "en": "",
+  "en": "\"You're supposed to have gone back to the Demon Realm!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1414",
@@ -684,10 +684,10 @@
    176800
   ],
   "jp": "「リ・クリエ……いえ、神の意志によって呼び戻された。その祈願を成就させる為に」",
-  "en": "",
+  "en": "\"I was called back by the Re-Create... No, by the will of God. In order to fulfill that prayer.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1415",
@@ -696,10 +696,10 @@
    176836
   ],
   "jp": "「神の、意志……!?」",
-  "en": "",
+  "en": "\"The will... of God!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1416",
@@ -708,10 +708,10 @@
    176940
   ],
   "jp": "「やはり、アーティファクトを狙っているのですか!?」",
-  "en": "",
+  "en": "\"So you are after the artifact, just as I thought!?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1417",
@@ -720,10 +720,10 @@
    177024
   ],
   "jp": "「ここはあなたの知る世界とは違う。けれども、その力を認識できる……ただ者ではなさそうね」",
-  "en": "",
+  "en": "\"This is not the world you know. And yet you can perceive its power... It seems you are no ordinary girl.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1418",
@@ -732,10 +732,10 @@
    177116
   ],
   "jp": "「……では、何が目的なのですか？」",
-  "en": "",
+  "en": "\"...Then what is it that you seek?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1419",
@@ -744,10 +744,10 @@
    177184
   ],
   "jp": "「これから消える方々に、話す必要があって？」",
-  "en": "",
+  "en": "\"Must I explain myself to people who are about to vanish?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1420",
@@ -756,10 +756,10 @@
    177252
   ],
   "jp": "「ケチな女ね。冥土の土産に教えなさいよ」",
-  "en": "",
+  "en": "\"What a cheapskate. C'mon, tell us. Call it a souvenir for the grave.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1421",
@@ -768,10 +768,10 @@
    177320
   ],
   "jp": "「そのまま持って帰ってもらうけれど……ね」",
-  "en": "",
+  "en": "\"Although you will be the one taking it home with you.\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1422",
@@ -780,10 +780,10 @@
    177388
   ],
   "jp": "「ふふふっ、それはどうかしら？」",
-  "en": "",
+  "en": "\"Hee hee hee. Are you so certain of that?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1423",
@@ -792,10 +792,10 @@
    177480
   ],
   "jp": "「エネルギー活性化！　どんどん肥大化しています！」",
-  "en": "",
+  "en": "\"Energy activating! It is growing larger and larger!\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1424",
@@ -804,10 +804,10 @@
    177516
   ],
   "jp": "「なんだ、これは……前に戦った時よりも……強い！」",
-  "en": "",
+  "en": "\"What is this... She's stronger... than when we fought her before!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1425",
@@ -816,10 +816,10 @@
    177584
   ],
   "jp": "「啓示を受けたのは、あの天使だけではない……神も切迫しているのかしら？」",
-  "en": "",
+  "en": "\"That angel is not the only one to have received a revelation... Could it be that God is pressed for time as well?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1426",
@@ -828,10 +828,10 @@
    177652
   ],
   "jp": "「な～～に、さっきからワケわかんないことばっかり言ってんのよ」",
-  "en": "",
+  "en": "\"What are you babbling about? You haven't made a lick of sense this whole time!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1427",
@@ -840,10 +840,10 @@
    177780
   ],
   "jp": "「メイドの土産って美味しいものなのかな？」",
-  "en": "",
+  "en": "\"Did she say we're getting gravy as a souvenir? Ooh, is it any good?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1428",
@@ -852,10 +852,10 @@
    177864
   ],
   "jp": "「きっと紅茶か何かでしょう」",
-  "en": "",
+  "en": "\"I should think one pours it over roast beef.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1429",
@@ -864,10 +864,10 @@
    177924
   ],
   "jp": "「こっちもワケがわからない」",
-  "en": "",
+  "en": "\"I can't make sense of our side, either.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1430",
@@ -876,10 +876,10 @@
    178020
   ],
   "jp": "「お喋りしている暇があって？」",
-  "en": "",
+  "en": "\"Do you really have time to chatter?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1431",
@@ -888,10 +888,10 @@
    178244
   ],
   "jp": "「きゃあっ!!」",
-  "en": "",
+  "en": "\"Eeeek!!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1432",
@@ -900,10 +900,10 @@
    178320
   ],
   "jp": "「稲羽さん！」",
-  "en": "",
+  "en": "\"Inaba-san!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1433",
@@ -912,10 +912,10 @@
    178436
   ],
   "jp": "「う、うう……痛くは……ない？　あれ？　どうなってるの……？」",
-  "en": "",
+  "en": "\"Ngh, uuugh... It doesn't... hurt? Huh? What's going on...?\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1434",
@@ -924,10 +924,10 @@
    178504
   ],
   "jp": "「あの方が、稲羽さんを護って身代わりに……」",
-  "en": "",
+  "en": "\"She shielded Inaba-san and took the blow in her place...\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1435",
@@ -936,10 +936,10 @@
    178676
   ],
   "jp": "「お怪我はありませんか？」",
-  "en": "",
+  "en": "\"Are you hurt?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1436",
@@ -948,10 +948,10 @@
    178744
   ],
   "jp": "「だ、大丈夫です。でも、あなたが……」",
-  "en": "",
+  "en": "\"I-I'm fine. But you're...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1437",
@@ -960,10 +960,10 @@
    178812
   ],
   "jp": "「ふふっ。私の魔力をまともに受けて、そう無事ではいられないはずよ」",
-  "en": "",
+  "en": "\"Hehe. You took the full force of my magic. You cannot possibly be unharmed.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1438",
@@ -972,10 +972,10 @@
    178880
   ],
   "jp": "「ええ、かなり効きました。けれど……」",
-  "en": "",
+  "en": "\"Yes, that was quite a blow. However...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1439",
@@ -984,10 +984,10 @@
    179004
   ],
   "jp": "「無傷……!?」",
-  "en": "",
+  "en": "\"Not a scratch...!?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1440",
@@ -996,10 +996,10 @@
    179088
   ],
   "jp": "「す、すごい……」",
-  "en": "",
+  "en": "\"W-Wow...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1441",
@@ -1008,10 +1008,10 @@
    179156
   ],
   "jp": "「か弱い乙女を護る盾。まさにナイト様のよう……」",
-  "en": "",
+  "en": "\"A shield to protect delicate maidens. She is just like a gallant knight...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1442",
@@ -1020,10 +1020,10 @@
    179248
   ],
   "jp": "「盾ではなく、剣です。芯の通った決して折れることのない剣」",
-  "en": "",
+  "en": "\"Not a shield, but a sword. One that is true to the core, and will never break.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1443",
@@ -1032,10 +1032,10 @@
    179316
   ],
   "jp": "「なるほど。最初に感じたとおり、ただの人間ではなさそうね」",
-  "en": "",
+  "en": "\"I see. You are no ordinary human, just as I sensed from the first.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1444",
@@ -1044,10 +1044,10 @@
    179384
   ],
   "jp": "「……だから、どうだというのです」",
-  "en": "",
+  "en": "\"...And what of it?\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1445",
@@ -1056,10 +1056,10 @@
    179464
   ],
   "jp": "「これが答えよっ！」",
-  "en": "",
+  "en": "\"THIS is my answer!\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1446",
@@ -1068,10 +1068,10 @@
    179740
   ],
   "jp": "「やっ！」",
-  "en": "",
+  "en": "\"Yah!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1447",
@@ -1080,10 +1080,10 @@
    180568
   ],
   "jp": "「はっ！」",
-  "en": "",
+  "en": "\"Hah!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1448",
@@ -1092,10 +1092,10 @@
    181612
   ],
   "jp": "「たあっ！」",
-  "en": "",
+  "en": "\"Haaah!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1449",
@@ -1104,10 +1104,10 @@
    182352
   ],
   "jp": "「凄い……魔法を全部、剣でさばききった……」",
-  "en": "",
+  "en": "\"Incredible... She cut down every last spell with her sword...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1450",
@@ -1116,10 +1116,10 @@
    182472
   ],
   "jp": "「不意打ちでなければ、問題ありません」",
-  "en": "",
+  "en": "\"As long as I am not caught off guard, it is no trouble.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1451",
@@ -1128,10 +1128,10 @@
    182540
   ],
   "jp": "「てまりん。ちょっと、これ借りる」",
-  "en": "",
+  "en": "\"Temarin. I'm borrowing this for a sec.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1452",
@@ -1140,10 +1140,10 @@
    182712
   ],
   "jp": "「くらえーー!!」",
-  "en": "",
+  "en": "\"Take thiiis!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1453",
@@ -1152,10 +1152,10 @@
    183124
   ],
   "jp": "「謙遜しちゃって。不意打ちでもしっかり反応しているじゃない」",
-  "en": "",
+  "en": "\"Quit being so modest. You react just fine when you ARE caught off guard.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1454",
@@ -1164,10 +1164,10 @@
    183268
   ],
   "jp": "「ああ……ちーかまが……もったいない……」",
-  "en": "",
+  "en": "\"Aah... The Chee-Kama... What a waste...\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1455",
@@ -1176,10 +1176,10 @@
    183460
   ],
   "jp": "「大丈夫ですよ。ほら、この通り無事です。まだ、食べられますよ」",
-  "en": "",
+  "en": "\"Do not worry. Look, it is quite safe. You can still eat it.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1456",
@@ -1188,10 +1188,10 @@
    183496
   ],
   "jp": "「わあ、きっちり人数分に切られてる……」",
-  "en": "",
+  "en": "\"My, it has been cut into exactly enough pieces for everyone...\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1457",
@@ -1200,10 +1200,10 @@
    183532
   ],
   "jp": "「おつまみサイズですね」",
-  "en": "",
+  "en": "\"They are now bite-sized bar snacks.\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1458",
@@ -1212,10 +1212,10 @@
    183676
   ],
   "jp": "「じゃあ、じゃあ、わたしの隠しもっていたおやつもー！」",
-  "en": "",
+  "en": "\"Then, then, do the snacks I've been hiding, too!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1459",
@@ -1224,10 +1224,10 @@
    183780
   ],
   "jp": "「わかりました！」",
-  "en": "",
+  "en": "\"As you wish!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1460",
@@ -1236,10 +1236,10 @@
    184172
   ],
   "jp": "「お粗末様です」",
-  "en": "",
+  "en": "\"It was nothing special.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1461",
@@ -1248,10 +1248,10 @@
    184372
   ],
   "jp": "「スナックなのに、切り口も崩れていないなんて……」",
-  "en": "",
+  "en": "\"Even the chips have perfectly clean edges... Not a single crumb...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1462",
@@ -1260,10 +1260,10 @@
    184432
   ],
   "jp": "「わーい！　みんなでわけっこしよー！」",
-  "en": "",
+  "en": "\"Yaaay! Let's all share!\"",
   "box": "dialogue",
   "speaker": "結衣",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1463",
@@ -1272,10 +1272,10 @@
    184468
   ],
   "jp": "「余ってるのは、もしかして……敵の分？」",
-  "en": "",
+  "en": "\"Are those leftover ones, by any chance... the enemy's share?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1464",
@@ -1284,10 +1284,10 @@
    184552
   ],
   "jp": "「そんなもの、いらないわ」",
-  "en": "",
+  "en": "\"I want no such thing.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1465",
@@ -1296,10 +1296,10 @@
    184644
   ],
   "jp": "「素で返されましたね」",
-  "en": "",
+  "en": "\"She gave you a perfectly serious answer.\"",
   "box": "dialogue",
   "speaker": "アナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1466",
@@ -1308,10 +1308,10 @@
    184712
   ],
   "jp": "「なんて剣さばき……本当に、ただものではない……」",
-  "en": "",
+  "en": "\"What swordsmanship... She truly is no ordinary person...\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1467",
@@ -1320,10 +1320,10 @@
    184780
   ],
   "jp": "「張り合いたくなってきましたか？」",
-  "en": "",
+  "en": "\"Are you beginning to feel competitive?\"",
   "box": "dialogue",
   "speaker": "手鞠",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1468",
@@ -1332,10 +1332,10 @@
    184892
   ],
   "jp": "「そっ、そんなこと！　い、今は、遊んでいる場合じゃないでしょうっ」",
-  "en": "",
+  "en": "\"O-Of course not! This is... This is hardly the time for games!\"",
   "box": "dialogue",
   "speaker": "フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1469",
@@ -1344,10 +1344,10 @@
    184960
   ],
   "jp": "「ええ、その通り。今はこの悪しき想いを断つことが最優先です」",
-  "en": "",
+  "en": "\"Yes, quite right. Severing these wicked feelings must come before all else.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1470",
@@ -1356,10 +1356,10 @@
    185028
   ],
   "jp": "「ノリノリだったくせに……」",
-  "en": "",
+  "en": "\"Says the girl who was totally into it...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1471",
@@ -1368,10 +1368,10 @@
    185096
   ],
   "jp": "「私は、ソルティア。あなたは？」",
-  "en": "",
+  "en": "\"I am Soltia. And you?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1472",
@@ -1380,10 +1380,10 @@
    185164
   ],
   "jp": "「神殿騎士、チェルシー・アーコット」",
-  "en": "",
+  "en": "\"Chelsea Arcot, temple knight.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1473",
@@ -1392,10 +1392,10 @@
    185340
   ],
   "jp": "「ここで、あなたを止めなければ、大変なことになる。エールがそう教えてくれています」",
-  "en": "",
+  "en": "\"If I do not stop you here, something terrible will happen. Ell is telling me so.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1474",
@@ -1404,10 +1404,10 @@
    185408
   ],
   "jp": "「ふふっ……ようやく理解したようね。今、全世界が置かれている状況を」",
-  "en": "",
+  "en": "\"Hehe... So you finally understand the position the entire world is in.\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1475",
@@ -1416,10 +1416,10 @@
    185476
   ],
   "jp": "「たとえ私が消えても想いは他に紡がれている。けど、あなた達はどうかしら？」",
-  "en": "",
+  "en": "\"Even if I vanish, these feelings already live on in others. But can the same be said of you?\"",
   "box": "dialogue",
   "speaker": "ソルティア",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1476",
@@ -1428,10 +1428,10 @@
    185544
   ],
   "jp": "「勝ちます……絶対に」",
-  "en": "",
+  "en": "\"We will win... No matter what.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1477",
@@ -1440,10 +1440,10 @@
    185612
   ],
   "jp": "「あんた、またすっ転ばないでよ」",
-  "en": "",
+  "en": "\"Hey, you. Don't go falling on your face again.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1478",
@@ -1452,10 +1452,10 @@
    185724
   ],
   "jp": "「だ、大丈夫ですっ！」",
-  "en": "",
+  "en": "\"I-I will be fine!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1479",
@@ -1464,10 +1464,10 @@
    185764
   ],
   "jp": "チュートリアル『チェルシー・アーコット』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Chelsea Arcot'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1480",
@@ -1476,10 +1476,10 @@
    186564
   ],
   "jp": "「さあ、ストーリーも中盤に来て、待望のタンカーが登場だ！　盾来た！　これで勝つぜ！」",
-  "en": "",
+  "en": "\"All right, we're halfway through the story, and here comes the tank you've been waitin' for! Our shield has arrived! We've got this!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1481",
@@ -1488,10 +1488,10 @@
    186660
   ],
   "jp": "「シールドは持っていませんけどね」",
-  "en": "",
+  "en": "\"I do not actually carry a shield, though.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1482",
@@ -1500,10 +1500,10 @@
    186736
   ],
   "jp": "「騎士というだけあって、チェルシーは防御力がかなり高い」",
-  "en": "",
+  "en": "\"She's a knight, all right. Chelsea's defense is seriously high.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1483",
@@ -1512,10 +1512,10 @@
    186796
   ],
   "jp": "「また、通常攻撃による押し戻しも、ある程度耐えることができます」",
-  "en": "",
+  "en": "\"I can also hold my ground to some extent when a normal attack would push me back.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1484",
@@ -1524,10 +1524,10 @@
    186856
   ],
   "jp": "「更に攻撃力も高く、攻守共に万能な立ち回りを可能にしたキャラクターだぞ」",
-  "en": "",
+  "en": "\"Her attack is high to boot, so she's an all-rounder who can handle both offense and defense.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1485",
@@ -1536,10 +1536,10 @@
    186952
   ],
   "jp": "「ただし、欠点としては詠唱が遅いので、魔法Ｌｖの張り合いで苦戦することが多いです」",
-  "en": "",
+  "en": "\"I am slow to Charge, however, so I often struggle to match my opponent's magic LV.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1486",
@@ -1548,10 +1548,10 @@
    187028
   ],
   "jp": "「つーわけで、ＥＸアタックの紹介だ。チェルシーならではの個性的な技を期待しているぜ」",
-  "en": "",
+  "en": "\"So, on to the EX Attacks. I'm expectin' some real unique moves that only Chelsea could pull off.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1487",
@@ -1560,10 +1560,10 @@
    187096
   ],
   "jp": "「まず一つ目は『ディバイン・スラッシュ』」",
-  "en": "",
+  "en": "\"The first is 'Divine Slash'.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1488",
@@ -1572,10 +1572,10 @@
    187124
   ],
   "jp": "「ダメージを与える技ですが、相手がバリアを張っている場合は、それを破壊することができるんです」",
-  "en": "",
+  "en": "\"It deals damage, but if the opponent has a Barrier up, it can destroy that as well.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1489",
@@ -1584,10 +1584,10 @@
    187152
   ],
   "jp": "「また、防御力が高い相手にも普通にダメージを与えることが出来るぞ」",
-  "en": "",
+  "en": "\"It'll also deal regular damage to enemies with high defense.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1490",
@@ -1596,10 +1596,10 @@
    187212
   ],
   "jp": "「そして二つ目は『シャイニング・ルーラー』。一見、普通にＨＰを回復する技のように見えるのですが……」",
-  "en": "",
+  "en": "\"And the second is 'Shining Ruler'. At first glance, it looks like an ordinary move that restores HP, but...\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1491",
@@ -1608,10 +1608,10 @@
    187240
   ],
   "jp": "「タンカーの醍醐味といえば、敵の攻撃から味方を『かばう』ことだな」",
-  "en": "",
+  "en": "\"The real joy of playin' a tank is gettin' to 'cover' your allies from enemy attacks.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1492",
@@ -1620,10 +1620,10 @@
    187268
   ],
   "jp": "「この技には『かばう』に近い効果が付加されています」",
-  "en": "",
+  "en": "\"This move comes with an effect much like 'cover'.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1493",
@@ -1632,10 +1632,10 @@
    187296
   ],
   "jp": "「仲間が攻撃対象に選ばれても、チェルシーが身代わりになって攻撃を受けてくれるのさ」",
-  "en": "",
+  "en": "\"Even if an ally gets targeted, Chelsea steps in and takes the hit for 'em.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1494",
@@ -1644,10 +1644,10 @@
    187324
   ],
   "jp": "「防御力が高いので、他の人よりダメージを抑えることが出来るんですよ」",
-  "en": "",
+  "en": "\"My defense is high, so I can keep the damage lower than the others could.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1495",
@@ -1656,10 +1656,10 @@
    187392
   ],
   "jp": "「だが、何度も攻撃を受けるとかばいきれなくなっちまうからな」",
-  "en": "",
+  "en": "\"But if she takes too many hits, she won't be able to cover anybody anymore.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1496",
@@ -1668,10 +1668,10 @@
    187452
   ],
   "jp": "「また、ランブルの時は『かばうことが出来ません』から、注意して下さいね」",
-  "en": "",
+  "en": "\"Also, please take care: I 'cannot cover anyone' during a Rumble.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1497",
@@ -1680,10 +1680,10 @@
    187512
   ],
   "jp": "「ターゲットが固定されちまうってのは、相手にとっては戦略を邪魔されることになるからな。かなり厄介だぜ」",
-  "en": "",
+  "en": "\"Forcin' the other side to target Chelsea really messes up their strategy. That's a pain for 'em.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1498",
@@ -1692,10 +1692,10 @@
    187572
   ],
   "jp": "「『かばう』の効果時間は、かばいきれなくなるか、私の次回行動時までです」",
-  "en": "",
+  "en": "\"The 'cover' effect lasts until I can no longer keep it up, or until my next action.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1499",
@@ -1704,10 +1704,10 @@
    187632
   ],
   "jp": "「戦況を見極めて使うことが肝心ですね！」",
-  "en": "",
+  "en": "\"The key is to read the flow of battle before using it!\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1500",
@@ -1716,10 +1716,10 @@
    187692
   ],
   "jp": "「んでよ。チェルシーは、どこの世界からやってきたんだ？」",
-  "en": "",
+  "en": "\"So, Chelsea. What world did you come from?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1501",
@@ -1728,10 +1728,10 @@
    187752
   ],
   "jp": "「ファンタジーの世界を舞台にした、祝福の鐘鳴り響くＡＶＧ『祝福のカンパネラ』より、飛び出してきました」",
-  "en": "",
+  "en": "\"I leapt out of 'Shukufuku no Campanella', an adventure game set in a world of fantasy, where bells of blessing ring out.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1502",
@@ -1740,10 +1740,10 @@
    187848
   ],
   "jp": "「流星つながりで、クルくるとは仲良しなんだぜ！」",
-  "en": "",
+  "en": "\"It's got shootin' stars too, so it's great pals with KuruKuru!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1503",
@@ -1752,10 +1752,10 @@
    187924
   ],
   "jp": "「興味を持たれた方は、是非プレイしてみて下さいね」",
-  "en": "",
+  "en": "\"If it has caught your interest, please do give it a try.\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1504",
@@ -1764,9 +1764,9 @@
    188044
   ],
   "jp": "「チェルシーと――」",
-  "en": "",
+  "en": "\"This was Chelsea and--\"",
   "box": "dialogue",
   "speaker": "チェルシー",
-  "status": "todo"
+  "status": "done"
  }
 ]

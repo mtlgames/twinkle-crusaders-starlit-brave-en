@@ -19,10 +19,10 @@
    75136
   ],
   "jp": "「ん……？」",
-  "en": "",
+  "en": "\"Hm...?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "472",
@@ -31,10 +31,10 @@
    75264
   ],
   "jp": "「わあああ!!」",
-  "en": "",
+  "en": "\"Waaaah!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "473",
@@ -43,10 +43,10 @@
    75352
   ],
   "jp": "「あれ、あの車は……」",
-  "en": "",
+  "en": "\"Huh? That car...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "474",
@@ -67,10 +67,10 @@
    85368
   ],
   "jp": "リースリング",
-  "en": "",
+  "en": "Riesling",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "475",
@@ -79,10 +79,10 @@
    75492
   ],
   "jp": "「……ご無礼」",
-  "en": "",
+  "en": "\"...I beg your pardon.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "476",
@@ -91,10 +91,10 @@
    75644
   ],
   "jp": "「ちょっと危ないじゃない！」",
-  "en": "",
+  "en": "\"Hey, watch where you're going! That was dangerous!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "477",
@@ -103,10 +103,10 @@
    75720
   ],
   "jp": "「申し訳ございません。非常事態が故、可及的速やかにシン様の元へと向かわなければならないものでして」",
-  "en": "",
+  "en": "\"My sincere apologies. In view of the emergency, I was obliged to reach Synn-sama with all possible haste.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "478",
@@ -115,10 +115,10 @@
    75756
   ],
   "jp": "「それって、まさか……」",
-  "en": "",
+  "en": "\"Wait, does that mean...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "479",
@@ -187,10 +187,10 @@
    395840
   ],
   "jp": "ロロット",
-  "en": "",
+  "en": "Lolotte",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "480",
@@ -199,10 +199,10 @@
    75912
   ],
   "jp": "「か、会長さーーん！」",
-  "en": "",
+  "en": "\"M-Mr. Presideeent!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "481",
@@ -211,10 +211,10 @@
    76032
   ],
   "jp": "「ろ、ロロット!?」",
-  "en": "",
+  "en": "\"L-Lolotte!?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "482",
@@ -223,10 +223,10 @@
    76160
   ],
   "jp": "「良かった、ご無事だったんですね」",
-  "en": "",
+  "en": "\"Oh, thank goodness. You're safe and sound!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "483",
@@ -235,10 +235,10 @@
    76212
   ],
   "jp": "「ま、まあ、なんとか、ね」",
-  "en": "",
+  "en": "\"W-Well, yeah. More or less.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "484",
@@ -247,10 +247,10 @@
    76296
   ],
   "jp": "「ちょっと誰なの、この子。羽」",
-  "en": "",
+  "en": "\"Hey, who's this girl supposed to be? And what's with the wings?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "485",
@@ -259,10 +259,10 @@
    76424
   ],
   "jp": "「て、天使じゃありませんからねっ」",
-  "en": "",
+  "en": "\"J-Just so you know, I am NOT an angel!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "486",
@@ -271,10 +271,10 @@
    76568
   ],
   "jp": "「誰もそんなこと言ってないっつうの」",
-  "en": "",
+  "en": "\"Nobody said you were!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "487",
@@ -283,10 +283,10 @@
    76620
   ],
   "jp": "「大丈夫だよ、隠さなくても。この人は、僕と一緒に戦ってくれている仲間だから」",
-  "en": "",
+  "en": "\"It's all right, you don't have to hide it. She's on our side. We've been fighting together.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "488",
@@ -295,10 +295,10 @@
    76712
   ],
   "jp": "「そ、そうなのですか。それなら安心ですね」",
-  "en": "",
+  "en": "\"O-Oh, is that so? Then I can rest easy.\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "489",
@@ -307,10 +307,10 @@
    76780
   ],
   "jp": "「逢坂大河よ」",
-  "en": "",
+  "en": "\"I'm Taiga Aisaka.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "490",
@@ -319,10 +319,10 @@
    76908
   ],
   "jp": "「ほほ～～タイガーさんですか」",
-  "en": "",
+  "en": "\"Ohooo, so you're Tiger-san!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "491",
@@ -331,10 +331,10 @@
    76992
   ],
   "jp": "「お嬢様。タイガーとは『虎』を訳した意味でございます」",
-  "en": "",
+  "en": "\"My lady. 'Tiger' is the English word for that large, striped beast of prey.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "492",
@@ -343,10 +343,10 @@
    77060
   ],
   "jp": "「なるほど。これはまさに前門の虎、肛門のタイガーというやつですね」",
-  "en": "",
+  "en": "\"Oho! So this is the famous tiger at the front door and Taiga at the back passage!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "493",
@@ -355,10 +355,10 @@
    77188
   ],
   "jp": "「って、お尻の穴ですかぁ!?」",
-  "en": "",
+  "en": "\"Wait, do you mean a BUTT!?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "494",
@@ -368,10 +368,10 @@
    157868
   ],
   "jp": "「なっ!!」",
-  "en": "",
+  "en": "\"Wha--!!\"",
   "box": "dialogue",
   "speaker": "大河 / フィーナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "495",
@@ -380,10 +380,10 @@
    77408
   ],
   "jp": "「だ、だめですよぉ……そんなところは……」",
-  "en": "",
+  "en": "\"Y-You mustn't... Not in a place like that...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "496",
@@ -392,10 +392,10 @@
    77444
   ],
   "jp": "「いつもはスルーさせてもらってるけどね。今回は言っておくよ。それ、ひどい誤解だから」",
-  "en": "",
+  "en": "\"I usually let these slide, but this time I have to say it. You've got that horribly, horribly wrong.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "497",
@@ -404,10 +404,10 @@
    77588
   ],
   "jp": "「なぁるほど……さすがスケベ犬の知り合いといったところね……」",
-  "en": "",
+  "en": "\"I seeee... Just what I'd expect from a friend of the pervy dog...\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "498",
@@ -416,10 +416,10 @@
    77656
   ],
   "jp": "「あ、逢坂さん……落ち着いて、ね？」",
-  "en": "",
+  "en": "\"A-Aisaka-san... Let's stay calm, okay?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "499",
@@ -428,10 +428,10 @@
    77768
   ],
   "jp": "「せめて前門のタイガーさんの方が……け、けどそっちはそっちで……あわわわ\\s03」",
-  "en": "",
+  "en": "\"If Tiger-san would at least use the front... B-But then the front is also rather... Awawawa\\s03\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "500",
@@ -440,10 +440,10 @@
    77912
   ],
   "jp": "「だぁああああああ!!」",
-  "en": "",
+  "en": "\"Graaaaaaaaah!!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "501",
@@ -452,10 +452,10 @@
    78064
   ],
   "jp": "「ひええええええ!!」",
-  "en": "",
+  "en": "\"Eeeeeeeeek!!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "502",
@@ -464,10 +464,10 @@
    78280
   ],
   "jp": "「と、トントロが……」",
-  "en": "",
+  "en": "\"T-Tontoro just...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "503",
@@ -476,10 +476,10 @@
    78432
   ],
   "jp": "「あ、あう～～落ちちゃいました……」",
-  "en": "",
+  "en": "\"A-Auuu... I dropped him...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "504",
@@ -488,10 +488,10 @@
    78524
   ],
   "jp": "「あの抱えてた豚って、貯金箱だったんだ」",
-  "en": "",
+  "en": "\"So that pig you were hugging was a piggy bank.\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "505",
@@ -500,10 +500,10 @@
    78592
   ],
   "jp": "「お嬢様、ご安心下さい。このリースリング遠山めの手にかかれば――」",
-  "en": "",
+  "en": "\"Fear not, my lady. In the hands of Riesling Toyama--\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "506",
@@ -512,10 +512,10 @@
    78848
   ],
   "jp": "「この通りでございます」",
-  "en": "",
+  "en": "\"--it is as good as new.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "507",
@@ -524,10 +524,10 @@
    78992
   ],
   "jp": "「凄い、凄い！　もっかい見せて」",
-  "en": "",
+  "en": "\"Wow, that's amazing! Do it again, do it again!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "508",
@@ -546,10 +546,10 @@
    284812
   ],
   "jp": "「え？」",
-  "en": "",
+  "en": "\"Huh?\"",
   "box": "dialogue",
   "speaker": "シン / 結衣 / パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "509",
@@ -558,10 +558,10 @@
    79260
   ],
   "jp": "「ちょ――!!」",
-  "en": "",
+  "en": "\"Wai--!!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "510",
@@ -570,10 +570,10 @@
    79516
   ],
   "jp": "「フ……」",
-  "en": "",
+  "en": "\"Heh...\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "511",
@@ -582,10 +582,10 @@
    79668
   ],
   "jp": "「なかなか、やるわね……じゃあ、これならどうかしら！」",
-  "en": "",
+  "en": "\"You're... pretty good. Okay, then how about THIS!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "512",
@@ -594,10 +594,10 @@
    79788
   ],
   "jp": "「どんなものでも――全て元通りに！」",
-  "en": "",
+  "en": "\"Whatever it may be-- I shall restore it to perfect order!\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "513",
@@ -606,10 +606,10 @@
    80216
   ],
   "jp": "「あ、あの、二人とも……」",
-  "en": "",
+  "en": "\"Um, excuse me, you two...\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "514",
@@ -618,10 +618,10 @@
    80764
   ],
   "jp": "「会長さぁん……私のトントロがぁ……」",
-  "en": "",
+  "en": "\"Mr. Presideeent... My poor Tontoro...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "515",
@@ -630,10 +630,10 @@
    80884
   ],
   "jp": "「おいおい。今は、こんな事してる場合じゃないんだぜ？」",
-  "en": "",
+  "en": "\"Hey, hey. This ain't exactly the time to be messin' around, y'know?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "516",
@@ -642,10 +642,10 @@
    80968
   ],
   "jp": "「そうですよ！　流れ星がまた降り始めているんです！　エミリナがとても不安そうにしていたから……」",
-  "en": "",
+  "en": "\"That's right! The shooting stars have started falling again! Emilina looked so very worried about it, so...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "517",
@@ -654,10 +654,10 @@
    81012
   ],
   "jp": "「飛び出して来た。というわけだね」",
-  "en": "",
+  "en": "\"So you came flying out here to see us.\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "518",
@@ -666,10 +666,10 @@
    81116
   ],
   "jp": "「は、はいっ。それはもう、いてもたってもいられなくって」",
-  "en": "",
+  "en": "\"Y-Yes! I simply couldn't sit still a moment longer!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "519",
@@ -678,10 +678,10 @@
    81168
   ],
   "jp": "「僕達も、その原因を探っているんだ。ロロットも、来てくれるかい？」",
-  "en": "",
+  "en": "\"We're looking into the cause of it, too. Would you come with us, Lolotte?\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "520",
@@ -690,10 +690,10 @@
    81332
   ],
   "jp": "「もちろんです！　一緒に、行きましょう！」",
-  "en": "",
+  "en": "\"But of course! Let us all go together!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "521",
@@ -702,10 +702,10 @@
    81776
   ],
   "jp": "「どうよ！　これなら！」",
-  "en": "",
+  "en": "\"How about that! Let's see you fix him NOW!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "522",
@@ -714,10 +714,10 @@
    81888
   ],
   "jp": "「ぐっ……これ以上は……」",
-  "en": "",
+  "en": "\"Ngh... Any more than this and...\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "523",
@@ -726,10 +726,10 @@
    82008
   ],
   "jp": "「ま、参りました」",
-  "en": "",
+  "en": "\"I-I concede.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "524",
@@ -738,10 +738,10 @@
    82152
   ],
   "jp": "「やった……勝ったわ！」",
-  "en": "",
+  "en": "\"Yes...! I win!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "525",
@@ -777,10 +777,10 @@
    268108
   ],
   "jp": "ヘレナ",
-  "en": "",
+  "en": "Helena",
   "box": "speaker",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "526",
@@ -789,10 +789,10 @@
    82296
   ],
   "jp": "「玉砕！　粉砕！　大喝采！　記念にこのトロフィーをあげるわ！」",
-  "en": "",
+  "en": "\"Smashed! Crushed! A standing ovation! Here, have a trophy to remember it by!\"",
   "box": "dialogue",
   "speaker": "ヘレナ",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "527",
@@ -801,10 +801,10 @@
    82372
   ],
   "jp": "「今は要りませんから、それ！」",
-  "en": "",
+  "en": "\"We really don't need one of those right now!\"",
   "box": "dialogue",
   "speaker": "シン",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "528",
@@ -813,10 +813,10 @@
    82516
   ],
   "jp": "「はうう～～。トントロがぁ……なんとも悲惨な姿に」",
-  "en": "",
+  "en": "\"Hauuu... My Tontoro... Just look at the tragic state he's in...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "529",
@@ -825,10 +825,10 @@
    82608
   ],
   "jp": "「大丈夫ですよ、お嬢様。これなら、まだ直せますから」",
-  "en": "",
+  "en": "\"Do not worry, my lady. In this condition, he can still be mended.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "530",
@@ -837,10 +837,10 @@
    82692
   ],
   "jp": "「えっ、じゃあ負けを認めたのは……」",
-  "en": "",
+  "en": "\"Oh! Then the reason you admitted defeat was...\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "531",
@@ -849,10 +849,10 @@
    82760
   ],
   "jp": "「私のプライドよりも、トントロの方が大事です」",
-  "en": "",
+  "en": "\"Tontoro is of far greater importance than my pride.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "532",
@@ -861,10 +861,10 @@
    82836
   ],
   "jp": "「だったら、最初から張り合うんじゃねーよ」",
-  "en": "",
+  "en": "\"Then don't turn it into a contest in the first place!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "533",
@@ -873,10 +873,10 @@
    82904
   ],
   "jp": "「この執事。なかなか凄腕ね。一緒に来てもらえれば、力強いんじゃない？」",
-  "en": "",
+  "en": "\"This butler's got some serious skills. Wouldn't he be a big help if he came along?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "534",
@@ -885,10 +885,10 @@
    83008
   ],
   "jp": "「もちろんです。このリースリング遠山、身も心もお嬢様にお仕えするものでありますから」",
-  "en": "",
+  "en": "\"But of course. I, Riesling Toyama, am devoted to the service of my lady, body and soul.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "535",
@@ -897,10 +897,10 @@
    83092
   ],
   "jp": "「えっ。てことは、この子も一緒に戦うっていうの？」",
-  "en": "",
+  "en": "\"Huh? You mean this girl's going to fight with us, too?\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "536",
@@ -909,10 +909,10 @@
    83196
   ],
   "jp": "「ロロット・ローゼンクロイツと申します。よろしくですよ～」",
-  "en": "",
+  "en": "\"I am Lolotte Rosenkreuz. So very pleased to meet you~\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "537",
@@ -921,10 +921,10 @@
    83280
   ],
   "jp": "「ま、壁ぐらいにはなりそうね。じゃ、遊んでないでさっさと行くわよ、馬鹿プードル！」",
-  "en": "",
+  "en": "\"Well, I guess she'll do for a wall. Now quit goofing off and let's get moving, you stupid poodle!\"",
   "box": "dialogue",
   "speaker": "大河",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "538",
@@ -933,10 +933,10 @@
    83408
   ],
   "jp": "「ロロットですってばあ！」",
-  "en": "",
+  "en": "\"I told you, it's Lolotte!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "539",
@@ -945,10 +945,10 @@
    83472
   ],
   "jp": "チュートリアル『ロロット・ローゼンクロイツ』を見ますか？",
-  "en": "",
+  "en": "View the tutorial 'Lolotte Rosenkreuz'?",
   "box": "dialogue",
   "speaker": "",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "540",
@@ -957,10 +957,10 @@
    84392
   ],
   "jp": "「本編をプレイしていない人でも安心設計のこのコーナー」",
-  "en": "",
+  "en": "\"Welcome to the corner where even folks who've never played the main game can follow along!\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "541",
@@ -969,10 +969,10 @@
    84488
   ],
   "jp": "「この私、ロロット・ローゼンクロイツについてご紹介いたします～」",
-  "en": "",
+  "en": "\"Allow me to introduce you to none other than myself, Lolotte Rosenkreuz~\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "542",
@@ -981,10 +981,10 @@
    84564
   ],
   "jp": "「天使のＥＸ技は２つ。『セラフィックウィスパー』と『アブソリュートティアーズ』だぜ」",
-  "en": "",
+  "en": "\"The angel's got two EX Attacks: 'Seraphic Whisper' and 'Absolute Tears'.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "543",
@@ -993,10 +993,10 @@
    84632
   ],
   "jp": "「『セラフィックウィスパー』は、ＨＰを回復し、気絶状態とＳＴＵＮゲージも回復します」",
-  "en": "",
+  "en": "\"'Seraphic Whisper' restores HP, clears STUN and replenishes the STUN gauge.\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "544",
@@ -1005,10 +1005,10 @@
    84660
   ],
   "jp": "「異常状態も回復できる、まさにヒーラーのエキスパートだぜ」",
-  "en": "",
+  "en": "\"It heals status ailments, too. When it comes to healers, she's a real expert.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "545",
@@ -1017,10 +1017,10 @@
    84688
   ],
   "jp": "「これが天使の為せる技なのです」",
-  "en": "",
+  "en": "\"Such are the wonders that only an angel can work!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "546",
@@ -1029,10 +1029,10 @@
    84748
   ],
   "jp": "「『アブソリュートティアーズ』は、何回かまで全ての攻撃を完全に無効化するバリアを張るぜ」",
-  "en": "",
+  "en": "\"'Absolute Tears' puts up a Barrier that completely cancels every attack, up to a set number of hits.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "547",
@@ -1041,10 +1041,10 @@
    84776
   ],
   "jp": "「ランブルアタックだろうが、ユニゾンアタックであろうが、なんでもこいなのですよ」",
-  "en": "",
+  "en": "\"Be it a Rumble Attack or a Unison Attack, I say bring them all on!\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "548",
@@ -1053,10 +1053,10 @@
    84804
   ],
   "jp": "「ただし、バリアを破壊するＥＸアタックには効果がないぞ」",
-  "en": "",
+  "en": "\"But watch out. It's no good against EX Attacks that break Barriers.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "549",
@@ -1065,10 +1065,10 @@
    84872
   ],
   "jp": "「天使とはいえ、完全ではありませんもの」",
-  "en": "",
+  "en": "\"Even an angel is not perfect, you know.\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "550",
@@ -1077,10 +1077,10 @@
    84932
   ],
   "jp": "「ちっ、色々と開き直ってやがる」",
-  "en": "",
+  "en": "\"Tch. She's not even tryin' to hide it anymore.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "551",
@@ -1089,10 +1089,10 @@
    84992
   ],
   "jp": "「これら二つのＥＸアタックを状況に応じて使い分けて下さいね」",
-  "en": "",
+  "en": "\"Please choose between these two EX Attacks to suit the situation, all right?\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "552",
@@ -1101,10 +1101,10 @@
    85060
   ],
   "jp": "「それに加えて、執事のリースリング遠山がアシストとして参加するぜ」",
-  "en": "",
+  "en": "\"On top of that, her butler, Riesling Toyama, joins in as an Assist.\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "553",
@@ -1113,10 +1113,10 @@
    85088
   ],
   "jp": "「じいやのダブルショットはとっても強いのですよ」",
-  "en": "",
+  "en": "\"My dear old butler's Double Shot is ever so strong, you know~\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "554",
@@ -1125,10 +1125,10 @@
    85216
   ],
   "jp": "「ロロットと――」",
-  "en": "",
+  "en": "\"This was Lolotte and--\"",
   "box": "dialogue",
   "speaker": "ロロット",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "555",
@@ -1137,10 +1137,10 @@
    85372
   ],
   "jp": "「チュートリアルコーナーでございました」",
-  "en": "",
+  "en": "\"--Tutorial Corner, if you please.\"",
   "box": "dialogue",
   "speaker": "リースリング",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "556",
@@ -1149,9 +1149,9 @@
    85472
   ],
   "jp": "「って、いたのかよ!?」",
-  "en": "",
+  "en": "\"Wait, you were here the whole time!?\"",
   "box": "dialogue",
   "speaker": "パッキー",
-  "status": "todo"
+  "status": "done"
  }
 ]

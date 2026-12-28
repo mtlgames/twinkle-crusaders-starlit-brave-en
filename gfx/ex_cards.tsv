@@ -1,0 +1,250 @@
+ids	rect	erase	style	align	text	opts
+# tutorial cards: name pill, attack name (white, then tinted yellow by tools/gfx_ex_cards.py), rules
+ca677bf580b2	-	py	-	-	-	-
+ca677bf580b2	17,11,124,13	none	ex_cards_p_yellow	cm	Misa's Extra Attack	-
+ca677bf580b2	184,7,189,25	none	ex_cards_t_yellow	cm	Noblesse Razor	-
+ca677bf580b2	-	py	-	-	-	-
+ca677bf580b2	185,33,188,103	none	ex_cards_body	lt	Strike first to win! To seize the\ninitiative early on, use this Extra\nAttack.\nA combo attack that adds up to 5\nHITs to the RUSH count!\nIt can also greatly lower the enemy's\nSTUN gauge.	-
+69a4cc866e0e	-	py	-	-	-	-
+69a4cc866e0e	17,11,124,13	none	ex_cards_p_red	cm	Nanaka's Extra Attack	-
+69a4cc866e0e	184,7,189,25	none	ex_cards_t_red	cm	Raging Nova	-
+69a4cc866e0e	-	py	-	-	-	-
+69a4cc866e0e	185,33,188,103	none	ex_cards_body	lt	The Crusaders' damage dealer.\nNanaka-chan's gonna blast 'em!\nDeals heavy damage worth 2 to 3\ntimes normal!\nIt can lower the enemy's STUN\ngauge, too.	-
+d687360481f4	-	py	-	-	-	-
+d687360481f4	17,11,124,13	none	ex_cards_p_lblue	cm	Lolotte's Extra Attack	-
+d687360481f4	184,7,189,25	none	ex_cards_t_lblue	cm	Seraphic Whisper	-
+d687360481f4	-	py	-	-	-	-
+d687360481f4	185,33,188,103	none	ex_cards_body	lt	An Extra Attack that plays a healer\nrole.\nTrue to a healing angel, it restores at\nleast 20% and up to 100% of max\nHP!\nIt can also raise allies' STUN gauges\nor cure a current STUN.	-
+4a776dd198f3	-	py	-	-	-	-
+4a776dd198f3	17,11,124,13	none	ex_cards_p_green	cm	Ria's Extra Attack	-
+4a776dd198f3	184,7,189,25	none	ex_cards_t_green	cm	Cardinal Brightia	-
+4a776dd198f3	-	py	-	-	-	-
+4a776dd198f3	185,33,188,103	none	ex_cards_body	lt	An Extra Attack that uses a gentle\nlight to halt boss-class enemies.\nOn top of damage, it lowers the\nenemy's STUN gauge and EX gauge,\nand pushes them further back.	-
+20d9f34eeb98	-	py	-	-	-	-
+20d9f34eeb98	17,11,124,13	none	ex_cards_p_pink	cm	???'s Assist	-
+20d9f34eeb98	184,7,189,25	none	ex_cards_t_pink	cm	Direct Attack	-
+20d9f34eeb98	-	py	-	-	-	-
+20d9f34eeb98	185,33,188,103	none	ex_cards_body	lt	A mystery girl whose name is still\nunknown.\nDeals heavy damage with a squeaky\nhammer.	-
+e91f301fc918	-	py	-	-	-	-
+e91f301fc918	17,11,124,13	none	ex_cards_p_pink	cm	Sally-chan's Assist	-
+e91f301fc918	184,7,189,25	none	ex_cards_t_pink	cm	Direct Attack	-
+e91f301fc918	-	py	-	-	-	-
+e91f301fc918	185,33,188,103	none	ex_cards_body	lt	I ordered the most wicked weapon\nfrom Demon Realm Mail Order!\nDeals heavy damage with a squeaky\nhammer.	-
+7c54e0e8c8ea	-	py	-	-	-	-
+7c54e0e8c8ea	17,11,124,13	none	ex_cards_p_pink	cm	Sally-chan's Extra Attack	-
+7c54e0e8c8ea	184,7,189,25	none	ex_cards_t_pink	cm	Heart-Pounding Demon Mail Order	-
+7c54e0e8c8ea	-	py	-	-	-	-
+7c54e0e8c8ea	185,33,188,103	none	ex_cards_body	lt	Hot goods from Demon Realm Mail\nOrder, and there's no telling what\nyou'll get~\nHammer: Deals heavy damage.\nSweets: Restores HP.\nBomb: You take heavy damage. In\nother words, you blow yourself up.	-
+2e5cc978f7e2	-	py	-	-	-	-
+2e5cc978f7e2	17,11,124,13	none	ex_cards_p_purple	cm	Odelock's Extra Attack	-
+2e5cc978f7e2	184,7,189,25	none	ex_cards_t_purple	cm	Evil Servant	-
+2e5cc978f7e2	-	py	-	-	-	-
+2e5cc978f7e2	185,33,188,103	none	ex_cards_body	lt	A fearsome move that temporarily\nadds 1 to 3 allies.\nMeanwhile, there are more enemies,\nso the Crusaders may be thrown out\nof step.\nThe added allies vanish after\nattacking once, so hang in there!	-
+e0b548e758ed	-	py	-	-	-	-
+e0b548e758ed	17,11,124,13	none	ex_cards_p_blue	cm	Shio's Assist	-
+e0b548e758ed	184,7,189,25	none	ex_cards_t_blue	cm	Dance of the Soaring Phoenix Blade	-
+e0b548e758ed	-	py	-	-	-	-
+e0b548e758ed	185,33,188,103	none	ex_cards_body	lt	An ancient Asukai Shrine ritual, made\nup of three dances.\nDamage is tiny, but the Crusaders'\nattack power and critical rate rise for\na set time.	-
+65e0cb14e520	-	py	-	-	-	-
+65e0cb14e520	17,11,124,13	none	ex_cards_p_blue	cm	Riesling's Assist	-
+65e0cb14e520	184,7,189,25	none	ex_cards_t_blue	cm	Double Shot	-
+65e0cb14e520	-	py	-	-	-	-
+65e0cb14e520	185,33,188,103	none	ex_cards_body	lt	The old family butler's twin pistols\nroar!\nDeals RUSH +2 damage.	-
+fc3d16f22a68	-	py	-	-	-	-
+fc3d16f22a68	17,11,124,13	none	ex_cards_p_blue	cm	Helena's Assist	-
+fc3d16f22a68	184,7,189,25	none	ex_cards_t_blue	cm	Two Thousand Cherry Trees	-
+fc3d16f22a68	-	py	-	-	-	-
+fc3d16f22a68	185,33,188,103	none	ex_cards_body	lt	Swordplay picked up from phony\nbushido flicks out of Hollywood.\nOn top of normal damage, it lowers\nthe STUN gauge.	-
+de5e927a4c37	-	py	-	-	-	-
+de5e927a4c37	17,11,124,13	none	ex_cards_p_purple	cm	Macaroon's Extra Attack	-
+de5e927a4c37	184,7,189,25	none	ex_cards_t_purple	cm	Burn Comet Splash	-
+de5e927a4c37	-	py	-	-	-	-
+de5e927a4c37	185,33,188,103	none	ex_cards_body	lt	Macaroon's special move: a rain of\ncomets blows the enemy away.\nDepending on your magic LV, it can\nadd to the enemy's wait time.\nOutstanding damage and impact!	-
+3aeec888f29c	-	py	-	-	-	-
+3aeec888f29c	17,11,124,13	none	ex_cards_p_purple	cm	Macaroon's Extra Attack	-
+3aeec888f29c	184,7,189,25	none	ex_cards_t_purple	cm	Legionic Weaver	-
+3aeec888f29c	-	py	-	-	-	-
+3aeec888f29c	185,33,188,103	none	ex_cards_body	lt	Macaroon's passionate call lifts the\nwhole team's morale: a suuuper\nspecial move.\nIt can greatly raise all allies' magic\nLV and attack power!	-
+f63b5f64ab57	-	py	-	-	-	-
+f63b5f64ab57	17,11,124,13	none	ex_cards_p_red	cm	Nanaka's Extra Attack	-
+f63b5f64ab57	184,7,189,25	none	ex_cards_t_red	cm	Volcanic Melt Swarm	-
+f63b5f64ab57	-	py	-	-	-	-
+f63b5f64ab57	185,33,188,103	none	ex_cards_body	lt	Deals heavy damage worth 3 to 4\ntimes normal, and can also break\nBarriers.\nThey say it works very well on\nenemies with high defense, too...	-
+79a5263af0a9	-	py	-	-	-	-
+79a5263af0a9	17,11,124,13	none	ex_cards_p_lblue	cm	Lolotte's Extra Attack	-
+79a5263af0a9	184,7,189,25	none	ex_cards_t_lblue	cm	Absolute Tears	-
+79a5263af0a9	-	py	-	-	-	-
+79a5263af0a9	185,33,188,103	none	ex_cards_body	lt	Uses the power of water to put up a\nBarrier that guards your allies!\nIt can block 3 to 4 HITs of any attack\nfrom a foe, for 0 damage.\nBut watch out: some enemies break\nBarriers.	-
+39a32ab43b48	-	py	-	-	-	-
+39a32ab43b48	17,11,124,13	none	ex_cards_p_yellow	cm	Misa's Extra Attack	-
+39a32ab43b48	184,7,189,25	none	ex_cards_t_yellow	cm	Dimensional Wave	-
+39a32ab43b48	-	py	-	-	-	-
+39a32ab43b48	185,33,188,103	none	ex_cards_body	lt	Fight with grace and lightness!\nThis Extra Attack is sure to STUN the\nenemy, too.\nA rapid-fire attack lasting up to 6\nHITs, and each HIT takes a whole 2\noff the STUN gauge!	-
+2575b2cfd9db	-	py	-	-	-	-
+2575b2cfd9db	17,11,124,13	none	ex_cards_p_green	cm	Ria's Extra Attack	-
+2575b2cfd9db	184,7,189,25	none	ex_cards_t_green	cm	Execute Divinity	-
+2575b2cfd9db	-	py	-	-	-	-
+2575b2cfd9db	185,33,188,103	none	ex_cards_body	lt	Seal the big boss's movements with a\ndazzling light!\nOn top of damage, it lowers the\nenemy's EX gauge, and pushes them\nfurther back.\nIt can absorb part of the EX gauge it\ntook away.	-
+39492601bf10	-	py	-	-	-	-
+39492601bf10	17,11,124,13	none	ex_cards_p_blue	cm	Ardin's Assist	-
+39492601bf10	184,7,189,25	none	ex_cards_t_blue	cm	Grand Strike	-
+39492601bf10	-	py	-	-	-	-
+39492601bf10	185,33,188,103	none	ex_cards_body	lt	A fierce move that only Ardin, who is\nall offense, could pull off.\nThe enemy is sure to take heavy\ndamage!	-
+6a651efad169	-	py	-	-	-	-
+6a651efad169	17,11,124,13	none	ex_cards_p_lblue	cm	Ana Coppola's Extra Attack	-
+6a651efad169	184,7,189,25	none	ex_cards_t_lblue	cm	Cutieful Cheering	-
+6a651efad169	-	py	-	-	-	-
+6a651efad169	185,33,188,103	none	ex_cards_body	lt	Shower all your allies with\nhigh-pitched cheers!\nIt boosts allies' attack power\ndramatically for an instant, but only\nwithin the frame it's used in.\nUsing it during a Unison Attack is the\nclassic play.	-
+9dc4be098e12	-	py	-	-	-	-
+9dc4be098e12	17,11,124,13	none	ex_cards_p_blue	cm	Azel's Assist	-
+9dc4be098e12	184,7,189,25	none	ex_cards_t_blue	cm	Pure Grace:\nBenediction of Light	-
+9dc4be098e12	-	py	-	-	-	-
+9dc4be098e12	185,33,188,103	none	ex_cards_body	lt	In the name of blessing, Azel's spirit\npower leads the Crusaders into a\nfavorable situation.\nOn top of normal damage, it raises\nthe EX gauge by 100 points!	-
+cf590a67a444	-	py	-	-	-	-
+cf590a67a444	17,11,124,13	none	ex_cards_p_green	cm	Azel's Extra Attack	-
+cf590a67a444	184,7,189,25	none	ex_cards_t_green	cm	Hour of Final Judgment:\nSanction of Light	-
+cf590a67a444	-	py	-	-	-	-
+cf590a67a444	185,33,188,103	none	ex_cards_body	lt	Deals powerful damage with an\nangel's power.\nOn top of that, it drops the foe's EX\ngauge to zero in one go.	-
+c5d9e3044e1a	-	py	-	-	-	-
+c5d9e3044e1a	17,11,124,13	none	ex_cards_p_green	cm	Azel's Extra Attack	-
+c5d9e3044e1a	184,7,189,25	none	ex_cards_t_green	cm	Miraculous Blessing:\nWall of Light	-
+c5d9e3044e1a	-	py	-	-	-	-
+c5d9e3044e1a	185,33,188,103	none	ex_cards_body	lt	Creates a sturdy wall of spirit power\nthat blocks every attack.\nIt breaks if it keeps taking attacks.\nUsable when the EX gauge is at 200%\nor more.	-
+9e11b9a708ea	-	py	-	-	-	-
+9e11b9a708ea	17,11,124,13	none	ex_cards_p_green	cm	Chelsea's Extra Attack	-
+9e11b9a708ea	184,7,189,25	none	ex_cards_t_green	cm	Divine Slash	-
+9e11b9a708ea	-	py	-	-	-	-
+9e11b9a708ea	185,33,188,103	none	ex_cards_body	lt	Toys with the foe through flowing\nswordplay.\nInstantly breaks Barriers and deals\nheavy damage.\nAlso effective against foes with high\ndefense.	-
+f8a47b0ce9b1	-	py	-	-	-	-
+f8a47b0ce9b1	17,11,124,13	none	ex_cards_p_green	cm	Chelsea's Extra Attack	-
+f8a47b0ce9b1	184,7,189,25	none	ex_cards_t_green	cm	Shining Ruler	-
+f8a47b0ce9b1	-	py	-	-	-	-
+f8a47b0ce9b1	185,33,188,103	none	ex_cards_body	lt	Her sword exists to protect her\nfriends!\nIn short, an EX Attack that covers\nallies.\nAfter restoring a little HP, it locks all\nlater attacks onto herself.\nAfter several hits, she gradually can't\ncover everyone anymore.	-
+8ef5126ba95c	-	py	-	-	-	-
+8ef5126ba95c	17,11,124,13	none	ex_cards_p_lblue	cm	Crys's Extra Attack	-
+8ef5126ba95c	184,7,189,25	none	ex_cards_t_lblue	cm	Fortune Crystal	-
+8ef5126ba95c	-	py	-	-	-	-
+8ef5126ba95c	185,33,188,103	none	ex_cards_body	lt	Hurls giant crystal balls one after\nanother! Like Crys's own\nfortune-telling, they sometimes miss.\nWhat's more, stray balls may end up\nhitting her.	-
+b7bafdf90857	-	py	-	-	-	-
+b7bafdf90857	17,11,124,13	none	ex_cards_p_lblue	cm	Crys's Extra Attack	-
+b7bafdf90857	184,7,189,25	none	ex_cards_t_lblue	cm	Unlucky Lips	-
+b7bafdf90857	-	py	-	-	-	-
+b7bafdf90857	185,33,188,103	none	ex_cards_body	lt	You thought it was a crystal ball, but\nsurprise, it was a time bomb!\nOn a delay, it deals heavy damage\nafter a set time.\nIt fizzles if an EX Attack that cures\nstatus ailments is used.	-
+7da2063fe1ae	-	py	-	-	-	-
+7da2063fe1ae	17,11,124,13	none	ex_cards_p_green	cm	Dokuro-chan's Extra Attack	-
+7da2063fe1ae	184,7,189,25	none	ex_cards_t_green	cm	Wood Glue	-
+7da2063fe1ae	-	py	-	-	-	-
+7da2063fe1ae	185,33,188,103	none	ex_cards_body	lt	As president of the Wood Glue Club:\nplease use in the correct dose and\nmanner.\nDouses the foe in gooey glue to\nlower their speed.\nEven nearby enemies get caught in it.	-
+61520f928506	-	py	-	-	-	-
+61520f928506	17,11,124,13	none	ex_cards_p_green	cm	Feena's Extra Attack	-
+61520f928506	184,7,189,25	none	ex_cards_t_green	cm	Earthlight Limit Break	-
+61520f928506	-	py	-	-	-	-
+61520f928506	185,33,188,103	none	ex_cards_body	lt	Slashes enemies splendidly with keen\nflashes of the blade!\nMoves too fast for the eye greatly\nincrease the RUSH count.\nEach and every blow hits hard, too.	-
+29c7b17e8c97	-	py	-	-	-	-
+29c7b17e8c97	17,11,124,13	none	ex_cards_p_green	cm	Feena's Extra Attack	-
+29c7b17e8c97	184,7,189,25	none	ex_cards_t_green	cm	Lost Technology: IF	-
+29c7b17e8c97	-	py	-	-	-	-
+29c7b17e8c97	185,33,188,103	none	ex_cards_body	lt	Unleash the infinite power hidden in\nthe ancient sword...!\nFor a set time, it can stop the foe's EX\ngauge from changing.\nNote that while it can't rise, you can't\nlower it either.	-
+1ecd0cb3b7b9	-	py	-	-	-	-
+1ecd0cb3b7b9	17,11,124,13	none	ex_cards_p_blue	cm	Melilot's Assist	-
+1ecd0cb3b7b9	184,7,189,25	none	ex_cards_t_blue	cm	Shadow Reactor	-
+1ecd0cb3b7b9	-	py	-	-	-	-
+1ecd0cb3b7b9	185,33,188,103	none	ex_cards_body	lt	Gives the Crusaders solid support\nwith clever tactics.\nUses magic to suit the situation, such\nas gathering symbols not at ACT at\nthe spot of the symbol nearest ACT,\nor halving the next wait time.	-
+5699757f3b98	-	py	-	-	-	-
+5699757f3b98	17,11,124,13	none	ex_cards_p_blue	cm	Odelock's Assist	-
+5699757f3b98	184,7,189,25	none	ex_cards_t_blue	cm	Ether Scavenger	-
+5699757f3b98	-	py	-	-	-	-
+5699757f3b98	185,33,188,103	none	ex_cards_body	lt	Odelock the glutton turns anything\ninto nourishment.\nDrains the foe's health with dark\nmagic!	-
+f5e97ba5b701	-	py	-	-	-	-
+f5e97ba5b701	17,11,124,13	none	ex_cards_p_blue	cm	Packy's Assist	-
+f5e97ba5b701	184,7,189,25	none	ex_cards_t_blue	cm	Type-108 Wave Shot	-
+f5e97ba5b701	-	py	-	-	-	-
+f5e97ba5b701	185,33,188,103	none	ex_cards_body	lt	Heh heh heh... Yours truly's wave\nshots go all the way up to Type 108!	-
+d28b4448ec95	-	py	-	-	-	-
+d28b4448ec95	17,11,124,13	none	ex_cards_p_blue	cm	Pasta's Assist	-
+d28b4448ec95	184,7,189,25	none	ex_cards_t_blue	cm	Accel Sonic Slash	-
+d28b4448ec95	-	py	-	-	-	-
+d28b4448ec95	185,33,188,103	none	ex_cards_body	lt	Can you see through my high-speed\nclaws, nya!?\nA combo attack that adds up to 6\nHITs to the RUSH count!	-
+48bb6e148f62	-	py	-	-	-	-
+48bb6e148f62	17,11,124,13	none	ex_cards_p_purple	cm	New Magical Girl Rin's Extra Attack	-
+48bb6e148f62	184,7,189,25	none	ex_cards_t_purple	cm	Scarlet Dracul Anchor	-
+48bb6e148f62	-	py	-	-	-	-
+48bb6e148f62	185,33,188,103	none	ex_cards_body	lt	Builds up magic power and sets off a\nhuge explosion!\nThe blast is wide, and enemies near\nthe target get caught in it too.\nThe more enemies caught, the\nstronger the effect.	-
+5556fe222f2e	-	py	-	-	-	-
+5556fe222f2e	17,11,124,13	none	ex_cards_p_purple	cm	New Magical Girl Rin's Extra Attack	-
+5556fe222f2e	184,7,189,25	none	ex_cards_t_purple	cm	Cutting Seven Colors	-
+5556fe222f2e	-	py	-	-	-	-
+5556fe222f2e	185,33,188,103	none	ex_cards_body	lt	Lots of gems filled with magic power\nfly at the foe!\nA combo attack of up to 10 HITs, but\nmany often miss.\nBut if they all hit, it really hurts.	-
+f6bc56a422c5	-	py	-	-	-	-
+f6bc56a422c5	17,11,124,13	none	ex_cards_p_purple	cm	New Magical Girl Rin's Extra Attack	-
+f6bc56a422c5	184,7,189,25	none	ex_cards_t_purple	cm	Photonic Cage	-
+f6bc56a422c5	-	py	-	-	-	-
+f6bc56a422c5	185,33,188,103	none	ex_cards_body	lt	Seals the foe's EX Attacks with the\npower of darkness.\nWhoever takes this attack can't use\nEX Attacks for a set time.\nAgainst Light-element foes, the\neffect lasts even longer.	-
+8deb661052a0	-	py	-	-	-	-
+8deb661052a0	17,11,124,13	none	ex_cards_p_purple	cm	New Magical Girl Rin's Extra Attack	-
+8deb661052a0	184,7,189,25	none	ex_cards_t_purple	cm	Little Excalibur	-
+8deb661052a0	-	py	-	-	-	-
+8deb661052a0	185,33,188,103	none	ex_cards_body	lt	Deals Light-element damage with the\npower of the engraved spirit 'Saber'!\nWhile dealing damage, it also puts\nup a Light-element Barrier.\nThis Barrier greatly reduces Fire,\nAqua, Thunder and Light damage.	-
+b9e61c892d13	-	py	-	-	-	-
+b9e61c892d13	17,11,124,13	none	ex_cards_p_purple	cm	Synn's Extra Attack	-
+b9e61c892d13	184,7,189,25	none	ex_cards_t_purple	cm	Demon's Rave	-
+b9e61c892d13	-	py	-	-	-	-
+b9e61c892d13	185,33,188,103	none	ex_cards_body	lt	Now, shall we dance? Together with\nthis Demon Lord...!\nBoosts attack power with the power\nof darkness and blasts the enemy far\naway.	-
+149bc2a51649	-	py	-	-	-	-
+149bc2a51649	17,11,124,13	none	ex_cards_p_purple	cm	Synn's Extra Attack	-
+149bc2a51649	184,7,189,25	none	ex_cards_t_purple	cm	Demon's Rave	-
+149bc2a51649	-	py	-	-	-	-
+149bc2a51649	185,33,188,103	none	ex_cards_body	lt	Now, shall we dance? Together with\nthis Demon Lord...!\nBoosts attack power with the power\nof darkness and blasts the enemy far\naway.	-
+c69c4509df75	-	py	-	-	-	-
+c69c4509df75	17,11,124,13	none	ex_cards_p_purple	cm	Synn's Extra Attack	-
+c69c4509df75	184,7,189,25	none	ex_cards_t_purple	cm	Arcane Meteor Stream	-
+c69c4509df75	-	py	-	-	-	-
+c69c4509df75	185,33,188,103	none	ex_cards_body	lt	By borrowing your friends' strength,\nyou can unleash many Assist attacks.\nFriend and foe alike get mixed up in\none incredible RUSH!\nUsable when the EX gauge is at 200%\nor more.	-
+8eef088d8435	-	py	-	-	-	-
+8eef088d8435	17,11,124,13	none	ex_cards_p_red	cm	Shana's Extra Attack	-
+8eef088d8435	184,7,189,25	none	ex_cards_t_red	cm	Sword of Flame	-
+8eef088d8435	-	py	-	-	-	-
+8eef088d8435	185,33,188,103	none	ex_cards_body	lt	Burn the enemy to ash with the\npower of a raging blaze!\nDeals damage and lowers the STUN\ngauge.	-
+83200c66f857	-	py	-	-	-	-
+83200c66f857	17,11,124,13	none	ex_cards_p_red	cm	Shana's Extra Attack	-
+83200c66f857	184,7,189,25	none	ex_cards_t_red	cm	Crimson Greatsword	-
+83200c66f857	-	py	-	-	-	-
+83200c66f857	185,33,188,103	none	ex_cards_body	lt	When she raised her blade, the place\nturned into a true hell.\nDeals heavy damage and pushes all\nenemies back equally.\nIts power rises with the amount in the\nEX gauge!	-
+80ed1829d8fd	-	py	-	-	-	-
+80ed1829d8fd	17,11,124,13	none	ex_cards_p_lblue	cm	Rabical Temarin's Extra Attack	-
+80ed1829d8fd	184,7,189,25	none	ex_cards_t_lblue	cm	Lovely Rabbit Dancing	-
+80ed1829d8fd	-	py	-	-	-	-
+80ed1829d8fd	185,33,188,103	none	ex_cards_body	lt	Dance like a rabbit, stab like a rabbit!\nWhat's that even mean!?\nOn top of damage, it pushes the foe\nfurther back.\nIt works wonders on heavyweight\ncharacters in particular!	-
+9d2041b820ba	-	py	-	-	-	-
+9d2041b820ba	17,11,124,13	none	ex_cards_p_lblue	cm	Rabical Temarin's Extra Attack	-
+9d2041b820ba	184,7,189,25	none	ex_cards_t_lblue	cm	Chee-Kama Squall	-
+9d2041b820ba	-	py	-	-	-	-
+9d2041b820ba	185,33,188,103	none	ex_cards_body	lt	Temarin's treasured, tasty chee-kama\npours down like rain!\nIt can keep restoring HP for a set\ntime.\nBut the effect ends if Temari is\nattacked partway through.	-
+ebe5c31bf573	-	py	-	-	-	-
+ebe5c31bf573	17,11,124,13	none	ex_cards_p_lblue	cm	Rabical Temarin's Extra Attack	-
+ebe5c31bf573	184,7,189,25	none	ex_cards_t_lblue	cm	Electrical Camouflage	-
+ebe5c31bf573	-	py	-	-	-	-
+ebe5c31bf573	185,33,188,103	none	ex_cards_body	lt	Optical camouflage can hide you\ncompletely from foes.\nWhile it lasts, you can't be picked as\nan attack target.\nGetting caught in an area attack, for\nexample, cancels the effect.	-
+7d38fd6c266e	-	py	-	-	-	-
+7d38fd6c266e	17,11,124,13	none	ex_cards_p_yellow	cm	Taiga Aisaka's Extra Attack	-
+7d38fd6c266e	184,7,189,25	none	ex_cards_t_yellow	cm	Taiga Bazooka	-
+7d38fd6c266e	-	py	-	-	-	-
+7d38fd6c266e	185,33,188,103	none	ex_cards_body	lt	Thrash the foe with spirit and guts!\nAfter attacking, it sends a shock wave\nout around you.\nCatch lots of enemies in the shock\nwave for even more damage~	-
+fad75c1748a7	-	py	-	-	-	-
+fad75c1748a7	17,11,124,13	none	ex_cards_p_yellow	cm	Taiga Aisaka's Extra Attack	-
+fad75c1748a7	184,7,189,25	none	ex_cards_t_yellow	cm	Mighty Taiga Bazooka	-
+fad75c1748a7	-	py	-	-	-	-
+fad75c1748a7	185,33,188,103	none	ex_cards_body	lt	Building up energy gives its shock\nwave a wider range than 'Taiga\nBazooka'.\nAfter attacking, it sends a huge shock\nwave out around you.\nCatch lots of enemies in the shock\nwave, and the damage climbs even\nfaster...	-
+35e5319b561e	-	py	-	-	-	-
+35e5319b561e	17,11,124,13	none	ex_cards_p_red	cm	Yui's Extra Attack	-
+35e5319b561e	184,7,189,25	none	ex_cards_t_red	cm	Prism Flya Fire	-
+35e5319b561e	-	py	-	-	-	-
+35e5319b561e	185,33,188,103	none	ex_cards_body	lt	With the power of fire in her fist, she\ncatches and releases the foe's heart!\nDeals heavy damage and can also\nbreak Barriers instantly.\nIt can damage even foes with high\ndefense.	-
+320318852895	-	py	-	-	-	-
+320318852895	17,11,124,13	none	ex_cards_p_red	cm	Yui's Extra Attack	-
+320318852895	184,7,189,25	none	ex_cards_t_red	cm	Secret Snack Stash	-
+320318852895	-	py	-	-	-	-
+320318852895	185,33,188,103	none	ex_cards_body	lt	With this, you're bursting with\nenergy!\nFeeling peckish? U*aibo!\nRestores HP and raises Yui's stats.\nEffects include higher attack power, a\nbetter critical rate, and so on.	-
+# the brush kanji in Packy's cut-in picture, worded and placed as in the battle banner (gfx/battle.tsv)
+f5e97ba5b701	15,28,44,92	none	ex_cards_art	cm	Type\n108	-
+f5e97ba5b701	133,26,44,90	none	ex_cards_art	cm	Wave\nShot\n!	-

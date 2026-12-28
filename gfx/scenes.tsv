@@ -1,0 +1,21 @@
+ids	rect	erase	style	align	text	opts
+# rows with erase py are drawn by tools/gfx_scenes.py
+# shop street (day, evening, night, people, Christmas variants): Health First, Books, Rare Books, Five-Star Diner, Hatsune Spicy
+3be60e7cf117,46604945231a,1e44ce13fc7a,7229bbb9f67f,dae04d694093,74ec157cf005,b3c00c1353d9,25b0517f5161	-	py	-	-	-	-
+# school gate plaque: Ryusei Academy
+f6454da0177c,1de1b2c5389b,1c5041cefb61,daf71c6a0043,df631d7d3dbe,5f7c12d5b3f8	-	py	-	-	-	-
+# shrine torii plaque: Asukai Shrine (the last three are sky layers holding scraps of it)
+850fa237dcd8,30e901d2fbc1,68b73665d175,0b19fbe9e9db,16a5d089dd2a,3548c1251f63	-	py	-	-	-	-
+# fortune-telling booth: Fortune / Fortune ¥100
+d0fb172fdf79,eafd52c179f7,3290385f45c4,bf12df974f54,600d98c4ec71,11ef0ccab3d9	-	py	-	-	-	-
+66c3f4f56b80,ddef01a9ffa9	-	none	keep	-	wall menu strips are 2-3 px smudges, unreadable in the original	-
+4cedf87c71df,5ce14dc1621f	-	none	keep	-	snack wrapper lettering is a smeared 10 px diagonal blob (and cut into pieces on the second), unreadable at 1:1	-
+# glue bottles, sausage wrapper, bat, heart, apology card
+0e4a140427bd,f9adde4e1918,faf719c6fffb,c7d820fd06fc,6297e40fbda5	-	py	-	-	-	-
+# friend card templates and sheets
+cf193bf1dc59,a38c9315c9c7,c8c5d4933f66,fa1cd492bb80,0f3e58fdefee,6eb7757fe8c9,73e9f99a7c7f,92667f48efc9	-	py	-	-	-	-
+faf71831c8c5,ea2082ac3917,c2e16d4a7e5c,413b54146a61,9f8f49a68c10,be9bb2e48c61,8b3019b253be,882809baeb66	-	py	-	-	-	-
+# select screen: Done, after the triangle
+a336cfe84912	165,155,49,19	clear	scenes_done	lm	Done	pad=2
+# title screens: the logo comes from gfx/out/4a3e9fce9653.png once it is redrawn
+e7d15dec7631,314c711703cc,5d5e5b402fab	-	py	-	-	-	-
