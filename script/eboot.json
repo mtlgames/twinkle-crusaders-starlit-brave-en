@@ -36,7 +36,7 @@
   "jp": "年",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1640600
   ]
@@ -48,7 +48,7 @@
   "jp": "月",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -58,7 +58,7 @@
   "jp": "日",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -68,7 +68,7 @@
   "jp": "日目",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -78,7 +78,7 @@
   "jp": "／",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -88,7 +88,7 @@
   "jp": "：",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -98,7 +98,7 @@
   "jp": "時",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -108,7 +108,7 @@
   "jp": "分",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -118,7 +118,7 @@
   "jp": "秒",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -128,7 +128,7 @@
   "jp": "午前",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -138,7 +138,7 @@
   "jp": "午後",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -148,7 +148,7 @@
   "jp": "ＡＭ",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -158,7 +158,7 @@
   "jp": "ＰＭ",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -168,7 +168,7 @@
   "jp": "火",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -178,7 +178,7 @@
   "jp": "水",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -188,7 +188,7 @@
   "jp": "木",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -198,7 +198,7 @@
   "jp": "金",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -208,7 +208,7 @@
   "jp": "土",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -218,7 +218,7 @@
   "jp": "曜",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -228,7 +228,7 @@
   "jp": "早朝",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -238,7 +238,7 @@
   "jp": "昼",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -248,7 +248,7 @@
   "jp": "夕方",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -258,7 +258,7 @@
   "jp": "深夜",
   "en": "",
   "box": "calendar",
-  "status": "todo",
+  "status": "data",
   "ptr": []
  },
  {
@@ -928,7 +928,7 @@
   "jp": "シン",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655664
   ]
@@ -940,7 +940,7 @@
   "jp": "覚醒シン",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655668
   ]
@@ -952,7 +952,7 @@
   "jp": "ナナカ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655672
   ]
@@ -964,7 +964,7 @@
   "jp": "魔族ナナカ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655676
   ]
@@ -976,7 +976,7 @@
   "jp": "ロロット",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655680
   ]
@@ -988,7 +988,7 @@
   "jp": "聖沙",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655684
   ]
@@ -1000,7 +1000,7 @@
   "jp": "リア",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655688
   ]
@@ -1012,7 +1012,7 @@
   "jp": "アゼル",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655692
   ]
@@ -1024,7 +1024,7 @@
   "jp": "マカロン",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655696
   ]
@@ -1036,7 +1036,7 @@
   "jp": "メリロット",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655700
   ]
@@ -1048,7 +1048,7 @@
   "jp": "サリー",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655704
   ]
@@ -1060,7 +1060,7 @@
   "jp": "オデローク",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655708
   ]
@@ -1072,7 +1072,7 @@
   "jp": "パスタ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655712
   ]
@@ -1084,7 +1084,7 @@
   "jp": "アーディン",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655716
   ]
@@ -1096,7 +1096,7 @@
   "jp": "ソルティア",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655720
   ]
@@ -1108,7 +1108,7 @@
   "jp": "バイラス",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655724
   ]
@@ -1120,7 +1120,7 @@
   "jp": "暴走バイラス",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655728
   ]
@@ -1132,7 +1132,7 @@
   "jp": "パッキー",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655736
   ]
@@ -1144,7 +1144,7 @@
   "jp": "フィーナ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655764
   ]
@@ -1156,7 +1156,7 @@
   "jp": "手鞠",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655768
   ]
@@ -1168,7 +1168,7 @@
   "jp": "結衣",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655772
   ]
@@ -1180,7 +1180,7 @@
   "jp": "りん",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655776
   ]
@@ -1192,7 +1192,7 @@
   "jp": "チェルシー",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655780
   ]
@@ -1204,7 +1204,7 @@
   "jp": "クリス",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655784
   ]
@@ -1216,7 +1216,7 @@
   "jp": "アナ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655788
   ]
@@ -1228,7 +1228,7 @@
   "jp": "大河",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655792
   ]
@@ -1240,7 +1240,7 @@
   "jp": "シャナ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655796
   ]
@@ -1252,7 +1252,7 @@
   "jp": "ドクロ",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655800
   ]
@@ -1264,7 +1264,7 @@
   "jp": "黒魔族Ｎ炎",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655812
   ]
@@ -1276,7 +1276,7 @@
   "jp": "黒魔族Ｓ炎",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655816
   ]
@@ -1288,7 +1288,7 @@
   "jp": "黒魔族Ｐ炎",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655820
   ]
@@ -1300,7 +1300,7 @@
   "jp": "猫魔族Ｎ炎",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655824
   ]
@@ -1312,7 +1312,7 @@
   "jp": "猫魔族Ｓ炎",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655828
   ]
@@ -1324,7 +1324,7 @@
   "jp": "猫魔族Ｐ炎",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655832
   ]
@@ -1336,7 +1336,7 @@
   "jp": "黒魔族Ｎ雷",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655836
   ]
@@ -1348,7 +1348,7 @@
   "jp": "黒魔族Ｓ雷",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655840
   ]
@@ -1360,7 +1360,7 @@
   "jp": "黒魔族Ｐ雷",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655844
   ]
@@ -1372,7 +1372,7 @@
   "jp": "猫魔族Ｎ雷",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655848
   ]
@@ -1384,7 +1384,7 @@
   "jp": "猫魔族Ｓ雷",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655852
   ]
@@ -1396,7 +1396,7 @@
   "jp": "猫魔族Ｐ雷",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655856
   ]
@@ -1408,7 +1408,7 @@
   "jp": "黒魔族Ｎ水",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655860
   ]
@@ -1420,7 +1420,7 @@
   "jp": "黒魔族Ｓ水",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655864
   ]
@@ -1432,7 +1432,7 @@
   "jp": "黒魔族Ｐ水",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655868
   ]
@@ -1444,7 +1444,7 @@
   "jp": "猫魔族Ｎ水",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655872
   ]
@@ -1456,7 +1456,7 @@
   "jp": "猫魔族Ｓ水",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655876
   ]
@@ -1468,7 +1468,7 @@
   "jp": "猫魔族Ｐ水",
   "en": "",
   "box": "battle_name",
-  "status": "todo",
+  "status": "data",
   "ptr": [
    1655880
   ]

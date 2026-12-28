@@ -6,7 +6,7 @@
   "jp": "【 ナナカ 】「ヴォルケインメルトスウォーム！」",
   "en": "",
   "box": "battle_caption",
-  "status": "investigate"
+  "status": "data"
  },
  {
   "id": "nan1_0021f8",
@@ -15,7 +15,7 @@
   "jp": "【 ナナカ 】「ヴォルケインメルトスウォーーームッ!!」",
   "en": "",
   "box": "battle_caption",
-  "status": "investigate"
+  "status": "data"
  },
  {
   "id": "nan1_002243",
@@ -24,6 +24,6 @@
   "jp": "【 ナナカ 】「爆炎の驟雨！」",
   "en": "",
   "box": "battle_caption",
-  "status": "investigate"
+  "status": "data"
  }
 ]

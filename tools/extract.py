@@ -129,7 +129,6 @@ def captions(files, lang):
             start = line.index(b'.ogg"') + 5
             value = line[start:].lstrip(b", \t")
             row = slot("nan1", m.start() + len(line) - len(value), value, "battle_caption", lang)
-            row["status"] = "investigate"
             yield row
 
 

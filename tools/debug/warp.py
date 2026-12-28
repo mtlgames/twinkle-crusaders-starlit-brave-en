@@ -208,14 +208,17 @@ def view(a):
     out = Path(a.out)
     base = bases(a.iso, out, {"msg"})["msg"]
     with Game(a.iso, out / "run", state=base / "base.ppst", memstick_from=base / "memstick") as g:
+        if a.settle:
+            g.step((), a.settle)
         here = g.u32(PC)
         addr = g.u32(CHUNK_PTR) + here % CHUNK
         assert here % CHUNK + 36 <= CHUNK
         for n in ids:
-            message = struct.pack("<4B6I", 7, 3, 0, 0x80, 0, speaker, table[n][0], 0, 0x30000, 1)
+            who = 0 if n in a.narration else speaker
+            message = struct.pack("<4B6I", 7, 3, 0, 0x80, 0, who, table[n][0], 0, 0x30000, 1)
             g.write(addr, message + struct.pack("<4BI", 2, 2, 0, 1, here))
             g.press("circle")
-            g.press("-")
+            g.step((), a.settle or WAIT)
             g.run.shot("v.png")
             shutil.copy(g.out / "v.png", out / f"{n:05d}.png")
             assert here <= g.u32(PC) <= here + 36, f"string {n}: the script left the viewer"
@@ -232,6 +235,8 @@ def main():
     r.add_argument("--out", default=str(ROOT / "work" / "qa" / "scenes"))
     v = sub.add_parser("view")
     v.add_argument("ids")
+    v.add_argument("--settle", type=int, default=0, help="extra frames to finish long messages")
+    v.add_argument("--narration", type=int, action="append", default=[], help="omit name for this ID")
     v.add_argument("--out", default=str(ROOT / "work" / "qa" / "view"))
     ls = sub.add_parser("list")
     for p in (r, v, ls):

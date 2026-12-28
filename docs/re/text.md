@@ -20,7 +20,7 @@ and compare to the checked-in JSON. They require pyeboot and the original ISO, n
   as hex escapes. Literal LF and TAB in system dialogs become `{lf}` and `{tab}`. Preserve printf
   fields. The story uses literal backslash sequences: 32 `\s01` through `\s04` controls, three `\n`
   breaks and four `\{base|reading}` ruby spans. Keep the controls visible to translators and lint.
-- Of 3,126 entries, 2,944 start as todo, 179 as data (never translate), and three as investigate.
+- Of 3,126 entries, 2,865 are in scope and 261 are data (never translate).
   Graphics, voices, video and the banned-word list are outside this text gate.
 
 ## textdata (verified: all 2959 strings decode; corrupt-and-boot drew the replaced lines)
@@ -76,19 +76,43 @@ Code references such as LUI/ADDIU pairs need separate work before moving these s
 the flag at 0x19093B. The apparent menu strings are compared to script keys (first call to the string
 comparison routine at 0x08817D4C from ELF offset 0xAE27C, then branches on the result).
 
-## Battle data (.ini)
+## Phase 5 classification
 
-Japanese values are section names and references (identifiers). `bv_sb002_nan1` has three caption strings inside a
-voice list; other `bv_*` files only have them in comments (guess: not displayed; check in phase 5 with a battle).
-`GAMEINIT/NG_WORD.txt` is the banned-word list for name entry (no translation needed).
+- Keep the 46 `battle_name` strings. The function at ELF 0x10fd48 copies the pointer table and
+  formats `%s%s` at 0x10ff24 with the suffix 対戦. These are `chara.ini` section keys, for example
+  [シン対戦]. Replacing them crashed VS setup at PC 0x089412f4. Restoring only this range in RAM
+  fixed the same route. The signed marker build preserves them.
+- `digit` is data for the load/save counters. ASCII 0-9 left the score, frame count and play
+  time blank. Keep all ten full-width digits. See `work/qa/boxes/tour/load_saved.png`.
+- The 23 calendar words belong to alternative date formats. The only calendar instructions
+  in the scenario are 070301 with mode 110 and 080301 with mode 121. They select the numeric
+  date/time paths at ELF 0xa0f64 and 0xa15a8, using ASCII separators after the table.
+  Marking the words did not change the date or time. See `test_calendar_modes`.
+- The three `bv_sb002_nan1` strings look like annotations missing their // delimiters.
+  They trail the quoted audio filenames, just like the other commented lines. The VS battle
+  RAM contains BV10430204-206.adx in sequence. The Japanese fragment found there still included
+  the original file delimiters and the last annotation was absent. Treat them as data. This is an
+  inference, not a test of all three Nanaka attack variants. Revisit if captions appear in QA.
+- `GAMEINIT/NG_WORD.txt` is the banned-word list for name entry.
 
-## Text box (verified in one scene)
+## Marker build
 
-Message box draws half-width ASCII with the game font, about 58 characters per line, at least 3 lines, wrapping by
-character (no word wrap): the inserter must wrap lines itself. Box geometry is measured in phase 5.
+Run `python -X utf8 tools/marker.py check` to regenerate `build/markers.iso` and `work/qa/boxes/`,
+including `text.tsv` for the width gate. Every in-scope line gets a marker. PJADV IDs are decimal,
+ELF tags are the last four hex digits of the file offset, and the disc title is [SFO].
+The seven XMB metadata strings (disc, save and install information) have no in-game window.
+Check their slot lengths and disc readback separately. The gate also checks the three save
+markers in the system save's PARAM.SFO. The XMB itself is outside PPSSPPHeadless.
+
+`docs/boxes.tsv` and `tools/windows_text.py` cover the other 2,858 entries, including 29 lines
+used in both the main and tutorial windows. See [font.md](font.md) for wrapping and controls.
+The system dialogs have a second constraint, their original ELF slots. Preserve printf order,
+convert {lf} to LF and count the expanded fields. `engine.english_dialogs` sets five insertion
+counts to zero. Otherwise the game inserts trademark signs at the original Japanese positions
+in the translated Memory Stick prompts. The English autosave notice was verified at frame 955.
 
 ## Free space
 
 No fixed text ranges: textdata is rebuilt and its chunk index rewritten, and the CPK can grow (`cpk.py rebuild`).
-Unknown: whether the EBOOT reads textdata into a fixed-size buffer (guess: sized from the chunk headers; phase 5 must
-boot a larger file).
+The marker test booted 340,231 joined bytes (original 136,410) and drew ID 2897 near the end.
+This establishes a tested size, not the engine's maximum.

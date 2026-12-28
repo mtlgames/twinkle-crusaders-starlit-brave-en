@@ -1,0 +1,8 @@
+#group	wrap	line_max	shot	note
+dialogue	self	50	work/qa/boxes/view/00063.png	Blue story window. Three lines, 50/50/48 ASCII. Last bang x383, clear of the character at right.
+prompt	self	50	work/qa/boxes/tour/taiga_2.png	ID 111 under the yes/no choices. Three lines, 50/50/48, no name.
+tutorial	self	50	work/qa/boxes/tour/makaron_tu_1.png	Pink tutorial window, same pitch and text origins. Three lines, 50/50/48.
+speaker	none	24	work/qa/boxes/view/00063.png	One line at y172. 24 characters x47-209. Also tested on pink.
+greeting	none	22	work/qa/boxes/tour/menu_card.png	Card greeting at x255-409 on first line. Limit default greeting to 22 ASCII bytes.
+input_prompt	px	22	work/qa/boxes/keyboard/prompt.png	Centered proportional PSP keyboard heading. Keep both prompts to 22 ASCII characters.
+dialog	px	22	work/qa/boxes/boot/f000955.png	Firmware proportional. Five lines of 22 ASCII max including expanded variables. 22 W span x82-398. Confirm variant f000290.png.

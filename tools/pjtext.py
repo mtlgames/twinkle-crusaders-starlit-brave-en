@@ -34,7 +34,7 @@ FIELDS = {
     "000106": {0: "character_key"},
     "2001f0": {0: "stage_key"},
 }
-DATA = {"label", "mode_key", "character_key", "stage_key"}
+DATA = {"label", "mode_key", "character_key", "stage_key", "battle_name", "digit", "battle_caption", "calendar"}
 
 
 def references(scenario):

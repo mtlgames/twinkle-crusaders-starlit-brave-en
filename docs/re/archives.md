@@ -33,9 +33,11 @@ every byte to the verified dump. Separate edit tests check chunk resizing and ta
 DATA6=KCARD, DATA3=SE, DATA4=VOICE_A, DATA5=VOICE_B (the last three by size only). `GAMEINIT.CPK` is not among them,
 so script, fonts and system textures are always read from the disc.
 
-With an install present the game would read the old GRAPHIC/BATTLE/KCARD graphics. Phase 5 must choose: rebuild the
-PGD copies (patch-size cost, `references/platform-psp.md` PGD), or patch the EBOOT so the game ignores install data
-and keeps reading the UMD CPKs (preferred).
+`tools/engine.py` passes a null install filename in register a2 for GRAPHIC/BATTLE/KCARD at ELF
+0x88824, 0x88910 and 0x88978. The mount routine at 0x102418 takes the disc path at 0x1024ac
+when this argument is zero. Sound archive mounts and the install files are unchanged. The signed
+marker build booted and reached the card and battle screens with this change. An existing install
+on physical hardware remains untested. Use `engine.disc_archives` in the translation build too.
 
 ## Executable (verified)
 
