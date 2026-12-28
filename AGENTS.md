@@ -4,7 +4,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/twinkle_en.iso (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint)
+- Gate:     `python -X utf8 tools/insert_check.py`  (check + a fresh build compared with the disc; the pre-commit hook runs this, a few minutes)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/twinkle_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (cold boot -> title menu)
 - Warp:     `python -X utf8 tools/debug/warp.py regen [--only NAME]` (any scene from a cold boot); `warp.py view 147,200-260` shows string ids in the game's box (`docs/re/debug.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)

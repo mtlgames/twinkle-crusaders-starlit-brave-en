@@ -14,32 +14,37 @@ from pathlib import Path
 import cpk
 import crilayla
 import gfx
+import writelog
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "work/gfx_all.tsv"
 
 
 def member(raw, images, zipped):
-    """New stored bytes of one archive member, and the ids written."""
+    """New stored bytes of one archive member, the ids written, and {leaf: writes} for writelog. A leaf is the file
+    number in a real zip, else ""."""
+    logs = defaultdict(list)
     if not zipped:
-        return gfx.replace(raw, images)
+        data, hits = gfx.replace(raw, images, logs[""])
+        return data, hits, dict(logs)
     if raw[:2] == b"PK":
         out, hits = io.BytesIO(), []
         with zipfile.ZipFile(io.BytesIO(raw)) as src, zipfile.ZipFile(out, "w") as dst:
-            for info in src.infolist():
+            for n, info in enumerate(src.infolist()):
                 data = src.read(info)
                 if data[:4] == b"TIM2":
-                    data, hit = gfx.replace(data, images)
+                    data, hit = gfx.replace(data, images, logs[str(n)])
                     hits += hit
                 dst.writestr(info, data, info.compress_type)
-        return out.getvalue(), hits
+        return out.getvalue(), hits, dict(logs)
     csize, usize = struct.unpack_from(">II", raw)
-    data, hits = gfx.replace(zlib.decompress(raw[8:8 + csize]), images)
+    data, hits = gfx.replace(zlib.decompress(raw[8:8 + csize]), images, logs[""])
     if len(data) != usize:
         raise ValueError("texture size changed")
     packed = zlib.compress(data, 9)
     out = struct.pack(">II", len(packed), usize) + packed
-    return out.ljust(len(raw), b"\0") if len(out) <= len(raw) else out + b"\0" * (-len(out) % 4), hits
+    out = out.ljust(len(raw), b"\0") if len(out) <= len(raw) else out + b"\0" * (-len(out) % 4)
+    return out, hits, dict(logs)
 
 
 def packed(args):
@@ -74,9 +79,10 @@ def archives(images, raw, jobs=8):
             if sources:
                 raise ValueError(f"members not found in {name}: {sorted(sources)[:5]}")
             edits = {}
-            for i, (data, hits) in zip(tasks, pool.map(packed, tasks.values())):
+            for i, (data, hits, logs) in zip(tasks, pool.map(packed, tasks.values())):
                 edits[i] = data
                 copies.subtract(hits)
+                writelog.LOG.update({f"{name}/{i}/{leaf}": writes for leaf, writes in logs.items() if writes})
             result[name] = archive.rebuild(edits)
     if left := {k: n for k, n in copies.items() if n}:
         raise ValueError(f"copies not written: {left}")

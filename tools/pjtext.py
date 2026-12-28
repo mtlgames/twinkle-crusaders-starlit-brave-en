@@ -2,6 +2,7 @@
 import struct
 from collections import defaultdict
 
+import writelog
 from debug import pjadv
 from tbl import Table
 
@@ -108,5 +109,5 @@ def relocate(textdata, scenario, replacements=None, *, rotate=False):
         raise ValueError("unknown textdata offset")
     script = bytearray(scenario)
     for at, target, _, _ in references(scenario):
-        struct.pack_into("<I", script, at, moved[target])
+        writelog.put("scenario", script, at, struct.pack("<I", moved[target]), f"pointer to {target:#x}")
     return bytes(pool), bytes(script)

@@ -7,11 +7,17 @@
 3. every English line fits its measured box (the skill's boxes.py over the text the build writes)
 4. a fresh build writes only where it should: the listed disc files and their directory records, the listed
    archive entries (every redrawn texture and sprite record among them), the string slots and known patches of the
-   executable, and the title in PARAM.SFO"""
+   executable, and the title in PARAM.SFO
+5. read back and decoded, it holds what it should (verify.py): every string and pointer, every sprite record and
+   texture copy, and no byte without a logged write behind it
+6. no Japanese is left but what docs/jp-known.tsv lists (jp_scan.py)
+
+The pre-commit hook runs this."""
 import json
 import struct
 import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,11 +28,13 @@ import engine
 import extract
 import gfx
 import iso9660
+import jp_scan
 import sprites
+import verify
 import windows_text
+import writelog
 import xmb
 from debug import pjadv
-from skill import SKILL
 
 WORK = ROOT / "work/check"
 ARCHIVES = {name: build.DISK.format(name) for name in ("BATTLE", "GAMEINIT", "GRAPHIC", "KCARD")}
@@ -90,9 +98,8 @@ def outside(old_path, new_path, old, new, changed):
     return bad[:10]
 
 
-def executable(old, new):
-    """The decrypted executables through the skill's romdiff.py, with every range the build may write."""
-    a, b = extract.executable(old), extract.executable(new)
+def executable(a, b):
+    """The decrypted executables through romdiff.py, with every range the build may write."""
     if len(a) != len(b):
         return ["the executable changed size"]
     ranges = [(row["offset"], row["size"]) for row in rows()
@@ -106,7 +113,7 @@ def executable(old, new):
         path.write_bytes(data)
     allowed = [f"{at:X}-{at + size - 1:X}" for at, size in ranges]
     return ["romdiff.py: writes outside the executable's ranges"] if run(
-        "tools/skill.py", "romdiff.py", *map(str, paths), *allowed) else []
+        "tools/romdiff.py", *map(str, paths), *allowed) else []
 
 
 def title(old, new):
@@ -175,19 +182,44 @@ def disc():
             bad.append(f"changed files differ from the expected list: {sorted(changed ^ FILES)}")
         if moved := [p for p in old if p not in changed and old[p] != new[p]]:
             bad.append(f"unchanged files moved: {moved[:5]}")
-        bad += executable(file_bytes(a, old[extract.EBOOT]), file_bytes(b, new[extract.EBOOT]))
-        bad += title(file_bytes(a, old[extract.SFO]), file_bytes(b, new[extract.SFO]))
-        ids = textures()
+        elf = [extract.executable(file_bytes(f, t[extract.EBOOT])) for f, t in ((a, old), (b, new))]
+        sfo = [file_bytes(a, old[extract.SFO]), file_bytes(b, new[extract.SFO])]
+        bad += executable(*elf)
+        bad += title(*sfo)
+        bad += verify.write_logs({"eboot": elf, "sfo": sfo}, WORK)
+        entries = list(rows())
+        story = sorted((row for row in entries if row["id"].isdecimal()), key=lambda row: int(row["id"]))
+        bad += verify.slots(entries, elf[1], sfo[1])
+        ids, written = textures(), Counter()
+        images = {entry: file_bytes(b, new[path]) for entry, path in xmb.SAVE.items()}
         for name, path in ARCHIVES.items():
-            bad += archive_entries(name, file_bytes(a, old[path]), file_bytes(b, new[path]), ids)
+            before, after = file_bytes(a, old[path]), file_bytes(b, new[path])
+            if problems := archive_entries(name, before, after, ids):
+                bad += problems
+                continue
+            problems, done = verify.archive(name, before, after, story, {p: images[i] for i, p in xmb.SAVE.items()},
+                                            list(member_names(cpk.Archive(before))))
+            bad += problems
+            written += done
+        planned = verify.planned_textures(ids)
+        if planned != written:
+            bad.append(f"texture copies: {sum((planned - written).values())} not written, "
+                       f"{sum((written - planned).values())} not planned")
+        if writelog.LOG:
+            bad.append(f"logged writes for unchanged data: {sorted(writelog.LOG)[:5]}")
     return bad + outside(build.ISO, out, old, new, changed)
+
+
+def open_polish(text):
+    """Unticked tasks, indented ones included."""
+    return [line for line in text.splitlines() if line.lstrip().startswith("- [ ]")]
 
 
 def main():
     failed = []
     if run("tools/check.py"):
         failed.append("check.py")
-    ticks = [line for line in (ROOT / "docs/polish.md").read_text(encoding="utf-8").splitlines() if line.startswith("- [ ]")]
+    ticks = open_polish((ROOT / "docs/polish.md").read_text(encoding="utf-8"))
     print(f"polish: {len(ticks)} open lines")
     if ticks:
         failed.append("polish")
@@ -197,6 +229,10 @@ def main():
     print(f"disc: {len(bad)} problems", *bad, sep="\n  ")
     if bad:
         failed.append("disc")
+    bad = jp_scan.problems(jp_scan.hits(build.OUT), jp_scan.known())
+    print(f"japanese: {len(bad)} problems", *bad[:30], sep="\n  ")
+    if bad:
+        failed.append("japanese")
     print("FAILED: " + ", ".join(failed) if failed else "phase 7 holds")
     return bool(failed)
 

@@ -3,8 +3,10 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator (not started). Phase 7 passed 2026-12-28 (`python -X utf8 tools/insert_check.py`: tests,
-  lint, polish list, width gate over the built text, and a fresh build compared with the disc: only the translated files,
-  archive entries and executable ranges differ).
+  lint, polish list, width gate over the built text, a fresh build compared with the disc: only the translated files,
+  archive entries and executable ranges differ, read back decoded against its sources and write log (`tools/verify.py`,
+  `tools/writelog.py`), and no Japanese but what `docs/jp-known.tsv` lists (`tools/jp_scan.py`)). The phase 7 review's
+  findings are fixed. The pre-commit hook runs the whole gate (a few minutes).
 - **Done:** phases 0-5: setup, recon (`docs/re/`), debug tool (`tools/debug/warp.py`, 82 scenes from cold boots), identity,
   extraction, engine (`docs/boxes.tsv`, `docs/re/font.md`, `docs/re/text.md`).
   Phase 6 (`python -X utf8 tools/translate_check.py`):
@@ -19,7 +21,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the movie plays through in the emulator (`tools/routes/movie.txt`), `tools/check.py` 27 tests passed.
 - **Next:** phase 8. Set its `check` to the real manifest paths, tour every scene with `tools/debug/warp.py` on the final
   build, run the visual QA with codex (`vqa.py`), and zoom-check every redrawn graphic from a cold boot.
-  A new disc file or archive entry in the build must be added to `tools/insert_check.py`.
+  A new disc file or archive entry in the build must be added to `tools/insert_check.py`; a new write into the
+  executable, script, font or a texture goes through `writelog`; new Japanese in `jp_scan.py` needs a read and a reason.
 - **For later phases:**
   - Phase 8, look at these graphics in the game: the out-of-bounds marker (`33bf2ea81bf5`), the EX DISABLED sign, friend card
     sheets, the squeezed names in the credits and lists, title banners, the bright gap at movie frame 221, dark patches in

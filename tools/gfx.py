@@ -430,8 +430,9 @@ def kmeans(points, colours, count, fixed, k):
     return centres, np.concatenate([rgb, al], 1).round().clip(0, 255).astype(np.uint8)
 
 
-def replace(data, images):
-    """TIM2 file bytes with every picture whose key is in images re-encoded; the size never changes."""
+def replace(data, images, writes=None):
+    """TIM2 file bytes with every picture whose key is in images re-encoded; the size never changes.
+    writes: a list that gets (offset, old, new, key) of each picture written, for writelog."""
     out = bytearray(data)
     hit = []
     for head, pix, pal in tm2.pictures(data):
@@ -444,6 +445,8 @@ def replace(data, images):
             out[at:at + len(pix)] = new_pix
             out[at + len(pix):at + len(pix) + len(pal)] = new_pal
             hit.append(key)
+            if writes is not None:
+                writes.append((at, data[at:at + len(pix) + len(pal)], new_pix + new_pal, key))
     return bytes(out), hit
 
 

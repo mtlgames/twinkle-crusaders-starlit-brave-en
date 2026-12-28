@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ELF = ROOT / "work/elf/EBOOT.ELF"
 START, END = 0x17ED08, 0x184400
 PATCH = ROOT / "gfx/cells"
+sys.path.insert(0, str(ROOT / "tools"))
+import writelog
 
 
 def elf():
@@ -87,7 +89,7 @@ def apply(image):
             raise ValueError(f"bad cell row {at:#x}")
         if tuple(np.frombuffer(bytes(image[at:at + 24]), "<i4")) != old:
             raise ValueError(f"cell {at:#x} is not {old}")
-        image[at:at + 24] = np.array(new, "<i4").tobytes()
+        writelog.put("eboot", image, at, np.array(new, "<i4").tobytes(), "sprite cell")
 
 
 def main():

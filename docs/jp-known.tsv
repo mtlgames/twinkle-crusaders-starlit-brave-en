@@ -1,0 +1,1433 @@
+# Japanese left in the build on purpose: file, where, text, reason (tools/jp_scan.py). Read a new run before
+# adding it. textdata: where = script entry id; elsewhere the offset in the decoded file.
+eboot	0x002916	莚肝	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x00982e	ぐ凰	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x00fe06	覬菲	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x026c24	性成	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x02a4a3	圭珸	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0325fe	粍神	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x037da7	雫凶	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x03c3df	昇踏	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x03db63	処勍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x03df63	糊勍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x03ee27	署屶	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x03f2eb	痔悋	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x045ec5	電交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x045efd	電交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04697c	莅税ロ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0469dc	莅蠻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04e201	綸牽	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04e5b9	瀚呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04e659	繼粉絆閥罟箱	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04ebd9	繧交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04ebf0	懊芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04ec0c	懊罧	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04ec17	昇紂	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04ec38	懊芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04ec54	懊罧	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x04fff1	瀑氏	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0502f9	瀑試	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0507c6	墾朮	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05245d	繆呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0525bd	翔軍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x052675	翔罫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x052e05	罐交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0536b6	克評	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0566a5	莓后	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x056815	莽唆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0569f1	蓙掘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05714c	犢竚	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x057185	腓更	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x057c05	臙撃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x057c75	蒟袴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x057c85	菁袴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x057e7d	艱交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05864c	御レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058664	比レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05870d	濺交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0587e9	濺交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0589d1	烽呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058a67	滋膊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058a73	滋膾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058b5b	周臈児	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058bc2	隰喪	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058bd1	虱訓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058c2d	虱訓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058c8d	虱訓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058d99	烽交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058ec9	藪周	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x058f59	艪交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0590a9	蛯嫌	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x059119	潛刷澁	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05a235	蠧交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05a5dd	蜒呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05a679	蘚項	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05a791	螟稽	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05cd75	薑紘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05cfa9	瓱紘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05d3fd	蘆茎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05d759	蜆拶	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05d893	私莅硬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05da21	蠻形蝠	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05dc4d	痰嫌	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05dd6d	蘆交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05e1a9	瓲幻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05fb35	蚪式	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x05fb6d	臚形蚪	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0606d9	蜀財	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x060a51	蜒慶	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x060b1d	蜈懸	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x060b39	蘚蛍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x060b59	薀汐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x060be9	螟撃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x062199	腦骨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0632d5	疆堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x063305	疆交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06339d	疆絃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x064135	疆圏	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x066919	譽交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x066f59	蘆交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06af13	決霤掘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06b370	懆罧	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06bc8d	鬟交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06c3e6	ぎ墅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06d191	驛勲	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06d221	颯硬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06d2d1	鬢郡	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06e335	驛粂	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06e3b1	颯栽	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06e461	鬢絃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06fd15	驛交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x06fe41	鯑蛍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071377	賞鯏護	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07139d	驛後	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071869	鬟冴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071878	琺芻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071895	颪斎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0718ed	鯏限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071911	驛弦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071d95	颪剤	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071dc9	鱚鯉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071f15	颪際	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x071f4d	鱚乞	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07211d	鬚悉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072128	琺芬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07225d	鱚悟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0722c1	驛糊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0723bd	颪剤	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0723f1	鱚鯉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072621	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072660	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07279d	鱚悟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072801	驛糊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07290d	鱚悟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072971	驛糊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072a7d	鱚悟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072ae1	驛糊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072ba9	鯏醐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072bcd	驛御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072cd9	鯏娯	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072cfd	驛雇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072dc5	鯏醐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072de9	驛御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072ebd	鯏護	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072ee1	驛後	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072f9f	賞鯏語	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x072fc5	驛吾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0730cd	驛交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0730f0	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073101	鬟交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07312c	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073489	驛佼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073651	驛絹	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0736d0	琺芟巛	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0736f9	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073731	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073781	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0737a4	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0737d5	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073825	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073848	琺芟赧	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073879	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0738c9	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0738ec	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073921	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073971	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073994	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0739e8	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073a09	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073ced	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073d3d	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073d60	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073df5	驛悟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073e5d	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073e80	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073efd	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073f4d	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073f70	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073fc4	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x073fe5	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074021	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074071	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074094	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0740dc	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07410d	驛鯉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074299	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0742e9	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07430c	琺芟伶	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074341	鬟堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074391	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0743b4	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074435	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x074458	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0744b1	驛堅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0744d4	琺芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078260	乞芻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078288	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078298	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0782ac	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078374	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0785e0	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0785f0	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078604	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078844	稲繻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0788ec	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0789e4	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078c18	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078c3c	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078c80	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078c9c	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078cc8	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078cec	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078d18	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078d3c	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078db4	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078dd0	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078dfc	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078e20	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078f4c	乞芻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078f74	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078f84	乞芟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x078f98	稲レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x079c5a	劇神	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07b3e6	芟珱	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07cab5	ぅ交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07de61	て減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07e38d	て庫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07f65d	狽決	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07f6ed	播交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07f895	肇交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x07fef9	芭狛	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x08006d	賠交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084b4c	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084b78	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084c2c	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084c58	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084c84	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084cb0	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084cdc	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084d08	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084d34	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084d60	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084d8c	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x084db8	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085198	恤繻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085268	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085370	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085504	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x08560c	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085720	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x08574c	恤繻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085824	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085950	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x085bb1	父呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x086400	恤牀	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x086535	話交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x086558	恤レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x086600	枢レ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x08668d	�レ�	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0866c1	�レ�	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x086ea5	��項	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x087179	伜楳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0872a5	惑察	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x087399	亙察	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0874a1	丿帽佗察	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x08f732	ぎ哮	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097d85	薐撃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097dc1	薐限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097e4d	薀拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097e59	蘢拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097eb1	薐掘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097efd	薐限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097f89	薀拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097f95	蘢拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x097ff9	薐沓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0980c5	薀拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0980d1	蘢拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09838f	向腓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098749	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098767	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098787	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098855	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098873	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098893	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0988b3	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0988d9	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0988f7	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098917	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098937	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098957	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098977	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098997	向紊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0989c1	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0989df	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0989ff	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098a69	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098a87	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098ac9	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098ae7	交腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098bc1	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098bdd	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098c0d	脾劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098c4d	臈拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098ce1	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098cfd	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098d25	臈拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098d53	十蕋	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098d85	脾劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098dc5	脾劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098df5	臈拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098e89	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x098ea5	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0992ab	重藾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x099951	蘚粂	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x099aff	粛藾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09a0d9	蘢訣	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09a2ad	蕕拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09aeaa	羂膩	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09e661	脾拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09e693	条脾梧	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09e6e5	脾継	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09e74d	脾継	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09e7ad	臈拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09e7fd	腓限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09ea4d	腑県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09ea81	脾拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09eab7	条脾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09eb85	脾謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09ec69	腮見	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09ec95	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09eff1	臟限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09f50f	条腱跨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09f5a3	条腱跨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09f813	条腱跨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09fa7f	条腱跨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x09ff7f	条腱跨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a275d	腱件	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a27ed	腱件	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a2999	腱件	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a2f7d	腱件	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a3e91	臾限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a40c5	膤拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a40cd	紕森	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a40e9	紕寝	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a4105	紕辱	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a4249	膤拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a4251	紊制	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a49e1	胼吾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a5735	脾継	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a5c5d	脾継	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a5e59	脾継	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a5ec9	腓呼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a5f11	腓呼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a5fd5	腓減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6669	腓限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6dad	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6e0d	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6e51	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6eb1	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6f01	腓呼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a6fa9	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7009	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a704d	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a70ad	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a712d	腓減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a71d5	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7235	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a72b5	腓減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7445	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a744d	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7551	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7655	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7769	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a77a1	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7801	腓御	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7899	腓限	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7a49	腱絃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7a5d	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7b6d	腱絃	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7b81	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0a7ca9	臚拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0ad7f9	脾訣	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0adf41	腓減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afc05	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afc0d	絋拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afc15	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afd0d	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afd15	絋拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afd1d	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afd7f	酒腓呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afe71	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afe79	絋拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0afe81	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b0101	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b016d	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b04ad	腓呉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b0911	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b0919	絋拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b0921	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b09f5	絅肩	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b0c81	紕畦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b0f6d	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1115	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1161	臈拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b136d	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b13cd	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1465	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b16a9	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b16dd	腑県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1749	腓県	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1add	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1ae5	絋拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1aed	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1c51	絋元	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1ce5	絋元	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1d61	絋元	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1df5	絋元	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1e3d	絋元	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1e79	絋元	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1ee1	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1f11	紕佼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1f39	綸畦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1f71	綸畦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b1f85	綸畦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b2135	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b2191	腓拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b2199	絋拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b21a1	腱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b21a9	腮見	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b2245	腑拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b22a5	絅掘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b22d9	絅跨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b39f9	蹐拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b6003	觸軣翠	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b747d	輌罫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0b763d	輌健	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bec79	鐡口	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bedf5	鐡拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bee09	鐡拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bee99	鐡拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bfa85	鑵卦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bfcbf	限鑚	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0bfdd9	錵拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0c0909	錚交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d09fb	呪��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d2536	ゆず	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d3bf0	認琅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d3ce8	廡ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d4894	熊流	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d4c28	熊流	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d640b	倖��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d6c13	倖��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d6f5f	倖��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d72af	倖��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d8fb8	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9058	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d91c8	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9268	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9388	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9428	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9500	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d95a0	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d972c	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d97cc	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9940	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d99e0	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9c08	曦隍皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9db4	曦隍皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0d9f74	曦隍皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0da0ec	曦隍皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0da2b4	曦隍皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0da464	曦隍皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dae64	廡う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0daeb8	曦う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dafbc	廡筅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db014	曦う皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db132	う廡	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db1f4	色ゆ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db31c	曦う皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db484	廡筅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db4d0	曦う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db718	廡う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db76c	曦う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db874	認混	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0db98c	廡う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dbb6c	皆荀	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dbc90	廡熙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dbf0c	廡う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dbf60	曦う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc0b0	曦う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc178	廡筅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc1ac	曦う皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc4a4	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc708	廡う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc75c	曦う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc96a	筅廡	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dc9b8	曦う皆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0dcc8c	廡隍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0de934	廡う	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0df413	倖��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0e4efb	倖��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0e9d54	廡筵	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0e9d6c	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0e9e80	廡筵	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0e9e98	皆ぇ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0f994f	粛��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x0f9ac3	粛��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x10aed7	四��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x10b123	四��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x113227	懸傳劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1137ab	肢檻鍬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x113815	檳鍬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x113993	蚕縫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x114757	借檸倦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x114aa5	櫃建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x114d79	櫃建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1159b5	歸建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x116acd	疋窟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x116dc1	截劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1170b5	廝劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1172cd	廝劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1174fd	截劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x117721	截劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1178f1	截劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x117ab5	曖劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11b22d	摘減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11bb91	摘減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11bbe5	摘減	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11e555	愁侯	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11e5d1	愁侯	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11e61d	愁候	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11ee1d	巽訓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11f391	喘劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11f6c1	佞劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11f711	佞建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x11f781	佞劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x12cadf	躓院	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x132ef6	ぎダ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13d83d	洲虎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13d931	洲虎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13da25	洲虎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13dd91	傳頚	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13dded	傳鶏	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13e649	僂公	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13ea99	僂劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13eac5	僂劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13eaf1	僂劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13eb41	僂劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13eb6d	僂劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x13eb99	僂劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x14185d	祢穴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x142f2d	素侯	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x154002	ぎ畭	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1556cd	辿恵	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1577ab	継辿	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x15781d	棚穴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x157881	棚穴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x158b7f	耳巽訓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x159f8f	柴巽訓	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161165	海劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1611d1	海劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16123d	海劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161375	界見	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1613b9	灰謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1614b1	界見	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161505	灰謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161605	界見	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161659	灰謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16175d	界見	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1617c1	灰謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161801	海謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161845	海謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161885	海謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1618c5	海謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161905	海謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161945	海謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161989	械謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1619a1	械謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1619a9	界謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1619b9	界向嚇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1619f5	廓掘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161a1d	灰謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161b5d	舛劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161bcd	租謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161c45	舛劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161cb5	租謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161d31	船謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x161d89	倉己	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1620e5	海劇	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1692f1	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16930d	谷畦��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x169485	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1695a1	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1695b1	辿畦��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1696dd	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16977d	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16989d	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1698b1	舛建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1699d9	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1699ed	腺建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x169ac9	脱拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x169add	辰建	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x169b8d	船窪	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x169bad	船顕	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x169dcd	団勾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a025	薦拳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a051	詮謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a059	船謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a07d	船誤	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a0b9	船窪	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a0f1	船熊	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a151	船謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a199	船交	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a2b5	達勾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a40d	辰掘	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a49d	嘆厳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16a84d	辰警	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16ab29	達勾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16afad	奪謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16b0b9	達勾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16b7a5	電謙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16fe39	飭可	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16fe40	錻鬯	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16fe97	醇繃溶	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16fed5	師鵐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16ff34	帚怙腱	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x16ffc9	条皿	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x170043	壑敷	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x170175	柯搦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x17121d	該懷	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1712ad	該懷	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x17132e	吏劔	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x171a8e	粟鴾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x171b67	頑藥	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1720ed	華隆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x172104	摎狐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1721d6	疏膵瓩	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x176d7a	察慍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177c7c	隠腺唯截	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177ca8	気垢鼎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177cbc	瓩蹐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177ce4	ゥ愁	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177d4e	祈孝戳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177d8a	烏僭	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177dbe	幽姨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177df2	瓷薨蹣	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177e12	雨繍	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177e54	絳薔飫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177e80	広鏑儉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177e88	甅蹲	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177eac	ギ庚筆娥	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177ee4	起鮮逼娟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177f4a	ケ撤蘖	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177f78	渦讐猷	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177fb0	迭由抒	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x177fe4	輯百儡欖	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x17801e	週禅抖	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x178088	シ鰻昂酬娵	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1780ea	更郵	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x17811e	浦兀欹	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x17812e	綺餾	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x178158	瓢抻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x17822e	疑歐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x178258	廟兩	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x178268	綫軅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1782b0	蟻疎殿拌	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1782de	ッ甲秒嫦歟	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x178346	硬電歸	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x178378	稿銃兎	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1783aa	映鞠蒜庸嫻	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x185bef	鬟錨	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x185bfd	鰈煦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x185c33	シ詫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x185d3f	弓飴	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x185f45	枡淑	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18612e	碆突	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186158	觧諫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186297	蕀滿	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186382	歓狆	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186550	絞瀏	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186572	弄��	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186607	勒逸驫	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1866b8	淒礁	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1866d5	民層	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18671f	司均嬢捩丸	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186756	筰亮	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1867a0	河す	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186886	蓐縢	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186959	椙ヨ	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186a06	奨誅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186a4c	蘭歉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186a81	柬埒	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186af2	梦鯣	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186b0d	剪鳳	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186bbf	鬥組	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186bf0	枦淵	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186cec	涸茹雕	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186d3a	餘鏡	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186f04	辻寺袗	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x186ffe	闃胖	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187031	ヤ魔	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18710f	仇甦	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187159	觧觚	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187322	勿薺	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187551	瀛工	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18756f	樽俤	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187606	粭鳫意	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1876b9	焦淙	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1876d4	賊法仁	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18771e	畤粧喫橿晧毅	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1877a1	は牡	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1877e4	獣邑	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1878de	生横	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x1879f6	榜寝	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187a4d	泱怜	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187b17	辨鞐	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x187b34	聰宋	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x189f29	割私嫡埋噪桷	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d51a	曉寄	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d6aa	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d6ba	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d6ca	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d6da	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d7b2	磬磬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d7d2	磬磬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18d9c2	磬磬	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18dab2	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18dac2	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18dad2	碼碼	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18dc6a	寄曉	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x18de62	蓴寄	no string: code or table bytes that decode as Shift-JIS by chance
+eboot	0x19082c	日目	elf_19082c: calendar word of a date format the scenario never selects (docs/re/text.md)
+eboot	0x190846	午前	elf_190846: calendar word of a date format the scenario never selects (docs/re/text.md)
+eboot	0x19084c	午後	elf_19084c: calendar word of a date format the scenario never selects (docs/re/text.md)
+eboot	0x190876	早朝	elf_190876: calendar word of a date format the scenario never selects (docs/re/text.md)
+eboot	0x190880	夕方	elf_190880: calendar word of a date format the scenario never selects (docs/re/text.md)
+eboot	0x190886	深夜	elf_190886: calendar word of a date format the scenario never selects (docs/re/text.md)
+eboot	0x1908bc	フリ	elf_1908bc: mode key the program compares with script keys, never drawn
+eboot	0x1908c2	バトル	elf_1908bc: mode key the program compares with script keys, never drawn
+eboot	0x1908cc	通信バトル	elf_1908cc: mode key the program compares with script keys, never drawn
+eboot	0x1908dc	通信バトル	elf_1908dc: mode key the program compares with script keys, never drawn
+eboot	0x1908ec	通信バトル	elf_1908ec: mode key the program compares with script keys, never drawn
+eboot	0x1908fc	通信バトル	elf_1908fc: mode key the program compares with script keys, never drawn
+eboot	0x19090c	通信バトル	elf_19090c: mode key the program compares with script keys, never drawn
+eboot	0x19091c	クルくるカ	elf_19091c: mode key the program compares with script keys, never drawn
+eboot	0x19092c	フレンドリスト	elf_19092c: mode key the program compares with script keys, never drawn
+eboot	0x19417c	シン	elf_19417c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194184	覚醒シン	elf_194184: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194190	ナナカ	elf_194190: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194198	魔族ナナカ	elf_194198: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941a4	ロロット	elf_1941a4: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941b0	聖沙	elf_1941b0: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941b8	リア	elf_1941b8: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941c0	アゼル	elf_1941c0: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941c8	マカロン	elf_1941c8: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941d4	メリロット	elf_1941d4: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941e0	サリ	elf_1941e0: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941e8	オデロ	elf_1941e8: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1941f4	パスタ	elf_1941f4: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194200	ディン	elf_1941fc: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194208	ソルティア	elf_194208: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194214	バイラス	elf_194214: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194220	暴走バイラス	elf_194220: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194230	パッキ	elf_194230: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19423c	フィ	elf_19423c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194248	手鞠	elf_194248: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194250	結衣	elf_194250: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194258	りん	elf_194258: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194260	チェルシ	elf_194260: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19426c	クリス	elf_19426c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194274	アナ	elf_194274: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19427c	大河	elf_19427c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194284	シャナ	elf_194284: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19428c	ドクロ	elf_19428c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194294	黒魔族	elf_194294: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942a0	黒魔族	elf_1942a0: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942ac	黒魔族	elf_1942ac: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942b8	猫魔族	elf_1942b8: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942c4	猫魔族	elf_1942c4: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942d0	猫魔族	elf_1942d0: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942dc	黒魔族	elf_1942dc: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942e8	黒魔族	elf_1942e8: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x1942f4	黒魔族	elf_1942f4: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194300	猫魔族	elf_194300: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19430c	猫魔族	elf_19430c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194318	猫魔族	elf_194318: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194324	黒魔族	elf_194324: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194330	黒魔族	elf_194330: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19433c	黒魔族	elf_19433c: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194348	猫魔族	elf_194348: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194354	猫魔族	elf_194354: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x194360	猫魔族	elf_194360: chara.ini section key; replacing it crashed VS setup (docs/re/text.md)
+eboot	0x19444c	対戦	suffix %s%s appends to a battle name to form its chara.ini section key, never drawn
+eboot	0x194850	シン	elf_194850: character key the program compares, never drawn
+eboot	0x194858	ナナカ	elf_194858: character key the program compares, never drawn
+eboot	0x194864	ロロット	elf_194864: character key the program compares, never drawn
+eboot	0x194870	聖沙	elf_194870: character key the program compares, never drawn
+eboot	0x194878	リア	elf_194878: character key the program compares, never drawn
+eboot	0x194880	シン魔王	elf_194880: character key the program compares, never drawn
+eboot	0x194890	シン魔王	elf_194890: character key the program compares, never drawn
+eboot	0x1948a0	ナナカ	elf_1948a0: character key the program compares, never drawn
+eboot	0x1948ac	ロロット	elf_1948ac: character key the program compares, never drawn
+eboot	0x1948b8	聖沙	elf_1948b8: character key the program compares, never drawn
+eboot	0x1948c0	リア	elf_1948c0: character key the program compares, never drawn
+eboot	0x1948c8	マカロン	elf_1948c8: character key the program compares, never drawn
+eboot	0x1948d4	大河	elf_1948d4: character key the program compares, never drawn
+eboot	0x1948dc	フィ	elf_1948dc: character key the program compares, never drawn
+eboot	0x1948e8	ドクロちゃん	elf_1948e8: character key the program compares, never drawn
+eboot	0x1948f8	結衣	elf_1948f8: character key the program compares, never drawn
+eboot	0x194900	アナ	elf_194900: character key the program compares, never drawn
+eboot	0x194908	手鞠	elf_194908: character key the program compares, never drawn
+eboot	0x194910	クリス	elf_194910: character key the program compares, never drawn
+eboot	0x19491c	チェルシ	elf_19491c: character key the program compares, never drawn
+eboot	0x19492c	シャナ	elf_19492c: character key the program compares, never drawn
+eboot	0x194938	りん	elf_194938: character key the program compares, never drawn
+eboot	0x194940	アゼル	elf_194940: character key the program compares, never drawn
+textdata	1	フリ	entry 1: mode key the script compares, never drawn
+textdata	1	バトル	entry 1: mode key the script compares, never drawn
+textdata	3	クルくるカ	entry 3: mode key the script compares, never drawn
+textdata	4	フレンドリスト	entry 4: mode key the script compares, never drawn
+textdata	5	通信バトル	entry 5: mode key the script compares, never drawn
+textdata	6	通信バトル	entry 6: mode key the script compares, never drawn
+textdata	7	通信バトル	entry 7: mode key the script compares, never drawn
+textdata	8	通信バトル	entry 8: mode key the script compares, never drawn
+textdata	9	通信バトル	entry 9: mode key the script compares, never drawn
+textdata	11	ナナカ	entry 11: character key the script compares, never drawn
+textdata	12	ロロット	entry 12: character key the script compares, never drawn
+textdata	13	聖沙	entry 13: character key the script compares, never drawn
+textdata	14	リア	entry 14: character key the script compares, never drawn
+textdata	15	アゼル	entry 15: character key the script compares, never drawn
+textdata	16	サリ	entry 16: character key the script compares, never drawn
+textdata	16	対戦	entry 16: character key the script compares, never drawn
+textdata	17	メリロット	entry 17: character key the script compares, never drawn
+textdata	17	対戦	entry 17: character key the script compares, never drawn
+textdata	18	マカロン	entry 18: character key the script compares, never drawn
+textdata	19	大河	entry 19: character key the script compares, never drawn
+textdata	20	フィ	entry 20: character key the script compares, never drawn
+textdata	21	ドクロちゃん	entry 21: character key the script compares, never drawn
+textdata	22	結衣	entry 22: character key the script compares, never drawn
+textdata	23	アナ	entry 23: character key the script compares, never drawn
+textdata	24	手鞠	entry 24: character key the script compares, never drawn
+textdata	25	クリス	entry 25: character key the script compares, never drawn
+textdata	26	チェルシ	entry 26: character key the script compares, never drawn
+textdata	27	シャナ	entry 27: character key the script compares, never drawn
+textdata	27	every 32B: ャ俣褒ゼテラ麿季	no text: the spaced-record search reads across the keys from entry 27
+textdata	28	りん	entry 28: character key the script compares, never drawn
+textdata	29	シン	entry 29: character key the script compares, never drawn
+textdata	29	対戦	entry 29: character key the script compares, never drawn
+textdata	30	シン魔王	entry 30: character key the script compares, never drawn
+textdata	30	every 32B: シナ、ルイ季	no text: the spaced-record search reads across the keys from entry 30
+textdata	31	シン魔王	entry 31: character key the script compares, never drawn
+textdata	32	ナナカ魔族	entry 32: character key the script compares, never drawn
+textdata	32	対戦	entry 32: character key the script compares, never drawn
+textdata	33	オデロ	entry 33: character key the script compares, never drawn
+textdata	33	対戦	entry 33: character key the script compares, never drawn
+textdata	34	ディン	entry 34: character key the script compares, never drawn
+textdata	34	対戦	entry 34: character key the script compares, never drawn
+textdata	35	パスタ	entry 35: character key the script compares, never drawn
+textdata	35	対戦	entry 35: character key the script compares, never drawn
+textdata	36	ソルティア	entry 36: character key the script compares, never drawn
+textdata	36	対戦	entry 36: character key the script compares, never drawn
+textdata	37	バイラス	entry 37: character key the script compares, never drawn
+textdata	37	対戦	entry 37: character key the script compares, never drawn
+textdata	38	バイラス暴走	entry 38: character key the script compares, never drawn
+textdata	38	対戦	entry 38: character key the script compares, never drawn
+textdata	39	パッキ	entry 39: character key the script compares, never drawn
+textdata	39	対戦	entry 39: character key the script compares, never drawn
+textdata	40	雑魚魔族	entry 40: character key the script compares, never drawn
+textdata	40	対戦	entry 40: character key the script compares, never drawn
+textdata	41	雑魚魔族	entry 41: character key the script compares, never drawn
+textdata	41	対戦	entry 41: character key the script compares, never drawn
+textdata	42	雑魚魔族	entry 42: character key the script compares, never drawn
+textdata	42	対戦	entry 42: character key the script compares, never drawn
+textdata	43	雑魚魔族	entry 43: character key the script compares, never drawn
+textdata	43	対戦	entry 43: character key the script compares, never drawn
+textdata	44	雑魚魔族	entry 44: character key the script compares, never drawn
+textdata	44	対戦	entry 44: character key the script compares, never drawn
+textdata	45	雑魚魔族	entry 45: character key the script compares, never drawn
+textdata	45	対戦	entry 45: character key the script compares, never drawn
+textdata	46	雑魚魔族	entry 46: character key the script compares, never drawn
+textdata	46	対戦	entry 46: character key the script compares, never drawn
+textdata	47	雑魚魔族	entry 47: character key the script compares, never drawn
+textdata	47	対戦	entry 47: character key the script compares, never drawn
+textdata	48	雑魚魔族	entry 48: character key the script compares, never drawn
+textdata	48	対戦	entry 48: character key the script compares, never drawn
+textdata	49	猫魔族	entry 49: character key the script compares, never drawn
+textdata	49	対戦	entry 49: character key the script compares, never drawn
+textdata	50	猫魔族	entry 50: character key the script compares, never drawn
+textdata	50	対戦	entry 50: character key the script compares, never drawn
+textdata	51	猫魔族	entry 51: character key the script compares, never drawn
+textdata	51	対戦	entry 51: character key the script compares, never drawn
+textdata	52	猫魔族	entry 52: character key the script compares, never drawn
+textdata	52	対戦	entry 52: character key the script compares, never drawn
+textdata	53	猫魔族	entry 53: character key the script compares, never drawn
+textdata	53	対戦	entry 53: character key the script compares, never drawn
+textdata	54	猫魔族	entry 54: character key the script compares, never drawn
+textdata	54	対戦	entry 54: character key the script compares, never drawn
+textdata	55	猫魔族	entry 55: character key the script compares, never drawn
+textdata	55	対戦	entry 55: character key the script compares, never drawn
+textdata	56	猫魔族	entry 56: character key the script compares, never drawn
+textdata	56	対戦	entry 56: character key the script compares, never drawn
+textdata	57	猫魔族	entry 57: character key the script compares, never drawn
+textdata	57	対戦	entry 57: character key the script compares, never drawn
+textdata	58	マカロン	entry 58: character key the script compares, never drawn
+textdata	58	対戦	entry 58: character key the script compares, never drawn
+textdata	2435	チュ	entry 2435: mode key the script compares, never drawn
+textdata	2435	トリアル	entry 2435: mode key the script compares, never drawn
+textdata	2436	チュ	entry 2436: mode key the script compares, never drawn
+textdata	2436	トリアル	entry 2436: mode key the script compares, never drawn
+textdata	2437	チュ	entry 2437: mode key the script compares, never drawn
+textdata	2437	トリアル	entry 2437: mode key the script compares, never drawn
+assist.bbn	0x000001	パッキ	assist.ini section name: a key, never drawn
+assist.bbn	0x000141	サリ	assist.ini section name: a key, never drawn
+assist.bbn	0x000297	パッキ	assist.ini section name: a key, never drawn
+assist.bbn	0x0003d9	サリ	assist.ini section name: a key, never drawn
+assist.bbn	0x000535	スリング	assist.ini section name: a key, never drawn
+assist.bbn	0x000689	紫央	assist.ini section name: a key, never drawn
+assist.bbn	0x0007f7	ヘレナ	assist.ini section name: a key, never drawn
+assist.bbn	0x000904	アゼル	assist.ini section name: a key, never drawn
+assist.bbn	0x000a01	オデロ	assist.ini section name: a key, never drawn
+assist.bbn	0x000aff	パスタ	assist.ini section name: a key, never drawn
+assist.bbn	0x000bfe	ディン	assist.ini section name: a key, never drawn
+assist.bbn	0x000ce5	メリロット	assist.ini section name: a key, never drawn
+bv_sb002_nan1.bbn	0x0021b5	ナナカ	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+bv_sb002_nan1.bbn	0x0021c0	ヴォルケインメルトスウォ	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+bv_sb002_nan1.bbn	0x0021fb	ナナカ	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+bv_sb002_nan1.bbn	0x002206	ヴォルケインメルトスウォ	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+bv_sb002_nan1.bbn	0x002224	ムッ	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+bv_sb002_nan1.bbn	0x002246	ナナカ	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+bv_sb002_nan1.bbn	0x002251	爆炎の驟雨	Nanaka annotation that lost its // after the .ogg name; data (docs/re/text.md), watch in phase 8
+chara.bbn	0x000057	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0002ef	パッキ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00038e	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0003ad	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0003bf	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0003d1	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0003e3	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00065a	パッキ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0006e8	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0007cc	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0008b1	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x000996	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x000a7b	ナナカ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x000cf8	サリ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x000d82	ロロット	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x001008	スリング	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x001095	聖沙	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x001315	紫央	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00139d	リア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00161a	ヘレナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0016a5	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0019f9	フィ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x001d47	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0020b2	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0023f7	アナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00273f	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x002a9f	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x002e04	チェルシ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00315f	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0034a8	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003824	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003b6e	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003f1e	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003f39	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003f48	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003f57	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003f66	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x003f75	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0041ef	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00420f	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00421e	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00422d	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00423c	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0044b7	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004597	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004674	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00474f	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00482d	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004914	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004937	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00494d	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004bf1	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004c19	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004ebd	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x004fd8	バイラス暴走	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005101	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005124	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00513a	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005150	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005166	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0053f7	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00541f	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005435	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00544b	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0056dc	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0057db	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0058d9	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0059d8	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005ad9	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005bea	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005c05	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005c13	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005c21	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005c2f	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005c3d	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005eaa	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005eca	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005ed8	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005ee6	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x005ef4	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006161	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006232	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00630a	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0063e8	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0064c0	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0065a7	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0065c8	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0065dc	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0065f0	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006604	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006618	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006894	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0068ba	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0068ce	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0068e2	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0068f6	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006b72	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006c4f	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006d2a	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006e0a	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006ee2	ディン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006fcc	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006fe7	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x006ff5	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007003	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007011	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00701f	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0072a7	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0072c7	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0072d5	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0072e3	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0072f1	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007579	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007660	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007762	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007866	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007968	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007a61	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007a7e	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007a8e	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007a9e	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007aae	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007abe	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007d49	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007d6b	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007d7b	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007d8b	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x007d9b	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008026	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008100	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0081e4	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0082c8	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0083ac	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008498	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0084b9	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0084cd	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0084e1	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0084f5	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008509	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0087a5	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0087cb	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0087df	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0087f3	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008807	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008aa3	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008ba6	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008c9f	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008d99	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008e98	ソルティア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008fab	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008fc8	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008fd8	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008fe8	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x008ff8	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009008	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009279	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00929b	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0092ab	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0092bb	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0092cb	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00953c	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009611	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0096e7	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0097bd	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009893	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00997a	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009995	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0099a3	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0099b1	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0099bf	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0099cd	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009c6f	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009c8f	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009c9d	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009cab	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009cb9	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x009f5b	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a034	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a10d	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a1ea	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a2ca	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a3b5	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a3d2	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a3e2	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a3f2	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a402	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a67e	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a6a0	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a6b0	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a6c0	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00a93c	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00aa14	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ab01	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00abec	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00acda	アゼル	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00add6	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00adf5	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ae07	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ae19	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ae2b	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ae3d	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b0db	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b0ff	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b111	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b123	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b135	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b3d3	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b4d0	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b5cc	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b6ca	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b7cc	マカロン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00b8de	シン魔王	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00bbca	パッキ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00bbd8	ナナカ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00bebe	サリ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00beca	ロロット	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00c1b9	スリング	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00c1c7	聖沙	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00c4b0	紫央	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00c4ba	リア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00c7a0	ヘレナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00c7bd	大河	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ca48	ドクロちゃん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00cceb	アナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00cf6a	クリス	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00d207	シャナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00d499	フィ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00d71f	結衣	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00d99c	手鞠	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00dc37	チェルシ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00deca	りん	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00e1db	シン対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00e4bd	パッキ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00e4cd	覚醒シン対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00e7b6	パッキ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00e7c8	ナナカ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ea97	サリ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00eaa5	魔族ナナカ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ed7d	サリ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00ed8d	ロロット対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f062	スリング	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f072	聖沙対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f34c	紫央	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f358	リア対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f627	ヘレナ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f635	サリ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f63b	対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f94d	オデロ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00f955	ク対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00fc27	ディン対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x00fef2	パスタ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0101b5	ソルティア対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x010494	メリロット対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01076d	バイラス対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x010a2f	暴走バイラス対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x010d13	パッキ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x010d1b	対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x010f7a	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x010f82	水対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0111ec	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0111f4	雷対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x011462	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01146a	炎対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0116d2	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0116da	水対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x011943	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01194b	雷対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x011bb8	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x011bc0	炎対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x011e27	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x011e2f	水対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01209b	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0120a3	雷対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012313	黒魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01231b	炎対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012585	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01258d	水対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0127fb	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012803	雷対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012a75	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012a7d	炎対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012ce9	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012cf1	水対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012f63	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x012f6b	雷対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0131e1	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0131e9	炎対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013459	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013461	水対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0136d3	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0136db	雷対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013951	猫魔族	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013959	炎対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013bc9	大河対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013e9f	フィ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x013ea5	ナ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x014170	ドクロ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x014458	結衣対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x014720	アナ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0149e9	手鞠対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x014cce	クリス対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x014fb6	チェルシ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x014fc0	対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x015294	シャナ対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x015560	りん対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01585f	アゼル対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x015b2a	マカロン対戦	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x015e55	メン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x016028	ティ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01602e	ヌン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x016201	ジャンガラ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0163d4	ロッカク	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0165a5	モチモチ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01677c	ダイキチ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x016950	ヨシムラ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x016b37	シン	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x016d77	ナナカ	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x016fae	ロロット	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x0171eb	聖沙	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+chara.bbn	0x01742e	リア	chara.ini section name or a reference to one: a key the engine looks up, never drawn
+setting.bbn	0x0002ab	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0002d3	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0002fb	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000323	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00034b	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000373	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00039b	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0003c7	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0003f3	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00041f	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00044b	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000477	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0004a3	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0004cf	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0004fb	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000523	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00052d	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000553	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00055d	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000583	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00058d	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0005b3	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0005bd	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0005e3	シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0005ed	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000613	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000621	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000647	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000655	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00067b	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000689	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0006af	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0006bd	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0006e3	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0006f1	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000717	覚醒シン	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000725	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00074b	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000757	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00077f	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00078b	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0007b3	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0007bf	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0007e7	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0007f3	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00081b	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000827	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00084f	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00085b	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000883	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00088f	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0008b7	ナナカ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0008c3	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0008eb	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0008f9	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00091d	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00092b	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00094f	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00095d	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000981	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x00098f	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0009b3	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0009c1	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0009e5	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x0009f3	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000a17	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000a25	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000a49	ロロット	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000a57	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000a7b	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000a85	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000aa9	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000ab3	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000ad7	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000ae1	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b05	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b0f	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b33	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b3d	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b61	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b6b	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b8f	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000b99	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000bbd	聖沙	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000bc7	リア	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000c36	ジャンガラ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000c53	モチモチ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000c6e	ティ	character section names in bonus and extra-character rules: keys, never drawn
+setting.bbn	0x000c74	ヌン	character section names in bonus and extra-character rules: keys, never drawn
+stage.bbn	0x00012b	ソルティア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000136	対戦	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000146	メリロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000151	対戦	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000161	マカロン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00016a	対戦	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00034e	大河	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0004d1	大河	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00068d	バイラス暴走	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00081b	バイラス暴走	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0009dc	ドクロちゃん	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000b49	ドクロちゃん	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000ce9	結衣	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000e4e	結衣	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x000fec	ディン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001159	ディン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0012f3	手鞠	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001456	手鞠	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0015ee	クリス	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001754	クリス	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0018f0	ソルティア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001a6d	ソルティア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001c1b	シャナ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001d81	シャナ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x001f1b	りん	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00207f	りん	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00221a	アゼル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0023b4	アゼル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002584	マカロン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002720	マカロン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0028fa	シン魔王	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002913	ナナカ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00292a	ロロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002943	聖沙	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002958	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002b2e	大河	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002b43	ドクロちゃん	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002b60	アナ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002b75	クリス	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002b8c	シャナ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002d64	フィ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002d7d	結衣	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002d92	手鞠	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002da7	チェルシ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002dc2	りん	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002f0a	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002f10	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002fc9	メン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002fde	シン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x002ff7	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00303d	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003043	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0030dc	メン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0030f1	シン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00310b	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003152	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003158	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0031e8	ジャンガラ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003202	モチモチ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00321a	ティ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003220	ヌン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003235	ナナカ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00324f	ロロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00326c	聖沙	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003285	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0032cc	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0032d2	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003368	ジャンガラ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003382	モチモチ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00339a	ティ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0033a0	ヌン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0033b5	ナナカ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0033cf	ロロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0033eb	聖沙	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003404	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00344b	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003451	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0034e7	ジャンガラ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003502	モチモチ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00351b	ティ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003521	ヌン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003537	ナナカ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003552	ロロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003570	聖沙	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00358a	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0035d2	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0035d8	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003668	ロッカク	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003680	ダイキチ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003698	ヨシムラ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0036b1	シン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0036cb	ナナカ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0036e5	ロロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003702	聖沙	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00371b	リア	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003762	チュ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003768	トリアル	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0037fe	ロッカク	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003817	ダイキチ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003830	ヨシムラ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00384a	シン	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003865	ナナカ	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x003880	ロロット	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x00389e	聖沙	stage.ini section or character section name: a key, never drawn
+stage.bbn	0x0038b7	リア	stage.ini section or character section name: a key, never drawn

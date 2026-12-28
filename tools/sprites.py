@@ -16,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import writelog
 EDITS = ROOT / "gfx/sprites"
 SIZE = 3692
 POS, CELL, FILE = 3580, 3660, 100  # f32 x, y; i32 u, v, w, h; char[64]
@@ -116,15 +117,20 @@ def members(data):
     return [(name, data[at:end]) for (at, name), (end, _) in zip(index, index[1:])], index[-1][1]
 
 
-def rebuild(data, edits):
-    """The archive with edits {sprite name: raw 3692-byte record}."""
+def rebuild(data, edits, member="GraphicARC.bin"):
+    """The archive with edits {sprite name: raw 3692-byte record}, logged word by word as member/sprite."""
     files, last = members(data)
     edits = dict(edits)
     at, index, body = 28 * (len(files) + 1), bytearray(), bytearray()
     for name, blob in files:
         key = name.split(b"\0")[0].decode("ascii")
         if key in edits:
-            blob = pack(edits.pop(key))
+            old, new = unpack(blob), edits.pop(key)
+            if len(old) != len(new):
+                raise ValueError(f"{key}: record size changed")
+            writelog.LOG[f"{member}/{key}"] = [(i, old[i:i + 4], new[i:i + 4], f"sprite {key}")
+                                               for i in range(0, len(old), 4) if old[i:i + 4] != new[i:i + 4]]
+            blob = pack(new)
         index += struct.pack("<I24s", at + len(body), name)
         body += blob
     if edits:

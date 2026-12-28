@@ -1,4 +1,4 @@
-"""check.py: the repo's one-command check (tests + text lint). The pre-commit hook runs it.
+"""check.py: tests + text lint. insert_check.py, which the pre-commit hook runs, starts with it.
 
     python -X utf8 tools/check.py
 
