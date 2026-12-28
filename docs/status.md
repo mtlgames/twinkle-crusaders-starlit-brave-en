@@ -2,9 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started). Phase 8 passed 2026-12-28 (`python -X utf8 tools/qa_check.py`: smoke, 82 debug-tool
-  scenes, a shot of every message record and every other string, every redrawn texture as the game draws it, centred
-  boxes, and a codex verdict for each of about 1,700 tour sheets of the final build).
+- **Phase:** 9. Release 1.0 built and verified locally on 2026-12-28. All phases passed. Phase 8's 82 scenes and 1,675 reviewed sheets
+  cover every message record, the other text groups, redrawn textures and centred boxes.
 - **Done:** phases 0-5: setup, recon (`docs/re/`), debug tool (`tools/debug/warp.py`), identity, extraction, engine
   (`docs/boxes.tsv`, `docs/re/font.md`, `docs/re/text.md`). Phases 6-7: script, graphics, movie, insertion:
   - Text: 3,126 entries; `python -X utf8 tools/translate_check.py`. A script change makes that chapter's story verdict stale:
@@ -17,17 +16,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 8 fixed: the backlog's line breaks and lost spaces, letters cut by the next letter's edge ("Ryusei" read
     "Fyusei"), location plates cut by their wipe, battle target names with wrong colours, Thunder and Aqua swapped on the
     status pages, selection stars on the card settings, element names missing on the tutorial's pictures, leftover jokes that broke ruling D10, and small layout faults.
-- **Next:** phase 9: `tools/release.py` (from the skill's `assets/release.py`), agent playtests of every chapter on the
-  release candidate with `docs/bugs.md`, README with the base ROM hashes, 4 page screenshots, patch and zip. Never publish.
+  - Phase 9 has three playtesters' results for all 19 chapters in `docs/bugs.md`, plus the No branch of all 12 story
+    battle prompts. Four full frames from this candidate are in `docs/screenshots/`. See D16 for the movie audit.
+  - `python -X utf8 tools/release.py --version 1.0 --force` passed. 37 tests, cold boot, 2,805/2,805 message and
+    speaker strings, both manifests current, zero scenes to re-tour. The patch reproduced the tested ISO byte for byte.
+    `build/twinkle_en.iso` SHA-1 `56ebe91892af5506e98ed409de47fce179c48642`, CRC32 `E61A0481`.
+    `release/Twinkle_Crusaders_Starlit_Brave_EN_v1.0.zip` contains just the audited xdelta and README.
+- **Next:** no remaining phase. Keep the zip and ISO local. Never publish from the harness.
   - After any change to the build: `sh tools/retour.sh`, `tools/qa_review.py`, `tools/qa_check.py`
     (`docs/re/debug.md`, Tours; about 20 minutes in all). Verdicts of sheets whose pixels did not change stay.
   - A new disc file or archive entry must be added to `tools/insert_check.py`; a new write into the executable, script,
     font or a texture goes through `writelog`; new Japanese in `jp_scan.py` needs a read and a reason.
-- **Not covered by phase 8:**
+- **Test limits**
   - A real PSP and its XMB. Link battles and card exchange (they need two consoles); their texts and textures were seen
     through the dialog tour and the texture viewer.
-  - Story battles in their own story order: battles were reached through VS, tutorial and BRAVE routes. The playtests of
-    phase 9 cover it.
+  - Continuous story progression. Sessions sampled each chapter. The story battle routes use new-game party data.
   - The maker logo (`13eb0ad2c222`) is clean in the built ISO, but no boot, movie or title frame showed it: probably unused.
   - TUTORIAL05 is a stub, black when warped to. Warped story scenes may show a plain background: the warp skips its script.
   - The warp addresses assume the original `.bss` layout; check them after any EBOOT patch.

@@ -36,3 +36,5 @@
 - emulator-qa.md §Visual QA: `qa_gate.py todo` never lists a sheet whose verdict is `issue` and whose pixels are unchanged. After a false alarm is explained in the brief, write a chunk with those ids by hand and run vqa.py on it (`tools/qa_review.py --again`).
 - emulator-qa.md §Visual QA: reviewers also catch rulings the script reviews missed (here jokes against D10): a text fix late in phase 8 costs a new build and all tours, so grep the script for each ruling's words before the first tour.
 - emulator-qa.md §Visual QA: "unreadable at sheet scale" is easy to wave off as a false alarm. Compare a crop at 8x with the original first: here kanji that read well in the original had become smears in the English.
+- pipeline.md §Release: `qa_gate.py scope` can exit 0 with scenes still listed. Fail on nonempty stdout as well, leaving the count on stderr.
+- platform-psp.md: the default xdelta carry limit counts re-encoded PMF groups containing redrawn title cards. Check the group boundaries against the art manifest, clocks and audio against the dump.

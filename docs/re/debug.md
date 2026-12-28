@@ -44,6 +44,25 @@ python -X utf8 tools/debug/warp.py view 146,200-260      # string ids drawn in t
   takes the exact path in the archive (`tutorial/tu_cap02.zip`).
 - Battle HP: five equal words per side at the start of a battle, the enemy's 0x130 bytes behind the player's (heap).
 
+## Release playtests
+
+Run `python -X utf8 tools/story_battles.py` with the current scene states. It finds each “Skip the battle?”
+message in the built scenario and takes the No branch. The screen tour takes Yes on its way to the tutorial.
+Review the later frames in each `work/play/battles/<section>/` folder for the combatants and HUD. Some parties
+have very low HP when the warp skips recruitment.
+
+The numbered sessions in `docs/bugs.md` use the `play.py` controller. For example, to start a fresh session
+on the opening scene after checking the scene stamp against the current ISO, run
+
+```
+python -X utf8 tools/skill.py play.py work/play/next01 --rom build/twinkle_en.iso --state work/qa/scenes/taiga_1.ppst --wait 620
+```
+
+`tools/release_checks.py textcover` reads each shot's record position from the tour, resolves both speaker and
+dialogue pointers in the built script, and runs `textcover.py` on those textdata offsets. This measures the
+records reached by the PSP debugger. The visual verdicts cover how they rendered, and `qa_check.py` handles
+the separate executable and SFO strings.
+
 ## Saves
 
 - Runs use `tools/debug/ppsspp-plain.ini` (`EncryptSave = False`), so game-written saves are plain.
