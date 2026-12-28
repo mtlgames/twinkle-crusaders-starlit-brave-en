@@ -1,0 +1,64 @@
+report	id	disposition	english	note
+b003	312	fixed	"The other is 'Lost Technology: IF'--pronounced 'Infuru'."	gives the attack's name as on the art and the ruby's reading
+b003	316	fixed	"If they already have enough in their EX gauge, they can still use an EX Attack."	as suggested
+b003	386	fixed	"Look, over there. That girl with the weird halo."	as suggested
+b003	410	fixed	"That's mean, Sakura-kun! You've got me! Why are you recruiting a grade schooler as your new bodyguard?"	as suggested
+b003	412	fixed	"But now I know for sure you're Sakura-kun! You're always hiding behind little girls!"	as suggested
+b005	543	fixed	"'Seraphic Whisper' restores HP, clears STUN and replenishes the STUN gauge."	as suggested
+b005	484	ruled	"Hey, who's this girl supposed to be? And what's with the wings?"	glossary.md, Fixed lines: Lolotte's 羽 are wings; only the collectable items are feathers
+b005	490	fixed	"Ohooo, so you're Tiger-san!"	as suggested
+b005	499	fixed	"If Tiger-san would at least use the front... B-But then the front is also rather... Awawawa\s03"	as suggested
+b005	554	ruled	"This was Lolotte and--"	sign-off pattern shared by all tutorials (147-149: 'This was X and-- / --Packy's-- / --Tutorial Corner!'); 555 completes it
+b005	555	fixed	"--Riesling's Tutorial Corner, if you please."	completes 554 with his own name in Packy's place, so 556 answers it
+b007	809	fixed	"Um... May I pat your head for a moment...?"	as suggested
+b007	843	fixed	"Seems that bozo mistakes every little girl he sees for that catgirl!"	same meaning, worded after the story review
+b007	848	fixed	"You shall pay dearly for the crime of humiliating an innocent young girl!"	as suggested
+b007	875	fixed	"She means when she's in STUN, or up against EX Attacks that ignore defense."	as suggested
+b007	891	ruled	"This was Ana and--"	sign-off pattern shared by all tutorials (147-149: 'This was X and-- / --Packy's-- / --Tutorial Corner!'); the story review asked for exactly this wording
+b007	936	fixed	"Since they're all trying to get back to their own worlds, it only makes sense for them to work together."	as suggested
+b009	1102	fixed	"My, you certainly seem sure of yourself."	as suggested
+b009	1103	fixed	"Heck, Feena's the one who could afford to take it easy. She sliced through just the elastic on Shio's undies, didn't she?"	as suggested
+b011	1347	fixed	"Very, very rarely, one comes flying back at me, too, so watch out, okay?"	as suggested
+b011	1361	fixed	"The red wire or the blue wire... Now, which one do I cut?"	as suggested
+b011	1362	fixed	"Want me to ask my crystal ball?"	the crystal ball answers Packy's wire question; 'which one' is clear from 1361
+b013	1475	fixed	"Even if I vanish, these feelings already live on in others. But can the same be said of you?"	as suggested
+b013	1567	fixed	"The power to defy this fate!"	as suggested
+b013	1570	ruled	"Ngh... I'm losing to a grade schooler..."	the Japanese only says she is losing to a grade schooler; 1571, rebuilt as swimming strokes (D10), makes the joke harmless
+b013	1571	fixed	"What is the matter? Why are you two practicing your swimming strokes on dry land?"	rebuilt with 1570 (D10)
+b013	1616	fixed	"Sakura-san... Let us try to reason with her once more."	as suggested
+b013	1645	fixed	"Wood Glue!"	as suggested
+b013	1646	fixed	"It's Wood Glue!"	as suggested
+b015	1809	fixed	"A hit to the face... means you're safe... I believe..."	as suggested
+b015	1810	fixed	"She looks pretty out of it to me..."	as suggested
+b017	1934	fixed	"Y-Yeah, you're right. Bylas, Ardin, Soltia... This fragment gives off a similar light."	as suggested
+b017	2079	ruled	"This was Rin and--"	sign-off pattern shared by all tutorials (147-149: 'This was X and-- / --Packy's-- / --Tutorial Corner!'); continues in 2080-2081
+b017	2080	fixed	"--Saber and--"	possessive gone; sign-off pattern shared by all tutorials (147-149: 'This was X and-- / --Packy's-- / --Tutorial Corner!')
+b017	2081	fixed	"--Packy's--"	no longer the sole host; sign-off pattern shared by all tutorials (147-149: 'This was X and-- / --Packy's-- / --Tutorial Corner!')
+b017	2100	fixed	"Well, well! You look like fun to tickle, too! My fingers are itching already!"	as suggested
+b017	2114	fixed	"That sounds amazing! Crys-chan! Read my palm, read mine!"	as suggested
+b017	2119	fixed	"Okay! Here's my hand! Go ahead!"	as suggested
+b019	2138	fixed	"All riiight! Let's all tell her fortune at once!"	as suggested
+b019	2175	fixed	"Sis swings a Japanese sword around as my Assist."	as suggested
+b019	2177	fixed	"And I think that's about it for me and Sis."	as suggested
+b019	2183	fixed	"All the barriers around the tower are gone. Let's move."	as suggested
+b019	2234	fixed	"Bit late to play innocent! The one who gave us no end of grief is joining our side, y'know?"	as suggested
+b019	2290	fixed	"Those brave warriors of the stars who fought hand in hand with me to the bitter end... the STARLIT BRAVERS."	as suggested
+b021	2525	fixed	"Still, you'd do more damage if you Charged first..."	as suggested
+b023	2599	fixed	"Yeah. If we reach ACT like this... we'll attack at the same time."	the speaker is Nanaka, who is one of the two (story review, round 1), so 'we'; the rest as suggested
+b023	2625	fixed	"But while a Unison Attack is active, you can't choose Unison."	as suggested
+b023	2631	fixed	"You know, that isn't all there is to triggering a Unison Attack."	no longer promises another trigger; 2636-2638 explain the area
+b023	2676	fixed	"That makes it easier to take the lead. You can attack before the enemy does, so go for it every time!"	as suggested
+b023	2707	fixed	"That'll only push one enemy out of line. Synn-kun will be outnumbered two to one and lose!"	as suggested
+b023	2708	fixed	"If you choose that, Synn-kun will end up outnumbered two to one and lose, you know?"	as suggested
+b025	2754	fixed	"In EASY mode, you get a Rocket Start automatically. That option's not in the demo, though."	as suggested
+reports_round1/02_bylas_in_the_garden	364	fixed	"...All right, then. Can I call you... Taiga?"	as suggested
+reports_round1/02_bylas_in_the_garden	369	fixed	"*Giggle*... I think we're going to have fun on this trip."	as suggested
+reports_round1/02_bylas_in_the_garden	373	fixed	"I'm glad to be here, too."	as suggested
+reports_round1/05_donuts_and_the_tasty_treat_troop	735	fixed	"--Suzuno and--"	as suggested
+reports_round1/06_ana_and_the_cat_girl_mix_up	891	fixed	"This was Ana and--"	as suggested
+reports_round1/15_ria_and_helena_at_the_mansion	2116	fixed	"Lesson one! We'll practice on palms first. I'll be watching you closely~"	as suggested
+reports_round1/18_tutorial_corner_and_brave_mode	2894	fixed	"You can even take on the 'Maker All-Stars', 'Dengeki All-Stars' and 'Ryusei Crusaders' in battles exclusive to BRAVE MODE!"	the wrong claim is gone
+reports_round2/18_tutorial_corner_and_brave_mode	2535	fixed	"It's a combined attack. We become one!"	'become one' is in; plural, since a whole team can join
+reports_round2/18_tutorial_corner_and_brave_mode	2536	fixed	"B-Become one!?"	as suggested
+reports_round2/18_tutorial_corner_and_brave_mode	2595	fixed	"A Unison Attack is a super-powerful combined attack where we Crusaders work together and become one!"	'become one' is in, and the cooperation of the Japanese is kept
+reports_round2/18_tutorial_corner_and_brave_mode	2596	fixed	"Become one, you say? Ohhh my..."	as suggested

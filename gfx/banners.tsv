@@ -5,7 +5,8 @@ ids	rect	erase	style	align	text	opts
 9ea2c72ca982	-	py	-	-	-	-
 dd700a52d3f7	-	py	-	-	-	-
 81de23b057f0	-	py	-	-	-	-
-13eb0ad2c222	-	none	keep	-	maker logo (Lillian), stays as drawn	-
+# maker logo: the wordmark already reads "Lillian", so the kana reading under it goes
+13eb0ad2c222	10,44,53,10	fill:#C1097D	-	-	-	-
 # PHASE banners, glow layers, silhouette masks
 1a24f28fdaaf	-	py	-	-	-	-
 231400282032	-	py	-	-	-	-

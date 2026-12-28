@@ -12,3 +12,10 @@
 - [ ] 2770 - EX activation threshold - "Over 100%" conflicts with three consecutive uses at 300% in 2831-2832. - "When this EX gauge hits 100%, ya get to use a special move--the Extra Attack!"
 - [ ] 2823 - EX activation threshold - Keep the explanation consistent with 2770 and 2832. - "Like we said before, you can set off an Extra Attack once your EX gauge reaches 100%."
 - [ ] 2829 - Automatic EX activation - Same threshold ambiguity in EASY mode. - "Relax. In EASY mode, it goes off automatically once you hit 100%, no button needed."
+- [x] 2624 - Misa understands the deliberate trigger - reviewer wanted "Oho!" - declined: the speaker is Misa, and "Oho!" is Lolotte's; the story review asked for "I see...".
+- [ ] elf_193340 - Memory Stick handled during a dialog - "Disturbed" sounds peculiar for hardware - The Memory Stick was{lf}handled while a{lf}message was displayed.{lf}Canceling operation.
+- [ ] 903 - Ana coughs to conceal her surname - "Ahem" loses the sound echo of her interrupted "Co--" in 902 - "Cough, cough!"
+- [ ] 1058 - Received refreshments - Tea itself is an unsupported addition to the sweets - "The woman who appeared to be the chairwoman told me quite a bit earlier. Ah. She also gave me some sweets."
+- [ ] 1626 - Dokuro-chan talking about herself - Added cheer loses her characteristic third-person delivery - "And while she's at it, Dokuro-chan's gonna break the magic circle, too!"
+- [ ] 329 - Bylas turns into a feather - Plural feathers muddy the later count of three, one from each defeated replica - "...! Bylas is... turning into a feather!?"
+- [ ] 499 - Tiger-san at the front gate - "Use the front" adds an action and weakens the proverb callback - "If only it were Tiger-san at the front door... B-But that has its own problems... Awawawa\s03"

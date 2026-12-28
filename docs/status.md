@@ -7,15 +7,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   extraction, engine (`docs/boxes.tsv`, `docs/re/font.md`, `docs/re/text.md`).
   Phase 6 (`python -X utf8 tools/translate_check.py`):
   - Text: 3,126 entries, `batches.py lint` 0 problems; codex reviews and fixes; story pass on 19 chapters
-    (`work/qa/story/`). A script change makes that chapter's verdict stale: `batches.py chapters`, `qa_gate.py init`,
-    `review.py story`, `qa_gate.py verdict` again.
+    (`work/qa/story/`). A script change makes that chapter's verdict stale and `translate_check.py` fail:
+    `batches.py chapters`, `qa_gate.py init`, `review.py story`, `qa_gate.py verdict` again.
+  - Every Critical/Important review finding has its disposition in `docs/review-findings.tsv` (`tools/findings.py`; `list`
+    shows them beside the script). Changing one of those lines reopens its row: compare it again, then update `english`.
   - Graphics: 447 textures in 11 groups (`gfx/*.tsv`, `tools/gfx_*.py`, `docs/graphics-brief.md`), moved sprite cells
     (`gfx/sprites/`, `gfx/cells/`), XMB icons (`tools/xmb.py`), opening movie (`tools/movie.py`, `tools/pmf.py`).
   - `tools/build.py` puts all of it into `build/twinkle_en.iso` in about 1 minute (first time 5: the movie). Smoke passed,
-    the movie plays through in the emulator (`tools/routes/movie.txt`), `tools/check.py` 23 tests passed.
+    the movie plays through in the emulator (`tools/routes/movie.txt`), `tools/check.py` 27 tests passed.
 - **Next:** phase 7. Set its `check` (suggestion: `tools/check.py` plus a check that `docs/polish.md` is fully ticked and that
-  only expected disc files differ, `romdiff.py`). Decide the 7 open Minor lines in `docs/polish.md` (313, 353, 2356, 2551,
-  2770, 2823, 2829).
+  only expected disc files differ, `romdiff.py`). Decide the 13 open Minor lines in `docs/polish.md`.
 - **For later phases:**
   - Phase 8, look at these graphics in the game: the out-of-bounds marker (`33bf2ea81bf5`), the EX DISABLED sign, friend card
     sheets, the squeezed names in the credits and lists, title banners, the bright gap at movie frame 221, dark patches in
