@@ -1,0 +1,152 @@
+[
+ {
+  "id": "0",
+  "offset": 16,
+  "ptr": [
+   844,
+   4376,
+   9972,
+   11356,
+   11776,
+   12636,
+   15316,
+   614792,
+   770116,
+   786684,
+   797456
+  ],
+  "jp": "###title",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "1",
+  "offset": 26,
+  "ptr": [
+   4256
+  ],
+  "jp": "フリーバトル",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2",
+  "offset": 40,
+  "ptr": [
+   4368,
+   9964,
+   11348,
+   11768,
+   12628,
+   15524,
+   19532,
+   58780,
+   70912,
+   95628,
+   120640,
+   134692,
+   164436,
+   188800,
+   226636,
+   245980,
+   271116,
+   281364,
+   302696,
+   786512,
+   797448
+  ],
+  "jp": "　",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "3",
+  "offset": 44,
+  "ptr": [
+   11272
+  ],
+  "jp": "クルくるカード",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "4",
+  "offset": 60,
+  "ptr": [
+   11692
+  ],
+  "jp": "フレンドリスト",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "5",
+  "offset": 76,
+  "ptr": [
+   12108
+  ],
+  "jp": "通信バトル１",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "6",
+  "offset": 90,
+  "ptr": [
+   12208
+  ],
+  "jp": "通信バトル２",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "7",
+  "offset": 104,
+  "ptr": [
+   12308
+  ],
+  "jp": "通信バトル３",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "8",
+  "offset": 118,
+  "ptr": [
+   12408
+  ],
+  "jp": "通信バトル４",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "9",
+  "offset": 132,
+  "ptr": [
+   12508
+  ],
+  "jp": "通信バトル５",
+  "en": "",
+  "box": "mode_key",
+  "speaker": "",
+  "status": "data"
+ }
+]

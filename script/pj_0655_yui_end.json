@@ -1,0 +1,1015 @@
+[
+ {
+  "id": "655",
+  "offset": 28045,
+  "ptr": [
+   95700,
+   101848
+  ],
+  "jp": "###yui_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "656",
+  "offset": 28057,
+  "ptr": [
+   95864
+  ],
+  "jp": "「うう……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "657",
+  "offset": 28071,
+  "ptr": [
+   95968
+  ],
+  "jp": "「そ、そんな……くるり博士の最高傑作が……。正義は勝つはずなのに……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "658",
+  "offset": 28143,
+  "ptr": [
+   96116
+  ],
+  "jp": "「ちょんまげゲットならず～～」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "659",
+  "offset": 28175,
+  "ptr": [
+   96200
+  ],
+  "jp": "「とにかくこのドーナツは頂くわよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "660",
+  "offset": 28211,
+  "ptr": [
+   96320
+  ],
+  "jp": "「ううーー。鬼ーー！　悪魔ーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "サリー",
+  "status": "todo"
+ },
+ {
+  "id": "661",
+  "offset": 28247,
+  "ptr": [
+   96436
+  ],
+  "jp": "「そんなことするから、悪の生徒会とか言われちゃうんだよ。はい、どうぞ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "662",
+  "offset": 28319,
+  "ptr": [
+   96520
+  ],
+  "jp": "「えっ！　くれるの？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "663",
+  "offset": 28343,
+  "ptr": [
+   96556
+  ],
+  "jp": "「そもそも僕、お金払ってないし」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "664",
+  "offset": 28377,
+  "ptr": [
+   96648,
+   172144
+  ],
+  "jp": "「そんな理由かよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "665",
+  "offset": 28397,
+  "ptr": [
+   96684
+  ],
+  "jp": "「サリーちゃんと、そのお隣の女の子と仲良くわけてね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "666",
+  "offset": 28451,
+  "ptr": [
+   96768
+  ],
+  "jp": "「え……!?　あなた……私が見えるのですか!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "667",
+  "offset": 28497,
+  "ptr": [
+   96804
+  ],
+  "jp": "「それはもうバッチリ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "668",
+  "offset": 28521,
+  "ptr": [
+   96928
+  ],
+  "jp": "「な、なんと……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "669",
+  "offset": 28541,
+  "ptr": [
+   97068
+  ],
+  "jp": "「ねえ、すずのちゃん！　もしかして、この人も……伝説の戦士達の一人なんじゃないの!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "670",
+  "offset": 28627,
+  "ptr": [
+   97172,
+   199388
+  ],
+  "jp": "「そんな……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの / フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "671",
+  "offset": 28643,
+  "ptr": [
+   97320
+  ],
+  "jp": "「かつての敵は今日の友！　きっとフライア・パッションなんだよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "672",
+  "offset": 28709,
+  "ptr": [
+   97496
+  ],
+  "jp": "「申し遅れました。私、鳳綾蘭会の精霊すずのと言います」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "673",
+  "offset": 28765,
+  "ptr": [
+   97800
+  ],
+  "jp": "「稲羽結衣っていう、しがねえ遊び人でさあ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "674",
+  "offset": 28809,
+  "ptr": [
+   98164
+  ],
+  "jp": "「金さんですか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "675",
+  "offset": 28827,
+  "ptr": [
+   98252
+  ],
+  "jp": "「こんなに優しい人が悪人のはずないよね。それに、ちょんまげもないし！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "676",
+  "offset": 28899,
+  "ptr": [
+   98340
+  ],
+  "jp": "「ふみゅ～～早とちりしてしまって、すみませんでした……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "677",
+  "offset": 28957,
+  "ptr": [
+   98376
+  ],
+  "jp": "「生徒会長はちょんまげをつけなくちゃいけないの？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "678",
+  "offset": 29009,
+  "ptr": [
+   98464
+  ],
+  "jp": "「い、いえ……そういうわけではないのですが……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "679",
+  "offset": 29059,
+  "ptr": [
+   98536
+  ],
+  "jp": "「結衣さんの世界では、生徒会長がちょんまげをつけているのね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "680",
+  "offset": 29121,
+  "ptr": [
+   98604
+  ],
+  "jp": "「うんうん。そうそう――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "681",
+  "offset": 29149,
+  "ptr": [
+   98732
+  ],
+  "jp": "「って!!　わたしの世界とか、どうしておわかりに!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "682",
+  "offset": 29201,
+  "ptr": [
+   98816
+  ],
+  "jp": "「あっちこっちとか言っていたから、もしやと思ったけど……やっぱりそうだったのね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "683",
+  "offset": 29283,
+  "ptr": [
+   98884
+  ],
+  "jp": "「その割に、なんの危機感もなくアルバイトとは……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "684",
+  "offset": 29335,
+  "ptr": [
+   98988
+  ],
+  "jp": "「だ、だってぇ！　ドーナツは命の源だもん！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "685",
+  "offset": 29381,
+  "ptr": [
+   99048
+  ],
+  "jp": "「腹が減っては戦が出来ぬ……と」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "686",
+  "offset": 29415,
+  "ptr": [
+   99184
+  ],
+  "jp": "「お腹空いたねぇ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "687",
+  "offset": 29435,
+  "ptr": [
+   99284
+  ],
+  "jp": "「パンの耳でもかじってようぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "688",
+  "offset": 29467,
+  "ptr": [
+   99352
+  ],
+  "jp": "「はぁ……しょうがないわねぇ。別のドーナツもちょうだい。あるだけ全部」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "689",
+  "offset": 29539,
+  "ptr": [
+   99444
+  ],
+  "jp": "「あんたは、これで我慢なさい。ほら、そこにいる腹ペコ軍団の子達も３等分じゃ足りないでしょ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "690",
+  "offset": 29631,
+  "ptr": [
+   99552
+  ],
+  "jp": "「うわーーーい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "サリー",
+  "status": "todo"
+ },
+ {
+  "id": "691",
+  "offset": 29651,
+  "ptr": [
+   99664
+  ],
+  "jp": "「大河も、優しいのね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "692",
+  "offset": 29675,
+  "ptr": [
+   99784
+  ],
+  "jp": "「べ、別にっ。お腹の音がうるさいから、静かにしてもらっただけよっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "693",
+  "offset": 29743,
+  "ptr": [
+   99940
+  ],
+  "jp": "「う……うまい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "694",
+  "offset": 29763,
+  "ptr": [
+   100028
+  ],
+  "jp": "「美味しい～～っ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "695",
+  "offset": 29783,
+  "ptr": [
+   100116
+  ],
+  "jp": "「はぁぁ……幽霊なのに、ここでは食べられる幸せ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "696",
+  "offset": 29837,
+  "ptr": [
+   100192
+  ],
+  "jp": "「ふふっ……ねえ、結衣さん。もし、良かったらだけど……私達と一緒に来ない？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "697",
+  "offset": 29915,
+  "ptr": [
+   100344
+  ],
+  "jp": "「元の世界に戻りたくないの？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "698",
+  "offset": 29947,
+  "ptr": [
+   100464
+  ],
+  "jp": "「う、うん……それは、そうなんだけど……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "699",
+  "offset": 29991,
+  "ptr": [
+   100568
+  ],
+  "jp": "「素敵な案だと思いますよ、結衣さん。それに伝説の戦士が仲間にいるのですから、心配はいらないと……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "700",
+  "offset": 30091,
+  "ptr": [
+   100656
+  ],
+  "jp": "「そ、そうじゃなくて！　まあ、一応……バイトしてるから……お仕事中だし……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "701",
+  "offset": 30169,
+  "ptr": [
+   100724
+  ],
+  "jp": "「ああ。お客さんとドンパチしちゃったから、アタシ達クビだって」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "サリー",
+  "status": "todo"
+ },
+ {
+  "id": "702",
+  "offset": 30233,
+  "ptr": [
+   100972
+  ],
+  "jp": "「がびーーん」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "703",
+  "offset": 30249,
+  "ptr": [
+   101108
+  ],
+  "jp": "「だったら決まりね！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "704",
+  "offset": 30273,
+  "ptr": [
+   101160
+  ],
+  "jp": "「それに、一緒に来ればうまいドーナツが食べ放題！　もぐもぐっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "705",
+  "offset": 30337,
+  "ptr": [
+   101304
+  ],
+  "jp": "「ドーナツ!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "706",
+  "offset": 30353,
+  "ptr": [
+   101456
+  ],
+  "jp": "「お前は、いつまで食べてんだ!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "707",
+  "offset": 30387,
+  "ptr": [
+   101748
+  ],
+  "jp": "チュートリアル『稲羽結衣（フライアドーナツ）』を見ますか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "",
+  "status": "todo"
+ },
+ {
+  "id": "708",
+  "offset": 30447,
+  "ptr": [
+   102556
+  ],
+  "jp": "「ダブル生徒会に巻き込まれちゃう！学園ラブコメＡＤＶ『Flyable Heart』より、フライアドーナツこと――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "709",
+  "offset": 30550,
+  "ptr": [
+   102616
+  ],
+  "jp": "「稲羽結衣と！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "710",
+  "offset": 30568,
+  "ptr": [
+   102676
+  ],
+  "jp": "「鳳綾蘭会の幽霊――じゃなくて、精霊のすずのと一緒に盛り上げていくこのコーナー」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "711",
+  "offset": 30650,
+  "ptr": [
+   102736
+  ],
+  "jp": "「凄い！　パッキーさんも、私が見えるんですね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "712",
+  "offset": 30698,
+  "ptr": [
+   102820
+  ],
+  "jp": "「おうともさ！　今回は伝説の戦士たくさんでお届けするぜ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "713",
+  "offset": 30758,
+  "ptr": [
+   102896
+  ],
+  "jp": "「普段は至って普通のちょっとごはんの好きな女の子のわたし」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "714",
+  "offset": 30818,
+  "ptr": [
+   102976
+  ],
+  "jp": "「ですが、愛と勇気とドーナツの力を借りて、伝説の戦士の１人……希望の戦士『フライアドーナツ』に変身することが出来るのです」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "715",
+  "offset": 30942,
+  "ptr": [
+   103056
+  ],
+  "jp": "「で、フライアドーナツになると何が出来るようになるのかな？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "716",
+  "offset": 31004,
+  "ptr": [
+   103136
+  ],
+  "jp": "「えっ……さっき、皆さんと戦っていたじゃないですか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "717",
+  "offset": 31058,
+  "ptr": [
+   103276
+  ],
+  "jp": "「いや～～。無我夢中だったから、よく覚えてなくって。あはは」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "718",
+  "offset": 31120,
+  "ptr": [
+   103536
+  ],
+  "jp": "「フライアドーナツの武器は情熱の炎」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "719",
+  "offset": 31158,
+  "ptr": [
+   103596
+  ],
+  "jp": "「攻守共に炎の属性だぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "720",
+  "offset": 31184,
+  "ptr": [
+   103692,
+   133232,
+   338256
+  ],
+  "jp": "「ふむふむ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣 / シン",
+  "status": "todo"
+ },
+ {
+  "id": "721",
+  "offset": 31198,
+  "ptr": [
+   103768
+  ],
+  "jp": "「必殺技は『プリズム・フライアファイア』と『隠し持っていたおやつ』の２種類を使うことができます」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "722",
+  "offset": 31296,
+  "ptr": [
+   103836
+  ],
+  "jp": "「『プリズム・フライアファイア』はダメージを与える攻撃技だね！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "723",
+  "offset": 31362,
+  "ptr": [
+   103864
+  ],
+  "jp": "「さらにバリアも粉砕できるので、お堅い敵にピッタリだと思います」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "724",
+  "offset": 31428,
+  "ptr": [
+   103892
+  ],
+  "jp": "「ほうほう。そんな効果もあったんだ～。メモメモ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "725",
+  "offset": 31478,
+  "ptr": [
+   103944
+  ],
+  "jp": "「自分の技くらい覚えとけよ!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "726",
+  "offset": 31510,
+  "ptr": [
+   104004
+  ],
+  "jp": "「もう一つの『隠し持っていたおやつ』は、ＨＰの回復に加えて、出てきた種類によって結衣さんのステータスが色々と変化します」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "727",
+  "offset": 31632,
+  "ptr": [
+   104032
+  ],
+  "jp": "「攻撃力があがったり、スピードがあがったり……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "728",
+  "offset": 31682,
+  "ptr": [
+   104060
+  ],
+  "jp": "「他にも色々ありますけど、はずれはありませんから心おきなく食べて下さい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "729",
+  "offset": 31756,
+  "ptr": [
+   104144
+  ],
+  "jp": "「じゃあじゃあ、お腹が空いたらいつでも食べていいの!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "730",
+  "offset": 31812,
+  "ptr": [
+   104224
+  ],
+  "jp": "「うふふ、結衣さんは食いしん坊ですね。でも、ＥＸゲージを溜めないと、食べられませんよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "731",
+  "offset": 31900,
+  "ptr": [
+   104304
+  ],
+  "jp": "「がーん、そうだったー」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "732",
+  "offset": 31926,
+  "ptr": [
+   104364
+  ],
+  "jp": "「ま、こんな感じで……伝説の戦士『フライアドーナツ』は、攻撃と支援技の両方を兼ね備えた心強い仲間だぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "733",
+  "offset": 32030,
+  "ptr": [
+   104424
+  ],
+  "jp": "「う～～ん。『隠し持っていたおやつ』もいいけど、ドーナツも食べたい……じゅるじゅる」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "734",
+  "offset": 32116,
+  "ptr": [
+   104544
+  ],
+  "jp": "「結衣と――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "735",
+  "offset": 32132,
+  "ptr": [
+   104604
+  ],
+  "jp": "「すずのと――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "736",
+  "offset": 32150,
+  "ptr": [
+   104740
+  ],
+  "jp": "「チュートリアルコーナーでしたっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "737",
+  "offset": 32186,
+  "ptr": [
+   104820
+  ],
+  "jp": "「なおFlyable Heart本編は伝説の戦士などまったく関係ないお話ですので、ご注意下さい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "738",
+  "offset": 32271,
+  "ptr": [
+   104940
+  ],
+  "jp": "「関係ねーのかよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ }
+]

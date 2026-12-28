@@ -1,0 +1,841 @@
+[
+ {
+  "id": "1298",
+  "offset": 56644,
+  "ptr": [
+   164508,
+   168888
+  ],
+  "jp": "###kuris_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "1299",
+  "offset": 56658,
+  "ptr": [
+   164696
+  ],
+  "jp": "「はぁ、はぁ……も、もうダメ～～」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1300",
+  "offset": 56694,
+  "ptr": [
+   164764
+  ],
+  "jp": "「どうよ！　これで満足？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1301",
+  "offset": 56722,
+  "ptr": [
+   164868
+  ],
+  "jp": "「うう……痛い……けど、これも修行の一つと思えば……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1302",
+  "offset": 56778,
+  "ptr": [
+   165028
+  ],
+  "jp": "「――そう！　これできっとみんなの運勢が良くなってるはずだもん！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1303",
+  "offset": 56846,
+  "ptr": [
+   165080
+  ],
+  "jp": "「立ち直り早！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "1304",
+  "offset": 56864,
+  "ptr": [
+   165180
+  ],
+  "jp": "「それではお待ちかね！　もう一回だけ、みんなの未来を占います！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1305",
+  "offset": 56930,
+  "ptr": [
+   165248
+  ],
+  "jp": "「でも、水晶玉はほとんど壊れてしまったのでは？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "1306",
+  "offset": 56980,
+  "ptr": [
+   165448
+  ],
+  "jp": "「じゃじゃーーん！　これが本当にとっておきのラスト一個！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1307",
+  "offset": 57040,
+  "ptr": [
+   165484
+  ],
+  "jp": "「まだあったんだ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1308",
+  "offset": 57064,
+  "ptr": [
+   165520
+  ],
+  "jp": "「占い師より、手品師みたい……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1309",
+  "offset": 57098,
+  "ptr": [
+   165624
+  ],
+  "jp": "「では早速――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1310",
+  "offset": 57116,
+  "ptr": [
+   165692
+  ],
+  "jp": "「ちょっと待って下さい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1311",
+  "offset": 57142,
+  "ptr": [
+   165796
+  ],
+  "jp": "「推測ではありますが、占いに悪い結果が出たのは能力の問題ではないかもしれませんよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1312",
+  "offset": 57226,
+  "ptr": [
+   165932
+  ],
+  "jp": "「ここには悪意のある魔法陣が設置されています。もしかしたら、その影響で――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1313",
+  "offset": 57304,
+  "ptr": [
+   166000
+  ],
+  "jp": "「悪い結果が出たのかもしれない。そういうことね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "1314",
+  "offset": 57354,
+  "ptr": [
+   166068
+  ],
+  "jp": "「なるほど。そういうことなら――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1315",
+  "offset": 57390,
+  "ptr": [
+   166320
+  ],
+  "jp": "「ほい、いっちょあがりぃ～！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1316",
+  "offset": 57422,
+  "ptr": [
+   166372
+  ],
+  "jp": "「よし、魔法陣を解除したぞ!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "1317",
+  "offset": 57454,
+  "ptr": [
+   166440
+  ],
+  "jp": "「これでもう不安材料は残ってないでしょ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1318",
+  "offset": 57496,
+  "ptr": [
+   166508
+  ],
+  "jp": "「う、うん！　よーし、じゃあ占ってみる！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1319",
+  "offset": 57540,
+  "ptr": [
+   166796
+  ],
+  "jp": "「どれどれ……む……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1320",
+  "offset": 57564,
+  "ptr": [
+   166888
+  ],
+  "jp": "「あ、良かった……みんな、笑ってる……とっても幸せそう……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1321",
+  "offset": 57626,
+  "ptr": [
+   166964
+  ],
+  "jp": "「良かった♪　今度は素敵な結果が出たようですね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1322",
+  "offset": 57676,
+  "ptr": [
+   167032
+  ],
+  "jp": "「さっすが、クリスちゃん！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1323",
+  "offset": 57706,
+  "ptr": [
+   167160
+  ],
+  "jp": "「……あ、あれれっ!?　ちょっと待って！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1324",
+  "offset": 57748,
+  "ptr": [
+   167244
+  ],
+  "jp": "「みんなと一緒に、どうして私がいるの……？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1325",
+  "offset": 57794,
+  "ptr": [
+   167312
+  ],
+  "jp": "「それはきっと、あなたも導かれた勇者の一人だからです」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1326",
+  "offset": 57850,
+  "ptr": [
+   167380,
+   178572,
+   199320
+  ],
+  "jp": "「え……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス / 結衣 / 手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1327",
+  "offset": 57862,
+  "ptr": [
+   167448
+  ],
+  "jp": "「ゆ、勇者……？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1328",
+  "offset": 57882,
+  "ptr": [
+   167516
+  ],
+  "jp": "「わ、私達が……？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1329",
+  "offset": 57904,
+  "ptr": [
+   167636
+  ],
+  "jp": "「すみません。一度、言ってみたかっただけです」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1330",
+  "offset": 57952,
+  "ptr": [
+   167696
+  ],
+  "jp": "「ズコーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "1331",
+  "offset": 57968,
+  "ptr": [
+   167780
+  ],
+  "jp": "「一緒にいらっしゃいよ。ちょっとドジっぽいけど、なかなか戦力になりそうじゃない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1332",
+  "offset": 58050,
+  "ptr": [
+   167884
+  ],
+  "jp": "「わっ、私ドジなんかじゃないよ～っ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1333",
+  "offset": 58090,
+  "ptr": [
+   168132
+  ],
+  "jp": "「あ、水晶玉が――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "1334",
+  "offset": 58112,
+  "ptr": [
+   168216
+  ],
+  "jp": "「海へ向かって一直線に――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1335",
+  "offset": 58142,
+  "ptr": [
+   168336
+  ],
+  "jp": "「え……あ、あっ、ああーーーー！　ま、待ってーー！　最後の一個なのにーーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1336",
+  "offset": 58222,
+  "ptr": [
+   168520,
+   192740,
+   229536,
+   229692,
+   265364,
+   286708,
+   292708,
+   293020,
+   293424
+  ],
+  "jp": "みんな",
+  "en": "",
+  "box": "speaker",
+  "speaker": "",
+  "status": "todo"
+ },
+ {
+  "id": "1337",
+  "offset": 58230,
+  "ptr": [
+   168788
+  ],
+  "jp": "チュートリアル『星河クリスタル』を見ますか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "",
+  "status": "todo"
+ },
+ {
+  "id": "1338",
+  "offset": 58276,
+  "ptr": [
+   169564
+  ],
+  "jp": "「電撃Ｇ'sマガジンの読者コーナーより出張してきましたー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1339",
+  "offset": 58336,
+  "ptr": [
+   169624
+  ],
+  "jp": "「『おひめさまナビゲーション』から、星河クリスタルことクリスちゃんの登場だぜ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1340",
+  "offset": 58418,
+  "ptr": [
+   169684
+  ],
+  "jp": "「私は、立派な占い師になる為、占術学校の開占学園に通っている学生なのですっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1341",
+  "offset": 58496,
+  "ptr": [
+   169744
+  ],
+  "jp": "「ということは、某褐色肌の妹みたいに、回復の呪文が優れているとかか？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1342",
+  "offset": 58568,
+  "ptr": [
+   169880
+  ],
+  "jp": "「いいえ！　水晶玉をぶつけます！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1343",
+  "offset": 58604,
+  "ptr": [
+   170048
+  ],
+  "jp": "「結構、痛いんだよ？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1344",
+  "offset": 58628,
+  "ptr": [
+   170108
+  ],
+  "jp": "「なんで当てる側のお前が知ってるんだよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1345",
+  "offset": 58670,
+  "ptr": [
+   170168
+  ],
+  "jp": "「たまにドジして自分に当たっちゃうんだ。えへへ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1346",
+  "offset": 58720,
+  "ptr": [
+   170236
+  ],
+  "jp": "「とまあ、今言ったように……こいつのＥＸは、水晶玉をぶつける連続攻撃だぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1347",
+  "offset": 58796,
+  "ptr": [
+   170264
+  ],
+  "jp": "「ごく希に、自分にも飛んできちゃう場合があるので注意してね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1348",
+  "offset": 58858,
+  "ptr": [
+   170292
+  ],
+  "jp": "「本当に、たまになのか？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1349",
+  "offset": 58886,
+  "ptr": [
+   170344
+  ],
+  "jp": "「たぶん！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1350",
+  "offset": 58900,
+  "ptr": [
+   170372
+  ],
+  "jp": "「おいおい……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1351",
+  "offset": 58918,
+  "ptr": [
+   170440
+  ],
+  "jp": "「他にもね。水晶玉の代わりに爆弾を投げちゃうこともあるんだよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1352",
+  "offset": 58984,
+  "ptr": [
+   170560
+  ],
+  "jp": "「なんでそんな危ねーもん持ってんだ!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1353",
+  "offset": 59024,
+  "ptr": [
+   170636
+  ],
+  "jp": "「形が似てるからね～～。水晶玉が足りなくなった時に、ちょっと借りるんだ♪」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1354",
+  "offset": 59100,
+  "ptr": [
+   170704
+  ],
+  "jp": "「爆弾は時限式になっているのか……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1355",
+  "offset": 59138,
+  "ptr": [
+   170732
+  ],
+  "jp": "「うん。攻撃した瞬間にはダメージがないけど、しばらくすると……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1356",
+  "offset": 59204,
+  "ptr": [
+   170760
+  ],
+  "jp": "「すると？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1357",
+  "offset": 59218,
+  "ptr": [
+   170788
+  ],
+  "jp": "「ドッカーーーン!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1358",
+  "offset": 59240,
+  "ptr": [
+   170832
+  ],
+  "jp": "「って、なるの」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1359",
+  "offset": 59258,
+  "ptr": [
+   170900
+  ],
+  "jp": "「時間差攻撃か。なかなか頭を混乱させやがるぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1360",
+  "offset": 59306,
+  "ptr": [
+   170960
+  ],
+  "jp": "「けど、それを解除できちゃうＥＸアタックもあるから、爆発させたくない時は時間内にお願いしまーす」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1361",
+  "offset": 59404,
+  "ptr": [
+   171020
+  ],
+  "jp": "「赤い方か青い方か、さてどっち……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1362",
+  "offset": 59442,
+  "ptr": [
+   171080
+  ],
+  "jp": "「占ってみる？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1363",
+  "offset": 59460,
+  "ptr": [
+   171200
+  ],
+  "jp": "「い、いいや、遠慮しとくぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1364",
+  "offset": 59490,
+  "ptr": [
+   171276
+  ],
+  "jp": "「基本性能は平均的だけど、相手の裏をかくにはもってこいだよ♪」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1365",
+  "offset": 59554,
+  "ptr": [
+   171396
+  ],
+  "jp": "「クリスと――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1366",
+  "offset": 59572,
+  "ptr": [
+   171516
+  ],
+  "jp": "「チュートリアルコーナーでしたーっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ }
+]

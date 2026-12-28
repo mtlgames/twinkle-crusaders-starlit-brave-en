@@ -1,0 +1,1264 @@
+[
+ {
+  "id": "2285",
+  "offset": 102418,
+  "ptr": [
+   281436
+  ],
+  "jp": "###makaron_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2286",
+  "offset": 102434,
+  "ptr": [
+   281960
+  ],
+  "jp": "「空から流れ星が消えていく――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2287",
+  "offset": 102468,
+  "ptr": [
+   282032
+  ],
+  "jp": "「一緒に戦ってきた仲間達の姿も流星と同じようにして、空に溶けていく――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2288",
+  "offset": 102542,
+  "ptr": [
+   282068
+  ],
+  "jp": "「別れの言葉を交わす間もなく、自分たちの世界へと戻っていった」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2289",
+  "offset": 102606,
+  "ptr": [
+   282096
+  ],
+  "jp": "「けど、僕は忘れない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2290",
+  "offset": 102630,
+  "ptr": [
+   282124
+  ],
+  "jp": "「共に手を取り、死闘をくぐり抜けていった、\\n\\{勇気ある星の戦士達|ＳＴＡＲＬＩＴ　ＢＲＡＶＥＲＳ}を」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2291",
+  "offset": 102732,
+  "ptr": [
+   282152
+  ],
+  "jp": "「こうして、僕達の長い長い戦いが終わった」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2292",
+  "offset": 102776,
+  "ptr": [
+   282180
+  ],
+  "jp": "「流星町からリ・クリエが過ぎ、ようやく真の平和が戻ったのだ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2293",
+  "offset": 102838,
+  "ptr": [
+   282380
+  ],
+  "jp": "「って、アホか！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "2294",
+  "offset": 102858,
+  "ptr": [
+   282456
+  ],
+  "jp": "「あいたっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2295",
+  "offset": 102874,
+  "ptr": [
+   282556
+  ],
+  "jp": "「何、私達を星に喩えてんのよ。まだ生きてるわ、失礼ね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2296",
+  "offset": 102930,
+  "ptr": [
+   282592
+  ],
+  "jp": "「い、いや、さすがにそろそろ元の世界に戻らないと、そっちはそっちで大変なんじゃ――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2297",
+  "offset": 103016,
+  "ptr": [
+   282696
+  ],
+  "jp": "「これじゃ、ストレス解消にもならない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2298",
+  "offset": 103056,
+  "ptr": [
+   282812
+  ],
+  "jp": "「あら、あなたも？　気が合うわね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2299",
+  "offset": 103092,
+  "ptr": [
+   282916
+  ],
+  "jp": "「皆さんの腕前を見て、私も少し触発されてしまいました」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "2300",
+  "offset": 103148,
+  "ptr": [
+   283000
+  ],
+  "jp": "「貴重なデータは多くて困ることはありませんしね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "2301",
+  "offset": 103198,
+  "ptr": [
+   283128
+  ],
+  "jp": "「なになに!?　みんなでチャンバラするの!?　ボクもやるー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "2302",
+  "offset": 103258,
+  "ptr": [
+   283244
+  ],
+  "jp": "「な、なんでしょう？　この危険な雰囲気は……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2303",
+  "offset": 103306,
+  "ptr": [
+   283388
+  ],
+  "jp": "「私、お腹ペコペコでもう動けない～～」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "2304",
+  "offset": 103346,
+  "ptr": [
+   283480
+  ],
+  "jp": "「ＥＸアタックを使えば、隠し持っていたおやつを食べられるんじゃない？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "2305",
+  "offset": 103418,
+  "ptr": [
+   283548
+  ],
+  "jp": "「そこまで、煽らなくても……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "チェルシー",
+  "status": "todo"
+ },
+ {
+  "id": "2306",
+  "offset": 103450,
+  "ptr": [
+   283612
+  ],
+  "jp": "「ま、まずい……みんなが殺気立ってる……早くなんとかしなくちゃ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2307",
+  "offset": 103520,
+  "ptr": [
+   283648
+  ],
+  "jp": "「う、う～～ん……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2308",
+  "offset": 103542,
+  "ptr": [
+   283684
+  ],
+  "jp": "「あ、マカロン！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2309",
+  "offset": 103562,
+  "ptr": [
+   283792
+  ],
+  "jp": "「はっ！　あたしバイトしてたはずなのに、こんなところで何やってんだろ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2310",
+  "offset": 103638,
+  "ptr": [
+   283876
+  ],
+  "jp": "「やはりお前も操られていたのか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アゼル",
+  "status": "todo"
+ },
+ {
+  "id": "2311",
+  "offset": 103672,
+  "ptr": [
+   283968
+  ],
+  "jp": "「え？　なんのこと？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2312",
+  "offset": 103696,
+  "ptr": [
+   284036
+  ],
+  "jp": "「いや、無事で何よりだ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アゼル",
+  "status": "todo"
+ },
+ {
+  "id": "2313",
+  "offset": 103722,
+  "ptr": [
+   284104
+  ],
+  "jp": "「むぅ……変なのっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2314",
+  "offset": 103744,
+  "ptr": [
+   284140
+  ],
+  "jp": "「アゼル、マカロンが真の黒幕じゃなかったんだね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2315",
+  "offset": 103794,
+  "ptr": [
+   284244
+  ],
+  "jp": "「ああ、その通りだ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アゼル",
+  "status": "todo"
+ },
+ {
+  "id": "2316",
+  "offset": 103816,
+  "ptr": [
+   284344
+  ],
+  "jp": "「ほっ、これで私の威厳も保たれた」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アゼル",
+  "status": "todo"
+ },
+ {
+  "id": "2317",
+  "offset": 103852,
+  "ptr": [
+   284404
+  ],
+  "jp": "「アゼル？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2318",
+  "offset": 103866,
+  "ptr": [
+   284516
+  ],
+  "jp": "「い、いや、なんでもないっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アゼル",
+  "status": "todo"
+ },
+ {
+  "id": "2319",
+  "offset": 103896,
+  "ptr": [
+   284616
+  ],
+  "jp": "「この子が違うとしたら、いったいどこのどいつなのよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2320",
+  "offset": 103950,
+  "ptr": [
+   284684
+  ],
+  "jp": "「世界に破滅と不幸を呼び起こす大魔王……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2321",
+  "offset": 103994,
+  "ptr": [
+   284776
+  ],
+  "jp": "「大魔王？　それって、お兄ちゃんのこと？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2322",
+  "offset": 104038,
+  "ptr": [
+   284880
+  ],
+  "jp": "「サクラくんが？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "2323",
+  "offset": 104058,
+  "ptr": [
+   284984
+  ],
+  "jp": "「お兄ちゃんだって、一応魔王なんだし」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2324",
+  "offset": 104098,
+  "ptr": [
+   285092
+  ],
+  "jp": "「ちょ、ちょっと待って。そんな勘違いされるようなこと……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2325",
+  "offset": 104158,
+  "ptr": [
+   285200
+  ],
+  "jp": "「そう……敵は、内にあり、と」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "2326",
+  "offset": 104190,
+  "ptr": [
+   285276
+  ],
+  "jp": "「そういえば、私みたいに最初からシンと仲間だった人もいたんじゃないかしら？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "2327",
+  "offset": 104268,
+  "ptr": [
+   285344
+  ],
+  "jp": "「確かに。敵として剣を交えたことはなかったですね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "チェルシー",
+  "status": "todo"
+ },
+ {
+  "id": "2328",
+  "offset": 104320,
+  "ptr": [
+   285436
+  ],
+  "jp": "「あ、あの……皆さん？　もしかして、やる気満々？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2329",
+  "offset": 104372,
+  "ptr": [
+   285552
+  ],
+  "jp": "「大丈夫ですよ。私に戦う気はありませんから」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2330",
+  "offset": 104418,
+  "ptr": [
+   285696
+  ],
+  "jp": "「じゃあ、アナちゃんも敵だね♪　一緒に、エスカリボルグで――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "2331",
+  "offset": 104482,
+  "ptr": [
+   285824
+  ],
+  "jp": "「ひいいっ！　やっぱり戦います！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2332",
+  "offset": 104518,
+  "ptr": [
+   285968
+  ],
+  "jp": "「ああっ……救いの天使が……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2333",
+  "offset": 104550,
+  "ptr": [
+   286044
+  ],
+  "jp": "「さあ、大魔王咲良シン。観念することね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2334",
+  "offset": 104592,
+  "ptr": [
+   286148
+  ],
+  "jp": "「にひひっ、なんか面白そう！　あたしも、お兄ちゃんやっつけちゃうんだからっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "マカロン",
+  "status": "todo"
+ },
+ {
+  "id": "2335",
+  "offset": 104672,
+  "ptr": [
+   286396
+  ],
+  "jp": "「くっ、万事休すか……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2336",
+  "offset": 104698,
+  "ptr": [
+   286440
+  ],
+  "jp": "「ちょっと待ったー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ナナカ",
+  "status": "todo"
+ },
+ {
+  "id": "2337",
+  "offset": 104722,
+  "ptr": [
+   286476
+  ],
+  "jp": "「こ、この声は――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2338",
+  "offset": 104744,
+  "ptr": [
+   286712
+  ],
+  "jp": "「流星クルセイダース、参上！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "みんな",
+  "status": "todo"
+ },
+ {
+  "id": "2339",
+  "offset": 104776,
+  "ptr": [
+   286748
+  ],
+  "jp": "「会長さんをいじめたら許しませんよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ロロット",
+  "status": "todo"
+ },
+ {
+  "id": "2340",
+  "offset": 104816,
+  "ptr": [
+   286832
+  ],
+  "jp": "「咲良クンを倒すのは私の使命なんだから！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "聖沙",
+  "status": "todo"
+ },
+ {
+  "id": "2341",
+  "offset": 104860,
+  "ptr": [
+   286940
+  ],
+  "jp": "「聖沙ちゃん……\\s02」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "リア",
+  "status": "todo"
+ },
+ {
+  "id": "2342",
+  "offset": 104884,
+  "ptr": [
+   287000
+  ],
+  "jp": "「み、みんな……！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2343",
+  "offset": 104906,
+  "ptr": [
+   287036
+  ],
+  "jp": "「よーし！　みんながいれば、百人力だっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2344",
+  "offset": 104950,
+  "ptr": [
+   287104
+  ],
+  "jp": "「威勢だけはいいようね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2345",
+  "offset": 104976,
+  "ptr": [
+   287188
+  ],
+  "jp": "「ふふん。そういうあなただって」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2346",
+  "offset": 105010,
+  "ptr": [
+   287256
+  ],
+  "jp": "「どういう意味？　あなた達には戦う理由がないでしょ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2347",
+  "offset": 105064,
+  "ptr": [
+   287340
+  ],
+  "jp": "「理由がないなら……作るまで！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2348",
+  "offset": 105098,
+  "ptr": [
+   287532
+  ],
+  "jp": "「――!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2349",
+  "offset": 105110,
+  "ptr": [
+   287632
+  ],
+  "jp": "「りん。無闇に敵を増やして、どうするつもりですか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "せいばー",
+  "status": "todo"
+ },
+ {
+  "id": "2350",
+  "offset": 105162,
+  "ptr": [
+   287716
+  ],
+  "jp": "「はっ!!　もしや、彼女達もジュエルトレーサー!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "せいばー",
+  "status": "todo"
+ },
+ {
+  "id": "2351",
+  "offset": 105212,
+  "ptr": [
+   287840
+  ],
+  "jp": "「いや、違うと思うけど\\s02」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2352",
+  "offset": 105242,
+  "ptr": [
+   287976
+  ],
+  "jp": "「だったらどうして？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "2353",
+  "offset": 105266,
+  "ptr": [
+   288076
+  ],
+  "jp": "「そう言いながら身構える。油断も隙もないお姫様ね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2354",
+  "offset": 105318,
+  "ptr": [
+   288144
+  ],
+  "jp": "「この世界に自ら来てはみたものの、帰る手段を忘れてしまった」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "2355",
+  "offset": 105380,
+  "ptr": [
+   288740
+  ],
+  "jp": "「知らないトコで道に迷っちゃったら、大変だもんねぇ～」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "2356",
+  "offset": 105436,
+  "ptr": [
+   288992
+  ],
+  "jp": "「いてもたってもいられなくて、なんだかヤケっぱちになってきた」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "2357",
+  "offset": 105500,
+  "ptr": [
+   289076
+  ],
+  "jp": "「ち、ちちっ、違うわよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2358",
+  "offset": 105528,
+  "ptr": [
+   289348
+  ],
+  "jp": "「くすっ。落ち着かないなら、体を動かしていたい。そういうことかしら？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "2359",
+  "offset": 105600,
+  "ptr": [
+   289456
+  ],
+  "jp": "「そうそう！　そうよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2360",
+  "offset": 105626,
+  "ptr": [
+   289636
+  ],
+  "jp": "「どっちも同じ意味のような気がします……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "2361",
+  "offset": 105670,
+  "ptr": [
+   289744
+  ],
+  "jp": "「だからね！　勝負なさい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2362",
+  "offset": 105700,
+  "ptr": [
+   289836
+  ],
+  "jp": "「ええっ!!　私達が!?　そ、そんなこと……誰もしたがりませんよ。ねえ、皆さん」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2363",
+  "offset": 105778,
+  "ptr": [
+   289980
+  ],
+  "jp": "「楽しそう！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "2364",
+  "offset": 105794,
+  "ptr": [
+   290132
+  ],
+  "jp": "「ええっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2365",
+  "offset": 105808,
+  "ptr": [
+   290276
+  ],
+  "jp": "「ここでバトルをすれば、気になるあの人と急接近!?　恋の運勢がバッチリ上昇です♪」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "2366",
+  "offset": 105890,
+  "ptr": [
+   290384
+  ],
+  "jp": "「なんて局地的な占い……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2367",
+  "offset": 105918,
+  "ptr": [
+   290516
+  ],
+  "jp": "「別にいいわよ。ギッタギタの返り討ちにしてあげる」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "2368",
+  "offset": 105970,
+  "ptr": [
+   290720
+  ],
+  "jp": "「うう……そう言うと思いましたわ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "2369",
+  "offset": 106010,
+  "ptr": [
+   290804
+  ],
+  "jp": "「もし私達に勝つことができたら――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2370",
+  "offset": 106048,
+  "ptr": [
+   291020
+  ],
+  "jp": "「メロンパンちょうだい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "2371",
+  "offset": 106076,
+  "ptr": [
+   291160
+  ],
+  "jp": "「やだッ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "2372",
+  "offset": 106090,
+  "ptr": [
+   291304
+  ],
+  "jp": "「あうー。さすがにこのままじゃ、ハラペコゲージが――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "2373",
+  "offset": 106146,
+  "ptr": [
+   291424
+  ],
+  "jp": "「予備のちーかまです」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "2374",
+  "offset": 106170,
+  "ptr": [
+   291568
+  ],
+  "jp": "「わーい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "2375",
+  "offset": 106184,
+  "ptr": [
+   291676
+  ],
+  "jp": "「希望の戦士というより、食欲の戦士になってきましたね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "2376",
+  "offset": 106240,
+  "ptr": [
+   291760
+  ],
+  "jp": "「それはそうと、なぜあなたは服を着ていないのだ？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "せいばー",
+  "status": "todo"
+ },
+ {
+  "id": "2377",
+  "offset": 106292,
+  "ptr": [
+   291828
+  ],
+  "jp": "「精霊は、この格好が世界基準なのですよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "すずの",
+  "status": "todo"
+ },
+ {
+  "id": "2378",
+  "offset": 106334,
+  "ptr": [
+   291972
+  ],
+  "jp": "「そ、そんな馬鹿なことっ、あるわけがない！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "せいばー",
+  "status": "todo"
+ },
+ {
+  "id": "2379",
+  "offset": 106380,
+  "ptr": [
+   292132
+  ],
+  "jp": "「ちょっと二人とも！　こんな時になんて会話してるの！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2380",
+  "offset": 106436,
+  "ptr": [
+   292216
+  ],
+  "jp": "「緊張を解しているのでしょう。これから始まるバトルロワイヤルの為に」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "チェルシー",
+  "status": "todo"
+ },
+ {
+  "id": "2381",
+  "offset": 106506,
+  "ptr": [
+   292292
+  ],
+  "jp": "「皆さん、楽しんでいるようにしか見えないのですが」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "2382",
+  "offset": 106558,
+  "ptr": [
+   292396
+  ],
+  "jp": "「私の占いによると、この戦いの結果は……ひいい！　怖くて言えません！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "2383",
+  "offset": 106630,
+  "ptr": [
+   292616
+  ],
+  "jp": "「だったら、運命を自分の手で切り開くしかない！　いざ出陣！　流星クルセイダース！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2384",
+  "offset": 106714,
+  "ptr": [
+   292712,
+   293024,
+   293428
+  ],
+  "jp": "「おーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "みんな",
+  "status": "todo"
+ },
+ {
+  "id": "2385",
+  "offset": 106728,
+  "ptr": [
+   292848
+  ],
+  "jp": "「みんな！　準備はいい!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "2386",
+  "offset": 106756,
+  "ptr": [
+   293252
+  ],
+  "jp": "「気合い入れて行くわよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "りん",
+  "status": "todo"
+ },
+ {
+  "id": "2387",
+  "offset": 106784,
+  "ptr": [
+   293516
+  ],
+  "jp": "「こうして、リ・クリエとの戦いは終わり、流星が空から消えていった」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2388",
+  "offset": 106852,
+  "ptr": [
+   293560
+  ],
+  "jp": "「だけど、みんな元気いっぱい。きっと今まで一緒に戦ってきて、ずーっとウズウズしていたんだろう」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "2389",
+  "offset": 106948,
+  "ptr": [
+   293660
+  ],
+  "jp": "「そう！　僕達の、ハチャメチャなお祭り騒ぎは、まだまだ始まったばかりなんだ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ }
+]

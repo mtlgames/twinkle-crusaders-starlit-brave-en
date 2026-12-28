@@ -1,0 +1,315 @@
+[
+ {
+  "id": "444",
+  "offset": 18728,
+  "ptr": [
+   70984
+  ],
+  "jp": "###dokuro1_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "445",
+  "offset": 18744,
+  "ptr": [
+   71240
+  ],
+  "jp": "「う、うわあ……また復活した！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "446",
+  "offset": 18778,
+  "ptr": [
+   71308
+  ],
+  "jp": "「いくらやっつけても『ぴぴるぴるぴるぴぴるぴ～♪』されちゃうわね……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "447",
+  "offset": 18850,
+  "ptr": [
+   71344
+  ],
+  "jp": "「それ、言ってて恥ずかしくない？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "448",
+  "offset": 18886,
+  "ptr": [
+   71472
+  ],
+  "jp": "「うるさい、バカ犬！　喋る暇があったら、弱点でも探せ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "449",
+  "offset": 18944,
+  "ptr": [
+   71524
+  ],
+  "jp": "「きっとあれは天使の力……ということは、天使の証を奪ってしまえば……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "450",
+  "offset": 19016,
+  "ptr": [
+   71628
+  ],
+  "jp": "「えーーーい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "451",
+  "offset": 19034,
+  "ptr": [
+   71788,
+   142300
+  ],
+  "jp": "「きゃあっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん / 紫央",
+  "status": "todo"
+ },
+ {
+  "id": "452",
+  "offset": 19050,
+  "ptr": [
+   71840
+  ],
+  "jp": "「――!!　今だっ、パッキー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "453",
+  "offset": 19082,
+  "ptr": [
+   72168
+  ],
+  "jp": "「あっ、それは!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "454",
+  "offset": 19102,
+  "ptr": [
+   72552
+  ],
+  "jp": "「天使の輪……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "455",
+  "offset": 19120,
+  "ptr": [
+   72768
+  ],
+  "jp": "「ひいいいいい！　これはまさに備前岡崎同田貫越前上長船五郎正国村正宗といった日本刀並の切れ味!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "456",
+  "offset": 19218,
+  "ptr": [
+   72884
+  ],
+  "jp": "「だ、だめ！　それを早く返して、さもないとボク――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "457",
+  "offset": 19272,
+  "ptr": [
+   73004
+  ],
+  "jp": "「いいい、いてえええよおおおお！　こんなもの――えいっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "458",
+  "offset": 19332,
+  "ptr": [
+   73156
+  ],
+  "jp": "「なかなかやるじゃない。円盤投げ新記録、達成？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "459",
+  "offset": 19382,
+  "ptr": [
+   73260
+  ],
+  "jp": "「あ……あが……あばばばば……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "460",
+  "offset": 19416,
+  "ptr": [
+   73312
+  ],
+  "jp": "「あの……ドクロちゃん？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "461",
+  "offset": 19444,
+  "ptr": [
+   73416
+  ],
+  "jp": "「天使の輪っかをはずされると、とてつもない腹痛と共に――うぐっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "462",
+  "offset": 19510,
+  "ptr": [
+   73492
+  ],
+  "jp": "「ど、ドクロちゃん!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "463",
+  "offset": 19534,
+  "ptr": [
+   73596
+  ],
+  "jp": "「い、いぎ……い、い……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "464",
+  "offset": 19562,
+  "ptr": [
+   73780
+  ],
+  "jp": "「いぃ～～～～～やぁ～～～～～～～～～～！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "465",
+  "offset": 19608,
+  "ptr": [
+   73964
+  ],
+  "jp": "「尻隠して、行っちまったぜ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "466",
+  "offset": 19642,
+  "ptr": [
+   74112
+  ],
+  "jp": "「ふふん。勝ったわ♪」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "467",
+  "offset": 19666,
+  "ptr": [
+   74164
+  ],
+  "jp": "「ううむ……天使だから、いい情報が聞ければと思ったんだけど……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "468",
+  "offset": 19732,
+  "ptr": [
+   74348
+  ],
+  "jp": "「あんなのじゃ、どうせ役に立たないわよ。ほら、次行くわよ次！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "469",
+  "offset": 19796,
+  "ptr": [
+   74408
+  ],
+  "jp": "「わ、わわっ！　わかったから、引っ張らないで～～～っ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ }
+]

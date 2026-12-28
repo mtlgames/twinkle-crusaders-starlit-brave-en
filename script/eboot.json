@@ -1,0 +1,1726 @@
+[
+ {
+  "id": "elf_17dd74",
+  "offset": 1564020,
+  "size": 42,
+  "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!",
+  "en": "",
+  "box": "save_info",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_17ddf4",
+  "offset": 1564148,
+  "size": 12,
+  "jp": "セーブデータ",
+  "en": "",
+  "box": "save_info",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_17de74",
+  "offset": 1564276,
+  "size": 61,
+  "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!{lf}セーブデータです。",
+  "en": "",
+  "box": "save_info",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190820",
+  "offset": 1640480,
+  "size": 2,
+  "jp": "年",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": [
+   1640600
+  ]
+ },
+ {
+  "id": "elf_190824",
+  "offset": 1640484,
+  "size": 2,
+  "jp": "月",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190828",
+  "offset": 1640488,
+  "size": 2,
+  "jp": "日",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19082c",
+  "offset": 1640492,
+  "size": 4,
+  "jp": "日目",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190832",
+  "offset": 1640498,
+  "size": 2,
+  "jp": "／",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190836",
+  "offset": 1640502,
+  "size": 2,
+  "jp": "：",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19083a",
+  "offset": 1640506,
+  "size": 2,
+  "jp": "時",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19083e",
+  "offset": 1640510,
+  "size": 2,
+  "jp": "分",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190842",
+  "offset": 1640514,
+  "size": 2,
+  "jp": "秒",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190846",
+  "offset": 1640518,
+  "size": 4,
+  "jp": "午前",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19084c",
+  "offset": 1640524,
+  "size": 4,
+  "jp": "午後",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190852",
+  "offset": 1640530,
+  "size": 4,
+  "jp": "ＡＭ",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190858",
+  "offset": 1640536,
+  "size": 4,
+  "jp": "ＰＭ",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19085e",
+  "offset": 1640542,
+  "size": 2,
+  "jp": "火",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190862",
+  "offset": 1640546,
+  "size": 2,
+  "jp": "水",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190866",
+  "offset": 1640550,
+  "size": 2,
+  "jp": "木",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19086a",
+  "offset": 1640554,
+  "size": 2,
+  "jp": "金",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19086e",
+  "offset": 1640558,
+  "size": 2,
+  "jp": "土",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190872",
+  "offset": 1640562,
+  "size": 2,
+  "jp": "曜",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190876",
+  "offset": 1640566,
+  "size": 4,
+  "jp": "早朝",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19087c",
+  "offset": 1640572,
+  "size": 2,
+  "jp": "昼",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190880",
+  "offset": 1640576,
+  "size": 4,
+  "jp": "夕方",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_190886",
+  "offset": 1640582,
+  "size": 4,
+  "jp": "深夜",
+  "en": "",
+  "box": "calendar",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1908bc",
+  "offset": 1640636,
+  "size": 12,
+  "jp": "フリーバトル",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1908cc",
+  "offset": 1640652,
+  "size": 12,
+  "jp": "通信バトル１",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1908dc",
+  "offset": 1640668,
+  "size": 12,
+  "jp": "通信バトル２",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1908ec",
+  "offset": 1640684,
+  "size": 12,
+  "jp": "通信バトル３",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1908fc",
+  "offset": 1640700,
+  "size": 12,
+  "jp": "通信バトル４",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_19090c",
+  "offset": 1640716,
+  "size": 12,
+  "jp": "通信バトル５",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_19091c",
+  "offset": 1640732,
+  "size": 14,
+  "jp": "クルくるカード",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_19092c",
+  "offset": 1640748,
+  "size": 14,
+  "jp": "フレンドリスト",
+  "en": "",
+  "box": "mode_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_190954",
+  "offset": 1640788,
+  "size": 2,
+  "jp": "　",
+  "en": "",
+  "box": "label",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_190958",
+  "offset": 1640792,
+  "size": 8,
+  "jp": "###title",
+  "en": "",
+  "box": "label",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1917a8",
+  "offset": 1644456,
+  "size": 22,
+  "jp": "よろしくおねがいします",
+  "en": "",
+  "box": "greeting",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_191ce0",
+  "offset": 1645792,
+  "size": 22,
+  "jp": "名前を入力してください",
+  "en": "",
+  "box": "input_prompt",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_191cf8",
+  "offset": 1645816,
+  "size": 26,
+  "jp": "あいさつを入力してください",
+  "en": "",
+  "box": "input_prompt",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19200c",
+  "offset": 1646604,
+  "size": 42,
+  "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!",
+  "en": "",
+  "box": "install_info",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192038",
+  "offset": 1646648,
+  "size": 18,
+  "jp": "インストールデータ",
+  "en": "",
+  "box": "install_info",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19204c",
+  "offset": 1646668,
+  "size": 69,
+  "jp": "ティンクル☆くるせいだーす STARLIT BRAVE!!の{lf}インストールデータです。",
+  "en": "",
+  "box": "install_info",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192404",
+  "offset": 1647620,
+  "size": 172,
+  "jp": "メモリースティックが挿入されていません。{lf}インストールデータがロードできなかったため{lf}UMDのみからロードを行います。{lf}{lf}データインストールの機能を＜＜ＯＦＦ＞＞に{lf}設定しました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1924bc",
+  "offset": 1647804,
+  "size": 131,
+  "jp": "インストールデータがロードできなかったため{lf}UMDのみからロードを行います。{lf}{lf}データインストールの機能を＜＜ＯＦＦ＞＞に{lf}設定しました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192818",
+  "offset": 1648664,
+  "size": 71,
+  "jp": "メモリースティックが挿入されていません。{lf}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192860",
+  "offset": 1648736,
+  "size": 59,
+  "jp": "メモリースティックが挿入されていません。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19289c",
+  "offset": 1648796,
+  "size": 61,
+  "jp": "メモリースティックが挿入されていません。{lf}処理を中断しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1928dc",
+  "offset": 1648860,
+  "size": 65,
+  "jp": "メモリースティックが抜かれました。{lf}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192920",
+  "offset": 1648928,
+  "size": 51,
+  "jp": "メモリースティックが抜かれました。{lf}処理を中断します",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192954",
+  "offset": 1648980,
+  "size": 55,
+  "jp": "メモリースティックが抜かれました。{lf}処理を中断しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19298c",
+  "offset": 1649036,
+  "size": 164,
+  "jp": "記録メディアの空き容量が不足しています。{lf}{tab}{tab}{tab}{tab}{tab}システムデータとセーブデータを一つ以上保存するために%dKB以上の空き容量が必要です。{lf}{tab}{tab}{tab}{tab}{tab}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192a34",
+  "offset": 1649204,
+  "size": 156,
+  "jp": "記録メディアの空き容量が不足しています。{lf}{tab}{tab}{tab}{tab}{tab}システムデータとセーブデータを一つ以上保存するために%dKB以上の空き容量が必要です。{lf}{tab}{tab}{tab}{tab}{tab}セーブを中止しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192ad4",
+  "offset": 1649364,
+  "size": 140,
+  "jp": "記録メディアの空き容量が不足しています。{lf}{tab}{tab}{tab}{tab}{tab}このゲームのデータを保存するには、あと%s以上の空き容量が必要です。{lf}{tab}{tab}{tab}{tab}{tab}セーブを中止しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192b64",
+  "offset": 1649508,
+  "size": 93,
+  "jp": "メモリースティックが書込み保護されてアクセスできませんでした。{lf}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192bc4",
+  "offset": 1649604,
+  "size": 83,
+  "jp": "メモリースティックが書込み保護されてアクセスできませんでした。{lf}処理を中断しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192c18",
+  "offset": 1649688,
+  "size": 61,
+  "jp": "アクセスエラーが発生しました。{lf}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192c58",
+  "offset": 1649752,
+  "size": 49,
+  "jp": "アクセスエラーが発生しました。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192c8c",
+  "offset": 1649804,
+  "size": 51,
+  "jp": "アクセスエラーが発生しました。{lf}処理を中断しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192cc0",
+  "offset": 1649856,
+  "size": 59,
+  "jp": "データが破損しています。{lf}システムデータを新規作成しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192cfc",
+  "offset": 1649916,
+  "size": 43,
+  "jp": "データが破損しています。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192d28",
+  "offset": 1649960,
+  "size": 47,
+  "jp": "システムデータがありません。{lf}新規作成しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192d58",
+  "offset": 1650008,
+  "size": 44,
+  "jp": "システムデータがないため、ロードを行えません",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192d88",
+  "offset": 1650056,
+  "size": 47,
+  "jp": "システムデータがありません。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192db8",
+  "offset": 1650104,
+  "size": 49,
+  "jp": "システムデータがありません。{lf}処理を中断しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192dec",
+  "offset": 1650156,
+  "size": 45,
+  "jp": "セーブデータがありません。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192e1c",
+  "offset": 1650204,
+  "size": 69,
+  "jp": "パラメータが不正でユーティリティが動作できません。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192e64",
+  "offset": 1650276,
+  "size": 48,
+  "jp": "スリープモードに移行したため、処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192e98",
+  "offset": 1650328,
+  "size": 31,
+  "jp": "内部エラー。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192eb8",
+  "offset": 1650360,
+  "size": 39,
+  "jp": "連続呼び出しエラー。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192ee0",
+  "offset": 1650400,
+  "size": 53,
+  "jp": "ファイルがこれ以上追加できません。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192f18",
+  "offset": 1650456,
+  "size": 35,
+  "jp": "起動タイプエラー{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192f3c",
+  "offset": 1650492,
+  "size": 33,
+  "jp": "パラメータ不正{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192f60",
+  "offset": 1650528,
+  "size": 58,
+  "jp": "エラーが発生しました。{lf}処理を中断します。{lf}エラーコード　%x",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192f9c",
+  "offset": 1650588,
+  "size": 51,
+  "jp": "起動に失敗しました。{lf}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192fd0",
+  "offset": 1650640,
+  "size": 41,
+  "jp": "セーブに失敗しました。{lf}操作を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_192ffc",
+  "offset": 1650684,
+  "size": 41,
+  "jp": "ロードに失敗しました。{lf}操作を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193028",
+  "offset": 1650728,
+  "size": 39,
+  "jp": "削除に失敗しました。{lf}操作を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193050",
+  "offset": 1650768,
+  "size": 73,
+  "jp": "不正な操作によりロード／セーブ処理が中断されました。{lf}操作を終了しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19309c",
+  "offset": 1650844,
+  "size": 32,
+  "jp": "システムデータを読み込みました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1930c0",
+  "offset": 1650880,
+  "size": 30,
+  "jp": "システムデータを作成しました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1930e0",
+  "offset": 1650912,
+  "size": 22,
+  "jp": "セーブを完了しました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1930f8",
+  "offset": 1650936,
+  "size": 24,
+  "jp": "データをロードしました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193114",
+  "offset": 1650964,
+  "size": 22,
+  "jp": "データを削除しました。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19312c",
+  "offset": 1650988,
+  "size": 83,
+  "jp": "スリープモードに移行したため、処理が中断されました。{lf}このままゲームを開始しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193180",
+  "offset": 1651072,
+  "size": 46,
+  "jp": "セーブデータを削除して空き容量を確保しますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1931b0",
+  "offset": 1651120,
+  "size": 195,
+  "jp": "本ゲームはオートセーブ機能に対応しています。{lf}{tab}{tab}{tab}オートセーブ中にはメモリースティック{lf}アクセスランプが点滅しますので、{lf}その間はメモリースティックを抜いたり、{lf}本体の電源を切ったりしないでください。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193274",
+  "offset": 1651316,
+  "size": 97,
+  "jp": "現在のシステムデータと違うシステムデータを検知しました。{lf}システムデータの再読み込みを行いますか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1932d8",
+  "offset": 1651416,
+  "size": 80,
+  "jp": "このままセーブすると、以前のセーブデータが使用できなくなりますがよろしいですか？",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19332c",
+  "offset": 1651500,
+  "size": 18,
+  "jp": "処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193340",
+  "offset": 1651520,
+  "size": 84,
+  "jp": "メッセージダイアログ表示中に{lf}メモリースティックが操作されました。{lf}処理を中断します。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_193398",
+  "offset": 1651608,
+  "size": 49,
+  "jp": "定員オーバーです。{lf}他のロビーを選択してください。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_1933cc",
+  "offset": 1651660,
+  "size": 55,
+  "jp": "ネットワークが切断されました。{lf}タイトル画面に戻ります。",
+  "en": "",
+  "box": "dialog",
+  "status": "todo",
+  "ptr": []
+ },
+ {
+  "id": "elf_19417c",
+  "offset": 1655164,
+  "size": 4,
+  "jp": "シン",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655664
+  ]
+ },
+ {
+  "id": "elf_194184",
+  "offset": 1655172,
+  "size": 8,
+  "jp": "覚醒シン",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655668
+  ]
+ },
+ {
+  "id": "elf_194190",
+  "offset": 1655184,
+  "size": 6,
+  "jp": "ナナカ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655672
+  ]
+ },
+ {
+  "id": "elf_194198",
+  "offset": 1655192,
+  "size": 10,
+  "jp": "魔族ナナカ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655676
+  ]
+ },
+ {
+  "id": "elf_1941a4",
+  "offset": 1655204,
+  "size": 8,
+  "jp": "ロロット",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655680
+  ]
+ },
+ {
+  "id": "elf_1941b0",
+  "offset": 1655216,
+  "size": 4,
+  "jp": "聖沙",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655684
+  ]
+ },
+ {
+  "id": "elf_1941b8",
+  "offset": 1655224,
+  "size": 4,
+  "jp": "リア",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655688
+  ]
+ },
+ {
+  "id": "elf_1941c0",
+  "offset": 1655232,
+  "size": 6,
+  "jp": "アゼル",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655692
+  ]
+ },
+ {
+  "id": "elf_1941c8",
+  "offset": 1655240,
+  "size": 8,
+  "jp": "マカロン",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655696
+  ]
+ },
+ {
+  "id": "elf_1941d4",
+  "offset": 1655252,
+  "size": 10,
+  "jp": "メリロット",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655700
+  ]
+ },
+ {
+  "id": "elf_1941e0",
+  "offset": 1655264,
+  "size": 6,
+  "jp": "サリー",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655704
+  ]
+ },
+ {
+  "id": "elf_1941e8",
+  "offset": 1655272,
+  "size": 10,
+  "jp": "オデローク",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655708
+  ]
+ },
+ {
+  "id": "elf_1941f4",
+  "offset": 1655284,
+  "size": 6,
+  "jp": "パスタ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655712
+  ]
+ },
+ {
+  "id": "elf_1941fc",
+  "offset": 1655292,
+  "size": 10,
+  "jp": "アーディン",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655716
+  ]
+ },
+ {
+  "id": "elf_194208",
+  "offset": 1655304,
+  "size": 10,
+  "jp": "ソルティア",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655720
+  ]
+ },
+ {
+  "id": "elf_194214",
+  "offset": 1655316,
+  "size": 8,
+  "jp": "バイラス",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655724
+  ]
+ },
+ {
+  "id": "elf_194220",
+  "offset": 1655328,
+  "size": 12,
+  "jp": "暴走バイラス",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655728
+  ]
+ },
+ {
+  "id": "elf_194230",
+  "offset": 1655344,
+  "size": 8,
+  "jp": "パッキー",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655736
+  ]
+ },
+ {
+  "id": "elf_19423c",
+  "offset": 1655356,
+  "size": 8,
+  "jp": "フィーナ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655764
+  ]
+ },
+ {
+  "id": "elf_194248",
+  "offset": 1655368,
+  "size": 4,
+  "jp": "手鞠",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655768
+  ]
+ },
+ {
+  "id": "elf_194250",
+  "offset": 1655376,
+  "size": 4,
+  "jp": "結衣",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655772
+  ]
+ },
+ {
+  "id": "elf_194258",
+  "offset": 1655384,
+  "size": 4,
+  "jp": "りん",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655776
+  ]
+ },
+ {
+  "id": "elf_194260",
+  "offset": 1655392,
+  "size": 10,
+  "jp": "チェルシー",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655780
+  ]
+ },
+ {
+  "id": "elf_19426c",
+  "offset": 1655404,
+  "size": 6,
+  "jp": "クリス",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655784
+  ]
+ },
+ {
+  "id": "elf_194274",
+  "offset": 1655412,
+  "size": 4,
+  "jp": "アナ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655788
+  ]
+ },
+ {
+  "id": "elf_19427c",
+  "offset": 1655420,
+  "size": 4,
+  "jp": "大河",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655792
+  ]
+ },
+ {
+  "id": "elf_194284",
+  "offset": 1655428,
+  "size": 6,
+  "jp": "シャナ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655796
+  ]
+ },
+ {
+  "id": "elf_19428c",
+  "offset": 1655436,
+  "size": 6,
+  "jp": "ドクロ",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655800
+  ]
+ },
+ {
+  "id": "elf_194294",
+  "offset": 1655444,
+  "size": 10,
+  "jp": "黒魔族Ｎ炎",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655812
+  ]
+ },
+ {
+  "id": "elf_1942a0",
+  "offset": 1655456,
+  "size": 10,
+  "jp": "黒魔族Ｓ炎",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655816
+  ]
+ },
+ {
+  "id": "elf_1942ac",
+  "offset": 1655468,
+  "size": 10,
+  "jp": "黒魔族Ｐ炎",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655820
+  ]
+ },
+ {
+  "id": "elf_1942b8",
+  "offset": 1655480,
+  "size": 10,
+  "jp": "猫魔族Ｎ炎",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655824
+  ]
+ },
+ {
+  "id": "elf_1942c4",
+  "offset": 1655492,
+  "size": 10,
+  "jp": "猫魔族Ｓ炎",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655828
+  ]
+ },
+ {
+  "id": "elf_1942d0",
+  "offset": 1655504,
+  "size": 10,
+  "jp": "猫魔族Ｐ炎",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655832
+  ]
+ },
+ {
+  "id": "elf_1942dc",
+  "offset": 1655516,
+  "size": 10,
+  "jp": "黒魔族Ｎ雷",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655836
+  ]
+ },
+ {
+  "id": "elf_1942e8",
+  "offset": 1655528,
+  "size": 10,
+  "jp": "黒魔族Ｓ雷",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655840
+  ]
+ },
+ {
+  "id": "elf_1942f4",
+  "offset": 1655540,
+  "size": 10,
+  "jp": "黒魔族Ｐ雷",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655844
+  ]
+ },
+ {
+  "id": "elf_194300",
+  "offset": 1655552,
+  "size": 10,
+  "jp": "猫魔族Ｎ雷",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655848
+  ]
+ },
+ {
+  "id": "elf_19430c",
+  "offset": 1655564,
+  "size": 10,
+  "jp": "猫魔族Ｓ雷",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655852
+  ]
+ },
+ {
+  "id": "elf_194318",
+  "offset": 1655576,
+  "size": 10,
+  "jp": "猫魔族Ｐ雷",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655856
+  ]
+ },
+ {
+  "id": "elf_194324",
+  "offset": 1655588,
+  "size": 10,
+  "jp": "黒魔族Ｎ水",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655860
+  ]
+ },
+ {
+  "id": "elf_194330",
+  "offset": 1655600,
+  "size": 10,
+  "jp": "黒魔族Ｓ水",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655864
+  ]
+ },
+ {
+  "id": "elf_19433c",
+  "offset": 1655612,
+  "size": 10,
+  "jp": "黒魔族Ｐ水",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655868
+  ]
+ },
+ {
+  "id": "elf_194348",
+  "offset": 1655624,
+  "size": 10,
+  "jp": "猫魔族Ｎ水",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655872
+  ]
+ },
+ {
+  "id": "elf_194354",
+  "offset": 1655636,
+  "size": 10,
+  "jp": "猫魔族Ｓ水",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655876
+  ]
+ },
+ {
+  "id": "elf_194360",
+  "offset": 1655648,
+  "size": 10,
+  "jp": "猫魔族Ｐ水",
+  "en": "",
+  "box": "battle_name",
+  "status": "todo",
+  "ptr": [
+   1655880
+  ]
+ },
+ {
+  "id": "elf_194850",
+  "offset": 1656912,
+  "size": 6,
+  "jp": "シンＴ",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194858",
+  "offset": 1656920,
+  "size": 8,
+  "jp": "ナナカ１",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194864",
+  "offset": 1656932,
+  "size": 10,
+  "jp": "ロロット１",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194870",
+  "offset": 1656944,
+  "size": 6,
+  "jp": "聖沙１",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194878",
+  "offset": 1656952,
+  "size": 6,
+  "jp": "リア１",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194880",
+  "offset": 1656960,
+  "size": 13,
+  "jp": "シン魔王２_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194890",
+  "offset": 1656976,
+  "size": 13,
+  "jp": "シン魔王１_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948a0",
+  "offset": 1656992,
+  "size": 9,
+  "jp": "ナナカ_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948ac",
+  "offset": 1657004,
+  "size": 11,
+  "jp": "ロロット_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948b8",
+  "offset": 1657016,
+  "size": 7,
+  "jp": "聖沙_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948c0",
+  "offset": 1657024,
+  "size": 7,
+  "jp": "リア_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948c8",
+  "offset": 1657032,
+  "size": 11,
+  "jp": "マカロン_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948d4",
+  "offset": 1657044,
+  "size": 7,
+  "jp": "大河_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948dc",
+  "offset": 1657052,
+  "size": 11,
+  "jp": "フィーナ_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948e8",
+  "offset": 1657064,
+  "size": 15,
+  "jp": "ドクロちゃん_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_1948f8",
+  "offset": 1657080,
+  "size": 7,
+  "jp": "結衣_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194900",
+  "offset": 1657088,
+  "size": 7,
+  "jp": "アナ_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194908",
+  "offset": 1657096,
+  "size": 7,
+  "jp": "手鞠_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194910",
+  "offset": 1657104,
+  "size": 9,
+  "jp": "クリス_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_19491c",
+  "offset": 1657116,
+  "size": 13,
+  "jp": "チェルシー_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_19492c",
+  "offset": 1657132,
+  "size": 9,
+  "jp": "シャナ_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194938",
+  "offset": 1657144,
+  "size": 7,
+  "jp": "りん_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194940",
+  "offset": 1657152,
+  "size": 9,
+  "jp": "アゼル_SB",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_19494c",
+  "offset": 1657164,
+  "size": 2,
+  "jp": "Ｆ",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ },
+ {
+  "id": "elf_194950",
+  "offset": 1657168,
+  "size": 2,
+  "jp": "Ｅ",
+  "en": "",
+  "box": "character_key",
+  "status": "data",
+  "ptr": []
+ }
+]

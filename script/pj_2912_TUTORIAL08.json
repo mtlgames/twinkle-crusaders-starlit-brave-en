@@ -1,0 +1,569 @@
+[
+ {
+  "id": "2912",
+  "offset": 135500,
+  "ptr": [
+   773376
+  ],
+  "jp": "###TUTORIAL08",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2913",
+  "offset": 135515,
+  "ptr": [
+   788200,
+   795888
+  ],
+  "jp": "ＤＵＥＬ０１_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2914",
+  "offset": 135534,
+  "ptr": [
+   788312,
+   796000
+  ],
+  "jp": "ＤＵＥＬ０１_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2915",
+  "offset": 135553,
+  "ptr": [
+   788388,
+   796076
+  ],
+  "jp": "ＤＵＥＬ０１_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2916",
+  "offset": 135574,
+  "ptr": [
+   788700
+  ],
+  "jp": "ＤＵＥＬ０２_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2917",
+  "offset": 135593,
+  "ptr": [
+   788812
+  ],
+  "jp": "ＤＵＥＬ０２_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2918",
+  "offset": 135612,
+  "ptr": [
+   788888
+  ],
+  "jp": "ＤＵＥＬ０２_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2919",
+  "offset": 135633,
+  "ptr": [
+   789200
+  ],
+  "jp": "ＤＵＥＬ０３_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2920",
+  "offset": 135652,
+  "ptr": [
+   789312
+  ],
+  "jp": "ＤＵＥＬ０３_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2921",
+  "offset": 135671,
+  "ptr": [
+   789388
+  ],
+  "jp": "ＤＵＥＬ０３_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2922",
+  "offset": 135692,
+  "ptr": [
+   789700
+  ],
+  "jp": "ＤＵＥＬ０４_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2923",
+  "offset": 135711,
+  "ptr": [
+   789812
+  ],
+  "jp": "ＤＵＥＬ０４_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2924",
+  "offset": 135730,
+  "ptr": [
+   789888
+  ],
+  "jp": "ＤＵＥＬ０４_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2925",
+  "offset": 135751,
+  "ptr": [
+   790200
+  ],
+  "jp": "ＤＵＥＬ０５_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2926",
+  "offset": 135770,
+  "ptr": [
+   790312
+  ],
+  "jp": "ＤＵＥＬ０５_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2927",
+  "offset": 135789,
+  "ptr": [
+   790388
+  ],
+  "jp": "ＤＵＥＬ０５_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2928",
+  "offset": 135810,
+  "ptr": [
+   790700
+  ],
+  "jp": "ＤＵＥＬ０６_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2929",
+  "offset": 135829,
+  "ptr": [
+   790812
+  ],
+  "jp": "ＤＵＥＬ０６_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2930",
+  "offset": 135848,
+  "ptr": [
+   790888
+  ],
+  "jp": "ＤＵＥＬ０６_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2931",
+  "offset": 135869,
+  "ptr": [
+   791200
+  ],
+  "jp": "ＤＵＥＬ０７_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2932",
+  "offset": 135888,
+  "ptr": [
+   791312
+  ],
+  "jp": "ＤＵＥＬ０７_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2933",
+  "offset": 135907,
+  "ptr": [
+   791388
+  ],
+  "jp": "ＤＵＥＬ０７_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2934",
+  "offset": 135928,
+  "ptr": [
+   791700
+  ],
+  "jp": "ＤＵＥＬ０８_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2935",
+  "offset": 135947,
+  "ptr": [
+   791812
+  ],
+  "jp": "ＤＵＥＬ０８_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2936",
+  "offset": 135966,
+  "ptr": [
+   791888
+  ],
+  "jp": "ＤＵＥＬ０８_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2937",
+  "offset": 135987,
+  "ptr": [
+   792200
+  ],
+  "jp": "ＤＵＥＬ０９_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2938",
+  "offset": 136006,
+  "ptr": [
+   792312
+  ],
+  "jp": "ＤＵＥＬ０９_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2939",
+  "offset": 136025,
+  "ptr": [
+   792388
+  ],
+  "jp": "ＤＵＥＬ０９_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2940",
+  "offset": 136046,
+  "ptr": [
+   792700
+  ],
+  "jp": "ＤＵＥＬ１０_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2941",
+  "offset": 136065,
+  "ptr": [
+   792812
+  ],
+  "jp": "ＤＵＥＬ１０_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2942",
+  "offset": 136084,
+  "ptr": [
+   792888
+  ],
+  "jp": "ＤＵＥＬ１０_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2943",
+  "offset": 136105,
+  "ptr": [
+   793200
+  ],
+  "jp": "ＤＵＥＬ１１_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2944",
+  "offset": 136124,
+  "ptr": [
+   793312
+  ],
+  "jp": "ＤＵＥＬ１１_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2945",
+  "offset": 136143,
+  "ptr": [
+   793388
+  ],
+  "jp": "ＤＵＥＬ１１_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2946",
+  "offset": 136164,
+  "ptr": [
+   793700
+  ],
+  "jp": "ＤＵＥＬ１２_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2947",
+  "offset": 136183,
+  "ptr": [
+   793812
+  ],
+  "jp": "ＤＵＥＬ１２_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2948",
+  "offset": 136202,
+  "ptr": [
+   793888
+  ],
+  "jp": "ＤＵＥＬ１２_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2949",
+  "offset": 136223,
+  "ptr": [
+   794200
+  ],
+  "jp": "ＤＵＥＬ１３_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2950",
+  "offset": 136242,
+  "ptr": [
+   794312
+  ],
+  "jp": "ＤＵＥＬ１３_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2951",
+  "offset": 136261,
+  "ptr": [
+   794388
+  ],
+  "jp": "ＤＵＥＬ１３_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2952",
+  "offset": 136282,
+  "ptr": [
+   794700
+  ],
+  "jp": "ＤＵＥＬ１４_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2953",
+  "offset": 136301,
+  "ptr": [
+   794812
+  ],
+  "jp": "ＤＵＥＬ１４_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2954",
+  "offset": 136320,
+  "ptr": [
+   794888
+  ],
+  "jp": "ＤＵＥＬ１４_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2955",
+  "offset": 136341,
+  "ptr": [
+   795200
+  ],
+  "jp": "ＤＵＥＬ１５_EASY",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2956",
+  "offset": 136360,
+  "ptr": [
+   795312
+  ],
+  "jp": "ＤＵＥＬ１５_HARD",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2957",
+  "offset": 136379,
+  "ptr": [
+   795388
+  ],
+  "jp": "ＤＵＥＬ１５_NORMAL",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "2958",
+  "offset": 136400,
+  "ptr": [
+   795652
+  ],
+  "jp": "ＴＥＳＴ",
+  "en": "",
+  "box": "stage_key",
+  "speaker": "",
+  "status": "data"
+ }
+]

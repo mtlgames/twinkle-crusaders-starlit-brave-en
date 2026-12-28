@@ -1,0 +1,711 @@
+[
+ {
+  "id": "893",
+  "offset": 38417,
+  "ptr": [
+   120712
+  ],
+  "jp": "###ana_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "894",
+  "offset": 38429,
+  "ptr": [
+   120864
+  ],
+  "jp": "「ぐごおああああああっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アーディン",
+  "status": "todo"
+ },
+ {
+  "id": "895",
+  "offset": 38457,
+  "ptr": [
+   120956
+  ],
+  "jp": "「ぱ、パスタ、ちゃん……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アーディン",
+  "status": "todo"
+ },
+ {
+  "id": "896",
+  "offset": 38485,
+  "ptr": [
+   121148
+  ],
+  "jp": "「消えた……！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "897",
+  "offset": 38503,
+  "ptr": [
+   121332
+  ],
+  "jp": "「バイラスの時と同じだ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "898",
+  "offset": 38533,
+  "ptr": [
+   121408
+  ],
+  "jp": "「魔王様……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "899",
+  "offset": 38549,
+  "ptr": [
+   121444
+  ],
+  "jp": "「うん……この鮮やかな光の羽の持ち主といったら……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "900",
+  "offset": 38603,
+  "ptr": [
+   121608
+  ],
+  "jp": "「あ～～。……ったく、散々な目に遭ったわ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "901",
+  "offset": 38651,
+  "ptr": [
+   121684
+  ],
+  "jp": "「大丈夫だった？　ええと――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "902",
+  "offset": 38683,
+  "ptr": [
+   121788
+  ],
+  "jp": "「あ、アナ・コッ――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "903",
+  "offset": 38707,
+  "ptr": [
+   121908
+  ],
+  "jp": "「こほん、こほん！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "904",
+  "offset": 38729,
+  "ptr": [
+   121992
+  ],
+  "jp": "「アナと申しますわっ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "905",
+  "offset": 38753,
+  "ptr": [
+   122168
+  ],
+  "jp": "「そう。アナちゃん、どこも痛いところはない？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "906",
+  "offset": 38801,
+  "ptr": [
+   122272
+  ],
+  "jp": "「はい。お姉様たちが、守って下さいましたから」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "907",
+  "offset": 38849,
+  "ptr": [
+   122356
+  ],
+  "jp": "「まあ。当然よ。だって可愛いんだもの」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "908",
+  "offset": 38889,
+  "ptr": [
+   122460
+  ],
+  "jp": "「は、はぁ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "909",
+  "offset": 38907,
+  "ptr": [
+   122544
+  ],
+  "jp": "「そういえば、自己紹介がまだだったわね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "910",
+  "offset": 38949,
+  "ptr": [
+   122612
+  ],
+  "jp": "「私は、フィーナ・ファム・アーシュライト」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "911",
+  "offset": 38993,
+  "ptr": [
+   122680
+  ],
+  "jp": "「フィーナと呼んでくれても……お姉様でも、構わないわ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "912",
+  "offset": 39049,
+  "ptr": [
+   122748
+  ],
+  "jp": "「は、はい……お姉様……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "913",
+  "offset": 39077,
+  "ptr": [
+   122872
+  ],
+  "jp": "「うふふ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "914",
+  "offset": 39093,
+  "ptr": [
+   122948
+  ],
+  "jp": "「くすくす……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "915",
+  "offset": 39111,
+  "ptr": [
+   123040
+  ],
+  "jp": "「なぜでしょう……この方には、従っておいた方がいいような気がしますわ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "916",
+  "offset": 39187,
+  "ptr": [
+   123108
+  ],
+  "jp": "「さあ、もう用は済んだでしょ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "917",
+  "offset": 39219,
+  "ptr": [
+   123184
+  ],
+  "jp": "「さっさと先に……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "918",
+  "offset": 39241,
+  "ptr": [
+   123340
+  ],
+  "jp": "「って、何っ!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "919",
+  "offset": 39259,
+  "ptr": [
+   123424
+  ],
+  "jp": "「あっ、フルシアンテ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "920",
+  "offset": 39287,
+  "ptr": [
+   123492
+  ],
+  "jp": "「ククク……次の遊び相手を見つけたようだぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "921",
+  "offset": 39333,
+  "ptr": [
+   123788
+  ],
+  "jp": "「うげっ!?　なんでよバカっ！　こっち来んなっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "922",
+  "offset": 39383,
+  "ptr": [
+   123896
+  ],
+  "jp": "「アーディンの次は逢坂さんか……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "923",
+  "offset": 39419,
+  "ptr": [
+   124008
+  ],
+  "jp": "「も、申し訳ありませんわ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "924",
+  "offset": 39451,
+  "ptr": [
+   124092
+  ],
+  "jp": "「普段は、もう少し大人しい子なんですけど……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "925",
+  "offset": 39499,
+  "ptr": [
+   124160
+  ],
+  "jp": "「いいのよ。アナちゃんが気にすることはないわ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "926",
+  "offset": 39547,
+  "ptr": [
+   124228
+  ],
+  "jp": "「元気なのはいいことよ、フルシアンテ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "927",
+  "offset": 39587,
+  "ptr": [
+   124472
+  ],
+  "jp": "「ぎゃあーっ!?　やだやだっ、ちょっとっ、誰か助けなさいよーっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "928",
+  "offset": 39653,
+  "ptr": [
+   124524
+  ],
+  "jp": "「転ばないようにねー」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "929",
+  "offset": 39677,
+  "ptr": [
+   124628
+  ],
+  "jp": "「やぁーーだぁーーーっ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "930",
+  "offset": 39705,
+  "ptr": [
+   124952
+  ],
+  "jp": "「まぁ、動物は動物同士、じゃれあうってことか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "931",
+  "offset": 39753,
+  "ptr": [
+   124988
+  ],
+  "jp": "「そういえば、アナちゃんはどうしてこんな所に？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "932",
+  "offset": 39803,
+  "ptr": [
+   125024
+  ],
+  "jp": "「流星町で見かけない顔ってことは……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "933",
+  "offset": 39843,
+  "ptr": [
+   125092
+  ],
+  "jp": "「はい……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "934",
+  "offset": 39857,
+  "ptr": [
+   125160
+  ],
+  "jp": "「実はついさっきまで、フルシアンテとお散歩している途中だったんですけど……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "935",
+  "offset": 39935,
+  "ptr": [
+   125352
+  ],
+  "jp": "「話を聞く限り、アナちゃんも別の世界からやってきたということらしい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "936",
+  "offset": 40005,
+  "ptr": [
+   125388
+  ],
+  "jp": "「それなら、元の世界へ帰ろうとする者同士、協力しない手はないだろう」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "937",
+  "offset": 40075,
+  "ptr": [
+   125592
+  ],
+  "jp": "「では、アナちゃんも私たちに同行するということで、どうかしら？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "938",
+  "offset": 40141,
+  "ptr": [
+   125660
+  ],
+  "jp": "「その方が、危険も少ないでしょうし」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "939",
+  "offset": 40179,
+  "ptr": [
+   125728
+  ],
+  "jp": "「そうですわね……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "940",
+  "offset": 40201,
+  "ptr": [
+   125848
+  ],
+  "jp": "「なぜか、身の危険を禁じ得ませんけど……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "941",
+  "offset": 40245,
+  "ptr": [
+   125932
+  ],
+  "jp": "「この方たちについていった方が、楽に帰れそうですし……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "942",
+  "offset": 40303,
+  "ptr": [
+   126044
+  ],
+  "jp": "「わかりました。それでは、ご一緒させていただきますわ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "943",
+  "offset": 40359,
+  "ptr": [
+   126128,
+   357036
+  ],
+  "jp": "「ええ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ / シン",
+  "status": "todo"
+ },
+ {
+  "id": "944",
+  "offset": 40369,
+  "ptr": [
+   126164
+  ],
+  "jp": "「改めて、よろしくね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "945",
+  "offset": 40393,
+  "ptr": [
+   126232
+  ],
+  "jp": "「はい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "946",
+  "offset": 40403,
+  "ptr": [
+   126540
+  ],
+  "jp": "「って、名字をバラさないでーーっ!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "947",
+  "offset": 40441,
+  "ptr": [
+   126764
+  ],
+  "jp": "「所詮はレプリカ……やはり、敗れたか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "948",
+  "offset": 40481,
+  "ptr": [
+   126800
+  ],
+  "jp": "「だが、終わりはしない。終わることは許されない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "949",
+  "offset": 40531,
+  "ptr": [
+   126836
+  ],
+  "jp": "「終わりは始まり、新しき世界へと変わりゆくのだ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "950",
+  "offset": 40581,
+  "ptr": [
+   126872
+  ],
+  "jp": "「使命に囚われた私の元へ、早く来い」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "951",
+  "offset": 40619,
+  "ptr": [
+   126908
+  ],
+  "jp": "「決着をつけよう」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ }
+]

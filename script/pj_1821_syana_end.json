@@ -1,0 +1,868 @@
+[
+ {
+  "id": "1821",
+  "offset": 79555,
+  "ptr": [
+   226708,
+   231336
+  ],
+  "jp": "###syana_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "1822",
+  "offset": 79569,
+  "ptr": [
+   226788
+  ],
+  "jp": "「こ、これで、どう～～だ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "1823",
+  "offset": 79599,
+  "ptr": [
+   226960
+  ],
+  "jp": "「まずまずね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1824",
+  "offset": 79615,
+  "ptr": [
+   227104
+  ],
+  "jp": "「はああ!?　負けといて、何その言いぐさ!!」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1825",
+  "offset": 79659,
+  "ptr": [
+   227188
+  ],
+  "jp": "「相当のハンデをあげたつもりなんだけど」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1826",
+  "offset": 79701,
+  "ptr": [
+   227292
+  ],
+  "jp": "「なによ、チビのくせして生意気なこと言って」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1827",
+  "offset": 79747,
+  "ptr": [
+   227376
+  ],
+  "jp": "「お前にだけは言われたくない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1828",
+  "offset": 79779,
+  "ptr": [
+   227520,
+   227640
+  ],
+  "jp": "「うるさいうるさいうるさい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河 / シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1829",
+  "offset": 79811,
+  "ptr": [
+   227768
+  ],
+  "jp": "「まあまあ、二人とも落ち着いて下さい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "チェルシー",
+  "status": "todo"
+ },
+ {
+  "id": "1830",
+  "offset": 79851,
+  "ptr": [
+   227852
+  ],
+  "jp": "「けど、これで私達の仲間になってくれるのよね？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "1831",
+  "offset": 79901,
+  "ptr": [
+   227920
+  ],
+  "jp": "「ふんっ、いいわ。お前達も少しは役に立ちそうだから」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1832",
+  "offset": 79955,
+  "ptr": [
+   228076
+  ],
+  "jp": "「どうしてこっち見るのよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1833",
+  "offset": 79983,
+  "ptr": [
+   228112
+  ],
+  "jp": "「いやあ、増えたなあと」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "1834",
+  "offset": 80009,
+  "ptr": [
+   228240
+  ],
+  "jp": "「あんなちんちくりんと一緒にするなあ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "1835",
+  "offset": 80051,
+  "ptr": [
+   228396
+  ],
+  "jp": "「……はぁ、お腹空いた」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1836",
+  "offset": 80077,
+  "ptr": [
+   228516
+  ],
+  "jp": "「あ～～ん」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1837",
+  "offset": 80091,
+  "ptr": [
+   228584
+  ],
+  "jp": "「あっ、あれは……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1838",
+  "offset": 80113,
+  "ptr": [
+   228652
+  ],
+  "jp": "「んあ？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1839",
+  "offset": 80125,
+  "ptr": [
+   228868
+  ],
+  "jp": "「め、メロンパン！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1840",
+  "offset": 80147,
+  "ptr": [
+   228944
+  ],
+  "jp": "「あげないわよ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1841",
+  "offset": 80165,
+  "ptr": [
+   229088
+  ],
+  "jp": "「うう……だよね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1842",
+  "offset": 80185,
+  "ptr": [
+   229180
+  ],
+  "jp": "「そういえば、私達もお昼から何も……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1843",
+  "offset": 80225,
+  "ptr": [
+   229284
+  ],
+  "jp": "「お腹ペコペコで、力がでないよぉ～～」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "1844",
+  "offset": 80265,
+  "ptr": [
+   229368
+  ],
+  "jp": "「ちーかまも在庫切れです」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1845",
+  "offset": 80293,
+  "ptr": [
+   229436
+  ],
+  "jp": "「今日はお客さんもいなかったから……お金もないし……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1846",
+  "offset": 80349,
+  "ptr": [
+   229540
+  ],
+  "jp": "「じーー」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "みんな",
+  "status": "todo"
+ },
+ {
+  "id": "1847",
+  "offset": 80361,
+  "ptr": [
+   229644
+  ],
+  "jp": "「な、なによ……そんなにじっと見られたら、食べにくいじゃない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1848",
+  "offset": 80425,
+  "ptr": [
+   229696
+  ],
+  "jp": "「はぁぁ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "みんな",
+  "status": "todo"
+ },
+ {
+  "id": "1849",
+  "offset": 80437,
+  "ptr": [
+   229764
+  ],
+  "jp": "「……ふん。しょうがないわね……じゃあ、半分――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1850",
+  "offset": 80489,
+  "ptr": [
+   229908
+  ],
+  "jp": "「わーーい！　みんなーー！　シャナちゃんがメロンパンくれるって！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "結衣",
+  "status": "todo"
+ },
+ {
+  "id": "1851",
+  "offset": 80557,
+  "ptr": [
+   230128
+  ],
+  "jp": "「皆さんで分けっこしましょう！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "アナ",
+  "status": "todo"
+ },
+ {
+  "id": "1852",
+  "offset": 80591,
+  "ptr": [
+   230212
+  ],
+  "jp": "「あっ、それは一つしか――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1853",
+  "offset": 80621,
+  "ptr": [
+   230316
+  ],
+  "jp": "「やったーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "クリス",
+  "status": "todo"
+ },
+ {
+  "id": "1854",
+  "offset": 80639,
+  "ptr": [
+   230400
+  ],
+  "jp": "「それだけなのに――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1855",
+  "offset": 80663,
+  "ptr": [
+   230504
+  ],
+  "jp": "「ありがとうございます」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "手鞠",
+  "status": "todo"
+ },
+ {
+  "id": "1856",
+  "offset": 80689,
+  "ptr": [
+   230588
+  ],
+  "jp": "「そ、そんな……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1857",
+  "offset": 80709,
+  "ptr": [
+   230692
+  ],
+  "jp": "「さくさくもふもふ……美味しいーーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "ドクロちゃん",
+  "status": "todo"
+ },
+ {
+  "id": "1858",
+  "offset": 80751,
+  "ptr": [
+   230812
+  ],
+  "jp": "「う……うぐ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1859",
+  "offset": 80771,
+  "ptr": [
+   230864
+  ],
+  "jp": "「良かったら、牛乳いる？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "1860",
+  "offset": 80799,
+  "ptr": [
+   230992
+  ],
+  "jp": "「うるさいうるさいうるさーーい！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1861",
+  "offset": 80835,
+  "ptr": [
+   231236
+  ],
+  "jp": "チュートリアル『灼眼のシャナ』を見ますか？",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "",
+  "status": "todo"
+ },
+ {
+  "id": "1862",
+  "offset": 80879,
+  "ptr": [
+   232036
+  ],
+  "jp": "「さて、電撃シリーズの大トリを務めるのは、『灼眼のシャナ』に登場するシャナちゃんだぜ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1863",
+  "offset": 80969,
+  "ptr": [
+   232096
+  ],
+  "jp": "「シャナでいい」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1864",
+  "offset": 80987,
+  "ptr": [
+   232156
+  ],
+  "jp": "「紅世と呼ばれる異世界にはびこる悪をぶった切る……という話だっけ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1865",
+  "offset": 81055,
+  "ptr": [
+   232216
+  ],
+  "jp": "「少し違うけど……ま、似たようなものね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1866",
+  "offset": 81097,
+  "ptr": [
+   232276
+  ],
+  "jp": "「炎髪灼眼の討ち手、か……その名のとおり、炎属性に包まれたアタッカータイプの女の子だぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1867",
+  "offset": 81187,
+  "ptr": [
+   232336
+  ],
+  "jp": "「攻撃ばかりじゃない。他の能力も、それなりにバランス良く鍛えてるわ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1868",
+  "offset": 81257,
+  "ptr": [
+   232396
+  ],
+  "jp": "「魔王様に近しいパラメータ配置で、目立った弱点もあまりない。どんな相手でも柔軟に戦うことが出来るぞ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1869",
+  "offset": 81359,
+  "ptr": [
+   232456
+  ],
+  "jp": "「そう。そういうこと」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1870",
+  "offset": 81383,
+  "ptr": [
+   232516
+  ],
+  "jp": "「おいおい、シャナちゃん。せっかくの晴れ舞台なんだから、もっと元気よく行こうぜ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1871",
+  "offset": 81467,
+  "ptr": [
+   232592
+  ],
+  "jp": "「だからちゃんを付けるな」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1872",
+  "offset": 81495,
+  "ptr": [
+   232684
+  ],
+  "jp": "「じゃあ、シャナたん？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1873",
+  "offset": 81521,
+  "ptr": [
+   232820
+  ],
+  "jp": "「お前……ッ、殺す！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1874",
+  "offset": 81545,
+  "ptr": [
+   232904
+  ],
+  "jp": "「よし！　テンション上がって来たところで、ＥＸアタックの効果を説明するぜ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1875",
+  "offset": 81623,
+  "ptr": [
+   232972
+  ],
+  "jp": "「まず一つ目は『炎の剣』」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1876",
+  "offset": 81651,
+  "ptr": [
+   233000
+  ],
+  "jp": "「追加攻撃でダメージを与えることが出来るオーソドックスなＥＸ技だぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1877",
+  "offset": 81721,
+  "ptr": [
+   233028
+  ],
+  "jp": "「炎属性の攻撃だから、雷属性の敵には抜群の効果を発揮するわ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1878",
+  "offset": 81783,
+  "ptr": [
+   233056
+  ],
+  "jp": "「んで、重要なのが、もう一つの技――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1879",
+  "offset": 81823,
+  "ptr": [
+   233116
+  ],
+  "jp": "「その名も『紅蓮の大太刀』。使用した時のＥＸゲージの量によって威力が変わる技よ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1880",
+  "offset": 81905,
+  "ptr": [
+   233144
+  ],
+  "jp": "「ちなみに具体的な効果は」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1881",
+  "offset": 81933,
+  "ptr": [
+   233172
+  ],
+  "jp": "「その場にいる敵全員を吹っ飛ばす」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1882",
+  "offset": 81969,
+  "ptr": [
+   233200
+  ],
+  "jp": "「吹っ飛ばすって、そりゃアレか？　ＡＣＴから遠のいちまうってことだよな」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1883",
+  "offset": 82043,
+  "ptr": [
+   233228
+  ],
+  "jp": "「もちろん、そう。ＥＸゲージの量が多ければ多いほど、より遠くにはじき飛ばすことが出来るの」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1884",
+  "offset": 82135,
+  "ptr": [
+   233296
+  ],
+  "jp": "「それを全員に対して……か」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1885",
+  "offset": 82165,
+  "ptr": [
+   233356
+  ],
+  "jp": "「ただ、この技を選ぶと必ずＥＸゲージを全部消費することになるから」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1886",
+  "offset": 82233,
+  "ptr": [
+   233416
+  ],
+  "jp": "「効果の大きい技なりの不器用さってとこだな。そのハンデを補って余るほどの効果だぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1887",
+  "offset": 82317,
+  "ptr": [
+   233484
+  ],
+  "jp": "「さ、話も片づいたことだし。さっきの悪ふざけを反省してもらおうかしら」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1888",
+  "offset": 82389,
+  "ptr": [
+   233608
+  ],
+  "jp": "「悪かったぜ。家事がてんでダメっていう可愛い一面があることを紹介し忘れ――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1889",
+  "offset": 82467,
+  "ptr": [
+   233744
+  ],
+  "jp": "「臓物を引き裂かれたいの？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1890",
+  "offset": 82497,
+  "ptr": [
+   233864
+  ],
+  "jp": "「もう綿が出てますから！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "1891",
+  "offset": 82525,
+  "ptr": [
+   233964
+  ],
+  "jp": "「――というわけで、シャナとパッキーのチュートリアルコーナーでした」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シャナ",
+  "status": "todo"
+ },
+ {
+  "id": "1892",
+  "offset": 82595,
+  "ptr": [
+   234172
+  ],
+  "jp": "「ギャーーー、燃えるーーー！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,661 @@
+[
+ {
+  "id": "327",
+  "offset": 13623,
+  "ptr": [
+   58852
+  ],
+  "jp": "###fina_end",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "328",
+  "offset": 13636,
+  "ptr": [
+   59004
+  ],
+  "jp": "「ぐっ……ううっ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "バイラス",
+  "status": "todo"
+ },
+ {
+  "id": "329",
+  "offset": 13660,
+  "ptr": [
+   59324
+  ],
+  "jp": "「……！　バイラスが、羽に……!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "330",
+  "offset": 13696,
+  "ptr": [
+   59360
+  ],
+  "jp": "「パッキー、これは一体……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "331",
+  "offset": 13726,
+  "ptr": [
+   59440
+  ],
+  "jp": "「こいつは誰かに作られた偽物だってことだぜ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "332",
+  "offset": 13772,
+  "ptr": [
+   59476
+  ],
+  "jp": "「誰か……って、こんなことを出来るのは、きっと……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "333",
+  "offset": 13826,
+  "ptr": [
+   59544
+  ],
+  "jp": "「ああ、間違いねえぜ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "334",
+  "offset": 13854,
+  "ptr": [
+   59580
+  ],
+  "jp": "「しかし、ラスボス級の敵が、いきなり出てくるなんて……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "335",
+  "offset": 13912,
+  "ptr": [
+   59772
+  ],
+  "jp": "「ま、こんくらい余裕よね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "336",
+  "offset": 13940,
+  "ptr": [
+   59892
+  ],
+  "jp": "「いい勝負でした」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "337",
+  "offset": 13960,
+  "ptr": [
+   59984
+  ],
+  "jp": "「それにしても、ただならぬ気品の持ち主ね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "338",
+  "offset": 14004,
+  "ptr": [
+   60076
+  ],
+  "jp": "「えっ？　僕？　そ、そうかな……\\s03」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "339",
+  "offset": 14044,
+  "ptr": [
+   60212
+  ],
+  "jp": "「あんたは犬！　あの人よ。なんか凄い豪華な服まで着てるし」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "340",
+  "offset": 14104,
+  "ptr": [
+   60296
+  ],
+  "jp": "「某国の王女……と聞いても、果たして信じてもらえるでしょうか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "341",
+  "offset": 14168,
+  "ptr": [
+   60332
+  ],
+  "jp": "「いやいや、どう見てもお姫様です。本当にありがとうございました。えっと――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "342",
+  "offset": 14246,
+  "ptr": [
+   60436
+  ],
+  "jp": "「初めまして。フィーナ・ファム・アーシュライトと申します」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "343",
+  "offset": 14306,
+  "ptr": [
+   60596
+  ],
+  "jp": "「あ、生徒会長の咲良シンです。ど、どうも」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "344",
+  "offset": 14350,
+  "ptr": [
+   60680
+  ],
+  "jp": "「逢坂大河よ。助けてくれて、ありがとう」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "345",
+  "offset": 14392,
+  "ptr": [
+   60824
+  ],
+  "jp": "「って、お姫様ぁ!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "346",
+  "offset": 14414,
+  "ptr": [
+   60900
+  ],
+  "jp": "「反応遅いよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "347",
+  "offset": 14432,
+  "ptr": [
+   60976
+  ],
+  "jp": "「ふふっ……けど、今はそんな身分も関係ありません。意図せず別世界に留学してしまったみたいですし」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "348",
+  "offset": 14530,
+  "ptr": [
+   61044
+  ],
+  "jp": "「留学……？　外国人？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "349",
+  "offset": 14556,
+  "ptr": [
+   61112
+  ],
+  "jp": "「月の王国から、やって来たんです」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "350",
+  "offset": 14592,
+  "ptr": [
+   61216
+  ],
+  "jp": "「かぐや姫！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "351",
+  "offset": 14608,
+  "ptr": [
+   61268
+  ],
+  "jp": "「突っ込むところはそこより、別世界ってトコじゃないの!?」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "352",
+  "offset": 14666,
+  "ptr": [
+   61336
+  ],
+  "jp": "「もしかして、あなた方もですか？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "353",
+  "offset": 14702,
+  "ptr": [
+   61372
+  ],
+  "jp": "「いえ、ここは流星町。僕達の住む世界です。でも、逢坂さんは――」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "354",
+  "offset": 14768,
+  "ptr": [
+   61440
+  ],
+  "jp": "「じゃあフィーナもリ・クリエで、飛ばされて来た仲間ってことね。詳しくは以下略」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "355",
+  "offset": 14848,
+  "ptr": [
+   61508
+  ],
+  "jp": "「お姫様相手に呼び捨てはまずいよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "356",
+  "offset": 14886,
+  "ptr": [
+   61576
+  ],
+  "jp": "「あんたこそ魔王でしょう！　何ビビってんのよ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "357",
+  "offset": 14936,
+  "ptr": [
+   61612
+  ],
+  "jp": "「ずっと家畜扱いしてたくせに！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "358",
+  "offset": 14970,
+  "ptr": [
+   61688
+  ],
+  "jp": "「ふふっ、呼び捨てで構いませんよ。その方が、私も嬉しいですから」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "359",
+  "offset": 15036,
+  "ptr": [
+   61756
+  ],
+  "jp": "「そう。じゃあ、ついでにその敬語も堅苦しいから禁止ね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "360",
+  "offset": 15092,
+  "ptr": [
+   61824
+  ],
+  "jp": "「えっ……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "361",
+  "offset": 15106,
+  "ptr": [
+   61892
+  ],
+  "jp": "「どうせ、あんたも一緒に来るんでしょう？　だったら、仲間。タメ口でオッケー」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "362",
+  "offset": 15184,
+  "ptr": [
+   61960
+  ],
+  "jp": "「……なかなか、強引なんですね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "363",
+  "offset": 15218,
+  "ptr": [
+   62028
+  ],
+  "jp": "「次、敬語使ったら１００円よ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "364",
+  "offset": 15250,
+  "ptr": [
+   62096
+  ],
+  "jp": "「……わかったわ。代わりに私もあなたのこと……大河、と呼んでもいいかしら？」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "365",
+  "offset": 15328,
+  "ptr": [
+   62200
+  ],
+  "jp": "「もっちろん」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "366",
+  "offset": 15344,
+  "ptr": [
+   62308
+  ],
+  "jp": "「た、大河……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "367",
+  "offset": 15362,
+  "ptr": [
+   62444
+  ],
+  "jp": "「あんたは大河様と呼べ！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "368",
+  "offset": 15390,
+  "ptr": [
+   62552
+  ],
+  "jp": "「ひどい……魔王なのに……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "369",
+  "offset": 15420,
+  "ptr": [
+   62628
+  ],
+  "jp": "「くすくす……面白い旅になりそうね」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "370",
+  "offset": 15458,
+  "ptr": [
+   62696
+  ],
+  "jp": "「目的は一緒。ラスボスをぶっ潰す！」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "大河",
+  "status": "todo"
+ },
+ {
+  "id": "371",
+  "offset": 15496,
+  "ptr": [
+   62764
+  ],
+  "jp": "「元のラスボスは今しがた、フルボッコにされてたけどな」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "パッキー",
+  "status": "todo"
+ },
+ {
+  "id": "372",
+  "offset": 15552,
+  "ptr": [
+   62800
+  ],
+  "jp": "「じゃあ、改めてよろしく。フィーナ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "シン",
+  "status": "todo"
+ },
+ {
+  "id": "373",
+  "offset": 15590,
+  "ptr": [
+   62904
+  ],
+  "jp": "「ええ、こちらこそ」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "フィーナ",
+  "status": "todo"
+ },
+ {
+  "id": "374",
+  "offset": 15612,
+  "ptr": [
+   63268,
+   63304,
+   63340,
+   63376,
+   63412,
+   63448,
+   126724,
+   126760,
+   126796,
+   126832,
+   126868,
+   126904
+  ],
+  "jp": "？？？",
+  "en": "",
+  "box": "speaker",
+  "speaker": "",
+  "status": "todo"
+ },
+ {
+  "id": "375",
+  "offset": 15620,
+  "ptr": [
+   63272
+  ],
+  "jp": "「星が一つ、堕ちたか」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "376",
+  "offset": 15644,
+  "ptr": [
+   63308
+  ],
+  "jp": "「だが、刺客はこれだけに限らない」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "377",
+  "offset": 15680,
+  "ptr": [
+   63344
+  ],
+  "jp": "「リ・クリエが過ぎてもなお、空から流れ星が降りそそいでいる」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "378",
+  "offset": 15742,
+  "ptr": [
+   63380
+  ],
+  "jp": "「更なる巨星が、再び魔王の前に立ちはだかるであろう」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "379",
+  "offset": 15796,
+  "ptr": [
+   63416
+  ],
+  "jp": "「果たすべき使命。避けられぬ運命」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ },
+ {
+  "id": "380",
+  "offset": 15832,
+  "ptr": [
+   63452
+  ],
+  "jp": "「そう。これらの全ては、主の思し召しなのだから……」",
+  "en": "",
+  "box": "dialogue",
+  "speaker": "？？？",
+  "status": "todo"
+ }
+]

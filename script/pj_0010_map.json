@@ -1,0 +1,594 @@
+[
+ {
+  "id": "10",
+  "offset": 146,
+  "ptr": [
+   13880,
+   18124,
+   19540,
+   425508
+  ],
+  "jp": "###map",
+  "en": "",
+  "box": "label",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "11",
+  "offset": 154,
+  "ptr": [
+   14368
+  ],
+  "jp": "ナナカ_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "12",
+  "offset": 165,
+  "ptr": [
+   14380
+  ],
+  "jp": "ロロット_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "13",
+  "offset": 178,
+  "ptr": [
+   14392
+  ],
+  "jp": "聖沙_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "14",
+  "offset": 187,
+  "ptr": [
+   14404
+  ],
+  "jp": "リア_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "15",
+  "offset": 196,
+  "ptr": [
+   14416
+  ],
+  "jp": "アゼル_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "16",
+  "offset": 207,
+  "ptr": [
+   14428
+  ],
+  "jp": "サリー_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "17",
+  "offset": 220,
+  "ptr": [
+   14440,
+   14680
+  ],
+  "jp": "メリロット_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "18",
+  "offset": 237,
+  "ptr": [
+   14452
+  ],
+  "jp": "マカロン_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "19",
+  "offset": 250,
+  "ptr": [
+   14464
+  ],
+  "jp": "大河_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "20",
+  "offset": 259,
+  "ptr": [
+   14476
+  ],
+  "jp": "フィーナ_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "21",
+  "offset": 272,
+  "ptr": [
+   14488
+  ],
+  "jp": "ドクロちゃん_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "22",
+  "offset": 289,
+  "ptr": [
+   14500
+  ],
+  "jp": "結衣_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "23",
+  "offset": 298,
+  "ptr": [
+   14512
+  ],
+  "jp": "アナ_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "24",
+  "offset": 307,
+  "ptr": [
+   14524
+  ],
+  "jp": "手鞠_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "25",
+  "offset": 316,
+  "ptr": [
+   14536
+  ],
+  "jp": "クリス_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "26",
+  "offset": 327,
+  "ptr": [
+   14548
+  ],
+  "jp": "チェルシー_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "27",
+  "offset": 342,
+  "ptr": [
+   14560
+  ],
+  "jp": "シャナ_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "28",
+  "offset": 353,
+  "ptr": [
+   14572
+  ],
+  "jp": "りん_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "29",
+  "offset": 362,
+  "ptr": [
+   14584
+  ],
+  "jp": "シン_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "30",
+  "offset": 373,
+  "ptr": [
+   14596
+  ],
+  "jp": "シン魔王１_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "31",
+  "offset": 388,
+  "ptr": [
+   14608
+  ],
+  "jp": "シン魔王２_SB",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "32",
+  "offset": 403,
+  "ptr": [
+   14620
+  ],
+  "jp": "ナナカ魔族_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "33",
+  "offset": 420,
+  "ptr": [
+   14632
+  ],
+  "jp": "オデローク_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "34",
+  "offset": 437,
+  "ptr": [
+   14644
+  ],
+  "jp": "アーディン_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "35",
+  "offset": 454,
+  "ptr": [
+   14656
+  ],
+  "jp": "パスタ_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "36",
+  "offset": 467,
+  "ptr": [
+   14668
+  ],
+  "jp": "ソルティア_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "37",
+  "offset": 484,
+  "ptr": [
+   14692
+  ],
+  "jp": "バイラス_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "38",
+  "offset": 499,
+  "ptr": [
+   14704
+  ],
+  "jp": "バイラス暴走_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "39",
+  "offset": 518,
+  "ptr": [
+   14716
+  ],
+  "jp": "パッキー_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "40",
+  "offset": 533,
+  "ptr": [
+   14728
+  ],
+  "jp": "雑魚魔族N_対戦F",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "41",
+  "offset": 550,
+  "ptr": [
+   14740
+  ],
+  "jp": "雑魚魔族N_対戦W",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "42",
+  "offset": 567,
+  "ptr": [
+   14752
+  ],
+  "jp": "雑魚魔族N_対戦T",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "43",
+  "offset": 584,
+  "ptr": [
+   14764
+  ],
+  "jp": "雑魚魔族S_対戦F",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "44",
+  "offset": 601,
+  "ptr": [
+   14776
+  ],
+  "jp": "雑魚魔族S_対戦W",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "45",
+  "offset": 618,
+  "ptr": [
+   14788
+  ],
+  "jp": "雑魚魔族S_対戦T",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "46",
+  "offset": 635,
+  "ptr": [
+   14800
+  ],
+  "jp": "雑魚魔族P_対戦F",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "47",
+  "offset": 652,
+  "ptr": [
+   14812
+  ],
+  "jp": "雑魚魔族P_対戦W",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "48",
+  "offset": 669,
+  "ptr": [
+   14824
+  ],
+  "jp": "雑魚魔族P_対戦T",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "49",
+  "offset": 686,
+  "ptr": [
+   14836
+  ],
+  "jp": "猫魔族N_対戦F",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "50",
+  "offset": 701,
+  "ptr": [
+   14848
+  ],
+  "jp": "猫魔族N_対戦W",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "51",
+  "offset": 716,
+  "ptr": [
+   14860
+  ],
+  "jp": "猫魔族N_対戦T",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "52",
+  "offset": 731,
+  "ptr": [
+   14872
+  ],
+  "jp": "猫魔族S_対戦F",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "53",
+  "offset": 746,
+  "ptr": [
+   14884
+  ],
+  "jp": "猫魔族S_対戦W",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "54",
+  "offset": 761,
+  "ptr": [
+   14896
+  ],
+  "jp": "猫魔族S_対戦T",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "55",
+  "offset": 776,
+  "ptr": [
+   14908
+  ],
+  "jp": "猫魔族P_対戦F",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "56",
+  "offset": 791,
+  "ptr": [
+   14920
+  ],
+  "jp": "猫魔族P_対戦W",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "57",
+  "offset": 806,
+  "ptr": [
+   14932
+  ],
+  "jp": "猫魔族P_対戦T",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ },
+ {
+  "id": "58",
+  "offset": 821,
+  "ptr": [
+   14944
+  ],
+  "jp": "マカロン_対戦",
+  "en": "",
+  "box": "character_key",
+  "speaker": "",
+  "status": "data"
+ }
+]

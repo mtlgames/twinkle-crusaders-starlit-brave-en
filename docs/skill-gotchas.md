@@ -9,3 +9,4 @@
 - platform-psp.md: pyeboot.decrypt takes file paths (in, out), not bytes.
 - platform-psp.md: an EBOOT can be non-relocatable (one LOAD segment, empty .rel sections): disasm.py --arch mips --base <vaddr - file offset> then works.
 - platform-psp.md: the skill's cpk.py rebuild assumes a leading TOC. When TocOffset > ContentOffset, pad the last file and relocate the trailing TOC, GTOC and ETOC together (BATTLE and KCARD here).
+- pipeline.md §Extract: PJADV offsets can be odd and span chunks. Classify operands by opcode and argument index before moving text. Even a 100% pointer match for one record can be a coordinate or a menu index.

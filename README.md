@@ -25,7 +25,7 @@ helps most.
 | `script/` | Every text block: original Japanese and English. Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
-| `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
+| `tests/` | pytest suite, including disc identity and Japanese text roundtrip checks against the original ISO. |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
 | `docs/fonts.md` | Fonts used and their licences. |
@@ -34,7 +34,7 @@ helps most.
 
 ## Build your own patched ISO
 
-Needs Python 3.12+ and your own dump of the Japanese game (ULJS00315).
+Needs Python 3.12+ and your own dump of the Japanese game (ULJS00315). The checks also use pytest and pyeboot (tested with pyeboot 0.3.0).
 
 ```sh
 git clone https://github.com/mtlgames/twinkle-crusaders-starlit-brave-en
