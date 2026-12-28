@@ -7,7 +7,8 @@
 
 Routes are the rows of tools/debug/screens.tsv (name, state, keys); the states come from `warp.py regen` on the same ISO.
 Besides those, every script section gets flow_<section>_in (from its label to the first message: title cards) and
-flow_<section>_out (from its last message on: notices, result pages, the way back to the menu).
+flow_<section>_out (from its last message on: notices, result pages, the way back to the menu). plate_<place>_<time>
+shows every place name and time of day once, after its wipe.
 
 keys: a button or a+b presses it and waits 60 frames; "-" waits 60; "." shoots; "N(...)" repeats; "@HEX" warps the
 script; "roll:EVERY:COUNT" shoots COUNT times, EVERY frames apart, keeping the frames that changed; "mash:EVERY:COUNT"
@@ -57,7 +58,23 @@ def routes(iso):
         if name in sections:
             out[f"flow_{name}_in"] = ("msg", f"@{start:x} circle roll:30:24")
             out[f"flow_{name}_out"] = ("msg", f"@{sections[name][-1]:x} circle roll:40:6 mash:40:30")
+    for name, start in plates(iso):
+        out[f"plate_{name}"] = ("msg", f"@{start:x} circle 4(-) .")
     return out
+
+
+def plates(iso):
+    """[(names, offset)]: script spots that show each place name (SYS_PL_P*) and time of day (SYS_PL_T*) at least once."""
+    names, load = pjadv.filenames(iso), "000004"
+    found, shown = [], set()
+    records = list(pjadv.records(pjadv.scripts(iso)[1]))
+    for before, (_, op, args), (_, op2, args2) in zip(records, records[1:], records[2:]):
+        if op == op2 == load and max(args[1], args2[1]) < len(names):
+            pair = names[args[1]], names[args2[1]]
+            if pair[0].startswith("SYS_PL_P") and pair[1].startswith("SYS_PL_T") and not shown >= set(pair):
+                shown |= set(pair)
+                found.append(("_".join(n[7:] for n in pair), before[0]))
+    return found
 
 
 def weaken(g, side):

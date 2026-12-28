@@ -116,7 +116,7 @@ def confirm(p):
     p.erase((0, 0, 224, 48))
     # row, box (widened cells: gfx/sprites/menus.tsv), text
     for box, text in (((42, 0, 77, 12), "Are you sure?"), ((0, 12, 216, 12), "All settings will be reset to default."),
-                      ((12, 24, 200, 12), "Returning to the title screen."),
+                      ((12, 24, 200, 12), "Return to the title screen?"),
                       ((0, 37, 206, 11), "All BRAVE MODE scores will be reset.")):
         p.text((box[0], box[1], box[2], 10), text, st, box=(box[0], box[1], box[2], 12), dy=0.3)
 
@@ -148,7 +148,7 @@ def option_labels(p):
     p.label((191, 161, 40, 17), "Instant", BLUE, "lm", size=11.5, pad=1)
     p.label((1, 181, 25, 17), "Short", BLUE, size=11.5)
     p.erase((191, 181, 40, 17))
-    p.text((191, 181, 28, 17), "Long", BLUE, "lm", size=11, xmin=0.6, pad=0)  # the seconds start 28 px in
+    p.text((191, 181, 23, 17), "Long", BLUE, "lm", size=11, xmin=0.6, pad=0)  # the seconds start 28 px in
     p.label((254, 181, 22, 16), "sec", BLUE, size=11.5)
     p.erase((216, 194, 64, 16))
     p.text((217, 196, 62, 13), "(per character)", BLUE, size=9.5, dy=-0.8)
@@ -215,8 +215,8 @@ def save_messages(p):
     p.erase((0, 0, 352, 112))
     p.text((0, 0, 163, 19), "Data loaded!", PURPLE, size=15)
     p.text((0, 19, 163, 19), "Save complete!", PURPLE, size=15, dy=-1.8)
-    for cell, text in (((0, 39, 122, 15), "Load this data."), ((0, 53, 113, 15), "Save in this slot."),
-                       ((0, 68, 142, 15), "Overwrite this slot's data."), ((205, 85, 104, 14), "Delete this data.")):
+    for cell, text in (((0, 39, 122, 15), "Load this data?"), ((0, 53, 113, 15), "Save in this slot?"),
+                       ((0, 68, 142, 15), "Overwrite this slot's data?"), ((205, 85, 104, 14), "Delete this data?")):
         p.text(cell, text, PURPLE, size=11.5, dy=-0.5)
     for y, verb in ((1, "Loading..."), (29, "Saving..."), (57, "Deleting...")):
         p.text((168, y, 181, 12), verb, PURPLE, box=(168, y, 181, 25), size=11, dy=-0.5)

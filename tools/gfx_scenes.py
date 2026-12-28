@@ -297,13 +297,32 @@ def glue(key, orig):
 
 
 def sausage(key, orig):
+    """The whole label is new: a fish instead of the original's picture (docs/decisions.md, D10)."""
     a = arr(orig)
-    zone = polymask(orig.size, [(97, 34), (115, 36), (131, 56), (129, 80), (115, 78), (116, 62), (112, 52), (97, 46)])
-    r, g, b = (a[..., i].astype(int) for i in range(3))
-    pink = zone & (r > 150) & (r - g > 45) & (b - g > 0) & (b > 90)
-    hole = cv2.dilate(pink.astype(np.uint8), np.ones((3, 3), np.uint8))
-    a[..., :3] = cv2.inpaint(a[..., :3].copy(), hole, 3, cv2.INPAINT_TELEA)
-    rotated_text(a, (115.5, 54), -50, "Sensitive", (240, 62, 128), 11.5, 46, edge=((255, 255, 255), 0.9))
+    label = [(56, 80), (66, 68), (74, 60), (84, 50), (94, 41), (98, 36), (106, 37), (115, 39), (121, 44), (125, 49),
+             (128, 55), (131, 61), (134, 67), (130, 73), (123, 81), (118, 88), (111, 95), (106, 101), (100, 106),
+             (92, 115), (87, 109), (82, 104), (76, 97), (71, 92), (64, 86)]
+
+    def shape(draw):
+        m = Image.new("L", (orig.width * SS, orig.height * SS), 0)
+        draw(ImageDraw.Draw(m))
+        return np.asarray(m.resize(orig.size, Image.BOX)).astype(float) / 255
+
+    def points(*uv):    # u right, v down on the label, which is turned 45 degrees
+        c, s = (92.5, 77.5), 0.5 ** 0.5
+        return [((c[0] + (u - v) * s) * SS, (c[1] + (u + v) * s) * SS) for u, v in uv]
+
+    paper = shape(lambda d: d.polygon([(x * SS, y * SS) for x, y in label], fill=255))
+    yy, xx = np.mgrid[:orig.height, :orig.width]
+    across = np.abs((xx - 95) + (yy - 75)) / 2 ** 0.5 / 26      # 0 on the sausage's axis, 1 at its sides
+    blend(a, paper, np.array([253, 252, 250]) - 38 * np.clip(across[..., None], 0, 1.1) ** 3)
+    angle = np.linspace(0, 2 * np.pi, 60)
+    fish = shape(lambda d: (d.polygon(points(*zip(-2 + 12 * np.cos(angle), 5.5 * np.sin(angle))), fill=255),
+                            d.polygon(points((8, 0), (16, -6), (14, 0), (16, 6)), fill=255)))
+    blend(a, fish, (62, 132, 214))
+    blend(a, shape(lambda d: d.polygon(points(*zip(-9 + 1.4 * np.cos(angle), -1.2 + 1.4 * np.sin(angle))), fill=255)),
+          (255, 255, 255))
+    rotated_text(a, (106, 64), -45, "Top Secret", (240, 62, 128), 10, 42)
     return Image.fromarray(a, "RGBA")
 
 

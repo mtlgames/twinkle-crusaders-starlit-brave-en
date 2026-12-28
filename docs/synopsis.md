@@ -187,8 +187,9 @@ on Feena speaks casually to Taiga and Synn, but stays polite to strangers.
 ## Dokuro chan looks for Sakura kun
 scripts: pj_0381_dokuro1.json pj_0444_dokuro1_end.json
 
-A girl with a halo searches drains and street lamps for "Sakura-kun", offering to eat his "sensitive sausage" (394). Synn is
-a Sakura too and answers. Everyone misreads the sausage; Synn covers himself, Dokuro-chan calls him a naughty boy, smashes him
+A girl with a halo searches drains and street lamps for "Sakura-kun", offering to eat his "top-secret sausage" (394). Synn is
+a Sakura too and answers. Everyone misreads the sausage: ruling D10 makes the original's innuendo a sausage dog that Synn
+shields with his arms (419-421). Dokuro-chan calls him a silly boy, smashes him
 with a spiked club and revives him with her spell (427). It really was a fish sausage (428). She calls Taiga a grade
 schooler (410), which decides the fight: Taiga is a third-year, a year above Synn (432). After the battle Taiga snatches
 the halo, sharp as a mash-up of famous swords (455), and Packy flings it away. Without a halo an angel gets a terrible
@@ -322,10 +323,10 @@ cat-eared Rin and an embarrassed Saber ("even on the PSP", 2043), and hides a we
 ## Ria and Helena at the mansion
 scripts: pj_2082_ria.json
 
-The Kujyo mansion beside the academy. Ria apologises for being late: small troubles everywhere. Helena greets her by tickling her
-chest, and Crys takes this for the famous "boob fortune-telling" (2106) and asks to be taught. Dokuro-chan volunteers, Chelsea protests
-and becomes a victim, Synn passes out with a hiss (2131). Ria stops it, is told it is all the fault of her outrageous chest
-(2147, けしからん), and is caught herself (2152-2155), while Ana looks on with a beating heart: grown-ups are amazing (2156). No battle, no plot: keep it silly
+The Kujyo mansion beside the academy. Ria apologises for being late: small troubles everywhere. Helena greets her by tickling
+her, and Crys takes this for the famous "tickle fortune-telling" (2106; おっぱい占い, rebuilt under D10) and asks to be taught. Dokuro-chan volunteers, Chelsea protests
+and becomes a victim, Synn passes out with a hiss (2131). Ria stops it, is told it is all her fault for being so outrageously
+ticklish (2147, けしからん), and is caught herself (2152-2155), while Ana looks on with a beating heart: grown-ups are amazing (2156). No battle, no plot: keep it silly
 and light. In the tutorial Packy hopes for time alone with Ria and is cut off by Helena (2158-2160, 2180).
 
 ## Azel at the Tower of Finis

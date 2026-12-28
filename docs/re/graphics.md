@@ -47,6 +47,10 @@ screen position, cell. `tools/sprites.py` reads, checks and changes them; the bu
   `SYS_TB01_BTN02` is the button, a box of its own (i32 w, h at 3572); animation `SYS_TB01_BTN02` in `scenario/AnmARC.bin`
   (same index and packing) holds the picture's cell three more times: w and h times 2.4, u and v times 2. Move only the
   first and the item vanishes. `sprites.edited()` and `sprites.animated()` carry a change over to all of them.
+- Place and time names in the top left corner (`SYS_PL_NAMEJ*`, `SYS_PL_TIME*`) are uncovered by a wipe: a strip that starts
+  at i32 3676 (px from the text's left) and is as wide as i32 36 of the animation of that name says, in 1/1024 of the
+  screen's width (358 = 168 px, 128 = 60 px). Text outside the strip never shows; its shadow does. `sprites.WIPE_WIDTH`
+  widens the strips to hold the English cells. No other widened sprite has such a wipe.
 - No other animation cuts text out of a redrawn texture (`TEXT_GOSYA` and `TEXT_TURU` show the whole texture).
 
 ## Sprite tables (battle HUD)

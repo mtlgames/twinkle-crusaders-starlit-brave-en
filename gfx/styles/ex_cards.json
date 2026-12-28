@@ -15,7 +15,7 @@
  "ex_cards_p_yellow": {"base": "ex_cards_pill", "fill": "#ee6a00"},
  "ex_cards_p_red": {"base": "ex_cards_pill", "fill": "#f03800"},
  "ex_cards_p_lblue": {"base": "ex_cards_pill", "fill": "#0084e0"},
- "ex_cards_p_green": {"base": "ex_cards_pill", "fill": "#18b800"},
+ "ex_cards_p_green": {"base": "ex_cards_pill", "fill": "#18b800", "strokes": [[2.6, "#ffffff"]]},
  "ex_cards_p_pink": {"base": "ex_cards_pill", "fill": "#e000d0"},
  "ex_cards_p_purple": {"base": "ex_cards_pill", "fill": "#c000d8"},
  "ex_cards_p_blue": {"base": "ex_cards_pill", "fill": "#0850d0"}

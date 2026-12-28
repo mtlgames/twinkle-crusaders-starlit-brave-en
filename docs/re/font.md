@@ -41,7 +41,10 @@ The original puts every ASCII letter 7 px after the last one, so i, l and I (1 p
 in the viewer (IDs 113, 62-66), the unnamed prompt, the pink tutorial window, the card greeting and the backlog.
 
 - `text_width`, RAM 0x08822B2C (ELF 0x1EB80), adds up the steps in the 128-byte table before it (0x08822AAC). Both replace a
-  function of 704 bytes that no jump, address pair or data word refers to; 0x08822BAC-0x08822D6B is still free.
+  function of 704 bytes that no jump, address pair or data word refers to; 0x08822BB8-0x08822D6B is still free.
+- In the grid a Shift-JIS character has its first byte first, but an icon (`\s01`-`\s04`) is a low byte and then 0xFF. Both
+  take 14 px. Taking the 0xFF for a first byte made the gap behind every icon 7 px too wide; `tools/pixcheck.py` compares
+  every story shot with the font, text behind icons included.
 - Message window object (s1 or s5 in the code): +0x10 columns, +0x14 rows, +0x3C character grid, +0x40 cell of the next
   character, +0x44 pitch (float), +0x4C left, +0x50 top, +0x70 glyph pointers. The grid stays 52 cells a row, so line
   breaks don't change and `docs/boxes.tsv` (measured at 7 px a letter) is an upper bound.

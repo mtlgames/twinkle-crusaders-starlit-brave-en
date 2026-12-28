@@ -32,7 +32,7 @@ matches this dump of ULJS00315, version 1.01.
 | MD5 | `284e7d7af79ac90b224bbba7fec6da6f` |
 | SHA-1 | `2ad2d342d2d9b87cc75828b41bdb47e3ef433c86` |
 
-The 1.0 English ISO is 1,212,602,368 bytes, CRC32 `E61A0481`, SHA-1 `56ebe91892af5506e98ed409de47fce179c48642`.
+The 1.0 English ISO is 1,212,497,920 bytes, CRC32 `8A46D9DD`, SHA-1 `626259569133a94ac618f711f2803818d5ea867f`.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -72,7 +72,7 @@ Use Python 3.12+ and FFmpeg with libx264 on your PATH. The first build extracts 
 ```sh
 git clone https://github.com/mtlgames/twinkle-crusaders-starlit-brave-en
 cd twinkle-crusaders-starlit-brave-en
-python -m pip install pyeboot==0.3.0 Pillow numpy opencv-python pytest
+python -m pip install pyeboot==0.3.0 Pillow numpy opencv-python pytest unicorn
 # copy your dump to: rom/Twinkle Crusaders - Starlit Brave.iso
 #   (1111523328 bytes, SHA-1 2ad2d342d2d9b87cc75828b41bdb47e3ef433c86; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/twinkle_en.iso

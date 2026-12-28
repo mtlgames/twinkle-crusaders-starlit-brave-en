@@ -15,7 +15,17 @@ CPK = "/PSP_GAME/USRDIR/DISK2/GAMEINIT.CPK"
 BAD_WORDS = (0xB76F0, 0xB7DAC)   # two 8-byte runs in scenario.bin that are not records
 
 
+def filenames(iso):
+    """The names of filename.bin; the script's file arguments count from 1, so entry 0 is empty."""
+    raw = members(iso, "filename.bin")[0]
+    return [""] + [raw[i:i + 32].split(b"\0")[0].decode("cp932", "replace") for i in range(32, len(raw), 32)]
+
+
 def scripts(iso):
+    return tuple(members(iso, "textdata.bin", "scenario.bin"))
+
+
+def members(iso, *names):
     with open(iso, "rb") as f:
         lba, length = next((lba, n) for p, lba, n, _ in iso9660.listing(f) if p == CPK)
         f.seek(lba * 2048)
@@ -23,10 +33,10 @@ def scripts(iso):
     archive = cpk.Archive(blob)
     found = {}
     for i, e in enumerate(archive.entries):
-        if e.name in ("textdata.bin", "scenario.bin"):
+        if e.name in names:
             assert e.csize == e.size, f"{e.name} is compressed in the CPK"
             found[e.name] = joined(archive.read(i))
-    return found["textdata.bin"], found["scenario.bin"]
+    return [found[name] for name in names]
 
 
 def strings(textdata):

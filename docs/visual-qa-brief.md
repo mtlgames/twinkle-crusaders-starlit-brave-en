@@ -31,8 +31,9 @@ Standing non-bugs, `ok`:
 - lines are broken by hand and may end well before the right edge;
 - single quotes are the story font's one curled apostrophe, the same before and after a word (’Tutorial’, ’Synn Sakura’):
   small, high and without a dot. It is not a question mark;
-- in `screens_*`: a line still being typed out letter by letter (its last letters faint, no panda yet), and a location plate
-  caught while it wipes in from the left ("yusei Academy"): the `story_*` sheets show each line complete;
+- in `screens_*`: a line still being typed out letter by letter (its last letters faint, no panda yet). But a place or
+  time name in the top left corner that is cut on either side while its purple shadow is whole ("yusei Academy", "Early
+  Morn") is an `issue`;
 - the wording of `story_*` lines against the Japanese (who interrupts whom, timing in a rule): the story review settled it;
 - a plain sky, white or black background behind a story window: the tour jumps into the scene and skips its art;
 - an animated screen caught mid-fade, mid-flash or mid-motion, or a battle that runs differently from the original's;

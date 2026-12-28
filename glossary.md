@@ -270,7 +270,7 @@ edits this file. "Disc" in a note: the English already stands on a picture of th
 - 炎 Fire, 水 Aqua, 雷 Thunder, 光 Light, 闇 Dark, 無 Neutral (as elements; ordinary water and thunder stay plain words).
 - 攻撃LV -> attack LV; 待機時間 -> wait time; ノックバック -> knockback; 押し戻す -> push back; かばう -> cover; フレーム -> frame.
 - 魔界通販 (spoken) -> Demon Realm Mail Order; ピコピコハンマー -> squeaky hammer; メロンパン -> melon bread; 薙刀 -> naginata.
-- 敏感ソーセージ -> sensitive sausage; 以下略 -> etc., etc.; ラスボス -> last boss; 中ボス -> mid-boss; ドジ / ドジっ娘 -> klutz.
+- 敏感ソーセージ -> top-secret sausage (rebuilt, D10); 以下略 -> etc., etc.; ラスボス -> last boss; 中ボス -> mid-boss; ドジ / ドジっ娘 -> klutz.
 - お兄ちゃん (Macaroon) -> Big Bro; お姉様 (Ana to Feena) -> Big Sister; お姉ちゃん (Ria) -> Sis; 姉上 (Shio) -> Dear Sister; お嬢様 (Riesling) -> my lady; 姫様 (Packy, Temari) -> Princess.
 - 結界 in speech -> "boundary field" the first time, then "boundary".
 - 羽: Lolotte's 羽 are wings; the collectable items are feathers.

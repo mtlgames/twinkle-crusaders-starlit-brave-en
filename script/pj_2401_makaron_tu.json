@@ -1067,7 +1067,7 @@
    356572
   ],
   "jp": "「増援じゃなくて\\s02　これは攻撃を与えた時に、どれだけ戻されるかというガイドだよ」",
-  "en": "\"Those aren't reinforcements\\s02 It's a guide to how far back the enemy gets sent when your attack hits.\"",
+  "en": "\"Those aren't reinforcements\\s02It's a guide to how far back the enemy gets sent when your attack hits.\"",
   "box": "dialogue",
   "speaker": "リア",
   "status": "done"
@@ -1115,7 +1115,7 @@
    356852
   ],
   "jp": "「だーかーらー\\s02　これも分身じゃなくて、ガイド」",
-  "en": "\"Like I saaaid\\s02 You didn't split in two. It's a guide.\"",
+  "en": "\"Like I saaaid\\s02You didn't split in two. It's a guide.\"",
   "box": "dialogue",
   "speaker": "リア",
   "status": "done"
@@ -2256,7 +2256,7 @@
    364440
   ],
   "jp": "「まあまあ\\s02　その代わり、炎と水と雷の属性は属性効果が強いんだ」",
-  "en": "\"Now, now\\s02 To make up for it, Fire, Aqua and Thunder have stronger elemental effects.\"",
+  "en": "\"Now, now\\s02To make up for it, Fire, Aqua and Thunder have stronger elemental effects.\"",
   "box": "dialogue",
   "speaker": "リア",
   "status": "done"
@@ -4619,7 +4619,7 @@
    386572
   ],
   "jp": "「あはは……\\s02　これでわかったかな？」",
-  "en": "\"Ahaha...\\s02 Does that clear things up?\"",
+  "en": "\"Ahaha...\\s02Does that clear things up?\"",
   "box": "dialogue",
   "speaker": "リア",
   "status": "done"
@@ -4868,7 +4868,7 @@
    388552
   ],
   "jp": "「もう忘れてるし\\s02　攻撃を与えたり受けたりすると、どんどんゲージが溜まっていったじゃないか」",
-  "en": "\"You forgot already?\\s02 It's been filling up every time we land an attack or take one, remember?\"",
+  "en": "\"You forgot already?\\s02It's been filling up every time we land an attack or take one, remember?\"",
   "box": "dialogue",
   "speaker": "シン",
   "status": "done"

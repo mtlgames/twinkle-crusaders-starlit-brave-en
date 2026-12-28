@@ -1,4 +1,5 @@
 """Marker gate invariants independent of the live emulator run."""
+import faulthandler
 import struct
 import sys
 from collections import Counter
@@ -104,6 +105,37 @@ def test_proportional_lines_fit_the_measured_boxes():
             continue
         for line, limit in zip(layout.visible(layout.final(row)).split("\n"), layout.LINES[layout.group(row)]):
             assert sum(steps[ord(c)] for c in line) <= 7 * limit, row["id"]
+
+
+def test_text_width_routine():
+    """The patched routine itself, run on a CPU: letters by the table, a Shift-JIS pair and an icon (nn FF) 14 px each."""
+    unicorn = pytest.importorskip("unicorn")
+    from unicorn import mips_const as reg
+    faulthandler.disable()  # on Windows it prints a stack for memory exceptions that unicorn handles itself
+    _, _, metrics, sheets = engine.font(next(extract.disc_files(pjadv.CPK)))
+    steps = engine.advances(metrics, sheets)
+    base, text, stop, table = 0x8822000, 0x8830000, 0x8831000, engine.STEPS_AT + 0x8803FAC
+    code = struct.pack(f"<{len(engine.PITCH_CODE[0x1EB80][1])}I", *engine.PITCH_CODE[0x1EB80][1])
+
+    def width(data):
+        cpu = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
+        cpu.mem_map(base, 0x10000)
+        cpu.mem_write(table, bytes(steps))
+        cpu.mem_write(0x1EB80 + 0x8803FAC, code)
+        cpu.mem_write(text, data)
+        cpu.reg_write(reg.UC_MIPS_REG_CP0_STATUS, cpu.reg_read(reg.UC_MIPS_REG_CP0_STATUS) | 1 << 29)  # FPU on
+        for name, value in (("T3", text), ("T2", len(data)), ("RA", stop), ("F0", 0x40E00000)):  # pitch 7.0
+            cpu.reg_write(getattr(reg, f"UC_MIPS_REG_{name}"), value)
+        cpu.emu_start(0x1EB80 + 0x8803FAC, stop, count=10000)
+        assert cpu.reg_read(reg.UC_MIPS_REG_PC) == stop
+        return cpu.reg_read(reg.UC_MIPS_REG_V1)
+
+    word = sum(steps[c] for c in b"illicit")
+    assert width(b"") == 0
+    assert width(b"illicit") == word
+    for icon in range(1, 5):
+        assert width(b"illicit" + bytes((icon, 0xFF)) + b"illicit") == 2 * word + 14
+    assert width("ハill".encode("cp932")) == 14 + sum(steps[c] for c in b"ill")
 
 
 def test_calendar_modes():

@@ -4,7 +4,7 @@
 - [x] elf_1931b0 - "it" had an unclear antecedent - reworded.
 - [x] 2551 - reviewer wanted elements as the tiebreaker only - declined: the Japanese says "element or attack LV".
 - [x] 1571 - "practicing your swimming strokes on dry land" vs "swimming race" - declined: both follow from 1570.
-- [x] 2142 - "boob fortune-telling" as "a little more palm practice" - declined: keeps the original punchline.
+- [x] 2142 - "boob fortune-telling" as "a little more palm practice" - declined then; before 1.0 the whole scene became "tickle fortune-telling" (D10).
 - [x] 313 - "prevents EX gauge changes" sounded like it also prevents spending EX (317) - "temporarily blocks gains and drains".
 - [x] 353 - "we" could include Taiga - "The two of us live in this world."
 - [x] 2356 - "throw caution to the wind" lost the desperation - "act out of sheer desperation".
@@ -37,3 +37,8 @@
 - [x] 1102 - applied - Taiga mocks Shio's confidence - The phrasing sounds more like Feena than Taiga - "Pretty sure of yourself, aren't you?"
 - [x] 2454 - declined as before: 2700 explains the group stun - Only the character hit gets stunned - Qualify this rule to avoid contradicting the group stun at 2700 - "I see. So even if a normal attack empties our STUN gauge, it won't stun us both at once, Ria-senpai."
 - [x] 2680 - declined: "slugfest" is the last word before "repeat after me" - Packy leads a call-and-response - Isolate the exact word the chorus repeats in 2681 and 2683 - "A Rumble's just what it sounds like. Now repeat after me. Slugfest!"
+- [x] 457 - declined: "a new discus record" in the next line makes the throw clear - Packy flings the halo away - "Offa me" obscures the throw that sets up Taiga's discus joke - "Ow ow owwwww, that huuuurts! So long, halo-- HYAAH!"
+- [x] 386 - declined: the wording of the batch review (b003) - Taiga spots a strange ring - Calling it a halo anticipates Synn's realization in 387 - "Look, over there. That girl with the weird ring over her head."
+- [x] 2454 - declined as before: 2700 explains the group stun - Only the character hit is stunned - The blanket statement conflicts with the group stun explained at 2700 - "I see. So if a hit empties our STUN gauge, it won't stun both of us at once, right, Ria-senpai?"
+- [x] 1345 - declined: the callback still reads - Crys admits to occasional clumsiness - "Goof up" weakens the callback to her emphatic denial at 1332 - "Sometimes I get a little klutzy and hit myself. Ehehe."
+- [x] 1648 - declined: the comic escalation reads either way - Dokuro-chan indignantly rebukes Packy - Shared enthusiasm weakens the setup for her retaliatory attack - "Nooo! Packy-kun, that's a waste of perfectly good glue!"

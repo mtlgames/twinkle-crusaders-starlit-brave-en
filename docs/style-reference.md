@@ -81,7 +81,7 @@ English: airy, over-polite, delighted; "Mr. President" for 会長さん, malapro
 Loud showwoman: ～のよ, ～わよぉん, ～わぁ, sudden うるせえ. Chairwoman who acts like a drunk uncle; mock-archaic when she lectures (伝授してしんぜよう).
 English: big, shameless, theatrical, ringmaster energy; dirty talk stays cheerful.
 - 526 | 「玉砕！　粉砕！　大喝采！　記念にこのトロフィーをあげるわ！」 | "Smashed! Crushed! A standing ovation! Here, have a trophy to remember it by!"
-- 2103 | 「おっぱいには幸せがいっぱい詰まってるのよ。ちゃんとほぐしてあげなきゃもったいないじゃない」 | "Boobs are packed full of happiness, you know. It'd be a crime not to give them a proper kneading."
+- 2103 | 「おっぱいには幸せがいっぱい詰まってるのよ。ちゃんとほぐしてあげなきゃもったいないじゃない」 | "Giggles are packed full of happiness, you know. It'd be a crime to leave them all bottled up." (rebuilt, D10)
 - 2159 | 「うるせえ！」 | "Can it!"
 
 ## Yui (結衣)
@@ -233,6 +233,6 @@ English: solemn voice-over, long vowels of doom allowed only in rhythm.
 | 1725 | ハッキリ、くっきり、ドッキリ | "Loud, clear and lewd." |
 | 2003-2004 | エイレイカイ, ホーセキケン as food | "Eirei? Jewel Sword? Are those tasty?" |
 | 2042-2043 | age, cat ears, "even on the PSP" | keep |
-| 2106 | おっぱい占い after 水晶玉占い | keep literal |
+| 2106 | おっぱい占い after 水晶玉占い | "tickle fortune-telling" (D10) |
 | 2549, 2560, 2718, 2760-2763 | "after commercial break 2", listener's letter, Dragon Ball's "just a bit longer", TV farewells | general TV host lines are enough |
 | 2883 | 倍プッシュだ (Akagi) after "push" | "'Double down...'" |

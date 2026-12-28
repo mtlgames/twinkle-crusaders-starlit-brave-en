@@ -44,21 +44,22 @@ def test_animations_follow_their_pictures():
     source = {n.split(b"\0")[0].decode("ascii"): sprites.unpack(b) for n, b in sprites.members(data)[0]}
     assert all(raw[:3] == b"ANM" for raw in source.values())
     new = sprites.animated(sprites.edited())
-    assert len(new) == 9
+    assert len(new) == 9 + len(sprites.WIPE_WIDTH)
     for name, raw in new.items():
         assert len(raw) == len(source[name]) and sprites.unpack(sprites.pack(raw)) == raw
         words = {i // 4 for i in range(len(raw)) if raw[i] != source[name][i]}
-        assert 3 <= len(words) <= 12, name
+        assert words == {9} if name in sprites.WIPE_WIDTH else 3 <= len(words) <= 12, name
 
 
 def test_location_plates_are_uncovered_in_full():
-    edits, good = sprites.edited(), sprites.records()[0]
-    plates = [n for n in edits if n.startswith("SYS_PL_NAMEJ")]
-    assert len(plates) == 36
-    for name in plates:
-        for raw in (good[name][1], edits[name]):
-            width, (left, _, right, _) = struct.unpack_from("<i", raw, sprites.CELL + 8)[0], struct.unpack_from("<4i", raw, sprites.WIPE)
-            assert left == right and width <= 168 + left, name
+    """Places and times: the strip the wipe uncovers holds the whole cell, on the left ("yusei Academy") and on the right
+    ("Early Morn")."""
+    plates = sprites.wipes()
+    assert len(plates) == 48
+    for name, first, end, width in plates:
+        assert first <= 0 and width < end, name
+        if name.startswith("SYS_PL_TIME"):
+            assert first == 0, name
 
 
 def test_edits_change_only_their_record():

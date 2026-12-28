@@ -20,7 +20,11 @@ import writelog
 EDITS = ROOT / "gfx/sprites"
 SIZE = 3692
 POS, CELL, FILE = 3580, 3660, 100  # f32 x, y; i32 u, v, w, h; char[64]
-WIPE = 3676  # i32 x, y, x, y: the line a location plate's text is uncovered up to (SYS_PL_NAMEJ*)
+WIPE = 3676  # i32 x, y, x, y: where the strip that uncovers a plate's text starts, from the text's left (SYS_PL_NAMEJ*)
+# The strip's width is in the plates' animations (AnmARC.bin), i32 at 36 in 1/1024 of the screen's width. It must cover
+# the whole cell: a name's 169 px from WIPE = -4 on, a time's 83 px from 0. {animation: (original, new)}
+WIPE_WIDTH = {"SYS_PL_NAMEJF": (358, 384), "SYS_PL_NAMEJB": (358, 384),    # 168 -> 180 px
+              "SYS_PL_TIMEF": (128, 192), "SYS_PL_TIMEB": (128, 192)}      # 60 -> 90 px
 BOX = 3572  # i32 w, h of a record without a picture of its own: title menu buttons (SYS_TB01_BTN02), effects
 
 
@@ -170,6 +174,24 @@ def animated(edits):
         for k in was:
             struct.pack_into("<4i", anm, k, int(2.4 * new[2]), int(2.4 * new[3]), 2 * new[0], 2 * new[1])
         out[button] = bytes(anm)
+    for name, (old, new) in WIPE_WIDTH.items():
+        if any(sprite.startswith(name) for sprite in edits):
+            anm = bytearray(unpack(files[name]))
+            if struct.unpack_from("<i", anm, 36)[0] != old:
+                raise ValueError(f"{name}: the wipe is not {old} wide")
+            struct.pack_into("<i", anm, 36, new)
+            out[name] = bytes(anm)
+    return out
+
+
+def wipes():
+    """[(sprite, first, end, cell width)]: the px of a plate's cell that its wipe uncovers, for tests."""
+    out = []
+    for name, raw in edited().items():
+        width = WIPE_WIDTH.get(name[:-3])
+        if width:
+            start = struct.unpack_from("<i", raw, WIPE)[0]
+            out.append((name, start, start + width[1] * 480 // 1024, struct.unpack_from("<i", raw, CELL + 8)[0]))
     return out
 
 
@@ -227,10 +249,9 @@ def edited():
                         struct.pack_into("<f", raw, POS + 4 * i, float(v))
                     else:
                         struct.pack_into("<i", raw, CELL + 4 * (i - 2), int(v))
-            if name.startswith("SYS_PL_NAMEJ"):  # the wipe ends 168 + this many px in: keep its distance to the text's end
-                grown = struct.unpack_from("<i", raw, CELL + 8)[0] - struct.unpack_from("<i", records()[0][name][1], CELL + 8)[0]
+            if name.startswith("SYS_PL_NAMEJ"):
                 for at in (WIPE, WIPE + 8):
-                    struct.pack_into("<i", raw, at, struct.unpack_from("<i", raw, at)[0] + grown)
+                    struct.pack_into("<i", raw, at, -4)
             out[name] = bytes(raw)
     for name, raw in list(out.items()):  # the title menu draws a button's pictures into the button's own box
         button = re.sub(r"BASE(?=\d+$)", "BTN", name)

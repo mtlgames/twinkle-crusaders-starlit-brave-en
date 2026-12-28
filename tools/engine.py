@@ -118,25 +118,27 @@ def with_font(gameinit, even=True):
 # Proportional pitch. The original puts every ASCII letter 7 px after the last one, so i and l stood in wide gaps.
 # text_width (RAM 0x8822B2C) adds up the steps of advances() instead; it and its table replace 0x8822AAC, a function nothing
 # calls or points to. It takes t3 = first character, t2 = number of bytes, f0 = the text object's pitch (7.0 = 1:1) and
-# returns v1 = px; a Shift-JIS character counts 14. It changes only t2-t7, f0, f1 (docs/re/font.md, Proportional pitch).
+# returns v1 = px; a Shift-JIS character counts 14, and so does an icon (\s01-\s04: a low byte, then 0xFF). It changes only t2-t7, f0, f1 (docs/re/font.md, Proportional pitch).
 STEPS_AT = 0x1EB00  # ELF offset of the table, 128 bytes, RAM 0x8822AAC
 PITCH_CODE = {  # ELF offset -> (original words, new words); RAM = offset + 0x8803FAC
     0x1EB80: ([0x00642821, 0xC4C00008, 0x3C03089C, 0x2463A134, 0xE4A00000, 0x00649021, 0xC4C0000C, 0x3C03089C,
                0x2463A138, 0xE6400000, 0x00648821, 0xC4C00010, 0x3C03089C, 0x2463A13C, 0x00648021, 0xE6200000,
                0xC4C00014, 0x3C03089C, 0x2463A140, 0x00642021, 0xE6000000, 0x3C03089C, 0xC4C00018, 0x8C63A100,
-               0x10620003, 0xE4800000, 0x1000006F, 0x8FBF001C, 0xC5020000, 0xC4E10000, 0xC4A00000, 0x3C023F80],
+               0x10620003, 0xE4800000, 0x1000006F, 0x8FBF001C, 0xC5020000, 0xC4E10000, 0xC4A00000, 0x3C023F80,
+               0x46001307, 0x46000B47, 0x46000387],
               [0x3C0C0882, 0x258C2AAC, 0x00006825,  # t4 = table; t5 = sum = 0
-               0x1940000D, 0x254AFFFF,              # loop: blez t2, done; t2 -= 1
+               0x19400010, 0x254AFFFF,              # loop: blez t2, done; t2 -= 1
                0x916E0000, 0x256B0001,              # t6 = character; t3 += 1
-               0x2DCF0080, 0x15E00005, 0x018E7821,  # below 0x80: go to half with t7 = table + t6
-               0x25AD000E, 0x254AFFFF,              # Shift-JIS: sum += 14, t2 -= 1
-               0x1000FFF6, 0x256B0001,              # b loop; t3 += 1
-               0x91EF0000, 0x1000FFF3, 0x01AF6821,  # half: b loop; sum += step
+               0x2DCF0080, 0x15E00008, 0x018E7821,  # below 0x80: go to half with t7 = table + t6
+               0x25CFFF01, 0x11E0FFF7, 0x25AD0007,  # sum += 7; 0xFF, the second byte of an icon: go to loop
+               0x25AD0007, 0x254AFFFF,              # Shift-JIS: sum += 7 more, t2 -= 1
+               0x1000FFF3, 0x256B0001,              # b loop; t3 += 1
+               0x91EF0000, 0x1000FFF0, 0x01AF6821,  # half: b loop; sum += step
                0x448D0800, 0x46800860, 0x3C0E40E0,  # done: f1 = sum; t6 = 7.0
                0x46010002, 0x448E0800, 0x46010003,  # f0 = pitch * sum / 7
                0x4600000D, 0x03E00008, 0x44030000,  # jr ra; v1 = trunc(f0)
-               0x02005825, 0x0A208ACB, 0x240A0001,  # name_step 0x8822B94: t3 = s0, t2 = 1, j text_width
-               0x02805825, 0x0A208ACB, 0x240A0001]),  # line_step 0x8822BA0: t3 = s4, t2 = 1, j text_width
+               0x02005825, 0x0A208ACB, 0x240A0001,  # name_step 0x8822BA0: t3 = s0, t2 = 1, j text_width
+               0x02805825, 0x0A208ACB, 0x240A0001]),  # line_step 0x8822BAC: t3 = s4, t2 = 1, j text_width
     # Message window, one character drawn at its grid cell: x = left + pitch * column. Now left + the row's text so far.
     0xF46A4: ([0x00001810, 0x44830800, 0x46800860, 0x46010002, 0x4600000D, 0x44030000],  # Shift-JIS character
               [0x00005010, 0x8E2B003C, 0x01675821,  # mfhi t2 (column); lw t3, characters; addu t3, t3, a3 (cell)
@@ -157,9 +159,9 @@ PITCH_CODE = {  # ELF offset -> (original words, new words); RAM = offset + 0x88
                0, 0, 0, 0, 0, 0, 0, 0x3C0208A7, 0x8C427664, 0, 0, 0]),
     # Backlog (0x88FC738): the step after each letter of the name and of the message.
     0xF8E78: ([0xC6A00024, 0x8FA2004C, 0x4600000D, 0x44030000],
-              [0x0E208AE5, 0xC6A00024, 0x8FA2004C, 0]),   # jal name_step; lwc1 f0, pitch; lw v0, 0x4c(sp)
+              [0x0E208AE8, 0xC6A00024, 0x8FA2004C, 0]),   # jal name_step; lwc1 f0, pitch; lw v0, 0x4c(sp)
     0xF9454: ([0xC6A00028, 0x4600000D, 0x44020000, 0x02429021],
-              [0x0E208AE8, 0xC6A00028, 0, 0x02439021]),   # jal line_step; lwc1 f0, pitch; addu s2, s2, v1
+              [0x0E208AEB, 0xC6A00028, 0, 0x02439021]),   # jal line_step; lwc1 f0, pitch; addu s2, s2, v1
 }
 
 

@@ -37,7 +37,7 @@ def clean(a):
     # column 183 is bare background; its dither is smoothed so that it does not turn into stripes
     column = a[5:138, 182:184].astype(float).mean(1)
     column = np.median([column[:-2], column[1:-1], column[2:]], 0).round().astype(np.uint8)
-    for y in range(6, 137):
+    for y in range(6, 136):  # row 136 is the thin line inside the frame: no text on it, and the median would lose it
         out[y, 184:right_edge(y)] = column[y - 6]
     for first, key in plates:
         out[first:137, 276:374] = load(key)[first:137, 276:374]  # the stars start right of x 276

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release 1.0 built and verified locally on 2026-12-28. All phases passed. Phase 8's 82 scenes and 1,675 reviewed sheets
+- **Phase:** 9. Release 1.0 built and verified on 2026-12-29. All phases passed. Phase 8's 82 scenes and 1,684 reviewed sheets
   cover every message record, the other text groups, redrawn textures and centred boxes.
 - **Done:** phases 0-5: setup, recon (`docs/re/`), debug tool (`tools/debug/warp.py`), identity, extraction, engine
   (`docs/boxes.tsv`, `docs/re/font.md`, `docs/re/text.md`). Phases 6-7: script, graphics, movie, insertion:
@@ -17,16 +17,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     "Fyusei"), location plates cut by their wipe, battle target names with wrong colours, Thunder and Aqua swapped on the
     status pages, selection stars on the card settings, element names missing on the tutorial's pictures, leftover jokes that broke ruling D10, and small layout faults.
   - Phase 9 has three playtesters' results for all 19 chapters in `docs/bugs.md`, plus the No branch of all 12 story
-    battle prompts. Four full frames from this candidate are in `docs/screenshots/`. See D16 for the movie audit.
-  - `python -X utf8 tools/release.py --version 1.0 --force` passed. 37 tests, cold boot, 2,805/2,805 message and
-    speaker strings, both manifests current, zero scenes to re-tour. The patch reproduced the tested ISO byte for byte.
-    `build/twinkle_en.iso` SHA-1 `56ebe91892af5506e98ed409de47fce179c48642`, CRC32 `E61A0481`.
-    `release/Twinkle_Crusaders_Starlit_Brave_EN_v1.0.zip` contains just the audited xdelta and README.
-- **After 1.0 (user report, D17):** letters are spaced by their own width, no more gaps after i and l (`docs/re/font.md`,
-  Proportional pitch). `build/twinkle_en.iso` SHA-1 `73f742f9b4a4fc95a7014b370e2d1564c91b32ba` has it; the 1.0 zip and
-  its hashes above do not. `tools/insert_check.py` passed, every tour was redone, and all 2,973 story shots were compared
-  with the font (2,939 to the pixel, 32 with inline effects and 2 short shouts by eye).
-- **Next:** a release with the new spacing (`tools/release.py`), when the user wants it. Keep the zip and ISO local. Never publish from the harness.
+    battle prompts. Four full frames are in `docs/screenshots/`. See D16 for the movie audit.
+- **Release 1.0 (D17, D18):** the user asked for the public release on 2026-12-28. `build/twinkle_en.iso` SHA-1
+  `626259569133a94ac618f711f2803818d5ea867f`, CRC32 `8A46D9DD`; the zip holds the audited xdelta and README.
+  - Earlier local 1.0 zips were never published. Since then: letters spaced by their own width, no gaps after i and l
+    (`docs/re/font.md`, Proportional pitch) or behind inline icons (`tests/test_marker.py`); jokes against D10 rebuilt; save
+    prompts that read as questions; place and time names whole at both ends (`sprites.WIPE_WIDTH`).
+  - `tools/pixcheck.py` compares every story shot with the font; `plate_*` in the screen tour shows every place and time.
+- **Next:** player reports on GitHub, and the cosmetic items under "Accepted for 1.0" in `docs/bugs.md` with the next build.
   - After any change to the build: `sh tools/retour.sh`, `tools/qa_review.py`, `tools/qa_check.py`
     (`docs/re/debug.md`, Tours; about 20 minutes in all). Verdicts of sheets whose pixels did not change stay.
   - A new disc file or archive entry must be added to `tools/insert_check.py`; a new write into the executable, script,
@@ -38,6 +36,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - The maker logo (`13eb0ad2c222`) is clean in the built ISO, but no boot, movie or title frame showed it: probably unused.
   - TUTORIAL05 is a stub, black when warped to. Warped story scenes may show a plain background: the warp skips its script.
   - The warp addresses assume the original `.bss` layout; check them after any EBOOT patch.
-- **Open bugs:** none.
+- **Open bugs:** five cosmetic or wording items, listed in `docs/bugs.md` (Accepted for 1.0).
 - **Waiting on the user:** no blocking question. If you know better readings for the staff and voice actor names listed as
   unsure at the end of `glossary.md`, change them there and in `gfx/`.
