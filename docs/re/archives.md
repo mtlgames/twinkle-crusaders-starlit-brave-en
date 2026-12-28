@@ -12,6 +12,21 @@ Dump in `rom.sha1` (ULJS00315 1.01). Extract: `python -X utf8 tools/iso9660.py x
 | `.bbn` in `BATTLE.CPK Battle/` | after CRILAYLA: XOR, `key[i] = (0xC5 + i*0x5C) & 0xFF` (routine at 0x088EA8C4, called from 0x08926310). Plain text is Shift-JIS `.ini` (chara, stage, setting, think, assist, pattern, battle-voice lists) |
 | `*.tm2` | TIM2 textures (`tools/tm2.py`): 5836 pictures, 3713 unique, mostly 4/8-bit |
 
+## Repacking (verified by `tests/test_identity.py`)
+
+`tools/cpk.py` uses TOC row numbers to distinguish duplicate members. `Archive.read(i)` gives stored bytes.
+`Archive.rebuild({i: raw_bytes})` writes replacements uncompressed and keeps untouched members in their original
+form. The four DISK2 archives align member starts to 2048 bytes. BATTLE and KCARD (v3) have TOC, GTOC and ETOC
+after the padded last member. GAMEINIT and GRAPHIC (v7) put tables before the data and end at the last byte of
+the last member. Their ContentSize still includes sector padding. EnabledDataSize and EnabledPackedSize equal
+the stored and extracted totals respectively, plus the extracted total again in v7.
+
+For scenario, textdata and filename, use `pjchunks.joined(member)` and `pjchunks.repack(member, edited_bytes)`.
+Chunk names have a three-digit index starting at 000, with prefix scenario, textdata or filename_after and
+suffix .zip. Pad each stream with FF to a four-byte boundary. Unchanged chunks reuse their zlib stream because
+level 9 recompression can differ. The test rebuilds all 93 chunks, all four archives and the ISO, then compares
+every byte to the verified dump. Separate edit tests check chunk resizing and table relocation in memory.
+
 ## Install data (guess, from the EBOOT path table at file 0x191F7C and 0x18FCFC, and matching sizes)
 
 `INSDIR/DATA1-6.DAT` are PGD-encrypted copies of CPKs for the memory-stick install: DATA1=GRAPHIC, DATA2=BATTLE,

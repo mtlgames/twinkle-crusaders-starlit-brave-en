@@ -17,12 +17,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import cpk
 import crilayla
 import tm2
-from skill import SKILL
-
-sys.path.append(str(Path(SKILL) / "scripts"))
-import cpk
 
 ARCHIVES = ("BATTLE", "GAMEINIT", "GRAPHIC", "KCARD")
 
@@ -31,14 +28,13 @@ def members(disc):
     """Yield (source name, bytes) for every file in the CPKs, with the zip wrappers opened."""
     for name in ARCHIVES:
         path = disc / "PSP_GAME" / "USRDIR" / "DISK2" / f"{name}.CPK"
-        _, entries = cpk.open_cpk(str(path))
-        data = path.read_bytes()
+        archive = cpk.Archive(path.read_bytes())
         seen = Counter()
-        for e in entries:
+        for i, e in enumerate(archive.entries):
             key = f"{e.dir}/{e.name}" if e.dir else e.name
             seen[key] += 1
             source = f"{name}/{key}" + (f".dup{seen[key] - 1}" if seen[key] > 1 else "")
-            raw = crilayla.decompress(data[e.off:e.off + e.csize])
+            raw = crilayla.decompress(archive.read(i))
             if not key.endswith(".zip"):
                 yield source, raw
             elif raw[:2] == b"PK":

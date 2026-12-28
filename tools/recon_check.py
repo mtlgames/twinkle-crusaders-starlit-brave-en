@@ -11,7 +11,6 @@ import hashlib
 import struct
 import subprocess
 import sys
-import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,22 +18,10 @@ sys.path.insert(0, str(ROOT / "tools"))
 import check_rom
 import crilayla
 from gfxdump import members, tm2
+from pjchunks import joined
 
 ISO = ROOT / "rom" / "Twinkle Crusaders - Starlit Brave.iso"
 DISC = ROOT / "work" / "iso"
-
-
-def joined(data):
-    """The file split into zlib chunks behind an index of (u32 offset, char name[24]) entries."""
-    count = struct.unpack_from("<I", data)[0] // 28
-    offsets = [struct.unpack_from("<I", data, i * 28)[0] for i in range(count)]
-    out = b""
-    for start, end in zip(offsets, offsets[1:]):
-        csize, usize = struct.unpack_from(">II", data, start)
-        chunk = zlib.decompress(data[start + 8:start + 8 + csize])
-        assert len(chunk) == usize and start + 8 + csize <= end
-        out += chunk
-    return out
 
 
 def strings(textdata):

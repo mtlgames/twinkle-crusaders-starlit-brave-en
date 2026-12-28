@@ -1,33 +1,18 @@
 """pjadv.py: read the PJADV script and string files out of an ISO (original or built).
 
 scripts(iso) -> (textdata, scenario), both joined from their zlib chunks. Record format: docs/re/text.md."""
-import io
 import struct
 import sys
-import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
-import iso9660
-from skill import SKILL
-
-sys.path.append(str(Path(SKILL) / "scripts"))
 import cpk
+import iso9660
+from pjchunks import joined
 
 CPK = "/PSP_GAME/USRDIR/DISK2/GAMEINIT.CPK"
 BAD_WORDS = (0xB76F0, 0xB7DAC)   # two 8-byte runs in scenario.bin that are not records
-
-
-def joined(data):
-    """A file split into zlib chunks behind an index of (u32 offset, char name[24]) entries."""
-    count = struct.unpack_from("<I", data)[0] // 28
-    offsets = [struct.unpack_from("<I", data, i * 28)[0] for i in range(count)]
-    out = b""
-    for start in offsets[:-1]:
-        csize, _ = struct.unpack_from(">II", data, start)
-        out += zlib.decompress(data[start + 8:start + 8 + csize])
-    return out
 
 
 def scripts(iso):
@@ -35,12 +20,12 @@ def scripts(iso):
         lba, length = next((lba, n) for p, lba, n, _ in iso9660.listing(f) if p == CPK)
         f.seek(lba * 2048)
         blob = f.read(length)
-    _, _, entries = cpk.parse(blob[:0x800], io.BytesIO(blob))
+    archive = cpk.Archive(blob)
     found = {}
-    for e in entries:
+    for i, e in enumerate(archive.entries):
         if e.name in ("textdata.bin", "scenario.bin"):
             assert e.csize == e.size, f"{e.name} is compressed in the CPK"
-            found[e.name] = joined(blob[e.off:e.off + e.csize])
+            found[e.name] = joined(archive.read(i))
     return found["textdata.bin"], found["scenario.bin"]
 
 
