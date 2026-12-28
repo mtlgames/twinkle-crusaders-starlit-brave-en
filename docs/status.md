@@ -21,6 +21,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 8, look at these graphics in the game: the out-of-bounds marker (`33bf2ea81bf5`), the EX DISABLED sign, friend card
     sheets, the squeezed names in the credits and lists, title banners, the bright gap at movie frame 221, dark patches in
     the wing behind the logo.
+  - The maker logo (`13eb0ad2c222`) is clean in the built ISO, but no boot, movie or title frame showed it: probably unused.
   - Not covered by a scene: the staff roll and endings as such (only their script sections), TUTORIAL05 (stub, black
     when warped to), link battles, card exchange. Story battles are reached only through VS/tutorial/BRAVE routes so far.
   - Warped story scenes may show a white background: the warp skips the script that loads it.
