@@ -5,17 +5,24 @@
 - [x] 2551 - reviewer wanted elements as the tiebreaker only - declined: the Japanese says "element or attack LV".
 - [x] 1571 - "practicing your swimming strokes on dry land" vs "swimming race" - declined: both follow from 1570.
 - [x] 2142 - "boob fortune-telling" as "a little more palm practice" - declined: keeps the original punchline.
-- [ ] 313 - Temporarily prevents EX gauge changes - Sounds like it also prevents spending EX, contradicting 317 - "It's a support move that temporarily blocks gains and drains on the enemy's EX gauge."
-- [ ] 353 - Synn distinguishes his world from Taiga's - "We" could include Taiga immediately after Feena asks about the two of them - "No, this is Ryusei Town. Packy and I are from this world. But Aisaka-san--"
-- [ ] 2356 - Restlessness turning into desperation - "Throw caution to the wind" loses the desperation Feena diplomatically reframes in 2358 - "Unable to sit still any longer, she is beginning to act out of sheer desperation."
-- [ ] 2551 - Rumble victory conditions - The shorthand suggests elemental advantage can beat a higher attack LV, contrary to 2667 and 2687-2689. - "Anyway, pick a Rumble Attack leader. Aim for a higher attack LV, or an elemental advantage if you're tied."
-- [ ] 2770 - EX activation threshold - "Over 100%" conflicts with three consecutive uses at 300% in 2831-2832. - "When this EX gauge hits 100%, ya get to use a special move--the Extra Attack!"
-- [ ] 2823 - EX activation threshold - Keep the explanation consistent with 2770 and 2832. - "Like we said before, you can set off an Extra Attack once your EX gauge reaches 100%."
-- [ ] 2829 - Automatic EX activation - Same threshold ambiguity in EASY mode. - "Relax. In EASY mode, it goes off automatically once you hit 100%, no button needed."
+- [x] 313 - "prevents EX gauge changes" sounded like it also prevents spending EX (317) - "temporarily blocks gains and drains".
+- [x] 353 - "we" could include Taiga - "The two of us live in this world."
+- [x] 2356 - "throw caution to the wind" lost the desperation - "act out of sheer desperation".
+- [x] 2551 - word order suggested an element beats a higher LV - attack LV named first.
+- [x] 2770 - "over 100%" conflicts with three uses at 300% (2831-2832) - "hits 100%".
+- [x] 2823 - same threshold - "reaches 100%".
+- [x] 2829 - same threshold - "once you hit 100%".
 - [x] 2624 - Misa understands the deliberate trigger - reviewer wanted "Oho!" - declined: the speaker is Misa, and "Oho!" is Lolotte's; the story review asked for "I see...".
-- [ ] elf_193340 - Memory Stick handled during a dialog - "Disturbed" sounds peculiar for hardware - The Memory Stick was{lf}handled while a{lf}message was displayed.{lf}Canceling operation.
-- [ ] 903 - Ana coughs to conceal her surname - "Ahem" loses the sound echo of her interrupted "Co--" in 902 - "Cough, cough!"
-- [ ] 1058 - Received refreshments - Tea itself is an unsupported addition to the sweets - "The woman who appeared to be the chairwoman told me quite a bit earlier. Ah. She also gave me some sweets."
-- [ ] 1626 - Dokuro-chan talking about herself - Added cheer loses her characteristic third-person delivery - "And while she's at it, Dokuro-chan's gonna break the magic circle, too!"
-- [ ] 329 - Bylas turns into a feather - Plural feathers muddy the later count of three, one from each defeated replica - "...! Bylas is... turning into a feather!?"
-- [ ] 499 - Tiger-san at the front gate - "Use the front" adds an action and weakens the proverb callback - "If only it were Tiger-san at the front door... B-But that has its own problems... Awawawa\s03"
+- [x] elf_193340 - "Memory Stick disturbed" sounded odd - "The Memory Stick was handled...".
+- [x] 903 - "Ahem" lost the echo of "Co--" - "Cough, cough!"
+- [x] 1058 - tea was an addition - "tea sweets" (お茶菓子).
+- [x] 1626 - lost Dokuro-chan's third person - reworded; 1627 quotes the new phrase.
+- [x] 329 - one Bylas turns into one feather - "a feather".
+- [x] 499 - "use the front" added an action - "If only it were Tiger-san at the front door...".
+- [x] 353, 2551 - second story review: "the two of us" could mean Synn and Taiga; the LV/element order still unclear - "Packy and I"; "A higher attack LV wins, and if you're tied...".
+- [x] 929, 946, 1609, 2295, 2366 - second story review's wording notes - applied.
+- [x] 1571 - second story review asks for the swimming-race link again - declined as above.
+- [x] 371 - "original last boss" could read as the real Bylas - declined: 元のラスボス, and 331 already says this one was a fake.
+- [x] 2861 - Ria seems to repeat the rejected answer - declined: follows the Japanese.
+- [x] 937, 938, 944 - third story review's voice notes - declined: Feena talks to Ana by name as in the Japanese, and "once again" is 改めて.
+- [x] 2454, 2677 - third story review's tutorial notes - declined: 2700 explains the group stun itself, and "cute" versus "brainy" keeps the joke.

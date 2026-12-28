@@ -7,7 +7,7 @@ b003	412	fixed	"But now I know for sure you're Sakura-kun! You're always hiding 
 b005	543	fixed	"'Seraphic Whisper' restores HP, clears STUN and replenishes the STUN gauge."	as suggested
 b005	484	ruled	"Hey, who's this girl supposed to be? And what's with the wings?"	glossary.md, Fixed lines: Lolotte's 羽 are wings; only the collectable items are feathers
 b005	490	fixed	"Ohooo, so you're Tiger-san!"	as suggested
-b005	499	fixed	"If Tiger-san would at least use the front... B-But then the front is also rather... Awawawa\s03"	as suggested
+b005	499	fixed	"If only it were Tiger-san at the front door... B-But that has its own problems... Awawawa\s03"	phase 7 polish: still Tiger-san, proverb callback kept
 b005	554	ruled	"This was Lolotte and--"	sign-off pattern shared by all tutorials (147-149: 'This was X and-- / --Packy's-- / --Tutorial Corner!'); 555 completes it
 b005	555	fixed	"--Riesling's Tutorial Corner, if you please."	completes 554 with his own name in Packy's place, so 556 answers it
 b007	809	fixed	"Um... May I pat your head for a moment...?"	as suggested

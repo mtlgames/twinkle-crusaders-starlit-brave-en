@@ -1063,7 +1063,7 @@
    57404
   ],
   "jp": "「一定時間、相手のＥＸゲージ変動を禁止する支援技だぜ」",
-  "en": "\"It's a support move that keeps the enemy's EX gauge from changing for a while.\"",
+  "en": "\"It's a support move that temporarily blocks gains and drains on the enemy's EX gauge.\"",
   "box": "dialogue",
   "speaker": "パッキー",
   "status": "done"

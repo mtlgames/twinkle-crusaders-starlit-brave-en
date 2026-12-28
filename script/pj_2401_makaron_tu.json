@@ -1812,7 +1812,7 @@
    361088
   ],
   "jp": "「とにかく、ランブルアタックのリーダーを選択してみよう。属性、または攻撃ＬＶで勝っていれば、ランブルで勝てるはずだよ」",
-  "en": "\"Anyway, pick a Rumble Attack leader. With an elemental advantage or a higher attack LV, you should win the Rumble.\"",
+  "en": "\"Anyway, pick a Rumble Attack leader. A higher attack LV wins, and if you're tied, the elemental advantage decides it.\"",
   "box": "dialogue",
   "speaker": "リア",
   "status": "done"
@@ -4446,7 +4446,7 @@
    388620
   ],
   "jp": "「このＥＸゲージが１００％を超えると、必殺技――エクストラアタックが使えるようになるんだゾっ」",
-  "en": "\"When this EX gauge goes over 100%, ya get to use a special move: the Extra Attack!\"",
+  "en": "\"When this EX gauge hits 100%, ya get to use a special move: the Extra Attack!\"",
   "box": "dialogue",
   "speaker": "サリー",
   "status": "done"
@@ -4976,7 +4976,7 @@
    389576
   ],
   "jp": "「行動が終わる度に変化するから、忘れずにチェックだぜ」",
-  "en": "\"It changes every time they finish an action, so don't forget to check it.\"",
+  "en": "\"It can change after every action, so don't forget to check it.\"",
   "box": "dialogue",
   "speaker": "パッキー",
   "status": "done"
@@ -5096,7 +5096,7 @@
    391136
   ],
   "jp": "「前にも言ったが、エクストラアタックはＥＸゲージが１００％を越えると発動可能だ」",
-  "en": "\"Like we said before, you can set off an Extra Attack once your EX gauge goes over 100%.\"",
+  "en": "\"Like we said before, you can set off an Extra Attack once your EX gauge reaches 100%.\"",
   "box": "dialogue",
   "speaker": "パッキー",
   "status": "done"
@@ -5168,7 +5168,7 @@
    391472
   ],
   "jp": "「安心しろ。ＥＡＳＹモードでは１００％を超えると操作しなくても発動するようになっているぜ」",
-  "en": "\"Relax. In EASY mode, it goes off once you're over 100%, no button needed.\"",
+  "en": "\"Relax. In EASY mode, it goes off once you hit 100%, no button needed.\"",
   "box": "dialogue",
   "speaker": "パッキー",
   "status": "done"

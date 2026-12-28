@@ -896,7 +896,7 @@
   "offset": 1651520,
   "size": 84,
   "jp": "メッセージダイアログ表示中に{lf}メモリースティックが操作されました。{lf}処理を中断します。",
-  "en": "Memory Stick disturbed{lf}while a message was{lf}displayed.{lf}Canceling operation.",
+  "en": "The Memory Stick was{lf}handled while a{lf}message was displayed.{lf}Canceling operation.",
   "box": "dialog",
   "status": "done",
   "ptr": []

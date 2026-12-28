@@ -126,7 +126,7 @@
    282556
   ],
   "jp": "「何、私達を星に喩えてんのよ。まだ生きてるわ、失礼ね」",
-  "en": "\"What's with comparing us to stars? We're still alive, you know. How rude!\"",
+  "en": "\"What's with comparing us to stars? We're not dead yet. How rude!\"",
   "box": "dialogue",
   "speaker": "りん",
   "status": "done"
@@ -222,7 +222,7 @@
    283388
   ],
   "jp": "「私、お腹ペコペコでもう動けない～～」",
-  "en": "\"I'm starving! I can't take another steeep...\"",
+  "en": "\"I'm sooo hungry! I can't take another step...\"",
   "box": "dialogue",
   "speaker": "結衣",
   "status": "done"
@@ -858,7 +858,7 @@
    288992
   ],
   "jp": "「いてもたってもいられなくて、なんだかヤケっぱちになってきた」",
-  "en": "\"Unable to sit still any longer, she has decided to throw caution to the wind.\"",
+  "en": "\"Unable to sit still any longer, she is beginning to act out of sheer desperation.\"",
   "box": "dialogue",
   "speaker": "手鞠",
   "status": "done"
@@ -978,7 +978,7 @@
    290384
   ],
   "jp": "「なんて局地的な占い……」",
-  "en": "\"That's an awfully specific prediction...\"",
+  "en": "\"What a terribly specific fortune...\"",
   "box": "dialogue",
   "speaker": "アナ",
   "status": "done"
