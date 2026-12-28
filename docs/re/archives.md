@@ -1,0 +1,37 @@
+# Disc, archives, executable
+
+Dump in `rom.sha1` (ULJS00315 1.01). Extract: `python -X utf8 tools/iso9660.py x "rom/Twinkle Crusaders - Starlit Brave.iso" work/iso`.
+
+## Containers (verified: unpacked every file)
+
+| Layer | Format |
+|---|---|
+| `USRDIR/DISK2/*.CPK` | CRI CPK with TOC and names (`cpk.py`). Duplicate names exist in BATTLE/GRAPHIC/KCARD. Some entries are CRILAYLA (`tools/crilayla.py`); `.bbn` files are CRILAYLA with the 8-byte magic zeroed |
+| `*.zip` inside the CPKs | usually not zip: `u32be csize, u32be usize, zlib stream`. A few in BATTLE are real zip files |
+| `GAMEINIT.CPK scenario/{scenario,textdata,filename,GraphicARC,AnmARC}.bin` | index of 28-byte entries `u32le offset, char name[24]` (the last entry has an empty name, offset = end), then per-entry data. For scenario/textdata/filename each entry is a `csize/usize/zlib` chunk; concatenated chunks form one file (chunks 16384 / 8192 / 8000 bytes) |
+| `.bbn` in `BATTLE.CPK Battle/` | after CRILAYLA: XOR, `key[i] = (0xC5 + i*0x5C) & 0xFF` (routine at 0x088EA8C4, called from 0x08926310). Plain text is Shift-JIS `.ini` (chara, stage, setting, think, assist, pattern, battle-voice lists) |
+| `*.tm2` | TIM2 textures (`tools/tm2.py`): 5836 pictures, 3713 unique, mostly 4/8-bit |
+
+## Install data (guess, from the EBOOT path table at file 0x191F7C and 0x18FCFC, and matching sizes)
+
+`INSDIR/DATA1-6.DAT` are PGD-encrypted copies of CPKs for the memory-stick install: DATA1=GRAPHIC, DATA2=BATTLE,
+DATA6=KCARD, DATA3=SE, DATA4=VOICE_A, DATA5=VOICE_B (the last three by size only). `GAMEINIT.CPK` is not among them,
+so script, fonts and system textures are always read from the disc.
+
+With an install present the game would read the old GRAPHIC/BATTLE/KCARD graphics. Phase 5 must choose: rebuild the
+PGD copies (patch-size cost, `references/platform-psp.md` PGD), or patch the EBOOT so the game ignores install data
+and keeps reading the UMD CPKs (preferred).
+
+## Executable (verified)
+
+- `SYSDIR/EBOOT.BIN` is `~PSP` encrypted; `pyeboot.decrypt(in, out)` gives a plain ELF (1,700,516 bytes).
+  `SYSDIR/BOOT.BIN` is zero-filled.
+- The ELF is not relocatable: one LOAD segment at 0x08804000 (file 0x54); vaddr = file offset + 0x08803FAC in
+  `.text`/`.data`. `.data` also holds the read-only strings.
+- Ship it re-signed (`pyeboot.sign`), never decrypted.
+
+## Movie
+
+`MOVIE/SB.PMF` (114 s, 480x272): the opening. Japanese on screen: title logo, a name card per guest and original
+character with the source work and voice actor (`CV:`), and a block of copyright lines. Rulings D3/D5: translate
+(subtitles or re-encode; decide in phase 6). Frames: `ffmpeg -i SB.PMF -vf fps=1/2 ...`.

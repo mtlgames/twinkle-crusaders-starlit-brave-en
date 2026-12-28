@@ -12,4 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [archives.md](archives.md) | CPK, zlib chunks, CRILAYLA, `.bbn` cipher, install data, EBOOT, movie | verified; install-data mapping is a guess |
+| [text.md](text.md) | PJADV script and string files, opcodes, EBOOT strings, text box | verified; some opcodes unmapped |
+| [font.md](font.md) | bitmap font sheets and metrics | sheets verified; `.w_abc` not decoded |
+| [graphics.md](graphics.md) | textures that carry Japanese text | survey of every unique texture |
+
+No earlier English patch or public tool for this game or the PJADV container was found (web search, 2026-12-28).

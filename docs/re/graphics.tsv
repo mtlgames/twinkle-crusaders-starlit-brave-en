@@ -1,0 +1,448 @@
+group	source	id	size	copies	what	japanese
+background signs	BATTLE/Chara/16/btl_EX16_BG.zip.out	0e4a140427bd	384x224	1	battle effect background, small glue bottle labels	ボンド部 (tiny)
+background signs	GRAPHIC/BATTLE_SB_ST004.zip.out	3be60e7cf117	480x272	1	background sign (shop street, with character)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board
+background signs	GRAPHIC/BATTLE_SB_ST006.zip.out	f6454da0177c	480x272	1	background sign (school gate, with character)	流星学園
+background signs	GRAPHIC/BG015EVE_12N.zip.out	1de1b2c5389b	480x272	1	background sign (school gate plaque)	流星学園
+background signs	GRAPHIC/BG015NIG_12N.zip.out	1c5041cefb61	480x272	1	background sign (school gate plaque)	流星学園
+background signs	GRAPHIC/BG015_12AB.zip.dup1.out	daf71c6a0043	480x272	2	background sign (school gate plaque)	流星学園
+background signs	GRAPHIC/BG015_12N.zip.out	df631d7d3dbe	480x272	1	background sign (school gate plaque)	流星学園
+background signs	GRAPHIC/BG015_12SA.zip.out	5f7c12d5b3f8	480x296	1	background sign (school gate plaque)	流星学園
+background signs	GRAPHIC/BG101.zip.dup1.out	46604945231a	480x272	2	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG101EVE.zip.out	1e44ce13fc7a	480x272	1	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG101LIG.zip.dup1.out	7229bbb9f67f	480x272	2	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG101LIG_30.zip.dup1.out	dae04d694093	480x272	2	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG101M.zip.out	74ec157cf005	480x272	1	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG101M_30.zip.out	b3c00c1353d9	480x272	1	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG101_30.zip.dup1.out	25b0517f5161	480x272	2	background sign (shop street)	五ツ星飯店, 初音スパイシー, 健康第一, 古本, 近代古書, menu board…
+background signs	GRAPHIC/BG102EVE.zip.out	66c3f4f56b80	480x272	1	background sign (soba shop interior)	wall menu strips and poster (too small to read)
+background signs	GRAPHIC/BG102NIG.zip.out	ddef01a9ffa9	480x272	1	background sign (soba shop interior)	wall menu strips and poster (too small to read)
+background signs	GRAPHIC/BG104EVE_12FAB.zip.dup1.out	d0fb172fdf79	480x272	2	background sign (fortune-telling booth)	うらない ¥100
+background signs	GRAPHIC/BG104EVE_12FCD.zip.dup1.out	eafd52c179f7	480x272	2	background sign (fortune-telling booth)	うらない ¥100
+background signs	GRAPHIC/BG104EVE_12FN.zip.out	3290385f45c4	480x272	1	background sign (fortune-telling booth)	うらない ¥100
+background signs	GRAPHIC/BG104_12FAB.zip.out	bf12df974f54	480x272	1	background sign (fortune-telling booth)	うらない ¥100
+background signs	GRAPHIC/BG104_12FC.zip.out	600d98c4ec71	480x272	1	background sign (fortune-telling booth)	うらない ¥100
+background signs	GRAPHIC/BG104_12FN.zip.out	11ef0ccab3d9	480x272	1	background sign (fortune-telling booth)	うらない ¥100
+background signs	GRAPHIC/BG206EVE_12AB.zip.out	850fa237dcd8	480x272	1	background sign (shrine torii plaque)	飛鳥井神社
+background signs	GRAPHIC/BG206EVE_12CD.zip.out	0b19fbe9e9db	480x168	1	background sign (partial torii plaque layer)	飛鳥井神社 (fragment)
+background signs	GRAPHIC/BG206NIG_12A.zip.out	30e901d2fbc1	480x272	1	background sign (shrine torii plaque)	飛鳥井神社
+background signs	GRAPHIC/BG206NIG_12BC.zip.out	16a5d089dd2a	480x168	1	background sign (partial torii plaque layer)	飛鳥井神社 (fragment)
+background signs	GRAPHIC/BG206_12AB.zip.out	68b73665d175	480x272	1	background sign (shrine torii plaque)	飛鳥井神社
+background signs	GRAPHIC/BG206_12C.zip.out	3548c1251f63	480x168	1	background sign (partial torii plaque layer)	飛鳥井神社 (fragment)
+background signs	GRAPHIC/SYS_MEDIA_BASE.zip.out	5d5e5b402fab	480x272	1	title screen background (data install) with logo	データインストール ティンクル☆くるせいだーす
+background signs	GRAPHIC/SYS_SAVE_DEL.zip.out	314c711703cc	480x272	1	faded title background with logo	ティンクル☆くるせいだーす
+background signs	KCARD/kurukurucard/card_none1.zip.out	e7d15dec7631	480x272	1	title background with logo	ティンクル☆くるせいだーす
+battle UI, skill plates	BATTLE/AS/btl_AS01_obj1.zip.dup1.out	bfe093af1709	96x88	2	battle special-move banner, one brush kanji of 百八式波動弾	百
+battle UI, skill plates	BATTLE/AS/btl_AS01_obj2.zip.dup1.out	bcd6494b28c0	96x72	2	battle special-move banner, one brush kanji of 百八式波動弾	八
+battle UI, skill plates	BATTLE/AS/btl_AS01_obj3.zip.dup1.out	dd1f2c19e94f	96x80	2	battle special-move banner, one brush kanji of 百八式波動弾	式
+battle UI, skill plates	BATTLE/AS/btl_AS01_obj4.zip.dup1.out	9ea9070c5f96	96x88	2	battle special-move banner, one brush kanji of 百八式波動弾	波
+battle UI, skill plates	BATTLE/AS/btl_AS01_obj5.zip.dup1.out	f2a657805797	96x88	2	battle special-move banner, one brush kanji of 百八式波動弾	動
+battle UI, skill plates	BATTLE/AS/btl_AS01_obj6.zip.dup1.out	73fd95f3d7d4	96x96	2	battle special-move banner, one brush kanji of 百八式波動弾	弾
+battle UI, skill plates	BATTLE/Chara/16/btl_EX16_obj.zip.out	c1752b983e8f	240x272	1	battle effect art, glue bottle label (English 'Woodworking' too)	ボンド部
+battle UI, skill plates	BATTLE/Chara/33/btl_exname_ch33.zip.out	e4c4fd229820	144x72	1	button prompt with attack names	アクセルソニック・S (x4)
+battle UI, skill plates	BATTLE/Chara/34/btl_exname_ch34.zip.out	adb0ba9697e1	128x72	1	button prompt with attack names	ヘブンズノート / アクアサルベーション / ブーストフレンジー / ボルトスティンガー
+battle UI, skill plates	BATTLE/Chara/35/btl_exname_ch35.zip.out	0e85537f7c6c	128x72	1	button prompt with attack names	F・ヴォルテックス (x4)
+battle UI, skill plates	BATTLE/Chara/36/btl_exname_ch36A.zip.out	5e8b0c6ce0f0	152x72	1	button prompt with attack names (greyed variant)	エーテルバニッシュメント / デッドリーアサルト
+battle UI, skill plates	BATTLE/Chara/36/btl_exname_ch36B.zip.out	45586dbfec66	160x72	1	button prompt with attack names	エーテルバニッシュメント / デッドリーアサルト
+battle UI, skill plates	BATTLE/btl_files02.tm2	33bf2ea81bf5	384x416	1	battle HUD sprite sheet (mostly English)	EX使用禁止, 場外, element icons 炎 水 雷 光 闇…
+battle UI, skill plates	BATTLE/btl_files03.tm2	848b5ee1efad	256x136	1	battle command buttons	攻撃 / 詠唱 / ユニゾン / 決定
+battle UI, skill plates	BATTLE/btl_filesE2_1.tm2	f1e36cb7eb51	240x288	1	element attack-level labels	炎/水/雷/光/闇/無 攻撃LV, R(ANDOM) 攻撃LV, 合計
+battle UI, skill plates	BATTLE/btl_filesE2_2.tm2	68e3b6467649	160x160	1	glow mask of attack-level labels	合計攻撃LV / 攻撃LV
+battle UI, skill plates	BATTLE/btl_filesE3.tm2	a4f35fad55e4	224x288	1	battle instruction banners	行動を選択してください。 / 攻撃対象を選んでください。 / ユニゾンリーダーを選択してください。 / ランブルリーダーを選択してください。
+battle UI, skill plates	BATTLE/btl_res_sb_d01.tm2	9236f4e14833	192x48	1	battle result banner	VERSUS 大河
+battle UI, skill plates	BATTLE/btl_res_sb_d02.tm2	1eeb13f486f0	240x48	1	battle result banner	VERSUS バイラス
+battle UI, skill plates	BATTLE/btl_res_sb_d03.tm2	6b26977090b2	272x48	1	battle result banner	VERSUS ドクロちゃん
+battle UI, skill plates	BATTLE/btl_res_sb_d04.tm2	ec257638cdc0	272x48	1	battle result banner	VERSUS 結衣&すずの
+battle UI, skill plates	BATTLE/btl_res_sb_d05.tm2	65dbf788195c	256x48	1	battle result banner	VERSUS アーディン
+battle UI, skill plates	BATTLE/btl_res_sb_d06.tm2	8227da293edc	192x48	1	battle result banner	VERSUS 手鞠
+battle UI, skill plates	BATTLE/btl_res_sb_d07.tm2	1ed277a6479e	208x48	1	battle result banner	VERSUS クリス
+battle UI, skill plates	BATTLE/btl_res_sb_d08.tm2	5f7a008eb467	256x48	1	battle result banner	VERSUS ソルティア
+battle UI, skill plates	BATTLE/btl_res_sb_d09.tm2	7e9d1c2dec94	208x48	1	battle result banner	VERSUS シャナ
+battle UI, skill plates	BATTLE/btl_res_sb_d10.tm2	574bebc478e0	288x48	1	battle result banner	VERSUS りん&せいばー
+battle UI, skill plates	BATTLE/btl_res_sb_d11.tm2	d333624ffda1	208x48	1	battle result banner	VERSUS アゼル
+battle UI, skill plates	BATTLE/btl_res_sb_d12.tm2	22b97494140c	240x48	1	battle result banner	VERSUS マカロン
+battle UI, skill plates	BATTLE/btl_res_sb_d13.tm2	3e3feb2910be	320x48	1	battle result banner	VERSUS 流星クルセイダース
+battle UI, skill plates	BATTLE/btl_res_sb_d14.tm2	e974bd84cbb4	336x48	1	battle result banner	VERSUS 電撃オールスターズ
+battle UI, skill plates	BATTLE/btl_res_sb_d15.tm2	a3516ad0e48e	368x48	1	battle result banner	VERSUS メーカーオールスターズ
+battle UI, skill plates	BATTLE/btl_sc16_BG.tm2	5136f82ac665	240x136	1	attack effect lettering	ドクロ
+battle UI, skill plates	BATTLE/btl_time_announce.tm2	4f57790fd79a	400x96	1	status pop-up badges (with English subtitle)	結界ダメージ / ユニゾン / パワーアップ / 回復 / バリア / スピードダウン / ランブル / ダメージ / 詠唱 / ステルス
+battle UI, skill plates	BATTLE/btl_total_vs_files01.tm2	ed0aa73a60f1	272x208	1	total attack level labels	合計攻撃LV (x12)
+battle UI, skill plates	BATTLE/etc/btl_k_files.zip.out	9a87a31ddea9	224x176	3	dialog messages (versus mode)	プレイヤーの選択を終了しますか？ CPUの選択を終了しますか？ … アナ一人では戦えません！
+battle UI, skill plates	BATTLE/etc/card_k_files.zip.out	730b1a97538b	288x408	3	dialog messages (card / friend / network)	クル☆くるカードを新規に作成します。名前を入力してください。… フレンド登録の申し込みをキャンセルされました。
+battle UI, skill plates	BATTLE/res/btl_res_sb_e.zip.out	02435ae6d530	48x24	1	button prompt	○進む
+battle UI, skill plates	BATTLE/res/btl_res_sb_f.zip.out	58d00ff93475	240x24	1	button prompt	L R 自分のリザルト/相手のリザルト ○進む
+battle UI, skill plates	BATTLE/res/btl_res_sb_g.zip.out	6d75a3969941	80x24	2	button prompt	×キャンセル
+battle UI, skill plates	GRAPHIC/MAP_FILES02.zip.out	579f71224c4e	80x256	1	name list (battle select)	アナ・コッポラ 逢坂大河 … 流星クルセイダース 電撃オールスターズ
+battle UI, skill plates	GRAPHIC/MAP_FILES03.zip.out	2b08941a56a1	224x224	1	battle menu/result sheet	戦闘開始！ 戻る 1位 2位 3位 バトル開始！
+battle UI, skill plates	GRAPHIC/MAP_ST_TEXT07.zip.out	9c6c979f5683	256x24	1	caption (battle prompt)	バトルしたいキャラを選んでね！
+battle UI, skill plates	GRAPHIC/STA_FILES03_01.zip.out	cdbf64160898	400x296	1	EX skill list	攻撃 デモンズレイヴ…
+battle UI, skill plates	GRAPHIC/STA_FILES03_02.zip.out	8142c4667b81	384x328	1	EX skill list	攻撃 デモンズレイヴ… 大河バズーカ
+battle UI, skill plates	GRAPHIC/STA_FILES03_03.zip.out	c5d149c4f861	448x264	1	EX skill list	ラブリーラビットダンシング… EX技なし
+battle UI, skill plates	KCARD/vs_file/vs_files12_b.zip.out	2c3181ea55a0	192x504	1	battle setting list (rules, BGM titles)	ノーマル 結界 ランダム 祝福のカンパネラ SB Mix…
+card game	KCARD/kurukurucard/card_chara18.zip.out	faf719c6fffb	336x200	1	card art, handwriting on the panda's bat	…ット (partly cut off; probably バット)
+card game	KCARD/kurukurucard/card_files_01_a.zip.out	cf193bf1dc59	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_02_a.zip.out	a38c9315c9c7	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_03_a.zip.out	c8c5d4933f66	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_04_a.zip.out	fa1cd492bb80	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_05_a.zip.out	0f3e58fdefee	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_06_a.zip.out	6eb7757fe8c9	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_07_a.zip.out	73e9f99a7c7f	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_08_a.zip.out	92667f48efc9	480x272	1	friend card template	最速撃破 最大ダメージ 最大コンボ数 最大EXボーナス 対CPU勝利数 勝
+card game	KCARD/kurukurucard/card_files_09.zip.out	faf71831c8c5	160x48	1	friend count label sheet	フレンド数 総接続数 人
+card game	KCARD/kurukurucard/card_files_11.zip.out	ea2082ac3917	288x128	1	button guide sheet	フレンド登録 対戦申し込み 戻る はい いいえ…
+card game	KCARD/kurukurucard/card_files_13.zip.out	c2e16d4a7e5c	208x88	1	friend list header	クル☆くるカード フレンドリスト
+card game	KCARD/kurukurucard/card_files_14.zip.out	413b54146a61	128x152	1	card edit labels	あいさつ 壁紙の色 壁紙のキャラクター 決定
+card game	KCARD/kurukurucard/card_files_15.zip.out	9f8f49a68c10	224x384	1	name sheet	シン シン(魔王) … パッキー
+card game	KCARD/kurukurucard/card_none2.zip.out	8b3019b253be	256x32	1	network message	対戦相手を探しています．．．
+card game	KCARD/kurukurucard/card_rank01.zip.out	882809baeb66	368x104	1	rank-up banner	ランク　に昇格しました！
+card game	KCARD/vs_file/vs_files11.zip.out	a336cfe84912	224x224	1	select screen sprite sheet	選択終了
+card game	KCARD/vs_file/vs_files13.zip.out	be9bb2e48c61	368x232	1	name buttons	シン アゼル ソルティア ザコ魔族P…
+font sheet (not redrawn)	GAMEINIT/font/sulakyapi12/font12_0.tm2	4c0dbe8c9b16	512x512	1	font sheet	記号・かな・漢字 glyph set
+font sheet (not redrawn)	GAMEINIT/font/sulakyapi12/font12_1.tm2	ba096fb87e37	512x512	1	font sheet	記号・かな・漢字 glyph set
+font sheet (not redrawn)	GAMEINIT/font/sulakyapi8/font8_0.tm2	27a8855ed889	64x64	1	font sheet (small)	ーABEILRSTVイガタドフルロン
+menus, buttons, messages, other	GAMEINIT/ADvZip/kaikin.zip.out	e63602599465	288x256	1	unlock messages	対戦モードでフィーナ/チェルシー/手鞠/りん/…/アゼルが使用可能になりました
+menus, buttons, messages, other	GAMEINIT/ADvZip/sys_pl_file003.zip.out	028afb1fc358	352x128	1	time-of-day labels	お昼過ぎ, 夕方, 早朝, お昼休み, 深夜, 放課後, 夜, 朝, 昼
+menus, buttons, messages, other	GAMEINIT/SystemZip/mn_files01.zip.out	d68da32dc6ad	480x88	1	menu buttons	セーブ, ロード, オプション, 操作説明, ステータス, タイトルに戻る, データインストール, 閉じる
+menus, buttons, messages, other	GAMEINIT/SystemZip/op_files01.zip.out	2a7b4a8427b4	480x88	1	option menu headers/buttons	テキスト設定, サウンド設定1/ボリューム, サウンド設定2/ボイス, バトル設定, 対戦設定, 設定初期化, 戻る, フレンドの自動承認, 対戦相手の選択キャラの表示
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_k_files01.zip.out	ff066b1ba6de	224x24	1	yes/no buttons	はい, いいえ
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_k_files02.zip.out	691e8fe95b28	224x48	1	dialog messages (initialize)	よろしいですか？ すべての設定を初期状態に戻します。… BRAVE MODEのスコアをすべて初期化します。
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_o_files01.zip.out	449d82817cd1	480x312	1	option labels	文字表示スピード, オートプレイの待ち時間, 音量調整, 難易度, バトルスピードの調整, オプション…
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_o_files02.zip.out	611ee669b675	224x280	1	option choice buttons	する, しない, 既読文章のみ, 全ての文章, ナナカ…せいばー, 自動で承認, 毎回確認, 承認しない…
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_o_files03.zip.out	dfe4f5a12c78	224x280	1	option choice buttons	する, しない, 既読文章のみ, 全ての文章, ナナカ…せいばー, 自動で承認, 毎回確認, 承認しない…
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_o_files05.zip.out	58306241e828	384x24	1	option tabs	テキスト設定, サウンド設定1, サウンド設定2, バトル設定, 対戦設定
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_o_files05_b.zip.out	f39f962f513c	448x24	1	option tabs	テキスト設定, サウンド設定1, サウンド設定2, バトル設定, 対戦設定
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_o_files08.zip.out	6109416b0bac	400x104	1	option window parts with button prompts	設定初期化, 戻る
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_sl_confirm_text01.zip.out	c6d7218fff1f	352x112	1	save/load messages	データをロードしました！ セーブを完了しました！ メモリースティックを抜かないでください … はい いいえ
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_sl_lindex.zip.out	64edac6e6452	176x64	1	save/load button prompts	データ削除, 戻る
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_sl_text_contents.zip.out	6ff5f64414df	224x56	1	result labels	時間, 分, 秒
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_sw_SB.zip.out	5fe7a9c32a1e	384x112	1	result menu buttons	もう一度戦う!!, MAP画面に戻る, タイトルに戻る, はい, いいえ
+menus, buttons, messages, other	GAMEINIT/SystemZip/sys_tm_files01.zip.out	6970e5c9cebe	176x56	1	trophy banner	トロフィーをゲットしました！
+menus, buttons, messages, other	GRAPHIC/BG_BONDA.zip.dup1.out	6297e40fbda5	480x240	2	sign (apology card)	ごめんなさい お客様にはたいへんお見苦しい表現があり… 木工ボンド部
+menus, buttons, messages, other	GRAPHIC/C_NAKAMA_A1.zip.dup1.out	caf22a775c4f	320x472	16	message list (party join)	逢坂大河が なかまに なった！… (all characters)
+menus, buttons, messages, other	GRAPHIC/C_NAME_C0.zip.out	3ff2e3930c5b	256x75	1	name banner (join card)	人呼んで手乗りタイガー 逢坂大河
+menus, buttons, messages, other	GRAPHIC/C_NAME_C0_CHILD.zip.out	8c84dcec44e2	128x72	1	name banner glow layer (blurred copy)	人呼んで手乗りタイガー 逢坂大河
+menus, buttons, messages, other	GRAPHIC/C_NAME_C1.zip.out	39858e53c193	256x56	1	name banner (join card)	炎髪灼眼の討ち手 シャナ
+menus, buttons, messages, other	GRAPHIC/C_NAME_C1_CHILD.zip.out	f855550b8850	128x64	1	name banner glow layer (blurred copy)	…シャナ
+menus, buttons, messages, other	GRAPHIC/C_NAME_C2.zip.out	06e106d80a3a	256x56	1	name banner (join card)	撲殺天使 ドクロちゃん
+menus, buttons, messages, other	GRAPHIC/C_NAME_C2_CHILD.zip.out	1b195e8f5b2c	128x64	1	name banner glow layer (blurred copy)	撲殺天使 ドクロちゃん
+menus, buttons, messages, other	GRAPHIC/C_NAME_C3.zip.out	b100ed5af67d	272x56	1	name banner (join card)	可愛いは正義 アナ・コッポラ
+menus, buttons, messages, other	GRAPHIC/C_NAME_C3_CHILD.zip.out	f50753acad75	160x64	1	name banner glow layer (blurred copy)	アナ・コッポラ
+menus, buttons, messages, other	GRAPHIC/C_NAME_C4.zip.out	58e3f35dccd4	288x75	1	name banner (join card)	見習い占い師 星河クリスタル
+menus, buttons, messages, other	GRAPHIC/C_NAME_C4_CHILD.zip.out	bd4cbc6f5711	160x72	1	name banner glow layer (blurred copy)	星河クリスタル
+menus, buttons, messages, other	GRAPHIC/C_NAME_C5.zip.out	dc068113033e	464x56	1	name banner (join card)	スフィア王国のお姫さま フィーナ・ファム・アーシュライト
+menus, buttons, messages, other	GRAPHIC/C_NAME_C5_CHILD.zip.out	ed5624ab819e	256x64	1	name banner glow layer (blurred copy)	フィーナ・ファム・アーシュライト
+menus, buttons, messages, other	GRAPHIC/C_NAME_C6.zip.out	720f3149a22e	256x75	1	name banner (join card)	希望の戦士フライア・ドーナツ 稲羽結衣
+menus, buttons, messages, other	GRAPHIC/C_NAME_C6_CHILD.zip.out	8ea33609f2c2	128x72	1	name banner glow layer (blurred copy)	稲羽結衣
+menus, buttons, messages, other	GRAPHIC/C_NAME_C7.zip.out	4670a1be1942	256x56	1	name banner (join card)	鳳繚蘭会の精霊 すずの
+menus, buttons, messages, other	GRAPHIC/C_NAME_C7_CHILD.zip.out	836f6e7fdf1b	128x64	1	name banner glow layer (blurred copy)	すずの
+menus, buttons, messages, other	GRAPHIC/C_NAME_C8.zip.out	525165b0d4e0	256x75	1	name banner (join card)	正義の魔法っ娘… 十倉手鞠
+menus, buttons, messages, other	GRAPHIC/C_NAME_C8_CHILD.zip.out	bf219134a308	128x72	1	name banner glow layer (blurred copy)	十倉手鞠
+menus, buttons, messages, other	GRAPHIC/C_NAME_C9.zip.out	ea62b449b2ac	352x56	1	name banner (join card)	使命に生きる剣士 チェルシー・アーコット
+menus, buttons, messages, other	GRAPHIC/C_NAME_C9_CHILD.zip.out	aee2adc67f62	192x64	1	name banner glow layer (blurred copy)	チェルシー・アーコット
+menus, buttons, messages, other	GRAPHIC/C_NAME_CA.zip.out	218c6850a7cd	256x75	1	name banner (join card)	ネコミミジュエルトレーサー 遠坂りん
+menus, buttons, messages, other	GRAPHIC/C_NAME_CA_CHILD.zip.out	4573594d2d0d	128x72	1	name banner glow layer (blurred copy)	遠坂りん
+menus, buttons, messages, other	GRAPHIC/C_NAME_CB.zip.out	6db5b4fa1019	256x56	1	name banner (join card)	エイレイ界の刻印精霊 せいばー
+menus, buttons, messages, other	GRAPHIC/C_NAME_CB_CHILD.zip.out	589f1e2216ad	128x64	1	name banner glow layer (blurred copy)	せいばー
+menus, buttons, messages, other	GRAPHIC/END_ROLL_FILES01.zip.out	c898a8b46fda	448x496	1	credits (guest characters, staff)	PSP版ゲストキャラクター…
+menus, buttons, messages, other	GRAPHIC/END_ROLL_FILES02.zip.out	5953c423ce2e	512x512	1	credits (staff)	PSP版スタッフ…
+menus, buttons, messages, other	GRAPHIC/END_ROLL_FILES03.zip.out	7abb6ba85de7	416x288	1	credits (scenario, songs)	シナリオ… テーマ曲『STAR☆CARNIVAL』『ホシノユウキ』
+menus, buttons, messages, other	GRAPHIC/END_ROLL_FILES04.zip.out	36217936d93d	448x496	1	credits glow layer (blurred)	(as c898a8b46fda)
+menus, buttons, messages, other	GRAPHIC/END_ROLL_FILES05.zip.out	081fa33ba9a4	512x512	1	credits glow layer (blurred)	(as 5953c423ce2e)
+menus, buttons, messages, other	GRAPHIC/END_ROLL_FILES06.zip.out	5518ad398f30	416x288	1	credits glow layer (blurred)	(as 7abb6ba85de7)
+menus, buttons, messages, other	GRAPHIC/GA00_P.zip.out	c7d820fd06fc	480x272	1	art with sign (heart card)	シーくん
+menus, buttons, messages, other	GRAPHIC/M203.zip.out	f9adde4e1918	176x160	1	item icon, fish-sausage wrapper	ハードコア wrapper lettering (small)
+menus, buttons, messages, other	GRAPHIC/M208.zip.out	4cedf87c71df	176x160	1	item icon, snack wrapper	small snack-bar wrapper lettering
+menus, buttons, messages, other	GRAPHIC/M209.zip.out	5ce14dc1621f	176x160	1	item icon, snack wrapper	small snack-bar wrapper lettering
+menus, buttons, messages, other	GRAPHIC/MAP_FILES01.zip.out	89ca0f74d27f	384x368	1	map/calendar sprite sheet (weekdays, places, names)	月曜日…日曜日 流星学園構内 流星町市街地 …に移動 グランドパレス咲良 図書館…
+menus, buttons, messages, other	GRAPHIC/MAP_FILES07.zip.out	09f9cf3f7c4d	320x288	1	opponent name list (VS)	VS大河 VSシャナ … VSメーカーオールスターズ
+menus, buttons, messages, other	GRAPHIC/MAP_ST_TEXT01.zip.out	5bc30c1fc9be	160x24	1	caption (map prompt)	行き先を選んでね！
+menus, buttons, messages, other	GRAPHIC/MAP_ST_TEXT04.zip.out	0f95a184b28b	160x24	1	caption (map prompt)	行き先を選んでね！
+menus, buttons, messages, other	GRAPHIC/STA_FILES01_01.zip.out	c8fc9c708d49	512x448	1	name sheet (status screen)	咲良シン 夕霧ナナカ メリロット … バイラス(暴走)
+menus, buttons, messages, other	GRAPHIC/STA_FILES01_02.zip.out	8b434264d630	144x144	1	status screen menu sheet	ボイス再生 EX技一覧 キャラ能力説明 戻る 守護属性 攻撃属性 炎雷水…
+menus, buttons, messages, other	GRAPHIC/STA_FILES01_03.zip.out	ce038c0c6512	224x136	1	stat labels	パワー スピード 詠唱速度 … 霊術知識 ？？？？？
+menus, buttons, messages, other	GRAPHIC/STA_FILES02_01.zip.out	72fa6ee93bb0	480x448	1	character description text	攻撃力、スピード、詠唱速度の全てにおいて平均的…
+menus, buttons, messages, other	GRAPHIC/STA_FILES02_02.zip.out	c4327ccce10e	480x448	1	character description text	リ・クリエの啓示を受けた上級天使…
+menus, buttons, messages, other	GRAPHIC/STA_FILES02_03.zip.out	c03a054de6e6	480x432	1	character description text	ステータスが平均的に高く、弱点という弱点が…
+menus, buttons, messages, other	GRAPHIC/STA_FILES02_04.zip.out	a031ceb282da	480x448	1	character description text	いわゆる典型的なザコ魔族が猫っぽく…
+menus, buttons, messages, other	GRAPHIC/STA_FILES02_05.zip.out	6de377b80d31	480x384	1	character description text	神殿騎士の名に恥じない攻撃力と守備力…
+menus, buttons, messages, other	GRAPHIC/STA_FILES07.zip.out	87bc08c10fcb	352x216	1	name buttons (normal)	シン 大河 サリーちゃん ザコ魔族N…
+menus, buttons, messages, other	GRAPHIC/STA_FILES07_02.zip.out	371032ab4c97	352x216	1	name buttons (highlight)	シン 大河 サリーちゃん ザコ魔族N…
+menus, buttons, messages, other	GRAPHIC/SYS_BS_2PLVA.zip.out	1fa62b437775	224x192	1	level labels sheet	合計Lv00 … 合計Lv27
+menus, buttons, messages, other	GRAPHIC/SYS_BS_FILES01.zip.out	01faa365897e	336x296	1	character select sprite sheet	戦闘開始！ 戻る 選択終了 キャンセル + name buttons
+menus, buttons, messages, other	GRAPHIC/SYS_BS_STAGE.zip.out	fb2f0d125f7c	480x488	1	opponent name list (VS)	vs大河 vsシャナ … vsメーカーオールスターズ
+menus, buttons, messages, other	GRAPHIC/SYS_HRBE_RANKIN1.zip.out	c2c36f7bf7f7	368x304	1	ranking banners	ランキング 1st/2nd/3rd に入りました！
+menus, buttons, messages, other	GRAPHIC/SYS_MEDIA_FILES01.zip.out	675a05886e7f	448x48	1	button sheet	はい いいえ 次へ 中止 戻る
+menus, buttons, messages, other	GRAPHIC/SYS_MEDIA_FILES02.zip.out	2cd8a1324f07	384x472	1	data install message sheet	＜データインストールについて＞…
+menus, buttons, messages, other	GRAPHIC/SYS_MEDIA_FILES03.zip.out	2aec8850c2ac	352x328	1	data install message sheet	データインストールの機能を使用するには…
+menus, buttons, messages, other	GRAPHIC/SYS_MEMORY_FILES01.zip.out	b97f911e4bea	496x96	1	data install header sheet	データインストール ご注意 … 戻る
+menus, buttons, messages, other	GRAPHIC/SYS_SOUSA.zip.out	c9e699e6c39f	464x272	1	controls help screen	操作説明 Lボタン 方向キー アナログパッド 戻る…
+menus, buttons, messages, other	GRAPHIC/SYS_SOUSA_02.zip.out	36284db46dbd	512x128	1	controls help text table	アドベンチャー画面 進む バトル画面 決定 メニュー画面…
+menus, buttons, messages, other	GRAPHIC/SYS_TI_FILES01.zip.out	95c603dc1262	416x80	1	main menu item sheet	BRAVE MODE スコアリセット クル☆くるカード … ロビー1
+menus, buttons, messages, other	GRAPHIC/SYS_TI_FILES02.zip.out	922d9f79136a	416x80	1	main menu item sheet (highlight)	(same as 95c603dc1262)
+menus, buttons, messages, other	GRAPHIC/SYS_TI_FILES03.zip.out	a1733926ba9c	256x56	1	menu item sheet + copyright	BRAVE MODE スコアリセット
+menus, buttons, messages, other	GRAPHIC/SYS_TR_BASE.zip.out	424f8755fcac	480x272	1	result screen	パーフェクト勝利 全ステージフレーム数 最大ダメージ 使用キャラクター…
+menus, buttons, messages, other	GRAPHIC/TU_PAGE10.zip.dup1.out	ca677bf580b2	400x152	2	extra attack / assist card	ノーブレスレイザー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE11.zip.dup1.out	69a4cc866e0e	400x152	2	extra attack / assist card	レイジングノヴァ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE12.zip.dup1.out	d687360481f4	400x152	2	extra attack / assist card	セラフィックウィスパー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE13.zip.dup1.out	4a776dd198f3	400x152	2	extra attack / assist card	カーディナルプライティア …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE15.zip.out	20d9f34eeb98	400x152	1	extra attack / assist card	ダイレクトアタック …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE15A.zip.dup1.out	e91f301fc918	400x152	4	extra attack / assist card	ダイレクトアタック …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE16.zip.out	7c54e0e8c8ea	400x152	1	extra attack / assist card	ドキドキ魔界通販 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE17.zip.out	2e5cc978f7e2	400x152	1	extra attack / assist card	イービルサーヴァント …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE18.zip.dup1.out	e0b548e758ed	400x152	5	extra attack / assist card	飛翔鳳凰刃の舞 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE19.zip.dup1.out	65e0cb14e520	400x152	5	extra attack / assist card	ダブルショット …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE20.zip.dup1.out	fc3d16f22a68	400x152	5	extra attack / assist card	二千本桜 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE22.zip.out	de5e927a4c37	400x152	1	extra attack / assist card	バーンコメットスプラッシュ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE23.zip.out	3aeec888f29c	400x152	1	extra attack / assist card	レギオニックウィーバー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE24.zip.dup1.out	f63b5f64ab57	400x152	3	extra attack / assist card	ヴォルケインメルトスウォーム …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE25.zip.dup1.out	79a5263af0a9	400x152	3	extra attack / assist card	アブソリュートティアーズ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE26.zip.dup1.out	39a32ab43b48	400x152	3	extra attack / assist card	ディメンショナルウェーヴ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE27.zip.dup1.out	2575b2cfd9db	400x152	3	extra attack / assist card	エグゼクトディヴィニティ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_ADN.zip.dup1.out	39492601bf10	400x152	3	extra attack / assist card	グランドストライク …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_ANA1.zip.out	6a651efad169	400x152	1	extra attack / assist card	キューティフルチアリング …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_AZE.zip.dup1.out	9dc4be098e12	400x152	3	extra attack / assist card	清浄たる恩恵・光の祝福 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_AZE2.zip.out	cf590a67a444	400x152	1	extra attack / assist card	最終審判の時・光の制裁 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_AZE3.zip.out	c5d9e3044e1a	400x152	1	extra attack / assist card	霊験なる加護・光の障壁 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_CHE1.zip.out	9e11b9a708ea	400x152	1	extra attack / assist card	ディバイン・スラッシュ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_CHE2.zip.out	f8a47b0ce9b1	400x152	1	extra attack / assist card	シャイニング・ルーラー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_CRY1.zip.out	8ef5126ba95c	400x152	1	extra attack / assist card	フォーチュンクリスタル …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_CRY2.zip.out	b7bafdf90857	400x152	1	extra attack / assist card	アンラッキーリップス …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_DOK1.zip.out	7da2063fe1ae	400x152	1	extra attack / assist card	木工ボンド …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_FIN1.zip.out	61520f928506	400x152	1	extra attack / assist card	アーシュライト・リミットブレイク …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_FIN2.zip.out	29c7b17e8c97	400x152	1	extra attack / assist card	ロストテクノロジー・IF …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_MER.zip.dup1.out	1ecd0cb3b7b9	400x152	3	extra attack / assist card	シャドウリアクター …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_ODE.zip.dup1.out	5699757f3b98	400x152	3	extra attack / assist card	エーテルスカベンジャー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_PAC.zip.dup1.out	f5e97ba5b701	400x152	3	extra attack / assist card	百八式波動弾 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_PST.zip.dup1.out	d28b4448ec95	400x152	3	extra attack / assist card	アクセルソニックスラッシュ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_RIN1.zip.out	48bb6e148f62	400x152	1	extra attack / assist card	スカーレット・ドラクルアンカー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_RIN2.zip.out	5556fe222f2e	400x152	1	extra attack / assist card	カッティング・セブンカラーズ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_RIN3.zip.out	f6bc56a422c5	400x152	1	extra attack / assist card	フォトニック・ケージ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_RIN4.zip.out	8deb661052a0	400x152	1	extra attack / assist card	リトル・エクスカリバー …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_SIN1.zip.dup1.out	b9e61c892d13	400x152	2	extra attack / assist card	デモンズレイヴ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_SIN1X.zip.out	149bc2a51649	400x152	1	extra attack / assist card	デモンズレイヴ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_SIN2.zip.dup1.out	c69c4509df75	400x152	3	extra attack / assist card	アルケインメテオストリーム …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_SYA1.zip.out	8eef088d8435	400x152	1	extra attack / assist card	炎の剣 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_SYA2.zip.out	83200c66f857	400x152	1	extra attack / assist card	紅蓮の大太刀 …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_TEM1.zip.out	80ed1829d8fd	400x152	1	extra attack / assist card	ラブリーラビットダンシング …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_TEM2.zip.out	9d2041b820ba	400x152	1	extra attack / assist card	ちーかまスコール …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_TEM3.zip.out	ebe5c31bf573	400x152	1	extra attack / assist card	エレクトリカルカモフラージュ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_TIG1.zip.out	7d38fd6c266e	400x152	1	extra attack / assist card	大河バズーカ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_TIG2.zip.out	fad75c1748a7	400x152	1	extra attack / assist card	ごっつい大河バズーカ …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_YUI1.zip.out	35e5319b561e	400x152	1	extra attack / assist card	プリズム・フライアファイア …
+menus, buttons, messages, other	GRAPHIC/TU_PAGE_YUI2.zip.out	320318852895	400x152	1	extra attack / assist card	隠し持っていたおやつ …
+name plates	BATTLE/Chara/01/btl_exname_ch01A.zip.dup1.out	7f0ff972b36a	128x72	2	battle skill-name plates (4 button prompts)	レイジングノヴァ
+name plates	BATTLE/Chara/01/btl_exname_ch01B.zip.dup1.out	0ceeed323800	144x72	2	battle skill-name plates (4 button prompts)	ヴォルケインメルト・S
+name plates	BATTLE/Chara/02/btl_exname_ch02.zip.out	fc693e20ae9d	144x72	1	battle skill-name plates (4 button prompts)	セラフィックウィスパー / アブソリュート・T
+name plates	BATTLE/Chara/03/btl_exname_ch03A.zip.out	c6ec6ca2d3ff	144x72	1	battle skill-name plates (4 button prompts)	ノーブレスレイザー
+name plates	BATTLE/Chara/03/btl_exname_ch03B.zip.out	f48ade19ca25	112x72	1	battle skill-name plates (4 button prompts)	D・ウェーヴ
+name plates	BATTLE/Chara/04/btl_exname_ch04A.zip.out	46c2b8383989	128x72	1	battle skill-name plates (4 button prompts)	C・ブライティア
+name plates	BATTLE/Chara/04/btl_exname_ch04B.zip.out	d414ef7447f4	128x72	1	battle skill-name plates (4 button prompts)	E・ディヴィニティ
+name plates	BATTLE/Chara/05/btl_exname_ch05A.zip.out	de4ea89b1ef3	160x72	1	battle skill-name plates (4 button prompts)	厳粛なる加護・光の障壁 / 最終審判の…・光の… (partly unclear)
+name plates	BATTLE/Chara/05/btl_exname_ch05B.zip.out	61d648fb648c	160x72	1	battle skill-name plates (4 button prompts)	厳粛なる加護・光の障壁 / 最終審判の…・光の… (partly unclear)
+name plates	BATTLE/Chara/06/btl_exname_ch06.zip.out	ddab5827283a	128x72	1	battle skill-name plates (4 button prompts)	ドキドキ☆魔界通販 (low contrast, reading unsure)
+name plates	BATTLE/Chara/09/btl_exname_ch09.zip.out	670d5956133e	128x72	1	battle skill-name plates (4 button prompts)	シャドウリアクター / アクアサルベーション / ブーストフレンジー / ボルトスティンガー
+name plates	BATTLE/Chara/13/btl_exname_ch13.zip.out	9a0f76e22b28	144x72	1	battle skill-name plates (4 button prompts)	レギオニックウィーバー / バーンコミット・S (2nd unsure)
+name plates	BATTLE/Chara/14/btl_exname_ch14A.zip.out	76d9a74aa644	112x72	1	battle skill-name plates (4 button prompts)	大河バズーカ
+name plates	BATTLE/Chara/14/btl_exname_ch14B.zip.out	7046d1f5a329	144x72	1	battle skill-name plates (4 button prompts)	ごっつい大河バズーカ
+name plates	BATTLE/Chara/15/btl_exname_ch15.zip.out	ca2a952b5e0b	144x72	1	battle skill-name plates (4 button prompts)	ロストテクノロジー・IF / E・リミットブレイク
+name plates	BATTLE/Chara/16/btl_exname_ch16.zip.out	9d950a543736	112x72	1	battle skill-name plates (4 button prompts)	木工ボンド
+name plates	BATTLE/Chara/17/btl_exname_ch17.zip.out	020454de9df1	144x72	1	battle skill-name plates (4 button prompts)	隠し持っていたおやつ / プリズム・フライアF (2nd unsure)
+name plates	BATTLE/Chara/18/btl_exname_ch18.zip.out	793774c379f1	112x72	1	battle skill-name plates (4 button prompts)	C・チアリング
+name plates	BATTLE/Chara/19/btl_exname_ch19.zip.out	cf61b53a1f2f	128x72	1	battle skill-name plates (4 button prompts)	E・カモフラージュ / ちーかまスコール / 無し / ラブリーラビット・D
+name plates	BATTLE/Chara/20/btl_exname_ch20.zip.out	45c057c8d37a	144x72	1	battle skill-name plates (4 button prompts)	アンラッキーリップス / フォーチュンクリスタル
+name plates	BATTLE/Chara/21/btl_exname_ch21.zip.out	7b02318fed1a	144x72	1	battle skill-name plates (4 button prompts)	シャイニング・ルーラー / ディバイン・スラッシュ
+name plates	BATTLE/Chara/23/btl_exname_ch23.zip.out	c511c938830e	128x72	1	battle skill-name plates (4 button prompts)	紅蓮の大太刀 / 炎の剣 (last kanji unsure)
+name plates	BATTLE/Chara/24/btl_exname_ch24.zip.out	2c67a5a33459	144x72	1	battle skill-name plates (4 button prompts)	フォトニック・ケージ / リトル・エクスカリバー / C・セブンカラーズ / S・ドラクルアンカー (last two unsure)
+name plates	BATTLE/Chara/28/btl_exname_ch28A.zip.out	b05a1d5a90d7	144x72	1	battle skill-name plates (4 button prompts), grey/red	フェイタリティフォース / デモンスレイヴ
+name plates	BATTLE/Chara/28/btl_exname_ch28B.zip.out	54d8ac4773de	144x72	1	battle skill-name plates (4 button prompts)	フェイタリティフォース / デモンスレイヴ
+name plates	BATTLE/Chara/29/btl_exname_ch29.zip.out	3dcf786f7c9f	144x72	1	battle skill-name plates (4 button prompts)	アルケインメテオ・S / デモンスレイヴ
+name plates	BATTLE/Chara/29/btl_exname_ch29A.zip.out	d91417e5ba92	144x72	1	battle skill-name plates (4 button prompts), grey/red	アルケインメテオ・S / デモンスレイヴ
+name plates	BATTLE/Chara/31/btl_exname_ch31.zip.out	b22dcfe9e84b	160x72	1	battle skill-name plates (4 button prompts)	エーテルスカベンジャー
+name plates	BATTLE/Chara/32/btl_exname_ch32.zip.out	770f8b20499f	144x72	1	battle skill-name plates (4 button prompts)	カオティックハウラー
+name plates	BATTLE/Chara/32/btl_exname_ch32A.zip.out	bcff207eec08	144x72	1	battle skill-name plates (4 button prompts), grey/red	カオティックハウラー / グラインドヴォイス
+name plates	BATTLE/Chara/32/btl_exname_ch32B.zip.out	d85da6051616	144x72	1	battle skill-name plates (4 button prompts)	カオティックハウラー / グラインドヴォイス
+name plates	BATTLE/btl_files04.tm2	63194282305b	160x392	1	name plate sheet (English title + Japanese name)	シン / バイラス / シン(魔王) / ナナカ / パッキー魔族 / ザコ魔族 / ロロット / ネコ魔族 / 聖沙 / フィーナ…
+name plates	BATTLE/btl_nld_ana_name.tm2	fb4ee127d250	256x112	1	name plate + skill list	アナ・コッポラ / 支援効果 キューティフルチアリング
+name plates	BATTLE/btl_nld_ard_name.tm2	b49b3809c77d	256x144	1	name plate + skill list	アーディン / 強化範囲攻撃 ※EXゲージ200%以上の時 カオティックハウラー / 攻撃 グラインドヴォイス
+name plates	BATTLE/btl_nld_aze_name.tm2	d0f1d7c2abf5	240x144	1	name plate + skill list	アゼル / 補助防壁 霊験なる加護・光の障壁 / 支援攻撃 最終審判の時・光の制裁 (※EXゲージ…)
+name plates	BATTLE/btl_nld_byl2_name.tm2	1d430b3585a2	256x144	1	name plate + skill list	バイラス / 必殺攻撃 ※EXゲージ300%時のみ エーテルバニッシュメント / 攻撃 デッドリーアサルト
+name plates	BATTLE/btl_nld_byl_name.tm2	857a2e201daf	272x112	1	name plate + skill list	バイラス / 気絶攻撃 ファイナリティヴォルテックス
+name plates	BATTLE/btl_nld_che_name.tm2	2a8a2686cd3d	320x144	1	name plate + skill list	チェルシー・アーコット / 守護回復 シャイニング・ルーラー / 攻撃 ディバイン・スラッシュ
+name plates	BATTLE/btl_nld_cry_name.tm2	2022b8e0f066	288x144	1	name plate + skill list	星河クリスタル / 時間差攻撃 アンラッキーリップス / 連続攻撃? フォーチュンクリスタル
+name plates	BATTLE/btl_nld_dok_name.tm2	bb1a493c2341	240x112	1	name plate + skill list	ドクロちゃん / 待機速度減退 木工ボンド
+name plates	BATTLE/btl_nld_fen_name.tm2	4193485dd22b	320x144	1	name plate + skill list	フィーナ・ファム・アーシュライト / EX支援 ロストテクノロジー・IF / 多段攻撃 アーシュライト・リミットブレイク
+name plates	BATTLE/btl_nld_llt_name.tm2	89121257d9ad	320x144	1	name plate + skill list	ロロット・ローゼンクロイツ / 回復 セラフィックウィスパー / 補助防壁 アブソリュートティアーズ
+name plates	BATTLE/btl_nld_llt_name2.tm2	c899ce4190b3	320x72	1	name plate	ロロット・ローゼンクロイツ
+name plates	BATTLE/btl_nld_mac_name.tm2	fe53a09e95cb	256x144	1	name plate + skill list	マカロン / 攻撃力支援 レギオニックウィーバー / 攻撃 バーンコメットスプラッシュ
+name plates	BATTLE/btl_nld_mac_name2.tm2	95fe182d4ef7	176x72	1	name plate	マカロン
+name plates	BATTLE/btl_nld_mel_name.tm2	b5dd65d59c34	224x224	1	name plate + skill list	メリロット / 待機速度支援 シャドウリアクター / 回復 アクアサルベーション / 攻撃 ブーストフレンジー / 多段攻撃 ボルトスティンガー
+name plates	BATTLE/btl_nld_mis_name.tm2	6b8017d785d8	304x144	1	name plate + skill list	聖沙・B・クリステレス / 多段攻撃 ノーブレスレイザー / 強化多段攻撃 ※詠唱時のみ ディメンショナルウェーヴ
+name plates	BATTLE/btl_nld_mis_name2.tm2	1741c5911892	304x72	1	name plate	聖沙・B・クリステレス
+name plates	BATTLE/btl_nld_nan2_name.tm2	439b942d7887	272x144	1	name plate + skill list	夕霧ナナカ / 攻撃 レイジングノヴァ / 強化攻撃 ※詠唱時のみ ヴォルケインメルトスウォーム
+name plates	BATTLE/btl_nld_nan_name.tm2	9caf46f5db83	272x144	1	name plate + skill list	夕霧ナナカ / 攻撃 レイジングノヴァ / 強化攻撃 ※詠唱時のみ ヴォルケインメルトスウォーム
+name plates	BATTLE/btl_nld_nan_name2.tm2	d7968138d508	224x72	1	name plate	夕霧ナナカ
+name plates	BATTLE/btl_nld_nekNF_name.tm2	63b3592706a8	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekNT_name.tm2	12199c5795b3	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekNW_name.tm2	56ae8e66d46e	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekPF_name.tm2	c8ff97583228	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekPT_name.tm2	16808ff2fff2	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekPW_name.tm2	55af80770ab5	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekSF_name.tm2	39108bbccc01	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekST_name.tm2	d03754712707	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_nekSW_name.tm2	742c16e5f101	176x112	1	name plate + skill list (mob, colour variant)	ネコ魔族 / 無し
+name plates	BATTLE/btl_nld_ode_name.tm2	dc17cb70bda5	240x112	1	name plate + skill list	オデローク / 吸収攻撃 エーテルスカベンジャー
+name plates	BATTLE/btl_nld_paq_name.tm2	d555c8f82d95	240x112	1	name plate + skill list	パッキー魔族 / 無し
+name plates	BATTLE/btl_nld_pst_name.tm2	242165cbb0b2	256x112	1	name plate + skill list	パスタ / 多段攻撃 アクセルソニックスラッシュ
+name plates	BATTLE/btl_nld_ria_name.tm2	dbbecb1f5318	256x144	1	name plate + skill list	九浄リア / 支援攻撃 カーディナルブライティア / 強化支援攻撃 ※詠唱時のみ エグゼクトディヴィニティ
+name plates	BATTLE/btl_nld_ria_name2.tm2	6ef3e4d3daa0	176x72	1	name plate	九浄リア
+name plates	BATTLE/btl_nld_rin_name.tm2	acc4af6b4fe2	288x224	1	name plate + skill list	新魔法少女りん / 封鎖攻撃 フォトニック・ケージ / 支援攻撃 リトル・エクスカリバー / 多段攻撃 カッティング・セブンカラーズ / 範囲攻撃 スカーレット・ドラクルアンカー
+name plates	BATTLE/btl_nld_sar_name.tm2	1b871c043031	240x112	1	name plate + skill list	サリーちゃん / ランダム ※ランダム(攻撃・回復・自爆) ドキドキ魔界通販
+name plates	BATTLE/btl_nld_sha_name.tm2	42ce8c214dd4	176x144	1	name plate + skill list	シャナ / 全体攻撃 紅蓮の大太刀 / 攻撃 炎の剣
+name plates	BATTLE/btl_nld_sin2_name.tm2	e1cfb7956d82	272x144	1	name plate + skill list	咲良シン / 仲間召喚強化型 ※EXゲージ200%以上の時 アルケインメテオストリーム / 攻撃 デモンズレイヴ
+name plates	BATTLE/btl_nld_sin_name.tm2	fe935afa58c3	240x144	1	name plate + skill list	咲良シン / 仲間召喚 ※EXゲージ200%以上の時 フェイタリティフォース / 攻撃 デモンズレイヴ
+name plates	BATTLE/btl_nld_sin_name2.tm2	ec7a3bf87732	176x72	1	name plate	咲良シン
+name plates	BATTLE/btl_nld_sol_name.tm2	535e55798950	224x224	1	name plate + skill list	ソルティア / 支援攻撃 ヘブンズノート / 回復 アクアサルベーション / 攻撃 ブーストフレンジー / 多段攻撃 ボルトスティンガー
+name plates	BATTLE/btl_nld_tem_name.tm2	9a03dc6d7a70	320x184	1	name plate + skill list	十倉手鞠(ラビかるてまりん) / 光学迷彩 エレクトリカルカモフラージュ / 持続回復 ちーかまスコール / 攻撃 ラブリーラビットダンシング
+name plates	BATTLE/btl_nld_tig_name.tm2	96c69f4fcf35	224x144	1	name plate + skill list	逢坂大河 / 範囲攻撃? 大河バズーカ / 強化範囲攻撃 ※詠唱時のみ ごっつい大河バズーカ
+name plates	BATTLE/btl_nld_yui_name.tm2	294fe239d4c8	320x144	1	name plate + skill list	稲羽結衣(フライアドーナツ) / 回復強化 隠し持っていたおやつ / 攻撃 プリズム・フライアファイア
+name plates	BATTLE/btl_nld_zakNF_name.tm2	89251fdacb1f	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakNT_name.tm2	945524a72a1b	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakNW_name.tm2	1c0ba946e642	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakPF_name.tm2	aaf88fd8fa46	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakPT_name.tm2	4b49cea04076	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakPW_name.tm2	d75be4363d32	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakSF_name.tm2	adf1caac29dd	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakST_name.tm2	fb392fb5911b	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/btl_nld_zakSW_name.tm2	7773fe397809	176x112	1	name plate + skill list (mob, colour variant)	ザコ魔族 / 無し
+name plates	BATTLE/etc/btl_btarget_name.zip.out	135282e9fe97	144x400	1	name plate sheet (battle names)	シャナ, 手鞠(らぴかるておりん), 大河, サリーちゃん, ザコ魔族, ネコ魔族, アーディン, 結衣(フライアドーナッツ), 新魔法少女りん, ナナカ(魔族), パイラス(暴走), シン(魔王)…
+name plates	GAMEINIT/ADvZip/sys_pl_file001.zip.out	995bfc4c5bc3	512x480	1	location name plates (JP + English subtitle)	流星生徒会室, 旧校舎廊下, ロロットの教室, 通学路, カフェテリア プリエ, 九浄家のお屋敷…
+name plates	GAMEINIT/ADvZip/sys_pl_file002.zip.out	c9621516fe73	512x480	1	location name plates (JP + English subtitle)	流星学園 グラウンド, 汐汲商店街, 夕霧庵, 飛鳥井神社 境内, 魔界, ニベの地…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40FA.zip.dup1.out	bee804f40b31	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40FA_2.zip.dup1.out	48c5cec6fe78	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40FB1.zip.dup1.out	8414acf27fe7	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40FB1_2.zip.dup1.out	ccba20478156	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40TA.zip.dup1.out	37bc479194b3	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40TA_2.zip.dup1.out	096fb378ccae	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40TB1.zip.dup1.out	815abbf249ec	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40TB1_2.zip.dup1.out	a070f8c8d6ef	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40WA.zip.dup1.out	abaa0c25aacd	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40WA_2.zip.dup1.out	897a705cd77f	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40WB1.zip.dup1.out	510ed6c5fc37	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/40/btl_rcut_40WB1_2.zip.dup1.out	bfa417bd3209	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43FA.zip.dup1.out	bf827dc373fd	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43FA_2.zip.dup1.out	7317d9b7d7f1	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43FB1.zip.dup1.out	a407865e2f39	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43FB1_2.zip.dup1.out	7a43fc372250	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43TA.zip.dup1.out	dd490d779113	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43TA_2.zip.dup1.out	e9849338bc0f	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43TB1.zip.dup1.out	9721d301b7fa	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43TB1_2.zip.dup1.out	4fbf48a837c7	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43WA.zip.dup1.out	755999e3c140	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43WA_2.zip.dup1.out	944c7f564dee	96x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43WB1.zip.dup1.out	e777d2aa20a6	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	BATTLE/Chara/43/btl_rcut_43WB1_2.zip.dup1.out	e27fc350e7f5	480x272	2	cut-in background sound effect (neon katakana over punch art; reading approximate)	ドドド…
+sound-effect lettering	GRAPHIC/TEXT_GOSYA.zip.dup1.out	ffaa4d05836b	176x224	3	sound effect lettering	ゴシャ
+sound-effect lettering	GRAPHIC/TEXT_TURU.zip.dup1.out	178f9850c302	80x104	3	sound effect lettering	つるっ
+title logo	GAMEINIT/SystemZip/sys_sl_thumb00.zip.out	dd700a52d3f7	224x80	1	save slot thumbnail with title logo	ティンクル☆くるせいだーす
+title logo	GAMEINIT/SystemZip/sys_sl_thumb01.zip.out	81de23b057f0	224x152	1	save slot thumbnail with title logo	ティンクル☆くるせいだーす
+title logo	GRAPHIC/BANZAI.zip.out	fcd6c2b42819	416x144	1	banner (title)	ナナカ&パッキーの 美味しいもの！万才
+title logo	GRAPHIC/MAP_ST_PHASE01.zip.out	1a24f28fdaaf	224x112	1	phase title banner	PHASE1 Dec.25 朝
+title logo	GRAPHIC/MAP_ST_PHASE01C.zip.out	1a5a389443cf	192x64	1	phase title glow layer	朝
+title logo	GRAPHIC/MAP_ST_PHASE02.zip.out	231400282032	224x112	1	phase title banner	PHASE2 Dec.25 昼
+title logo	GRAPHIC/MAP_ST_PHASE02C.zip.out	b2f5340716fd	192x64	1	phase title glow layer	昼
+title logo	GRAPHIC/MAP_ST_PHASE03.zip.out	44e4bd57c76a	224x112	1	phase title banner	PHASE3 Dec.25 夕方
+title logo	GRAPHIC/MAP_ST_PHASE03C.zip.out	f52f4d869736	192x64	1	phase title glow layer	夕方
+title logo	GRAPHIC/MAP_ST_PHASE04.zip.out	5053f559e660	224x112	1	phase title banner	PHASE4 Dec.25 夜
+title logo	GRAPHIC/MAP_ST_PHASE04C.zip.out	6f61b5b4a452	192x64	1	phase title glow layer	夜
+title logo	GRAPHIC/MAP_ST_PHASE05.zip.out	283931ff8049	224x112	1	phase title banner	PHASE5 Dec.25 夜
+title logo	GRAPHIC/MAP_ST_PHASE05C.zip.out	87cadbf8e1e3	192x64	1	phase title glow layer	夜
+title logo	GRAPHIC/MAP_ST_PHASE06.zip.out	995ce75e5b5e	224x112	1	phase title banner	PHASE6 Dec.25 深夜
+title logo	GRAPHIC/MAP_ST_PHASE06C.zip.out	f5bd43032d4d	192x64	1	phase title glow layer	深夜
+title logo	GRAPHIC/MAP_ST_WB01.zip.out	bf56df834c92	288x120	1	phase title silhouette mask (shape of PHASE banner)	(Dec.25 + time of day)
+title logo	GRAPHIC/MAP_ST_WB02.zip.out	cf25fdfb5fe3	288x120	1	phase title silhouette mask (shape of PHASE banner)	(Dec.25 + time of day)
+title logo	GRAPHIC/MAP_ST_WB03.zip.out	a1a67fc5735e	288x120	1	phase title silhouette mask (shape of PHASE banner)	(Dec.25 + time of day)
+title logo	GRAPHIC/MAP_ST_WB04.zip.out	d995a9933b01	288x120	2	phase title silhouette mask (shape of PHASE banner)	(Dec.25 + time of day)
+title logo	GRAPHIC/MAP_ST_WB06.zip.out	9015ad6705a8	288x120	1	phase title silhouette mask (shape of PHASE banner)	(Dec.25 + time of day)
+title logo	GRAPHIC/OP_REC.zip.out	cc81c7afdd9d	224x24	1	caption (story title line)	リ・クリエの終焉――
+title logo	GRAPHIC/SYS_TI_BRAND1.zip.out	13eb0ad2c222	176x64	1	maker logo	リリアン
+title logo	GRAPHIC/SYS_TI_LOGO.zip.out	4a3e9fce9653	384x128	1	title logo	ティンクル☆くるせいだーす スターリットブレイブ
+title logo	GRAPHIC/SYS_TI_LOGOFIL.zip.out	9ea2c72ca982	384x128	1	title logo (black bg)	ティンクル☆くるせいだーす スターリットブレイブ
+tutorial pages and banners	BATTLE/tutorial/tu_cap02.zip.out	1c81ba4e3427	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap03.zip.out	bfa3ed77d913	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap04.zip.out	57f7a86a3d75	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap05.zip.out	7ee110603b0c	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap07.zip.out	69f8609e560c	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap08.zip.out	4baf4eb495a4	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap10.zip.out	674be7d49c4b	480x272	2	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap_plus01.zip.out	7ffa87a69e4e	480x272	1	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_cap_plus02.zip.out	b697703e1781	480x272	1	tutorial (battle screenshot with command panel)	キャラ名(シン/ナナカ/聖沙/ロロット…), 攻撃LV, 攻撃, 詠唱, 行動を選択してください…
+tutorial pages and banners	BATTLE/tutorial/tu_page01.zip.out	9e7315a97e78	256x200	1	tutorial (element affinity chart)	属性相性, 闇, 炎, 光, 水, 雷
+tutorial pages and banners	BATTLE/tutorial/tu_page02.zip.out	357e3eb96af4	256x200	1	tutorial (element win/lose chart)	炎, 雷, 水
+tutorial pages and banners	BATTLE/tutorial/tu_page03.zip.out	b9b992879607	256x200	1	tutorial (element win/lose chart)	光, 闇, 雷, 炎, 水
+tutorial pages and banners	BATTLE/tutorial/tu_page04.zip.out	d9543b1843c8	256x200	1	tutorial card	追加攻撃について いつもの攻撃に加えて… ユニゾンアタック!!
+tutorial pages and banners	BATTLE/tutorial/tu_page05.zip.out	1a663f951e5b	256x200	1	tutorial card	大ダメージについて ユニゾンは人数が多いほど… 大ダメージ!!
+tutorial pages and banners	BATTLE/tutorial/tu_page06.zip.out	e211b1f0dbac	256x200	1	tutorial card	詠唱について 同時に詠唱して パワーアップ!!
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_01.zip.out	02874ed1da68	304x184	1	tutorial screenshot	HPゲージ
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_02.zip.out	89aa3c7b013f	304x184	1	tutorial screenshot with callout	STUNゲージ
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_03.zip.out	3b8655c41cee	304x184	2	tutorial screenshot with callout	EXゲージ
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_04.zip.out	4480647c145b	304x184	1	tutorial screenshot with callout	タイムライン
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_05.zip.out	9ca7ec4620dc	304x184	1	tutorial screenshot with callout	シンボル
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_06.zip.out	fda8482d7a73	304x184	1	tutorial screenshot with callout	ACTポイント
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_07.zip.out	75ffe5f1f363	304x184	1	tutorial screenshot with callout	属性
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_08.zip.out	88d484d2479e	304x184	1	tutorial screenshot with callout	攻撃
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_09.zip.out	5e258be38f1c	304x184	1	tutorial screenshot with callout	攻撃対象
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_10.zip.out	5af225b529a8	304x184	1	tutorial screenshot with callout	詠唱
+tutorial pages and banners	BATTLE/tutorial/tu_sam01_11.zip.out	65cf9a653558	304x184	1	tutorial screenshot with callout	攻撃レベル
+tutorial pages and banners	BATTLE/tutorial/tu_sam02_01.zip.out	8760a2aba0aa	304x184	1	tutorial screenshot with callout	詠唱
+tutorial pages and banners	BATTLE/tutorial/tu_sam02_02.zip.out	b53eb139a19f	304x184	1	tutorial screenshot with callout	ユニゾン
+tutorial pages and banners	BATTLE/tutorial/tu_sam02_03.zip.out	ad3b69e68f7f	304x184	1	tutorial screenshot with callout	ユニゾンエリア
+tutorial pages and banners	BATTLE/tutorial/tu_sam02_04.zip.out	7b5a50f9e5a7	304x184	1	tutorial screenshot with callout	属性の相性
+tutorial pages and banners	BATTLE/tutorial/tu_sam02_05.zip.out	f71894068208	304x184	1	tutorial screenshot with callout	シンボル
+tutorial pages and banners	BATTLE/tutorial/tu_sam03_01.zip.out	e66332574c67	304x184	1	tutorial screenshot with callout	ACTポイント
+tutorial pages and banners	BATTLE/tutorial/tu_sam03_02.zip.out	36cb9f8bebcf	304x184	1	tutorial screenshot with callout	攻撃LV, 合計攻撃LV, 選択してください… (battle UI)
+tutorial pages and banners	BATTLE/tutorial/tu_sam05_01.zip.out	aec6f0b14d51	304x184	1	tutorial screenshot with callout	EXゲージ
+tutorial pages and banners	BATTLE/tutorial/tu_sam06_02.zip.out	bc438b28afa1	304x184	1	tutorial screenshot with callout	EXゲージ
+tutorial pages and banners	BATTLE/tutorial/tu_sam07_01.zip.out	c7084b6b78b4	304x184	2	tutorial screenshot with callout	結界エリア
+tutorial pages and banners	BATTLE/tutorial/tu_sam_plus01_01.zip.out	c671e5f2825f	304x184	2	tutorial screenshot with callout	シンボル
+tutorial pages and banners	BATTLE/tutorial/tu_sam_plus01_02.zip.out	3d0a6a969075	304x184	1	tutorial screenshot with callout	攻撃対象
+tutorial pages and banners	BATTLE/tutorial/tu_subtitle_files01.zip.out	915e2bf9f87c	352x216	6	tutorial chapter titles	~基本戦闘の巻~ ユニゾンアタック / ランブルアタック / アシスト / エクストラアタックにご用心 … マカロンのEXアタックの巻
+tutorial pages and banners	BATTLE/tutorial/tu_subtitle_files01c.zip.out	c51cdfc0980a	288x32	2	tutorial chapter title	~ランブルアタックの巻~
+tutorial pages and banners	BATTLE/tutorial/tu_title01.zip.out	344750bd31e6	480x96	2	banner (tutorial corner)	リア先輩の チュートリアル☆コーナー♪
+tutorial pages and banners	BATTLE/tutorial/tu_title02.zip.out	b07c5c8b5468	480x96	5	banner (tutorial corner)	リア先輩・パッキーの チュートリアル☆コーナー♪
+tutorial pages and banners	BATTLE/tutorial/tu_title_ani_files01.zip.out	d95bcbe0738d	240x480	5	banner animation frames (blurred glow of tutorial corner logo)	リア先輩の… チュートリアル☆コーナー
+tutorial pages and banners	GRAPHIC/TU_CAP_PLUS01.zip.out	707c2fb7b86e	480x272	1	tutorial screenshot (battle HUD)	ロロット 攻撃LV 詠唱 行動を選択してください。
+tutorial pages and banners	GRAPHIC/TU_CAP_PLUS02.zip.out	f68eeb8fb51e	480x272	1	tutorial screenshot (target menu)	ロロット モチモチ サリー 攻撃対象を選んでください。
+tutorial pages and banners	GRAPHIC/TU_FILES01.zip.out	6edbc68bcc85	480x176	1	tutorial chapter buttons	基本戦闘の巻 … ？？？
+tutorial pages and banners	GRAPHIC/TU_FILES02.zip.out	d85386771b46	480x168	1	tutorial chapter buttons (highlight)	基本戦闘の巻 …
+tutorial pages and banners	GRAPHIC/TU_PAGE21.zip.out	64fa4086d5ea	256x200	1	tutorial panel	エクストラアタック発動 … ボタンで発動！
+tutorial pages and banners	GRAPHIC/TU_PAGE28.zip.dup1.out	e64b94dea905	256x200	2	tutorial panel	エクストラアタックの選択 … 対応するボタンを押すことで選択可能！
+tutorial pages and banners	GRAPHIC/TU_PAGE_PLUS01_01.zip.out	793c390c1e32	256x200	1	tutorial panel	攻撃属性 通常攻撃、ランブルアタック等の攻撃側の属性として…
+tutorial pages and banners	GRAPHIC/TU_PAGE_PLUS01_02.zip.out	65d1eb9650cf	256x200	1	tutorial panel	守護属性 主に防御側の属性として扱われます…
+tutorial pages and banners	GRAPHIC/TU_PAGE_RIN_P.zip.out	929f177e9bfe	304x184	1	tutorial screenshot with callout	効果範囲
+tutorial pages and banners	GRAPHIC/TU_PAGE_TIG_P.zip.out	54131a9cce56	304x184	1	tutorial screenshot with callout	効果範囲
+tutorial pages and banners	GRAPHIC/TU_SAM01_01.zip.out	1e4f10dc2e8e	304x184	1	tutorial screenshot with callout	HPゲージ
+tutorial pages and banners	GRAPHIC/TU_SAM01_02.zip.out	5a9cab4c7a72	304x184	1	tutorial screenshot with callout	STUNゲージ
+tutorial pages and banners	GRAPHIC/TU_SAM01_04.zip.out	f82f3e97ec9b	304x184	1	tutorial screenshot with callout	タイムライン
+tutorial pages and banners	GRAPHIC/TU_SAM01_05.zip.out	b990753cb37c	304x184	1	tutorial screenshot with callout	シンボル
+tutorial pages and banners	GRAPHIC/TU_SAM01_06.zip.out	2e960f095fc2	304x184	1	tutorial screenshot with callout	ACTポイント
+tutorial pages and banners	GRAPHIC/TU_SAM01_07.zip.out	0271dbdf0152	304x184	1	tutorial screenshot with callout	属性
+tutorial pages and banners	GRAPHIC/TU_SAM01_08.zip.out	8e2a6482f27d	304x184	1	tutorial screenshot with callout	攻撃
+tutorial pages and banners	GRAPHIC/TU_SAM01_09.zip.out	4b38bdf5ff07	304x184	1	tutorial screenshot with callout	攻撃対象
+tutorial pages and banners	GRAPHIC/TU_SAM01_10.zip.out	df3dbf2f15d2	304x184	1	tutorial screenshot with callout	詠唱
+tutorial pages and banners	GRAPHIC/TU_SAM01_11.zip.out	5bf3da420a10	304x184	1	tutorial screenshot with callout	攻撃レベル
+tutorial pages and banners	GRAPHIC/TU_SAM02_01.zip.out	58e03ed05048	304x184	1	tutorial screenshot with callout	詠唱
+tutorial pages and banners	GRAPHIC/TU_SAM02_02.zip.out	d911c0ec0bd4	304x184	1	tutorial screenshot with callout	ユニゾン
+tutorial pages and banners	GRAPHIC/TU_SAM02_03.zip.out	147951afa3a0	304x184	1	tutorial screenshot with callout	ユニゾンエリア
+tutorial pages and banners	GRAPHIC/TU_SAM02_04.zip.out	4a7072c7f74c	304x184	1	tutorial screenshot with callout	属性の相性
+tutorial pages and banners	GRAPHIC/TU_SAM02_05.zip.out	c23797a871fb	304x184	1	tutorial screenshot with callout	シンボル
+tutorial pages and banners	GRAPHIC/TU_SAM03_01.zip.out	a9a3c823ac9e	304x184	1	tutorial screenshot with callout	ACTポイント
+tutorial pages and banners	GRAPHIC/TU_SAM03_02.zip.out	8009949ba367	304x184	1	tutorial screenshot with callout	攻撃LV 合計攻撃LV ランブルリーダーを選択してください。
+tutorial pages and banners	GRAPHIC/TU_SAM05_01.zip.out	00cd253083e0	304x184	1	tutorial screenshot with callout	EXゲージ
+tutorial pages and banners	GRAPHIC/TU_SAM06_02.zip.out	894bd8ca67f9	304x184	1	tutorial screenshot with callout	EXゲージ
+tutorial pages and banners	GRAPHIC/TU_SAM_PLUS01_02.zip.out	fe077304de99	304x184	1	tutorial screenshot with callout	攻撃対象
+tutorial pages and banners	GRAPHIC/TU_SUBTITLE_FILES08.zip.out	fe9cb519ce9a	320x32	1	tutorial chapter title	～続・EXアタックで攻撃の巻～
+tutorial pages and banners	GRAPHIC/TU_SUBTITLE_FILES09.zip.out	d955d7265fa2	320x24	1	tutorial chapter title	～マカロンのEXアタックの巻～
+tutorial pages and banners	GRAPHIC/TU_TITLE.zip.out	04360affad01	128x64	1	tutorial label sheet	戻る (TUTORIAL)
+tutorial pages and banners	GRAPHIC/TU_TITLE03_ANI01.zip.out	5b6064372fd8	192x320	1	tutorial corner banner glow layer	マカロン・パッキーの チュートリアル☆コーナー
+tutorial pages and banners	GRAPHIC/TU_TITLE04_ANI01.zip.dup1.out	4d1f37f9038e	192x320	16	tutorial corner banner glow layer	今日くる STARLIT BRAVE チュートリアル☆コーナー
+tutorial pages and banners	GRAPHIC/TU_TITLE09.zip.out	e53ce28765f2	448x96	1	tutorial corner banner	マカロン・パッキーの チュートリアル☆コーナー♪
+tutorial pages and banners	GRAPHIC/TU_TITLE10.zip.dup1.out	e243d4db3361	448x96	16	tutorial corner banner	今日くる STARLIT BRAVE チュートリアル☆コーナー♪
